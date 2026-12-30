@@ -1,5 +1,91 @@
-#terrain .leaflet-tile-pane {
-  filter: saturate(0.68) sepia(0.11);
+#terrain {
+  position: relative;
+  overflow: hidden;
+}
+.pins {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  /* Keep marker layers below the map buttons. */
+  isolation: isolate;
+  pointer-events: none;
+}
+.pins > * {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: auto;
+  cursor: pointer;
+}
+.pins .pin {
+  width: 12px;
+  height: 12px;
+  margin: -8px;
+}
+.pins .access:is(:hover, :focus-visible) {
+  z-index: 9000 !important;
+}
+.map-tip {
+  padding: 6px 9px;
+  border-radius: 6px;
+  background: white;
+  color: #183a30;
+  font:
+    600 13px 'Helvetica Neue',
+    Arial,
+    sans-serif;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px #15382640;
+  pointer-events: none;
+}
+.road-tip {
+  margin: 14px 0 0 14px;
+  z-index: 2;
+}
+.access .map-tip {
+  position: absolute;
+  bottom: 22px;
+  left: 0;
+  transform: translateX(-50%);
+  visibility: hidden;
+}
+.access:is(:hover, :focus-visible) .map-tip {
+  visibility: visible;
+}
+.zoom,
+.credit {
+  position: absolute;
+  z-index: 2;
+}
+.zoom {
+  top: 14px;
+  left: 14px;
+  display: grid;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 6px #1233;
+}
+#map .zoom button {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 0;
+  font-size: 22px;
+  line-height: 1;
+}
+#map .zoom button:first-child {
+  border-bottom: 1px solid #dce4dd;
+}
+.credit {
+  right: 0;
+  bottom: 0;
+  max-width: 100%;
+  padding: 2px 6px;
+  box-sizing: border-box;
+  background: #ffffffd9;
+  color: #34504a;
+  font-size: 11px;
+  line-height: 1.4;
 }
 #terrain .pin .above {
   bottom: 21px;

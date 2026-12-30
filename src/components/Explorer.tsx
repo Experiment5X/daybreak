@@ -43,15 +43,20 @@ export default function Explorer({
         import('./terrain')
           .then(({ init }) => {
             if (stop) return
-            instance = init(node, p, (id) => {
-              toggle(/^lot\d+$/.test(id))
-              set(id)
-              // On phones the list sits above the map, so leave the page still.
-              if (matchMedia('(min-width: 851px)').matches)
-                document
-                  .getElementById('row-' + id)
-                  ?.scrollIntoView({ block: 'nearest' })
-            })
+            instance = init(
+              node,
+              p,
+              (id) => {
+                toggle(/^lot\d+$/.test(id))
+                set(id)
+                // On phones the list sits above the map, so leave the page still.
+                if (matchMedia('(min-width: 851px)').matches)
+                  document
+                    .getElementById('row-' + id)
+                    ?.scrollIntoView({ block: 'nearest' })
+              },
+              () => fail(true),
+            )
             ready(instance)
           })
           .catch(() => fail(true))

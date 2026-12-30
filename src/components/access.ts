@@ -1,24 +1,30 @@
-import * as L from 'leaflet'
 import type { Park } from '../schema'
+import type { Point } from './camera'
+
+type Map = {
+  project: (point: Point) => { x: number; y: number }
+  fit: (points: Point[]) => void
+  deepest: () => boolean
+  add: (
+    point: Point,
+    element: HTMLElement,
+    lift: number,
+    press: () => void,
+  ) => void
+}
 
 // Co-located parking and information points share one badge. At low zoom,
 // keep the visitor center visible and group nearby lots behind it.
-export function accessLayer(
-  map: L.Map,
-  park: Park,
-  pick: (id: string) => void,
-) {
-  const layer = L.layerGroup().addTo(map)
+export function accessLayer(map: Map, park: Park, pick: (id: string) => void) {
   const lots = park.parking
     .map((lot, i) => ({ ...lot, id: 'lot' + i }))
     .sort((a, b) => Number(!!b.center) - Number(!!a.center))
   return function draw(active: string) {
-    layer.clearLayers()
     const groups: (typeof lots)[] = []
     for (const lot of lots) {
-      const point = map.latLngToLayerPoint(lot)
+      const point = map.project(lot)
       const group = groups.find(([anchor]) => {
-        const other = map.latLngToLayerPoint(anchor)
+        const other = map.project(anchor)
         return (
           Math.abs(point.x - other.x) < 76 && Math.abs(point.y - other.y) < 36
         )
@@ -49,26 +55,16 @@ export function accessLayer(
           (lot.capacity === null
             ? 'Capacity unknown'
             : lot.capacity + ' total spaces')
-      const marker = L.marker(lot, {
-        icon: L.divIcon({
-          className: 'access' + (active === lot.id ? ' chosen' : ''),
-          iconSize: [0, 0],
-          html: badge,
-        }),
-        zIndexOffset: 800,
-        riseOnHover: true,
-      }).addTo(layer)
-      marker.getElement()!.setAttribute('aria-label', name)
       const tip = document.createElement('span')
+      tip.className = 'map-tip'
       tip.textContent = name
-      marker.bindTooltip(tip, { direction: 'top', offset: [0, -14] })
-      marker.on('click', () => {
-        if (multiple && map.getZoom() < map.getMaxZoom()) {
-          map.fitBounds(L.latLngBounds(group), {
-            padding: [70, 70],
-            maxZoom: 17,
-          })
-        } else pick(lot.id)
+      const marker = document.createElement('div')
+      marker.className = 'access' + (active === lot.id ? ' chosen' : '')
+      marker.setAttribute('aria-label', name)
+      marker.append(badge, tip)
+      map.add(lot, marker, 800, () => {
+        if (multiple && !map.deepest()) map.fit(group)
+        else pick(lot.id)
       })
     }
   }

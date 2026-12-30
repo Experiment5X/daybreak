@@ -1,4 +1,61 @@
-import { test, expect } from '@playwright/test'
+import { readFileSync } from 'node:fs'
+import { test, expect, type Page } from '@playwright/test'
+import type { Park } from '../src/schema'
+
+const mercator = (lat: number) =>
+  Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) * (180 / Math.PI)
+
+// Find named roads on screen by measuring from two landmark dots.
+async function roadPoints(page: Page, slug: string) {
+  const { places }: Park = JSON.parse(
+    readFileSync('content/parks/' + slug + '/park.json', 'utf8'),
+  )
+  const west = places.reduce((a, b) => (a.lng < b.lng ? a : b))
+  const east = places.reduce((a, b) => (a.lng > b.lng ? a : b))
+  const dot = async (name: string) => {
+    const box = (await page
+      .locator('#terrain .pin')
+      .and(page.locator(`[aria-label$="${name}"]`))
+      .first()
+      .boundingBox())!
+    return { x: box.x + box.width / 2, y: box.y + box.height / 2 }
+  }
+  const a = await dot(west.name),
+    b = await dot(east.name)
+  const scale = (b.x - a.x) / (east.lng - west.lng)
+  const map = (await page.locator('#terrain').boundingBox())!
+  const roads: {
+    properties: { name: string | null }
+    geometry: { coordinates: [number, number][][] }
+  }[] = JSON.parse(
+    readFileSync('public/parks/' + slug + '/roads.geojson', 'utf8'),
+  ).features
+  const points = roads
+    .filter((r) => r.properties.name)
+    .flatMap((r) => r.geometry.coordinates.flat())
+    .map(([lng, lat]) => ({
+      x: a.x + (lng - west.lng) * scale,
+      y: a.y - (mercator(lat) - mercator(west.lat)) * scale,
+    }))
+    .filter(
+      ({ x, y }) =>
+        x > map.x + 5 &&
+        x < map.x + map.width - 5 &&
+        y > Math.max(map.y, 0) + 5 &&
+        y < Math.min(map.y + map.height, page.viewportSize()!.height) - 5,
+    )
+  // Landmarks and labels cover some roads.
+  return page.evaluate(
+    (list) =>
+      list
+        .filter(({ x, y }) =>
+          document.elementFromPoint(x, y)?.matches('canvas'),
+        )
+        .filter((_, i, all) => i % Math.ceil(all.length / 12) === 0),
+    points,
+  )
+}
+
 for (const [slug, lots] of [
   ['guadalupe-mountains', 7],
   ['hawaii-volcanoes', 8],
@@ -61,14 +118,14 @@ for (const [slug, lots] of [
         .first(),
     ).toBeVisible()
     await expect(page.locator('#terrain .pin').first()).toBeAttached()
-    await expect(page.locator('#terrain path.road').first()).toBeAttached()
-    await expect(page.locator('#terrain path.unpaved').first()).toBeAttached()
-    // Markers and labels can cover a road, so hover its line directly.
-    await page
-      .locator('#terrain path.road-name')
-      .first()
-      .dispatchEvent('mouseover')
-    await expect(page.locator('.leaflet-tooltip')).toHaveText(/\w/)
+    await expect(async () => {
+      for (const { x, y } of await roadPoints(page, slug)) {
+        await page.mouse.move(x, y)
+        await page.waitForTimeout(60)
+        if (await page.locator('.road-tip').isVisible()) break
+      }
+      await expect(page.locator('.road-tip')).toHaveText(/\w/, { timeout: 100 })
+    }).toPass()
     await page.getByRole('button', { name: 'Full screen' }).click()
     await expect(page.locator('.frame.expanded')).toHaveCount(1)
     await page.getByRole('button', { name: 'Close full screen' }).click()

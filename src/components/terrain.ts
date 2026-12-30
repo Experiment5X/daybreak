@@ -1,133 +1,278 @@
-import { accessLayer } from './access'
-import * as L from 'leaflet'
+import { Deck, MapView, type Layer } from '@deck.gl/core'
+import { MaskExtension } from '@deck.gl/extensions'
+import { TileLayer } from '@deck.gl/geo-layers'
+import { BitmapLayer, PathLayer, SolidPolygonLayer } from '@deck.gl/layers'
 import type {
   FeatureCollection,
   Polygon,
   MultiPolygon,
   MultiLineString,
+  Position,
 } from 'geojson'
 import type { Park } from '../schema'
 import { arrangeLabels } from '../labels'
+import { accessLayer } from './access'
+import { around, at, viewport, type Point, type View } from './camera'
 export type Controller = ReturnType<typeof init>
 
-export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
-  const base = '/parks/' + p.slug + '/'
-  const map = L.map(node, {
-    scrollWheelZoom: false,
-    zoomSnap: 0.25,
-    minZoom: 6,
-    maxZoom: 17,
-  })
-  const layer = L.layerGroup().addTo(map)
-  L.tileLayer(
-    'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',
-    {
-      // Render 256px source tiles at 128 CSS pixels for finer terrain detail.
-      tileSize: 128,
-      zoomOffset: 1,
-      maxZoom: 17,
-      keepBuffer: 1,
-      updateWhenIdle: true,
-      attribution: 'Tiles © Esri, USGS, National Geographic, GIS community',
+type Road = {
+  path: Position[]
+  name: string | null
+  minor: boolean
+  unpaved: boolean
+}
+const line = (road: Road) => road.path as [number, number][]
+const width = (road: Road) => (road.minor ? 2 : 3.5)
+
+const terrain = () =>
+  new TileLayer<ImageBitmap>({
+    id: 'tiles',
+    // Draw 256px source tiles at 128 CSS pixels for finer terrain detail.
+    tileSize: 128,
+    maxZoom: 18,
+    maxRequests: 20,
+    getTileData: async ({ index: { x, y, z }, signal }) => {
+      const res = await fetch(
+        `https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/${z}/${y}/${x}`,
+        { signal },
+      )
+      if (!res.ok) throw Error('Tile ' + res.status)
+      return createImageBitmap(await res.blob())
     },
-  ).addTo(map)
-  let bounds = L.latLngBounds(p.places)
+    // A missing tile leaves a gap in the terrain; the rest of the map still works.
+    onTileError: () => {},
+    renderSubLayers: ({ id, data, tile }) => {
+      const [[west, south], [east, north]] = tile.boundingBox
+      return new BitmapLayer({
+        id,
+        image: data,
+        bounds: [west, south, east, north],
+        desaturate: 0.35,
+        tintColor: [255, 251, 242],
+      })
+    },
+  })
+
+export function init(
+  node: HTMLDivElement,
+  p: Park,
+  pick: (id: string) => void,
+  fail: () => void,
+) {
+  const base = '/parks/' + p.slug + '/'
+  const tiles = terrain()
+  let bounds: Point[] = p.places
   let selected = ''
   let parked = ''
-  const reset = () =>
-    map.fitBounds(bounds, { padding: [45, 68], animate: false })
-  reset()
-  const controller = new AbortController()
-  fetch(base + 'boundary.geojson', { signal: controller.signal })
-    .then((r) => r.json())
-    .then((geo: FeatureCollection<Polygon | MultiPolygon>) => {
-      if (controller.signal.aborted) return
-      const rings = geo.features
-        .flatMap((f) =>
-          f.geometry.type === 'Polygon'
-            ? [f.geometry.coordinates]
-            : f.geometry.coordinates,
-        )
-        .flatMap((poly) => poly.map((r) => r.map(([x, y]) => L.latLng(y, x))))
-      const frame = [
-        L.latLng(85, -180),
-        L.latLng(85, 180),
-        L.latLng(-85, 180),
-        L.latLng(-85, -180),
-      ]
-      L.polygon([frame, ...rings], {
-        interactive: false,
-        stroke: false,
-        fillColor: '#214d45',
-        fillOpacity: 0.23,
-        fillRule: 'evenodd',
-        attribution: 'Boundary © NPS',
-      }).addTo(map)
-      bounds = L.polygon(rings, {
-        fill: false,
-        interactive: false,
-        color: '#186250',
-        weight: 1.6,
+  let view = around(node, bounds, 45, 68)
+  let boundary: Layer[] = []
+  let roads: Layer[] = []
+  let markers: { point: Point; element: HTMLElement; lift: number }[] = []
+  let settle: ReturnType<typeof setTimeout>
+
+  const deck = new Deck({
+    parent: node,
+    // WebGPU, the default, breaks up lines this thin.
+    deviceProps: { type: 'webgl' },
+    views: new MapView({ repeat: true }),
+    viewState: view,
+    controller: {
+      scrollZoom: false,
+      dragRotate: false,
+      touchRotate: false,
+      inertia: 250,
+    },
+    layers: [tiles],
+    pickingRadius: 8,
+    getTooltip: ({ object }) =>
+      object?.name
+        ? { text: object.name, className: 'map-tip road-tip' }
+        : null,
+    onViewStateChange: ({ viewState }) => {
+      show(viewState as View)
+    },
+    onError: (error, layer) => {
+      console.error(error)
+      if (!layer) fail()
+    },
+  })
+  const pins = document.createElement('div')
+  pins.className = 'pins'
+  const zoom = document.createElement('div')
+  zoom.className = 'zoom map-control'
+  for (const [label, text, step] of [
+    ['Zoom in', '+', 1],
+    ['Zoom out', '−', -1],
+  ] as const) {
+    const button = document.createElement('button')
+    button.type = 'button'
+    button.title = label
+    button.setAttribute('aria-label', label)
+    button.textContent = text
+    button.onclick = () =>
+      show({
+        ...view,
+        zoom: Math.min(view.maxZoom, Math.max(view.minZoom, view.zoom + step)),
       })
-        .addTo(map)
-        .getBounds()
-      if (!selected) reset()
-    })
-    .catch(() => {
-      if (!controller.signal.aborted)
-        map.attributionControl.addAttribution('Boundary unavailable')
-    })
-  // The boundary hugs McKittrick Road, so roads always draw above it.
-  map.createPane('roads').style.zIndex = '410'
-  fetch(base + 'roads.geojson', { signal: controller.signal })
-    .then((r) => r.json())
-    .then(
-      (
-        geo: FeatureCollection<
-          MultiLineString,
-          { name: string | null; minor: boolean; unpaved: boolean }
-        >,
-      ) => {
+    zoom.append(button)
+  }
+  const credit = document.createElement('div')
+  credit.className = 'credit map-control'
+  credit.textContent =
+    'Tiles © Esri, USGS, National Geographic, GIS community · Boundary © NPS · Roads © OpenStreetMap contributors'
+  node.append(pins, zoom, credit)
+
+  function place() {
+    const screen = viewport(node, view)
+    for (const { point, element, lift } of markers) {
+      const [x, y] = screen.project([point.lng, point.lat])
+      element.style.transform = `translate(${x}px, ${y}px)`
+      element.style.zIndex = '' + Math.max(0, Math.round(y) + lift)
+    }
+  }
+  function show(next: View) {
+    view = next
+    deck.setProps({ viewState: view })
+    place()
+    // Regroup badges and refit labels once the map stops moving.
+    clearTimeout(settle)
+    settle = setTimeout(layout, 120)
+  }
+  function add(
+    point: Point,
+    element: HTMLElement,
+    lift: number,
+    press: () => void,
+  ) {
+    element.tabIndex = 0
+    element.setAttribute('role', 'button')
+    element.onclick = press
+    element.onkeydown = (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return
+      e.preventDefault()
+      press()
+    }
+    markers.push({ point, element, lift })
+    pins.append(element)
+  }
+  const reset = () => show(around(node, bounds, 45, 68))
+
+  const controller = new AbortController()
+  const load = <T>(file: string, draw: (geo: T) => void) =>
+    fetch(base + file, { signal: controller.signal })
+      .then((r) => r.json())
+      .then((geo: T) => {
         if (controller.signal.aborted) return
-        // Draw every casing first so junctions stay joined.
-        for (const casing of [true, false])
-          L.geoJSON(geo, {
-            pane: 'roads',
-            interactive: false,
-            attribution: 'Roads © OpenStreetMap contributors',
-            style: (f) => ({
-              className: f?.properties.unpaved ? 'road unpaved' : 'road',
-              color: f?.properties.unpaved
-                ? casing
-                  ? '#ffffff'
-                  : '#8f4a1f'
-                : casing
-                  ? '#5a3d0c'
-                  : '#ffc629',
-              weight: (f?.properties.minor ? 2 : 3.5) + (casing ? 2.5 : 0),
-              opacity: 1,
-            }),
-          }).addTo(map)
-        // The drawn lines are thin, so a wide invisible one catches the pointer.
-        L.geoJSON(geo, {
-          pane: 'roads',
-          filter: (f) => !!f.properties.name,
-          style: { className: 'road-name', weight: 16, opacity: 0 },
-          onEachFeature: (f, line) => {
-            const name = document.createElement('b')
-            name.textContent = f.properties.name
-            line.bindTooltip(name, { sticky: true })
-          },
-        }).addTo(map)
-      },
+        draw(geo)
+        // The boundary hugs some roads, so roads always draw above it.
+        deck.setProps({ layers: [tiles, ...boundary, ...roads] })
+      })
+      .catch(() => {
+        if (!controller.signal.aborted)
+          credit.textContent += ' · ' + file.split('.')[0] + ' unavailable'
+      })
+  load<FeatureCollection<Polygon | MultiPolygon>>('boundary.geojson', (geo) => {
+    const polygons = geo.features.flatMap((f) =>
+      f.geometry.type === 'Polygon'
+        ? [f.geometry.coordinates]
+        : f.geometry.coordinates,
     )
-    .catch(() => {
-      if (!controller.signal.aborted)
-        map.attributionControl.addAttribution('Roads unavailable')
-    })
-  const drawLots = accessLayer(map, p, pick)
-  const layout = () => {
+    const rings = polygons.flat()
+    bounds = rings.flat().map(([lng, lat]) => ({ lng, lat }))
+    const lng = p.places[0].lng
+    boundary = [
+      // Shade all but the park. Cutting the park out of the shade instead can
+      // take half a minute where two parks share a border.
+      new SolidPolygonLayer<Position[][]>({
+        id: 'park',
+        operation: 'mask',
+        data: polygons,
+        getPolygon: (d) => d as [number, number][][],
+      }),
+      new SolidPolygonLayer<[number, number][]>({
+        id: 'outside',
+        data: [
+          [
+            [lng - 80, -80],
+            [lng - 80, 80],
+            [lng + 80, 80],
+            [lng + 80, -80],
+          ],
+        ],
+        getPolygon: (d) => d,
+        getFillColor: [33, 77, 69, 59],
+        extensions: [new MaskExtension()],
+        ...{ maskId: 'park', maskInverted: true },
+      }),
+      new PathLayer<Position[]>({
+        id: 'boundary',
+        data: rings,
+        getPath: (d) => d as [number, number][],
+        getColor: [24, 98, 80],
+        getWidth: 1.6,
+        widthUnits: 'pixels',
+        jointRounded: true,
+      }),
+    ]
+    if (!selected) reset()
+  })
+  load<FeatureCollection<MultiLineString, Omit<Road, 'path'>>>(
+    'roads.geojson',
+    (geo) => {
+      const data = geo.features.flatMap((f) =>
+        f.geometry.coordinates.map((path) => ({ ...f.properties, path })),
+      )
+      const shared = {
+        data,
+        getPath: line,
+        widthUnits: 'pixels',
+        capRounded: true,
+        jointRounded: true,
+      } as const
+      roads = [
+        // Draw every casing first so junctions stay joined.
+        new PathLayer<Road>({
+          ...shared,
+          id: 'casings',
+          getWidth: (d) => width(d) + 2.5,
+          getColor: (d) => (d.unpaved ? [255, 255, 255] : [90, 61, 12]),
+        }),
+        new PathLayer<Road>({
+          ...shared,
+          id: 'roads',
+          pickable: true,
+          getWidth: width,
+          getColor: (d) => (d.unpaved ? [143, 74, 31] : [255, 198, 41]),
+        }),
+      ]
+    },
+  )
+
+  const drawLots = accessLayer(
+    {
+      add,
+      project: (point) => {
+        const [x, y] = viewport(node, view).project([point.lng, point.lat])
+        return { x, y }
+      },
+      fit: (points) => show(around(node, points, 70, 70)),
+      deepest: () => view.zoom >= view.maxZoom,
+    },
+    p,
+    pick,
+  )
+  function layout() {
+    const focused = document.activeElement?.closest('.access')
+    const name = focused?.getAttribute('aria-label')
+    for (const { element } of markers)
+      if (element.matches('.access')) element.remove()
+    markers = markers.filter(({ element }) => !element.matches('.access'))
     drawLots(parked || selected)
+    place()
+    if (name)
+      markers
+        .find(({ element }) => element.getAttribute('aria-label') === name)
+        ?.element.focus({ preventScroll: true })
     // Lift stop numbers clear of the badges they would otherwise cover.
     const badges = [...node.querySelectorAll('.access-badge')].map((b) =>
       b.getBoundingClientRect(),
@@ -144,11 +289,9 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
     }
     arrangeLabels(node.parentElement!)
   }
-  map.on('zoomend', layout)
-  map.on('moveend', () => arrangeLabels(node.parentElement!))
   const observer = new ResizeObserver(() => {
-    map.invalidateSize()
-    if (!selected) reset()
+    if (selected) place()
+    else reset()
     layout()
   })
   observer.observe(node)
@@ -156,7 +299,8 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
     selected = active
     const stopLot = p.parking.findIndex((l) => l.name === lotName)
     parked = stopLot >= 0 ? 'lot' + stopLot : ''
-    layer.clearLayers()
+    markers = []
+    pins.replaceChildren()
     for (const row of p.places) {
       const content = document.createElement('span')
       content.className = row.side
@@ -175,34 +319,24 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
       const name = numbers.length
         ? 'Stop ' + dot.textContent + ': ' + row.name
         : row.name
-      const icon = L.divIcon({
-        className:
-          'pin' +
-          (active === row.id ? ' chosen' : '') +
-          (dot.textContent ? ' numbered' : ''),
-        iconSize: [12, 12],
-        html: content,
-      })
-      const marker = L.marker(row, {
-        icon,
-        title: name,
-        // Clear the access badges at 800 plus their vertical position.
-        zIndexOffset: row.id === active ? 4000 : numbers.length ? 2500 : 0,
-      }).addTo(layer)
-      const el = marker.getElement()!
-      el.append(dot)
-      el.dataset.side = row.side
-      el.setAttribute('aria-label', name)
-      marker.on('click', () => pick(row.id))
+      const pin = document.createElement('div')
+      pin.className =
+        'pin' +
+        (active === row.id ? ' chosen' : '') +
+        (numbers.length ? ' numbered' : '')
+      pin.title = name
+      pin.dataset.side = row.side
+      pin.setAttribute('aria-label', name)
+      pin.append(content, dot)
+      // Clear the access badges at 800 plus their vertical position.
+      add(row, pin, row.id === active ? 4000 : numbers.length ? 2500 : 0, () =>
+        pick(row.id),
+      )
       if (active === row.id)
-        map.fitBounds(L.latLngBounds([row, p.parking[stopLot] ?? row]), {
-          padding: [70, 70],
-          maxZoom: 15,
-          animate: false,
-        })
+        show(around(node, [row, p.parking[stopLot] ?? row], 70, 70, 14))
     }
     const lot = p.parking.find((_, i) => active === 'lot' + i)
-    if (lot) map.setView(lot, 16, { animate: false })
+    if (lot) show(at(lot, 15))
     if (!active) reset()
     layout()
   }
@@ -212,7 +346,9 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
     destroy() {
       controller.abort()
       observer.disconnect()
-      map.remove()
+      clearTimeout(settle)
+      deck.finalize()
+      node.replaceChildren()
     },
   }
 }

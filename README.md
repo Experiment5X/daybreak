@@ -45,7 +45,7 @@ Both are optional. Put them in `.env.local`, which Git ignores, and restart the 
 
 ## How it works
 
-- **Next.js and React** render every park from one page, `src/app/parks/[slug]/page.tsx`. **Leaflet** draws the map.
+- **Next.js and React** render every park from one page, `src/app/parks/[slug]/page.tsx`. **deck.gl** draws the map.
 - **There is no database.** Each park is a `park.json` file plus a folder of pictures and map data. Saved plans stay in the visitor's browser, and shared links carry the plan in the URL.
 - **Alerts and forecasts** are fetched when someone opens a park, then kept in memory for 15 minutes. After a failure the app waits five minutes before trying again.
 
