@@ -103,6 +103,4 @@ Boundaries, alerts and park information come from the National Park Service, for
 
 ## License
 
-Daybreak is free to use, change and share for any noncommercial purpose under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Commercial use needs separate permission.
-
-The license covers this project's code, writing and illustrations. Other people's work keeps its own terms: each `roads.geojson` is OpenStreetMap data under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/), park boundaries and records come from the National Park Service, and libraries such as Leaflet have their own licenses.
+Free for noncommercial use. See [LICENSE](LICENSE). Data and libraries from others keep their own terms.
