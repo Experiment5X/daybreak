@@ -1,3 +1,4 @@
+import Icon from './Icon'
 import { closed, clock, type schedule } from '../plan'
 import type { Inputs } from './Day'
 export default function Stop({
@@ -19,68 +20,111 @@ export default function Stop({
   info: { instant: Date } | null
 }) {
   const { activity: a, start, transfer, pause } = stop
+  const place = p.places.find((x) => x.id === a.place)!
+  const lot = p.parking.find((x) => x.name === a.lot)
+  const outside =
+    a.access &&
+    ((info && !a.access.days.includes(info.instant.getUTCDay())) ||
+      start < a.access.start ||
+      start + a.minutes >= a.access.end)
+  const minutes = a.minutes % 60
   return (
     <div className="stop">
-      <p>
-        {pause ? '30 min break · ' : ''}
-        {transfer} min for {i ? 'travel and parking' : 'arrival and parking'}
-      </p>
-      <div className="bar">
-        <b>
-          {clock(start)} · {a.title}
-        </b>
-        <div className="tools">
-          <button onClick={() => focus(a.place)}>Map</button>
-          <button
-            aria-label={'Move ' + a.title + ' up'}
-            disabled={!i}
-            onClick={() => move(i, -1)}
-          >
-            ↑
-          </button>
-          <button
-            aria-label={'Move ' + a.title + ' down'}
-            disabled={last}
-            onClick={() => move(i, 1)}
-          >
-            ↓
-          </button>
-          <button aria-label={'Remove ' + a.title} onClick={() => remove()}>
-            Remove
-          </button>
-        </div>
-      </div>
-      {a.access && (
-        <p>
-          <a href={a.access.source}>{a.access.label} ↗</a>
-          {((info && !a.access.days.includes(info.instant.getUTCDay())) ||
-            start < a.access.start ||
-            start + a.minutes >= a.access.end) && (
-            <b className="warn">
-              {' '}
-              Outside regular access hours. Change the day or stop.
-            </b>
+      <time>{clock(start)}</time>
+      <img src={'/parks/' + p.slug + '/' + place.icon + '.svg'} alt="" />
+      <div className="stop-info">
+        <details>
+          <summary>
+            <span className="stop-name">
+              {a.title}
+              <Icon name="chevron" />
+            </span>
+            <span className="stats">
+              <span>
+                <Icon name="time" />
+                {a.minutes >= 60 ? Math.floor(a.minutes / 60) + 'h ' : ''}
+                {minutes ? minutes + 'm' : ''}
+              </span>
+              {a.meters && (
+                <span>
+                  <Icon name="trail" />
+                  {(a.meters / 1609).toFixed(1)} mi
+                </span>
+              )}
+              {a.difficulty}
+            </span>
+          </summary>
+          <p>
+            {a.terrain || place.note}
+            {a.ascent ? ' · ' + Math.round(a.ascent * 3.281) + ' ft gain' : ''}
+          </p>
+          {lot && (
+            <p>
+              Parking · {lot.name} · {lot.capacity ?? 'Unknown'} total spaces
+            </p>
           )}
-        </p>
-      )}
-      {closed(p, a.id, alerts) && (
-        <b className="warn">
-          Closure reported. Review park alerts before visiting.
-        </b>
-      )}
-      <p>
-        {a.difficulty} · {a.minutes} min
-        {a.meters ? ' · ' + (a.meters / 1609).toFixed(1) + ' mi' : ''}
-        {a.ascent ? ' · ' + Math.round(a.ascent * 3.281) + ' ft gain' : ''}{' '}
-        {a.terrain && '· ' + a.terrain}
-      </p>
-      {a.lot && (
-        <p>
-          Parking · {a.lot} ·{' '}
-          {p.parking.find((l) => l.name === a.lot)?.capacity ?? 'Unknown'} total
-          spaces
-        </p>
-      )}
+          <p>
+            {pause ? '30 min break · ' : ''}
+            {transfer} min for{' '}
+            {i ? 'travel and parking' : 'arrival and parking'}
+          </p>
+          {a.access && <a href={a.access.source}>{a.access.label} ↗</a>}
+        </details>
+        {outside && (
+          <p className="warn">
+            Outside regular access hours.{' '}
+            <a href={a.access?.source}>{a.access?.label} ↗</a>
+          </p>
+        )}
+        {closed(p, a.id, alerts) && (
+          <p className="warn">
+            Closure reported. Review park alerts before visiting.
+          </p>
+        )}
+      </div>
+      <div className="actions">
+        <button
+          title="Show on map"
+          aria-label={'Show ' + a.title + ' on map'}
+          onClick={() => focus(a.place)}
+        >
+          <Icon name="map" />
+        </button>
+        <details
+          onBlur={(e) => {
+            if (!e.currentTarget.contains(e.relatedTarget))
+              e.currentTarget.open = false
+          }}
+          onKeyDown={(e) => {
+            if (e.key === 'Escape') {
+              e.currentTarget.open = false
+              e.currentTarget.querySelector('summary')?.focus()
+            }
+          }}
+        >
+          <summary aria-label={'Edit ' + a.title} title="Edit stop">
+            <Icon name="more" />
+          </summary>
+          <div>
+            {i > 0 && (
+              <button onClick={() => move(i, -1)}>
+                <Icon name="up" />
+                Move up
+              </button>
+            )}
+            {!last && (
+              <button onClick={() => move(i, 1)}>
+                <Icon name="down" />
+                Move down
+              </button>
+            )}
+            <button aria-label={'Remove ' + a.title} onClick={remove}>
+              <Icon name="remove" />
+              Remove
+            </button>
+          </div>
+        </details>
+      </div>
     </div>
   )
 }

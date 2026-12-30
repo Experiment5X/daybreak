@@ -1,0 +1,168 @@
+#stay .options button[aria-pressed='true'] {
+  background: #edf6f1;
+  color: #134e40;
+  border-color: #599685;
+}
+#stay .options button[aria-pressed='true'] span {
+  display: none;
+}
+.planner > p {
+  margin: 0;
+  font-size: 14px;
+}
+.day-title span,
+.stats,
+.stats span,
+.stop-name,
+.actions,
+.actions button,
+.actions summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.day-title span,
+.day > .bar b span,
+.stats {
+  font-weight: 400;
+  font-size: 14px;
+  color: #52645d;
+}
+.day-title {
+  padding: 8px 0;
+}
+.stop {
+  display: grid;
+  align-items: start;
+  grid-template-columns: 82px 86px 1fr auto;
+  gap: 18px;
+  background: white;
+  border: 1px solid #e1e7e2;
+  border-radius: 14px;
+  margin-bottom: 10px;
+  padding: 18px;
+}
+.stop time {
+  font-weight: 600;
+  font-size: 15px;
+  margin-top: 15px;
+  color: #225649;
+}
+.stop img {
+  width: 100%;
+  height: 54px;
+  object-fit: contain;
+}
+.stop summary {
+  list-style: none;
+}
+.stop summary::-webkit-details-marker {
+  display: none;
+}
+.stop svg {
+  flex: none;
+}
+.stop-info {
+  font-size: 14px;
+}
+.stop-info details[open] summary {
+  margin-bottom: 14px;
+}
+.stop-info details[open] .stop-name svg {
+  transform: rotate(180deg);
+}
+.stop-name {
+  font-size: 17px;
+  color: #19271f;
+  line-height: 1.3;
+}
+.stop-name svg {
+  color: #68837a;
+}
+.stats {
+  margin-top: 7px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.stats svg {
+  width: 16px;
+}
+.actions {
+  margin-top: 6px;
+  position: relative;
+}
+.actions summary,
+.actions button {
+  border: 0;
+  background: none;
+  color: #205447;
+  border-radius: 10px;
+  min-height: 40px;
+  min-width: 40px;
+  justify-content: center;
+}
+.actions summary:hover,
+.actions button:hover,
+.actions details[open] summary {
+  background: #edf5ef;
+}
+.actions details div {
+  position: absolute;
+  top: 44px;
+  right: 0;
+  background: white;
+  padding: 5px;
+  box-shadow: 0 3px 18px #14352322;
+  border-radius: 12px;
+  z-index: 2;
+}
+.actions details button {
+  justify-content: start;
+  gap: 10px;
+  width: 100%;
+  white-space: nowrap;
+  padding: 10px;
+}
+.actions details button:last-child {
+  color: #a53e25;
+}
+.day > .bar b span {
+  display: block;
+  margin-top: 4px;
+}
+@media (max-width: 680px) {
+  .stop {
+    grid-template-columns: 1fr auto;
+    gap: 6px 12px;
+    padding: 12px;
+  }
+  .stop time {
+    margin: 10px 0 0;
+  }
+  .actions {
+    grid-area: 1/2;
+    margin: 0;
+  }
+  .stop img {
+    grid-area: 2/2;
+    width: 70px;
+  }
+  .stop-info {
+    grid-area: 2/1/3/3;
+  }
+  .stop-name {
+    padding-right: 80px;
+  }
+  .stats {
+    gap: 8px;
+    font-size: 13px;
+    padding-right: 68px;
+  }
+  .day-title {
+    gap: 0;
+    padding-bottom: 14px;
+  }
+  .day-title h3 {
+    margin: 8px 0;
+  }
+}

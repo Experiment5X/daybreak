@@ -104,7 +104,7 @@ export default function Planner(
       {trip && (
         <div className="planner">
           <div className="bar">
-            <h3>{trip.title}</h3>
+            <h3>Your plan</h3>
             <div className="tools">
               <button onClick={() => select(trip)}>Reset</button>
               <button onClick={() => save(false)}>Save</button>
@@ -114,8 +114,8 @@ export default function Planner(
             </div>
           </div>
           <p>
-            Estimated local times. Travel and parking buffers are approximate.
-            Check gate hours, trail access and the drive back before leaving.
+            Times are local estimates. Select a stop for parking and trail
+            details.
           </p>
           {days.map((day, i) => (
             <Day

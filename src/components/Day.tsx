@@ -1,3 +1,4 @@
+import Icon from './Icon'
 import Stop from './Stop'
 import type { Park } from '../schema'
 import { clock, schedule, dayInfo, closed } from '../plan'
@@ -39,26 +40,26 @@ export default function Day({
   }
   return (
     <div className="day">
-      <h3>
-        Day {index + 1}{' '}
-        {info &&
-          ' · ' +
-            info.instant.toLocaleDateString('en-US', {
-              timeZone: p.timeZone,
-              weekday: 'short',
-              month: 'short',
-              day: 'numeric',
-            })}
-      </h3>
-      {info && (
-        <p>
-          {Number.isFinite(info.sunset) &&
-            'Sunset around ' + clock(info.sunset) + ' · '}
-          {forecast
-            ? forecast.shortForecast
-            : 'Forecast unavailable for this date'}
-        </p>
-      )}
+      <div className="bar day-title">
+        <h3>
+          Day {index + 1}{' '}
+          {info &&
+            ' · ' +
+              info.instant.toLocaleDateString('en-US', {
+                timeZone: p.timeZone,
+                weekday: 'short',
+                month: 'short',
+                day: 'numeric',
+              })}
+        </h3>
+        {info && (
+          <span>
+            <Icon name="sunset" /> Sunset{' '}
+            {Number.isFinite(info.sunset) ? clock(info.sunset) : 'unavailable'}
+            {forecast && ' · ' + forecast.shortForecast}
+          </span>
+        )}
+      </div>
       {info && (end > info.sunset || 480 < info.sunrise) && (
         <p className="warn">Part of this plan falls outside daylight hours.</p>
       )}
@@ -78,9 +79,11 @@ export default function Day({
         />
       ))}
 
-      {back > 0 && <p>Allow about {back} min to return to the first stop.</p>}
       <div className="bar">
-        <b>{day.length ? 'Finish around ' + clock(end) : 'Choose a stop'}</b>
+        <b>
+          {day.length ? 'Finish around ' + clock(end) : 'Choose a stop'}
+          {back > 0 && <span>{back} min return included</span>}
+        </b>
         <select
           aria-label={'Add stop on day ' + (index + 1)}
           value=""
