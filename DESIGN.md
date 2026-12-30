@@ -1,32 +1,48 @@
-# National Parks · Design overview
+# Guadalupe Mountains National Park · MVP plan
 
-**The first screen should answer “What can I see in the time I have?”** Start with one U.S. national park. Use Yosemite as the design example because a valley view, a waterfall and a granite cliff each make a distinctive illustrated marker. All interface examples below are illustrative.
+Help first-time visitors choose a realistic outing, find its trailhead and check current conditions. Launch one free, ad-free park page that works on desktop and mobile without an account.
 
-## Park page
+## 1. Compare four designs
 
-Give each park a permanent URL. Open with a wide illustrated landscape, park name, location and a two-sentence introduction. Keep the current conditions strip and the top of the map visible on a typical laptop. Follow the map with a short guide to the park’s regions, seasonal highlights, entrances, transit and accessibility.
+Show the same park overview, map extent, illustrated landmarks, parking card and one-day itinerary in each mockup. Use the same content and selected stop so the visual differences are easy to judge. Label sample conditions and estimates as examples. Choose a direction with the user before building the interface.
 
-```text
-  Parks  /  California                        Overview   Map   Plan a visit
-  Yosemite National Park                                [landscape artwork]
-  Official alerts · Last checked …                       See park updates ↗
+| Direction | Visual treatment |
+| --- | --- |
+| A · Vintage Americana | Screen-printed mountain silhouettes, warm colors and bold poster lettering |
+| B · Illustrated adventure | Expressive cartoon scenery, playful icons and colorful trail markers |
+| C · Modern outdoors | Landscape photography, editorial typography and restrained illustrated markers |
+| D · Minimalist | White background, generous spacing, simple cartoon landmarks and fine map lines |
 
-  ┌─────────────────────────────────────────────┬──────────────────────────┐
-  │ Landmarks    Trails    Parking    Transit   │ Plan a visit             │
-  │                                             │ Half day  1  2  3  4 days│
-  │        [cliff]              [waterfall]     │ Casual   Medium   Tough  │
-  │                                             │                          │
-  │             Geographic map                  │ Day 1 · Valley highlights│
-  │                   P ─── ① ─── ②             │ ① Viewpoint              │
-  │                                             │ ② Waterfall walk         │
-  │  Scale                       Attribution    │ See day details          │
-  └─────────────────────────────────────────────┴──────────────────────────┘
-```
+## 2. Verify park information
 
-On phones, stack the introduction and a compact map above the trip controls. Expand the map to full screen with a draggable stop card. Keep a list view with the same places, filters and actions for keyboard and screen reader users.
+Check official National Park Service sources for alerts, closures, access hours, fees, permits and fire restrictions. Check weather warnings, forecasts, daylight, road information and parking coverage separately. Record source links, timestamps and refresh limits. Link to official guidance wherever a reliable feed is unavailable.
 
-## Map and artwork
+Verify coordinates, routes, access points and lot estimates before publishing. Candidate illustrations include El Capitan, Guadalupe Peak and McKittrick Canyon. Distinguish a summit from the place visitors park to reach it.
 
-Use a real geographic basemap with terrain, water, trails and roads. Layer original cartoon illustrations over verified coordinates. Anchor each drawing with a small dot so the exact location stays clear. Use pine green ink, warm paper, blue water and a burnt orange route line. Reserve red for closures.
+## 3. Build one complete outing
 
-At park scale show a handful of signature landmarks. Zooming in reveals trailheads, lots and smaller sights. Selecting a drawing opens a card with a short description, nearest access point, relevant alerts and **Show in plans**. Selecting a stop in a plan focuses the map and highlights the corresponding route. Keep viewpoint and summit coordinates distinct.
+Start with a casual half-day plan. The visitor should be able to go from the overview to a selected stop, its parking and its current alerts on one page.
+
+- Open with a short park introduction, essential visit information and timestamped alerts.
+- Center the page on a full-screen-capable geographic map with terrain, roads, verified trails and anchored cartoon landmarks. Pair it with an accessible list. On phones, open selected places in a bottom sheet.
+- Show landmarks, trails, parking and closures first. Offer toggles for viewpoints, visitor centers, restrooms, water, camping, picnic areas, historic sites and wildlife viewing where documented.
+- Show estimated total spaces, source, restrictions and trailhead access in each parking card. Label missing counts as unknown. Only display spaces currently available with a fresh occupancy source.
+- Fetch official alerts server-side. Mark stale or unavailable data clearly. Flag affected saved plans and exclude confirmed closures from recommendations. Keep alerts with uncertain locations visible park-wide.
+
+## 4. Expand the planner
+
+Offer half-day and one-day plans first. Add two-, three- and four-day plans where distinct, reviewed outings justify them. Cover casual, medium and tough hiking. Show only feasible combinations and suggest another duration or difficulty when needed.
+
+Let visitors pick dates and see a chronological timeline linked to numbered map stops. Include hiking distance, elevation gain, walking time, transfers, breaks and return time. Check access windows and daylight. Show forecasts only for covered dates.
+
+Allow adding, removing and reordering stops. Recalculate timing and flag conflicts. Save locally and support shareable links. Keep the original curated plan available to reset edits.
+
+## Engineering and release checks
+
+Use strict TypeScript, Next.js, React, MapLibre GL JS and ESLint. Confirm terrain tile coverage and licensing before choosing a provider. Keep map controls, place cards, conditions, trip controls and timeline in small components. Separate park content, feed adapters and scheduling logic. Commit each working increment.
+
+Run lint, type checks and tests in CI. Verify a complete visit on mobile and desktop, keyboard navigation, shared links, date changes, missing capacity, stale feeds and closure handling.
+
+## Outside the MVP
+
+Defer dedicated landmark and hike pages, elevation profiles, GPX downloads and offline guides. Leave out interest filters, nearby businesses and services, accounts and additional parks.
