@@ -2,7 +2,14 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { park } from './server/parks.ts'
 import { parkSchema } from './schema.ts'
-import { schedule, dayInfo, restore, closed, duration } from './plan.ts'
+import {
+  schedule,
+  dayInfo,
+  restore,
+  closed,
+  duration,
+  inSeason,
+} from './plan.ts'
 const p = park('guadalupe-mountains')!
 test('multi-stop days include travel back to the starting point', () => {
   const day = schedule(p, ['pinery', 'ranch'])
@@ -56,6 +63,22 @@ test('matched closures and unrelated notices', () => {
     false,
   )
 })
+test('a full trail closure counts but a partial one does not', () => {
+  const alert = (title: string) => [{ title, category: 'Park Closure' }]
+  const peak = 'Guadalupe Peak Trail & Parking Lot '
+  assert.equal(closed(p, 'peak', alert(peak + 'Full Closure')), true)
+  assert.equal(closed(p, 'peak', alert(peak + 'Partial Closure')), false)
+})
+test('seasons include their last month and can span new year', () => {
+  const at = (month: number) => new Date(Date.UTC(2027, month - 1, 15))
+  const stop = (from: number, to: number) => ({
+    ...p.activities[0],
+    season: { from, to, note: 'Snow' },
+  })
+  assert.ok(inSeason(stop(6, 10), at(10)) && !inSeason(stop(6, 10), at(11)))
+  assert.ok(inSeason(stop(11, 3), at(1)) && !inSeason(stop(11, 3), at(4)))
+  assert.ok(inSeason(p.activities[0], at(1)))
+})
 test('trip lengths and park-local daylight', () => {
   for (const guide of [
     p,
@@ -79,6 +102,7 @@ test('only alerts about the park itself close every stop', () => {
     'The entire park is temporarily closed',
     'Hawaii Volcanoes National Park is closed',
     'Park-wide closure',
+    'Hawaii Volcanoes National Park will temporarily close on December 30 at 8 am',
   ])
     assert.ok(shut(title), title)
   for (const title of [

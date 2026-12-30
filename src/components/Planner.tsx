@@ -1,5 +1,13 @@
 import { usePlan } from './usePlan'
-import { levels, difficulty, duration, closure, shut } from '../plan'
+import {
+  levels,
+  difficulty,
+  duration,
+  closure,
+  shut,
+  inSeason,
+  dayInfo,
+} from '../plan'
 import Day, { type Inputs } from './Day'
 export default function Planner(
   props: Inputs & { route: (ids: string[]) => void },
@@ -21,9 +29,23 @@ export default function Planner(
     select,
     save,
   } = usePlan(p, route)
-  const matching = p.trips.filter(
+  const chosen = p.trips.filter(
     (t) => duration(t) === stay && (!level || difficulty(p, t) === level),
   )
+  const matching = chosen.filter(
+    (t) =>
+      !date ||
+      t.days.every((day, i) => {
+        const { instant } = dayInfo(p, date, i)
+        return day.every((id) =>
+          inSeason(
+            p.activities.find((a) => a.id === id)!,
+            instant,
+          ),
+        )
+      }),
+  )
+  const offSeason = chosen.length - matching.length
   const available = matching.filter(
     (t) => !t.days.flat().some((id) => closure(p, id, alerts)),
   )
@@ -131,7 +153,14 @@ export default function Planner(
           ))}
         </p>
       )}
-      {!matching.length && !parkClosed && (
+      {offSeason > 0 && !parkClosed && (
+        <p>
+          {offSeason +
+            (offSeason === 1 ? ' more trip needs' : ' more trips need') +
+            ' roads or trails usually closed on these dates.'}
+        </p>
+      )}
+      {!chosen.length && !parkClosed && (
         <p>No matching trips. Try another stay or select all levels.</p>
       )}
       <span role="status">{message}</span>

@@ -1,6 +1,6 @@
 import { iconPath } from '../iconPath'
 import Icon from './Icon'
-import { closed, clock, type schedule } from '../plan'
+import { closed, clock, inSeason, type schedule } from '../plan'
 import type { Inputs } from './Day'
 export default function Stop({
   park: p,
@@ -86,6 +86,9 @@ export default function Stop({
             Outside regular access hours.{' '}
             <a href={a.access?.source}>{a.access?.label} ↗</a>
           </p>
+        )}
+        {a.season && info && !inSeason(a, info.instant) && (
+          <p className="warn">Usually closed on this date. {a.season.note}</p>
         )}
         {closed(p, a.id, alerts) && (
           <p className="warn">

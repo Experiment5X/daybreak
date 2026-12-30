@@ -46,6 +46,14 @@ const activity = z.object({
   ascent: count.nullish(),
   terrain: text.optional(),
   safety: z.object({ note: text, source: z.url() }).optional(),
+  // First and last month a seasonal road or trail is usually open.
+  season: z
+    .object({
+      from: z.int().min(1).max(12),
+      to: z.int().min(1).max(12),
+      note: text,
+    })
+    .optional(),
   access: z
     .object({
       days: z.array(count.max(6)),

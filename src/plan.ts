@@ -89,6 +89,14 @@ export function dayInfo(p: Park, date: string, offset: number) {
     sunset: minutes(times.sunset),
   }
 }
+export function inSeason(a: Activity, instant: Date) {
+  if (!a.season) return true
+  const { from, to } = a.season
+  const month = instant.getUTCMonth() + 1
+  return from <= to
+    ? month >= from && month <= to
+    : month >= from || month <= to
+}
 export function restore(p: Park, value: string) {
   try {
     const data = JSON.parse(value)
@@ -115,10 +123,14 @@ export function restore(p: Park, value: string) {
 // NPS files single overlooks under "Park Closure" too, so the title must say
 // the park itself is closed.
 function parkWide(p: Park, title: string) {
-  const plain = (s: string) => s.toLowerCase().replace(/[ʻ‘’'`]/g, '')
+  const plain = (s: string) =>
+    s
+      .toLowerCase()
+      .replace(/[ʻ‘’'`]/g, '')
+      .replace(/&/g, 'and')
   const name = [p.officialName, p.name, 'park'].map(plain).join('|')
   return new RegExp(
-    `^(the )?(entire |whole |all of )?(the )?(${name})( is| will be| remains| temporarily| currently)*[ -]*(wide )?(closed|closure|closing)`,
+    `^(the )?(entire |whole |all of )?(the )?(${name})( is| will| be| remains| temporarily| currently)*[ -]*(wide )?(closed?|closure|closing)\\b`,
   ).test(plain(title))
 }
 type Notice = { title: string; category: string }
@@ -133,11 +145,16 @@ export function closure<T extends Notice>(p: Park, id: string, alerts: T[]) {
   return (
     shut(p, alerts) ??
     alerts.find((a) =>
-      [activity.title, name, activity.lot].some(
-        (label) =>
+      [activity.title, name, activity.lot].some((label) => {
+        const title = a.title.toLowerCase()
+        return (
           label &&
-          a.title.toLowerCase().startsWith(label.toLowerCase() + ' closed'),
-      ),
+          title.startsWith(label.toLowerCase()) &&
+          /^( trail)?( (&|and) parking lot)?( is)?( fully)? (closed|full closure)/.test(
+            title.slice(label.length),
+          )
+        )
+      }),
     )
   )
 }
