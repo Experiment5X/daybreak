@@ -100,3 +100,9 @@ The browser tests run against the latest build on port 3160 and don't call the a
 ## Credits
 
 Boundaries, alerts and park information come from the National Park Service, forecasts from the National Weather Service, and roads from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Map tiles are from Esri.
+
+## License
+
+Daybreak is free to use, change and share for any noncommercial purpose under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Commercial use needs separate permission.
+
+The license covers this project's code, writing and illustrations. Other people's work keeps its own terms: each `roads.geojson` is OpenStreetMap data under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/), park boundaries and records come from the National Park Service, and libraries such as Leaflet have their own licenses.

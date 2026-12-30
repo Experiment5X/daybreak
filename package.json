@@ -1,6 +1,7 @@
 {
   "name": "daybreak",
   "private": true,
+  "license": "PolyForm-Noncommercial-1.0.0",
   "scripts": {
     "build": "next build --webpack",
     "lint": "eslint src",
