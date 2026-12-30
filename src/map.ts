@@ -1,17 +1,19 @@
 import { shadeOutside } from './boundary'
 import * as L from 'leaflet'
 import { illustration } from './art'
-import { places } from './places'
+import { places as texas, hawaii } from './places'
 
-const map = L.map('terrain', {scrollWheelZoom:false, zoomSnap:0.25, minZoom:9, maxZoom:16})
+const volcanoes = document.body.dataset.park === 'havo'
+const places = volcanoes ? hawaii : texas
+const map = L.map('terrain', {scrollWheelZoom:false, zoomSnap:0.25, minZoom:7, maxZoom:16})
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{
   attribution:'Tiles © Esri, USGS, National Geographic, GIS community'
 }).addTo(map)
 
 const list = document.querySelector('#landmarks')!
-const bounds = shadeOutside(map)
+const bounds = shadeOutside(map,volcanoes)
 function overview() {
-  map.fitBounds(bounds,{paddingTopLeft:[24,36],paddingBottomRight:[96,110],animate:false})
+  map.fitBounds(bounds,volcanoes ? {paddingTopLeft:[32,96],paddingBottomRight:[62,92],animate:false} : {paddingTopLeft:[24,36],paddingBottomRight:[96,110],animate:false})
 }
 overview()
 const items = places.map(place => {

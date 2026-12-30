@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hawaiʻi Volcanoes · Parkside</title>
+<link rel="stylesheet" href="layouts.css">
+<link rel="stylesheet" href="leaflet.css">
+<link rel="stylesheet" href="map.css">
+<script defer src="map.js"></script>
+<body data-park="havo">
+<header>
+  <strong><svg width="42" height="26" viewBox="0 0 42 26" aria-hidden="true"><path d="M2 23L14 9L24 21M18 14L27 4L40 23" fill="none" stroke="currentColor" stroke-width="5"/></svg> Parkside</strong>
+  <a href="#overview">Overview</a><a href="#stay">Trip ideas</a><a href="#map">Map</a>
+  <a href="https://www.nps.gov/havo/planyourvisit/conditions.htm">Park alerts ↗</a>
+</header>
+<main id="overview">
+  <img src="volcanoes.png" alt="Illustrated steam rising over Kīlauea, framed by tree ferns and ʻōhiʻa blossoms">
+  <article>
+    <img class="locator" src="hawaii.svg" alt="Hawaiian archipelago with the park marked on Hawaiʻi Island"><small>Hawaiʻi Island · USA</small>
+    <h1>Hawaiʻi Volcanoes</h1>
+    <p>At Kīlauea, rainforest gives way to a vast volcanic crater. Follow the slopes toward the Pacific to see how successive lava flows have reshaped the coast.</p>
+  </article>
+  <aside>
+    <small>Recommended stay</small>
+    <h2>1–2 days</h2>
+    <p>Spend one day exploring the crater rim and coast. Add another for a hike across the floor of Kīlauea Iki.</p>
+  </aside>
+  <section id="stay">
+    <h2>Trip ideas</h2>
+    <div>
+      <section><h3>Half a day</h3><b>Along the crater rim</b><p>Start at Uēkahuna for a view across Kīlauea. Follow Crater Rim Drive to the Kīlauea Iki overlook.</p></section>
+      <section><h3>One day</h3><b>From summit to sea</b><p>After the rim overlooks, take Chain of Craters Road toward Hōlei Sea Arch. Stop along the way to compare old lava flows.</p></section>
+      <section><h3>Two days</h3><b>Across a former lava lake</b><p>Save the second morning for the Kīlauea Iki hike. Descend through rainforest and cross the rocky surface of the 1959 lava lake.</p></section>
+    </div>
+    <p>Access can change with volcanic activity. <a href="https://www.nps.gov/havo/planyourvisit/conditions.htm"><b>Check current conditions ↗</b></a></p>
+  </section>
+  <section id="map">
+    <h2>Landmarks</h2>
+    <div class="explore">
+      <div id="landmarks" aria-label="Choose a landmark"></div>
+      <div class="frame">
+        <div id="terrain" role="region" aria-label="Interactive park map"></div>
+        <button id="reset">Show all</button>
+      </div>
+    </div>
+  </section>
+</main>
+</body></html>

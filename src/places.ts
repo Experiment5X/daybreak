@@ -9,3 +9,14 @@ export const places = [
   {id:'canyon', name:'McKittrick Canyon', lat:31.97728, lng:-104.75208,
     note:'Trailhead for canyon walks and fossils', side:'below'},
 ]
+
+export const hawaii = [
+  {id:'caldera', name:'Kīlauea', lat:19.421, lng:-155.287,
+    note:'The summit caldera', side:'above'},
+  {id:'shield', name:'Mauna Loa', lat:19.475, lng:-155.608,
+    note:'A broad shield volcano', side:'above'},
+  {id:'arch', name:'Hōlei Sea Arch', lat:19.295, lng:-155.098,
+    note:'A lava arch carved by waves', side:'below'},
+  {id:'ranch', name:'Kahuku', lat:19.06435, lng:-155.67807,
+    note:'Former ranchland on Mauna Loa', side:'right'},
+]

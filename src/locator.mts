@@ -47,5 +47,7 @@ export function locator(state:number,lon:number,lat:number) {
   <g stroke="white" stroke-width="1.2" fill-rule="evenodd">${land.join('\n')}</g>
   ${islands.join('')}<circle cx="${x}" cy="${y}" r="9" fill="#ce5021" stroke="white" stroke-width="3"/></svg>`
 }
-if (import.meta.main)
+if (import.meta.main) {
 writeFileSync('design/location.svg',locator(48,-104.86,31.93))
+  writeFileSync('design/hawaii.svg',locator(15,-155.29,19.41))
+}
