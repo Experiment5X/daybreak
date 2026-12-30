@@ -30,6 +30,15 @@ const activity = z.object({
   meters: count.optional(),
   ascent: count.nullish(),
   terrain: text.optional(),
+  access: z
+    .object({
+      days: z.array(count.max(6)),
+      start: count.max(1440),
+      end: count.max(1440),
+      label: text,
+      source: z.url(),
+    })
+    .optional(),
 })
 const trip = z.object({
   id,

@@ -40,8 +40,7 @@ const period = z.object({
   shortForecast: z.string(),
 })
 export const weather = cached(async (slug) => {
-  const [, , lat] = park(slug)!.locator
-  const lon = park(slug)!.locator[1]
+  const [, lon, lat] = park(slug)!.locator
   const point = await json('https://api.weather.gov/points/' + lat + ',' + lon)
   const url = new URL(point.properties.forecast)
   if (url.origin !== 'https://api.weather.gov') throw Error('Forecast host')

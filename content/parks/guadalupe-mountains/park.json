@@ -171,7 +171,22 @@
       "meters": 1450,
       "ascent": null,
       "terrain": "Rocky desert loop",
-      "difficulty": "Casual"
+      "difficulty": "Casual",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 480,
+        "end": 1020,
+        "label": "McKittrick Canyon gate · daily 8 AM–5 PM",
+        "source": "https://www.nps.gov/gumo/planyourvisit/mckittrick.htm"
+      }
     },
     {
       "id": "smith",

@@ -1,5 +1,5 @@
 import type { Park, Trip, Activity } from './schema'
-import { getTimes } from 'suncalc'
+import sun from 'suncalc'
 export const levels = ['Casual', 'Medium', 'Tough']
 export function difficulty(p: Park, t: Trip) {
   return levels[
@@ -29,32 +29,36 @@ export function clock(min: number) {
 }
 export function schedule(p: Park, day: string[]) {
   let time = 480
-  const stops = day.map((id, i) => {
-    const activity = p.activities.find((a) => a.id === id)!
-    const point = (a: Activity) =>
-      p.parking.find((l) => l.name === a.lot) ??
-      p.places.find((x) => x.id === a.place)!
-    const previous = point(
-        p.activities.find((a) => a.id === day[i - 1]) ?? activity,
-      ),
-      next = point(activity)
+  let rested = false
+  const items = day.map((id) => p.activities.find((a) => a.id === id)!)
+  const point = (a: Activity) =>
+    p.parking.find((l) => l.name === a.lot) ??
+    p.places.find((x) => x.id === a.place)!
+  function travel(a: Activity, b: Activity) {
+    const previous = point(a),
+      next = point(b)
     const km = Math.hypot(
       (next.lat - previous.lat) * 111,
       (next.lng - previous.lng) * 111 * Math.cos((next.lat * Math.PI) / 180),
     )
-    const transfer = i ? Math.ceil((10 + km * 2) / 5) * 5 : 15
-    const pause = i && time >= 660 && time < 750 ? 30 : 0
+    return km === 0 ? 0 : Math.ceil((10 + km * 2) / 5) * 5
+  }
+  const stops = items.map((activity, i) => {
+    const transfer = i ? travel(items[i - 1], activity) : 15
+    const pause = i && time >= 660 && !rested ? 30 : 0
+    if (pause) rested = true
     const start = time + transfer + pause
     time = start + activity.minutes
     return { activity, start, transfer, pause }
   })
-  return { stops, end: time }
+  const back = items.length > 1 ? travel(items.at(-1)!, items[0]) : 0
+  return { stops, back, end: time + back }
 }
 export function dayInfo(p: Park, date: string, offset: number) {
   const instant = new Date(date + 'T20:00:00Z')
   instant.setUTCDate(instant.getUTCDate() + offset)
   const [, lon, lat] = p.locator
-  const times = getTimes(instant, lat, lon)
+  const times = sun.getTimes(instant, lat, lon)
   const fmt = new Intl.DateTimeFormat('en-GB', {
     hour: '2-digit',
     minute: '2-digit',

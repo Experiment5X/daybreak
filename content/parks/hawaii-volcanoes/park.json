@@ -199,7 +199,7 @@
       "place": "arch",
       "lot": "End of Chain of Craters Road Parking",
       "title": "Chain of Craters Road and coast",
-      "minutes": 100,
+      "minutes": 55,
       "difficulty": "Casual"
     },
     {
@@ -219,7 +219,19 @@
       "lot": null,
       "title": "Kahuku Unit walks",
       "minutes": 150,
-      "difficulty": "Medium"
+      "difficulty": "Medium",
+      "access": {
+        "days": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "start": 480,
+        "end": 960,
+        "label": "Kahuku · Thursday–Sunday 8 AM–4 PM",
+        "source": "https://www.nps.gov/havo/planyourvisit/hours.htm"
+      }
     },
     {
       "id": "cone",
@@ -284,7 +296,6 @@
         [
           "tube",
           "tree",
-          "cone",
           "sea"
         ]
       ]
@@ -365,8 +376,8 @@
           "tube"
         ],
         [
-          "sea",
-          "cone"
+          "cone",
+          "sea"
         ],
         [
           "kahuku"

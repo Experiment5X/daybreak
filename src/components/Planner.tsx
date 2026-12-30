@@ -1,73 +1,32 @@
-import { useState, useEffect } from 'react'
-import { levels, difficulty, duration, restore, closed } from '../plan'
-import type { Trip } from '../schema'
+import { usePlan } from './usePlan'
+import { levels, difficulty, duration, closed } from '../plan'
 import Day, { type Inputs } from './Day'
 export default function Planner(
   props: Inputs & { route: (ids: string[]) => void },
 ) {
   const { park: p, alerts, route } = props
-  const key = 'parkside-' + p.slug
-  const [trip, pick] = useState<Trip>()
-  const [days, edit] = useState<string[][]>([])
-  const [date, setDate] = useState('')
-  const [stay, setStay] = useState('1 day')
-  const [level, setLevel] = useState('')
-  const [message, say] = useState('')
-  function select(t: Trip) {
-    pick(t)
-    edit(t.days)
-    say('')
-  }
-  useEffect(() => {
-    try {
-      const value =
-        new URLSearchParams(location.search).get('plan') ||
-        localStorage.getItem(key)
-      if (!value) return
-      const saved = restore(p, value)
-      if (!saved) {
-        say('This plan is no longer available. Please choose another.')
-        return
-      }
-      pick(saved.trip)
-      edit(saved.days)
-      setDate(saved.date)
-      setStay(duration(saved.trip))
-    } catch {
-      say('Local storage unavailable.')
-    }
-  }, [key, p])
-  useEffect(() => {
-    route(days.flat().map((id) => p.activities.find((a) => a.id === id)!.place))
-  }, [days, p, route])
+  const {
+    trip,
+    pick,
+    days,
+    edit,
+    date,
+    setDate,
+    stay,
+    setStay,
+    level,
+    setLevel,
+    message,
+    say,
+    select,
+    save,
+  } = usePlan(p, route)
   const available = p.trips.filter(
     (t) =>
       duration(t) === stay &&
       (!level || difficulty(p, t) === level) &&
       !t.days.flat().some((id) => closed(p, id, alerts)),
   )
-  async function save(share: boolean) {
-    const value = JSON.stringify({ id: trip?.id, days, date })
-    try {
-      if (!share) {
-        localStorage.setItem(key, value)
-        say('Saved on this device.')
-        return
-      }
-      const url = new URL(location.href)
-      url.searchParams.set('plan', value)
-      url.hash = 'stay'
-      history.replaceState(null, '', url)
-      await navigator.clipboard.writeText(url.href)
-      say('Link copied.')
-    } catch {
-      say(
-        share
-          ? 'Copy the plan link from your address bar.'
-          : 'Unable to save on this device.',
-      )
-    }
-  }
   return (
     <section id="stay">
       <h2>Trip ideas</h2>
@@ -134,6 +93,7 @@ export default function Planner(
       {!available.length && (
         <p>No matching trips. Try another stay or select all levels.</p>
       )}
+      <span role="status">{message}</span>
       {trip && (
         <div className="planner">
           <div className="bar">
@@ -165,7 +125,6 @@ export default function Planner(
           ))}
         </div>
       )}
-      <p role="status">{message}</p>
     </section>
   )
 }

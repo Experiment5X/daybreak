@@ -40,7 +40,7 @@ export default function Guide({ park: p }: { park: Park }) {
       <Planner
         park={p}
         alerts={alerts?.data ?? []}
-        weather={weather?.data ?? []}
+        weather={weather?.status === 'fresh' ? (weather.data ?? []) : []}
         focus={(id) => {
           setFocus({ id })
           document.querySelector('#map')?.scrollIntoView()
