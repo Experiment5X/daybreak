@@ -155,6 +155,55 @@ export function init(
     markers.push({ point, element, lift })
     pins.append(element)
   }
+  // Zoom toward the pointer, keeping the place under it still.
+  function zoomTo(level: number, e: { clientX: number; clientY: number }) {
+    const box = node.getBoundingClientRect()
+    const spot = [e.clientX - box.left, e.clientY - box.top]
+    const anchor = viewport(node, view).unproject(spot)
+    const next = {
+      ...view,
+      zoom: Math.min(view.maxZoom, Math.max(view.minZoom, level)),
+    }
+    show({ ...next, ...viewport(node, next).panByPosition(anchor, spot) })
+  }
+  // The frame also holds the map's buttons and caption.
+  const frame = node.parentElement!
+  const listeners = new AbortController()
+  const listen = { signal: listeners.signal, passive: false }
+  frame.addEventListener(
+    'wheel',
+    (e) => {
+      // Browsers report a trackpad pinch as a wheel event with Ctrl held.
+      const pinch = e.ctrlKey || e.metaKey
+      // Plain scrolling moves the page unless the map fills the screen.
+      if (!pinch && !frame.matches('.expanded')) return
+      e.preventDefault()
+      const change = e.deltaY * (e.deltaMode ? 16 : 1) * (pinch ? 0.02 : 0.004)
+      zoomTo(view.zoom - Math.max(-0.5, Math.min(0.5, change)), e)
+    },
+    listen,
+  )
+  // Safari on Mac reports a pinch with its own events instead.
+  let pinchZoom = 0
+  type Pinch = MouseEvent & { scale: number }
+  if (!navigator.maxTouchPoints) {
+    frame.addEventListener(
+      'gesturestart',
+      (e) => {
+        e.preventDefault()
+        pinchZoom = view.zoom
+      },
+      listen,
+    )
+    frame.addEventListener(
+      'gesturechange',
+      (e) => {
+        e.preventDefault()
+        zoomTo(pinchZoom + Math.log2((e as Pinch).scale), e as Pinch)
+      },
+      listen,
+    )
+  }
   const reset = () => show(around(node, bounds, 45, 68))
 
   const controller = new AbortController()
@@ -345,6 +394,7 @@ export function init(
     render,
     destroy() {
       controller.abort()
+      listeners.abort()
       observer.disconnect()
       clearTimeout(settle)
       deck.finalize()

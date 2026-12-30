@@ -290,3 +290,43 @@ test('phones show every landmark and roomy header links', async ({ page }) => {
     }
   }
 })
+
+test('pinching a trackpad zooms the map but scrolling moves the page', async ({
+  page,
+  isMobile,
+}) => {
+  test.skip(isMobile, 'Phones pinch by touch')
+  await page.route('https://server.arcgisonline.com/**', (r) => r.abort())
+  await page.goto('/parks/acadia')
+  const map = page.locator('#terrain')
+  await map.scrollIntoViewIfNeeded()
+  const dots = page.locator('#terrain .pin')
+  await expect(dots).toHaveCount(13)
+  const spread = () =>
+    dots.evaluateAll((els) => {
+      const xs = els.map((el) => el.getBoundingClientRect().x)
+      return Math.max(...xs) - Math.min(...xs)
+    })
+  // Let the first fit to the park boundary finish.
+  await expect(async () => {
+    const before = await spread()
+    await page.waitForTimeout(300)
+    expect(await spread()).toBe(before)
+  }).toPass()
+  const start = await spread()
+  const box = (await map.boundingBox())!
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2)
+  const top = await page.evaluate(() => scrollY)
+  await page.mouse.wheel(0, -60)
+  await expect.poll(() => page.evaluate(() => scrollY)).toBeLessThan(top)
+  expect(await spread()).toBeCloseTo(start, 0)
+  await page.keyboard.down('Control')
+  await page.mouse.wheel(0, -25)
+  await page.keyboard.up('Control')
+  await expect.poll(spread).toBeGreaterThan(start * 1.3)
+  await page.getByRole('button', { name: 'Full screen' }).click()
+  await page.getByRole('button', { name: 'Show all' }).click()
+  const full = await spread()
+  await page.mouse.wheel(0, -100)
+  await expect.poll(spread).toBeGreaterThan(full * 1.2)
+})
