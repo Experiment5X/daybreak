@@ -1,0 +1,655 @@
+{
+  "schemaVersion": 1,
+  "slug": "haleakala",
+  "code": "hale",
+  "name": "Haleakalā",
+  "officialName": "Haleakalā National Park",
+  "region": "Maui, Hawaiʻi · USA",
+  "timeZone": "Pacific/Honolulu",
+  "locator": [
+    15,
+    -156.25,
+    20.72
+  ],
+  "heroAlt": "Illustrated volcanic valley with red and gold cinder cones, silversword plants and a sea of clouds",
+  "locatorAlt": "Hawaiian Islands with the park marked on Maui",
+  "overview": "Haleakalā climbs from rainforest to a cold volcanic summit above 10,000 feet. Walk among cinder cones and silverswords up high, or through bamboo to a 400-foot waterfall in coastal Kīpahulu.",
+  "stay": "2 days",
+  "reason": "Give the summit and Kīpahulu a day each. No road inside the park connects them, and each is hours from Kahului. Add more time to hike deeper into the volcanic valley.",
+  "places": [
+    {
+      "id": "hosmer",
+      "name": "Hosmer Grove",
+      "lat": 20.768501,
+      "lng": -156.237472,
+      "note": "Forest birds and trees from around the world",
+      "side": "above",
+      "icon": "hosmer"
+    },
+    {
+      "id": "headquarters",
+      "name": "Headquarters Visitor Center",
+      "lat": 20.7594765,
+      "lng": -156.2467843,
+      "note": "Rangers, exhibits and water",
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "halemauu",
+      "name": "Halemauʻu Trail",
+      "lat": 20.748,
+      "lng": -156.218,
+      "note": "A ridge walk to the crater’s edge",
+      "side": "right",
+      "icon": "halemauu"
+    },
+    {
+      "id": "leleiwi",
+      "name": "Leleiwi Overlook",
+      "lat": 20.744839,
+      "lng": -156.228651,
+      "note": "A short walk to a high crater view",
+      "side": "left",
+      "icon": "leleiwi"
+    },
+    {
+      "id": "kalahaku",
+      "name": "Kalahaku Overlook",
+      "lat": 20.736708,
+      "lng": -156.233991,
+      "note": "Cinder cones from the crater rim",
+      "side": "left",
+      "icon": "kalahaku"
+    },
+    {
+      "id": "paka",
+      "name": "Pā Kaʻoao",
+      "lat": 20.713787,
+      "lng": -156.249752,
+      "note": "A small hill beside the summit visitor center",
+      "side": "left",
+      "icon": "paka"
+    },
+    {
+      "id": "sands",
+      "name": "Keoneheʻeheʻe",
+      "lat": 20.716,
+      "lng": -156.238,
+      "note": "The Sliding Sands path into the crater",
+      "side": "right",
+      "icon": "sands"
+    },
+    {
+      "id": "puu",
+      "name": "Puʻuʻulaʻula",
+      "lat": 20.709887,
+      "lng": -156.252697,
+      "note": "The 10,023-foot summit",
+      "side": "below",
+      "icon": "puu"
+    },
+    {
+      "id": "silversword",
+      "name": "Cinder Desert",
+      "lat": 20.72,
+      "lng": -156.2,
+      "note": "Colored cones deep in the crater",
+      "side": "right",
+      "icon": "silversword"
+    },
+    {
+      "id": "makahiku",
+      "name": "Makahiku Falls",
+      "lat": 20.669,
+      "lng": -156.051,
+      "note": "A waterfall nearly 200 feet high",
+      "side": "left",
+      "icon": "makahiku"
+    },
+    {
+      "id": "bamboo",
+      "name": "Bamboo Forest",
+      "lat": 20.6745,
+      "lng": -156.0545,
+      "note": "A boardwalk through creaking bamboo",
+      "side": "left",
+      "icon": "bamboo"
+    },
+    {
+      "id": "waimoku",
+      "name": "Waimoku Falls",
+      "lat": 20.679,
+      "lng": -156.058,
+      "note": "A 400-foot fall at the trail’s end",
+      "side": "above",
+      "icon": "waimoku"
+    },
+    {
+      "id": "kuloa",
+      "name": "Kūloa Point",
+      "lat": 20.662019,
+      "lng": -156.04082,
+      "note": "Ocean views over the pools of ʻOheʻo",
+      "side": "below",
+      "icon": "kuloa"
+    },
+    {
+      "id": "kipahulu",
+      "name": "Kīpahulu Visitor Center",
+      "lat": 20.6616606,
+      "lng": -156.0445431,
+      "note": "Rangers and trailheads near the coast",
+      "side": "right",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Headquarters Visitor Center",
+      "lat": 20.7596,
+      "lng": -156.2465,
+      "capacity": null,
+      "accessible": null,
+      "center": "Headquarters Visitor Center"
+    },
+    {
+      "name": "Hosmer Grove Parking",
+      "lat": 20.7684,
+      "lng": -156.2378,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Halemauʻu Trailhead Parking",
+      "lat": 20.752375,
+      "lng": -156.228508,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Leleiwi Overlook Parking",
+      "lat": 20.744096,
+      "lng": -156.230084,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Kalahaku Overlook Parking",
+      "lat": 20.7369,
+      "lng": -156.2344,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Haleakalā Visitor Center",
+      "lat": 20.7151168,
+      "lng": -156.2498592,
+      "capacity": null,
+      "accessible": null,
+      "center": "Haleakalā Visitor Center"
+    },
+    {
+      "name": "Summit Parking",
+      "lat": 20.7097,
+      "lng": -156.253,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Kīpahulu Visitor Center",
+      "lat": 20.6617,
+      "lng": -156.0449,
+      "capacity": null,
+      "accessible": null,
+      "center": "Kīpahulu Visitor Center"
+    }
+  ],
+  "parkingChecked": "2026-12-29",
+  "parkingSource": "https://www.nps.gov/hale/planyourvisit/directions.htm",
+  "activities": [
+    {
+      "id": "headquarters",
+      "title": "Headquarters Visitor Center",
+      "place": "headquarters",
+      "area": "Summit",
+      "lot": "Headquarters Visitor Center",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 510,
+        "end": 990,
+        "label": "Visitor center · daily 8:30 AM–4:30 PM",
+        "source": "https://www.nps.gov/hale/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "hosmer",
+      "title": "Hosmer Grove Loop",
+      "place": "hosmer",
+      "area": "Summit",
+      "lot": "Hosmer Grove Parking",
+      "drive": {
+        "minutes": 4,
+        "from": "Headquarters Visitor Center",
+        "road": "Hosmer Grove Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 30,
+      "difficulty": "Casual",
+      "meters": 870,
+      "ascent": 15,
+      "terrain": "A forest and shrubland loop"
+    },
+    {
+      "id": "halemauu",
+      "title": "Halemauʻu to the crater edge",
+      "place": "halemauu",
+      "area": "Summit",
+      "lot": "Halemauʻu Trailhead Parking",
+      "drive": {
+        "minutes": 9,
+        "from": "Headquarters Visitor Center",
+        "road": "Haleakalā Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 90,
+      "difficulty": "Medium",
+      "meters": 3600,
+      "ascent": 123,
+      "terrain": "A rocky path through shrubland",
+      "safety": {
+        "note": "Summit air is thin and cold. Bring warm layers, rain gear and water, and turn back if you feel ill.",
+        "source": "https://www.nps.gov/hale/planyourvisit/hiking.htm"
+      }
+    },
+    {
+      "id": "leleiwi",
+      "title": "Leleiwi Overlook",
+      "place": "leleiwi",
+      "area": "Summit",
+      "lot": "Leleiwi Overlook Parking",
+      "drive": {
+        "minutes": 15,
+        "from": "Headquarters Visitor Center",
+        "road": "Haleakalā Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 40,
+      "difficulty": "Casual",
+      "meters": 480,
+      "ascent": 30,
+      "terrain": "A short path after crossing the road",
+      "safety": {
+        "note": "Cross the park road with care.",
+        "source": "https://www.nps.gov/hale/planyourvisit/hiking.htm"
+      }
+    },
+    {
+      "id": "kalahaku",
+      "title": "Kalahaku Overlook",
+      "place": "kalahaku",
+      "area": "Summit",
+      "lot": "Kalahaku Overlook Parking",
+      "drive": {
+        "minutes": 18,
+        "from": "Headquarters Visitor Center",
+        "road": "Haleakalā Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 20,
+      "difficulty": "Casual",
+      "terrain": "A viewpoint beside the parking area"
+    },
+    {
+      "id": "paka",
+      "title": "Pā Kaʻoao",
+      "place": "paka",
+      "area": "Summit",
+      "lot": "Haleakalā Visitor Center",
+      "drive": {
+        "minutes": 23,
+        "from": "Headquarters Visitor Center",
+        "road": "Haleakalā Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 30,
+      "difficulty": "Casual",
+      "meters": 640,
+      "ascent": 30,
+      "terrain": "A short, steep hill path",
+      "safety": {
+        "note": "Summit air is thin and cold. Bring warm layers, rain gear and water, and turn back if you feel ill.",
+        "source": "https://www.nps.gov/hale/planyourvisit/hiking.htm"
+      }
+    },
+    {
+      "id": "puu",
+      "title": "Summit at Puʻuʻulaʻula",
+      "place": "puu",
+      "area": "Summit",
+      "lot": "Summit Parking",
+      "drive": {
+        "minutes": 25,
+        "from": "Headquarters Visitor Center",
+        "road": "Haleakalā Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "A viewpoint near the parking area",
+      "safety": {
+        "note": "Sunrise visits need a reservation made in advance.",
+        "source": "https://www.nps.gov/thingstodo/enjoy-the-sunrise.htm"
+      }
+    },
+    {
+      "id": "sands",
+      "title": "Keoneheʻeheʻe to the first switchbacks",
+      "place": "sands",
+      "area": "Summit",
+      "lot": "Haleakalā Visitor Center",
+      "drive": {
+        "minutes": 23,
+        "from": "Headquarters Visitor Center",
+        "road": "Haleakalā Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 120,
+      "difficulty": "Medium",
+      "meters": 3219,
+      "ascent": 152,
+      "terrain": "Loose cinder, downhill first and uphill back",
+      "safety": {
+        "note": "Summit air is thin and cold. Bring warm layers, rain gear and water, and turn back if you feel ill.",
+        "source": "https://www.nps.gov/hale/planyourvisit/hiking.htm"
+      }
+    },
+    {
+      "id": "crossing",
+      "title": "Across the crater floor",
+      "place": "silversword",
+      "area": "Summit",
+      "lot": "Haleakalā Visitor Center",
+      "drive": {
+        "minutes": 23,
+        "from": "Headquarters Visitor Center",
+        "road": "Haleakalā Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 480,
+      "difficulty": "Tough",
+      "meters": 17800,
+      "ascent": 427,
+      "terrain": "A one-way hike over cinder, ending on steep switchbacks",
+      "safety": {
+        "note": "This hike ends at the Halemauʻu Trailhead, miles from the start. Arrange a ride first.",
+        "source": "https://www.nps.gov/hale/planyourvisit/hiking.htm"
+      }
+    },
+    {
+      "id": "kipahulu",
+      "title": "Kīpahulu Visitor Center",
+      "place": "kipahulu",
+      "area": "Kīpahulu",
+      "lot": "Kīpahulu Visitor Center",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 540,
+        "end": 1020,
+        "label": "Visitor center · daily 9 AM–5 PM",
+        "source": "https://www.nps.gov/hale/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "makahiku",
+      "title": "Makahiku Falls Overlook",
+      "place": "makahiku",
+      "area": "Kīpahulu",
+      "lot": "Kīpahulu Visitor Center",
+      "minutes": 60,
+      "difficulty": "Casual",
+      "meters": 1609,
+      "ascent": null,
+      "terrain": "A shaded path with roots and rocks",
+      "safety": {
+        "note": "Stay out of the streams and closed areas. Flash floods and rockfalls can happen at any time.",
+        "source": "https://www.nps.gov/hale/planyourvisit/kipahulu.htm"
+      }
+    },
+    {
+      "id": "bamboo",
+      "title": "Bamboo Forest",
+      "place": "bamboo",
+      "area": "Kīpahulu",
+      "lot": "Kīpahulu Visitor Center",
+      "minutes": 90,
+      "difficulty": "Medium",
+      "meters": 3219,
+      "ascent": null,
+      "terrain": "Roots, footbridges and boardwalk",
+      "safety": {
+        "note": "Stay out of the streams and closed areas. Flash floods and rockfalls can happen at any time.",
+        "source": "https://www.nps.gov/hale/planyourvisit/kipahulu.htm"
+      }
+    },
+    {
+      "id": "waimoku",
+      "title": "Pīpīwai Trail to Waimoku Falls",
+      "place": "waimoku",
+      "area": "Kīpahulu",
+      "lot": "Kīpahulu Visitor Center",
+      "minutes": 180,
+      "difficulty": "Medium",
+      "meters": 6437,
+      "ascent": 244,
+      "terrain": "A steady climb through forest and bamboo",
+      "safety": {
+        "note": "Stay out of the streams and closed areas. Flash floods and rockfalls can happen at any time.",
+        "source": "https://www.nps.gov/hale/planyourvisit/kipahulu.htm"
+      }
+    },
+    {
+      "id": "kuloa",
+      "title": "Kūloa Point Trail",
+      "place": "kuloa",
+      "area": "Kīpahulu",
+      "lot": "Kīpahulu Visitor Center",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "meters": 805,
+      "ascent": 24,
+      "terrain": "An easy path to the ocean",
+      "safety": {
+        "note": "The pools are closed to swimmers. View them from the trail.",
+        "source": "https://www.nps.gov/hale/planyourvisit/kipahulu.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "half-summit",
+      "title": "Overlooks to the summit",
+      "halfDay": true,
+      "days": [
+        [
+          "leleiwi",
+          "kalahaku",
+          "puu"
+        ]
+      ]
+    },
+    {
+      "id": "half-coast",
+      "title": "Falls and ocean",
+      "halfDay": true,
+      "days": [
+        [
+          "makahiku",
+          "kuloa"
+        ]
+      ]
+    },
+    {
+      "id": "one-summit",
+      "title": "Summit views and a crater walk",
+      "halfDay": false,
+      "days": [
+        [
+          "leleiwi",
+          "sands",
+          "puu"
+        ]
+      ]
+    },
+    {
+      "id": "one-easy",
+      "title": "Easy summit stops",
+      "halfDay": false,
+      "days": [
+        [
+          "hosmer",
+          "headquarters",
+          "kalahaku",
+          "paka",
+          "puu"
+        ]
+      ]
+    },
+    {
+      "id": "one-kipahulu",
+      "title": "Waterfalls and bamboo",
+      "halfDay": false,
+      "days": [
+        [
+          "waimoku",
+          "kipahulu",
+          "kuloa"
+        ]
+      ]
+    },
+    {
+      "id": "one-crossing",
+      "title": "Across the volcano",
+      "halfDay": false,
+      "days": [
+        [
+          "crossing"
+        ]
+      ]
+    },
+    {
+      "id": "two-districts",
+      "title": "Summit day, Kīpahulu day",
+      "halfDay": false,
+      "days": [
+        [
+          "leleiwi",
+          "sands",
+          "puu"
+        ],
+        [
+          "waimoku",
+          "kuloa"
+        ]
+      ]
+    },
+    {
+      "id": "two-easy",
+      "title": "Two easy days",
+      "halfDay": false,
+      "days": [
+        [
+          "hosmer",
+          "leleiwi",
+          "kalahaku",
+          "puu"
+        ],
+        [
+          "makahiku",
+          "kipahulu",
+          "kuloa"
+        ]
+      ]
+    },
+    {
+      "id": "two-tough",
+      "title": "Crater crossing and coast",
+      "halfDay": false,
+      "days": [
+        [
+          "crossing"
+        ],
+        [
+          "waimoku",
+          "kuloa"
+        ]
+      ]
+    },
+    {
+      "id": "three-days",
+      "title": "Rim, crater and coast",
+      "halfDay": false,
+      "days": [
+        [
+          "hosmer",
+          "halemauu",
+          "kalahaku"
+        ],
+        [
+          "sands",
+          "paka",
+          "puu"
+        ],
+        [
+          "waimoku",
+          "kuloa"
+        ]
+      ]
+    },
+    {
+      "id": "four-days",
+      "title": "Four days on Haleakalā",
+      "halfDay": false,
+      "days": [
+        [
+          "hosmer",
+          "headquarters",
+          "halemauu"
+        ],
+        [
+          "leleiwi",
+          "kalahaku",
+          "puu"
+        ],
+        [
+          "sands",
+          "paka"
+        ],
+        [
+          "waimoku",
+          "kuloa"
+        ]
+      ]
+    }
+  ]
+}
