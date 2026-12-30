@@ -7,6 +7,7 @@ for(const [state,x,y] of [[48,-104.86,31.93],[2,-151,63],[15,-155.3,19.4],[60,-1
     const svg=locator(state,x,y)
     assert.match(svg,/fill="#519883" d="M/)
     assert.doesNotMatch(svg,/NaN|Infinity/)
-    assert.equal(svg.match(/<circle/g)?.length,state===15?11:1)
+    assert.equal(svg.match(/<circle/g)?.length,1)
+    if(state===15) assert.equal(svg.match(/M/g)?.length,8)
   })
 }
