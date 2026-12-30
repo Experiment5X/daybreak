@@ -42,7 +42,7 @@
       "lng": -104.82262,
       "note": "Visitor center access · 47 parking spaces",
       "side": "right",
-      "icon": "house"
+      "icon": "visitor-center"
     },
     {
       "id": "canyon",
@@ -51,7 +51,7 @@
       "lng": -104.75208,
       "note": "Visitor center access · 40 parking spaces",
       "side": "below",
-      "icon": "canyon"
+      "icon": "visitor-center"
     },
     {
       "id": "dunes",

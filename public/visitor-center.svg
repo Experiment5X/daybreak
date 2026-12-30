@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40">
+  <title>Visitor center</title>
+  <g stroke="#143f36" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#ffdf9f" d="M6 18h36v18H6z"/>
+    <path fill="#dc713d" d="M2 19 9 9h30l7 10z"/>
+    <path fill="#175d4e" d="M15 36V16l9-9 9 9v20z"/>
+    <path fill="#f6a852" d="M10 17 24 3l14 14-3 3L24 9 13 20z"/>
+    <path fill="#95d3c1" d="M7 23h5v7H7zm29 0h5v7h-5z"/>
+    <path d="M3 36h42"/>
+    <circle cx="24" cy="19" r="2.1" fill="#fff" stroke="none"/>
+    <path d="M22 24h2v7m-2 0h4" stroke="#fff" stroke-width="3"/>
+  </g>
+</svg>

@@ -90,7 +90,7 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
     for (const row of p.places) {
       const content = document.createElement('span')
       content.className = row.side
-      if (row.icon) {
+      if (row.icon !== 'visitor-center') {
         const img = document.createElement('img')
         img.src = base + row.icon + '.svg'
         img.alt = ''

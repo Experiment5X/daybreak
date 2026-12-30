@@ -20,7 +20,7 @@ export function accessLayer(
       const group = groups.find(([anchor]) => {
         const other = map.latLngToLayerPoint(anchor)
         return (
-          Math.abs(point.x - other.x) < 56 && Math.abs(point.y - other.y) < 30
+          Math.abs(point.x - other.x) < 76 && Math.abs(point.y - other.y) < 36
         )
       })
       if (group) group.push(lot)
@@ -31,7 +31,12 @@ export function accessLayer(
       const multiple = group.length > 1
       const badge = document.createElement('div')
       badge.className = 'access-badge'
-      if (lot.center) badge.innerHTML = '<i>i</i>'
+      if (lot.center) {
+        const center = document.createElement('img')
+        center.src = '/visitor-center.svg'
+        center.alt = ''
+        badge.append(center)
+      }
       const parking = document.createElement('b')
       parking.textContent = multiple ? 'P ×' + group.length : 'P'
       badge.append(parking)

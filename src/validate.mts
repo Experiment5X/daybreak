@@ -1,3 +1,4 @@
+import { iconPath } from './iconPath.ts'
 import { readFileSync, writeFileSync, accessSync } from 'node:fs'
 import { slugs, park } from './server/parks.ts'
 import { locator } from './locator.mts'
@@ -15,7 +16,8 @@ for (const slug of slugs) {
   const p = park(slug)!
   const dir = 'public/parks/' + slug + '/'
   accessSync(dir + 'hero.png')
-  for (const place of p.places) accessSync(dir + place.icon + '.svg')
+  for (const place of p.places)
+    accessSync('public' + iconPath(slug, place.icon))
   z.object({ features: z.array(z.object({ geometry })).min(1) }).parse(
     JSON.parse(readFileSync(dir + 'boundary.geojson', 'utf8')),
   )

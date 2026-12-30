@@ -1,3 +1,4 @@
+import { iconPath } from '../iconPath'
 import { useState, useEffect, useRef } from 'react'
 import type { Park } from '../schema'
 import type { Controller } from './terrain'
@@ -86,6 +87,7 @@ export default function Explorer({
                   frame.current?.scrollIntoView({ block: 'nearest' })
                 }}
               >
+                <img src="/visitor-center.svg" alt="" />
                 {lot.center}
               </button>
             ))}
@@ -101,7 +103,7 @@ export default function Explorer({
       </div>
       <div className="legend">
         <span>
-          <i>i</i> Visitor center access
+          <img src="/visitor-center.svg" alt="" /> Visitor center access
         </span>
         <span>
           <b>P</b> Parking
@@ -132,12 +134,10 @@ export default function Explorer({
                 frame.current?.scrollIntoView({ block: 'nearest' })
               }}
             >
-              {x.icon ? (
-                <img
-                  alt=""
-                  width="80"
-                  src={'/parks/' + p.slug + '/' + x.icon + '.svg'}
-                />
+              {'center' in x && x.center ? (
+                <img src="/visitor-center.svg" width="48" alt="" />
+              ) : x.icon ? (
+                <img alt="" width="80" src={iconPath(p.slug, x.icon)} />
               ) : (
                 <strong>P</strong>
               )}

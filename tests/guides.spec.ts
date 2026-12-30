@@ -35,10 +35,16 @@ for (const [slug, lots] of [
     await expect(stops).toHaveCount(original - 1)
     await page.getByRole('button', { name: 'Copy link' }).click()
     await expect(page).toHaveURL(/plan=/)
-    await page.getByRole('button', { name: 'Parking lots', exact: true }).click()
+    await page
+      .getByRole('button', { name: 'Parking lots', exact: true })
+      .click()
     await page.locator('#terrain').scrollIntoViewIfNeeded()
     await expect(page.locator('#landmarks button')).toHaveCount(lots)
-    await expect(page.locator('#terrain .access-badge i').first()).toBeVisible()
+    await expect(
+      page
+        .locator('#terrain .access-badge img[src="/visitor-center.svg"]')
+        .first(),
+    ).toBeVisible()
     await expect(page.locator('#terrain .pin').first()).toBeAttached()
     await page.locator('#map .bar button').first().click()
     await expect(page.locator('.caption')).toContainText('Visitor Center')

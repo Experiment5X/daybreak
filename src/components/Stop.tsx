@@ -1,3 +1,4 @@
+import { iconPath } from '../iconPath'
 import Icon from './Icon'
 import { closed, clock, type schedule } from '../plan'
 import type { Inputs } from './Day'
@@ -31,7 +32,7 @@ export default function Stop({
   return (
     <div className="stop">
       <time>{clock(start)}</time>
-      <img src={'/parks/' + p.slug + '/' + place.icon + '.svg'} alt="" />
+      <img src={iconPath(p.slug, place.icon)} alt="" />
       <div className="stop-info">
         <details>
           <summary>

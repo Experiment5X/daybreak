@@ -29,8 +29,8 @@
   gap: 2px;
   box-shadow: 0 1px 4px #17362e40;
 }
-.access-badge :is(i, b),
-.legend :is(i, b) {
+.access-badge b,
+.legend b {
   display: grid;
   place-items: center;
   min-width: 21px;
@@ -42,10 +42,15 @@
   background: #25568a;
   font: 700 13px Arial;
 }
-.access-badge i,
-.legend i {
-  background: #11604e;
-  font: italic 700 18px Georgia;
+.access-badge img,
+.legend img {
+  width: 32px;
+  height: 28px;
+}
+#map .bar .tools img {
+  width: 24px;
+  vertical-align: middle;
+  margin-right: 6px;
 }
 .access:is(:focus-visible, :hover, .chosen) .access-badge {
   outline: 3px solid #d56e2c;
