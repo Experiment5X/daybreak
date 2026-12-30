@@ -65,23 +65,6 @@
   max-width: 56ch;
   text-wrap: pretty;
 }
-.home .sights {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
-  margin-top: 18px;
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 1.3;
-}
-.sights img {
-  display: block;
-  width: 72px;
-  height: 46px;
-  margin-bottom: 6px;
-  object-fit: contain;
-  object-position: left;
-}
 .catalog .next {
   display: grid;
   place-items: center;

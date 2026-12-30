@@ -14,7 +14,6 @@ test('home lists every park and fits its art', async ({ page }) => {
   await expect(cards).toHaveCount(14)
   for (const card of await cards.all()) {
     await card.scrollIntoViewIfNeeded()
-    await expect(card.locator('.sights li')).toHaveCount(3)
     for (const img of await card.locator('img').all())
       await expect
         .poll(() => img.evaluate((x: HTMLImageElement) => x.naturalWidth))

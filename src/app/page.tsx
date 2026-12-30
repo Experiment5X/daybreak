@@ -32,17 +32,6 @@ export default function Home() {
                 <a href={'/parks/' + p.slug}>{p.name}</a>
               </h2>
               <p>{p.hook}</p>
-              <ul className="sights" aria-label="Landmarks">
-                {p.landmarks.map((x) => (
-                  <li key={x.name}>
-                    <img
-                      src={'/parks/' + p.slug + '/' + x.icon + '.svg'}
-                      alt=""
-                    />
-                    {x.name}
-                  </li>
-                ))}
-              </ul>
             </li>
           ))}
           <li className="next">More parks are on the way</li>
