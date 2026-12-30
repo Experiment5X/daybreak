@@ -108,6 +108,8 @@ button:disabled {
 }
 #landmarks img {
   width: 30%;
+  /* Holds the space until the picture loads. */
+  aspect-ratio: auto 100 / 62;
 }
 .pin img {
   display: block;

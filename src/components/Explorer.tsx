@@ -17,6 +17,7 @@ export default function Explorer({
   const [controller, ready] = useState<Controller>()
   const [error, fail] = useState(false)
   const frame = useRef<HTMLDivElement>(null)
+  const shown = useRef<typeof focus>(undefined)
   const lot = focus?.id === active ? focus.lot : null
   const rows = parking
     ? p.parking.map((lot, i) => ({
@@ -67,12 +68,16 @@ export default function Explorer({
     if (focus) {
       toggle(false)
       set(focus.id)
-      // Wait for the list above the map to settle before scrolling.
-      requestAnimationFrame(() =>
-        frame.current?.scrollIntoView({ block: 'center' }),
-      )
     }
   }, [focus])
+  // Scroll only once the landmark list is back, since it sits above the map on
+  // phones and changes its position.
+  useEffect(() => {
+    if (!focus || focus === shown.current || parking || active !== focus.id)
+      return
+    shown.current = focus
+    frame.current?.scrollIntoView({ block: 'center' })
+  }, [focus, parking, active])
   useEffect(() => {
     controller?.render(active, route, lot)
   }, [controller, parking, active, route, focus, lot])
