@@ -33,4 +33,4 @@
 .pin .left{left:-6px;top:-34px;transform:translateX(-100%)}
 #landmarks{max-height:540px;overflow-y:auto;align-content:start;scrollbar-color:#9abeaf transparent}
 #landmarks button:focus-visible{outline-offset:-3px}
-@media(max-width:850px){#landmarks{max-height:260px}}
+@media(max-width:850px){#landmarks{max-height:none}}
