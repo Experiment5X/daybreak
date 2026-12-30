@@ -8,7 +8,7 @@ export default function Explorer({
   route,
 }: {
   park: Park
-  focus?: { id: string }
+  focus?: { id: string; lot: string | null }
   route: string[]
 }) {
   const [parking, toggle] = useState(false)
@@ -17,6 +17,7 @@ export default function Explorer({
   const [controller, ready] = useState<Controller>()
   const [error, fail] = useState(false)
   const frame = useRef<HTMLDivElement>(null)
+  const lot = focus?.id === active ? focus.lot : null
   const rows = parking
     ? p.parking.map((lot, i) => ({
         ...lot,
@@ -43,9 +44,11 @@ export default function Explorer({
             instance = init(node, p, (id) => {
               toggle(/^lot\d+$/.test(id))
               set(id)
-              document
-                .getElementById('row-' + id)
-                ?.scrollIntoView({ block: 'nearest' })
+              // On phones the list sits above the map, so leave the page still.
+              if (matchMedia('(min-width: 851px)').matches)
+                document
+                  .getElementById('row-' + id)
+                  ?.scrollIntoView({ block: 'nearest' })
             })
             ready(instance)
           })
@@ -64,11 +67,15 @@ export default function Explorer({
     if (focus) {
       toggle(false)
       set(focus.id)
+      // Wait for the list above the map to settle before scrolling.
+      requestAnimationFrame(() =>
+        frame.current?.scrollIntoView({ block: 'center' }),
+      )
     }
   }, [focus])
   useEffect(() => {
-    controller?.render(active, route)
-  }, [controller, parking, active, route, focus])
+    controller?.render(active, route, lot)
+  }, [controller, parking, active, route, focus, lot])
   return (
     <section id="map">
       <div className="bar">
@@ -177,6 +184,7 @@ export default function Explorer({
             <div className="caption">
               {rows.find((x) => x.id === active)?.name} ·{' '}
               {rows.find((x) => x.id === active)?.note}
+              {lot && ' · Park at ' + lot}
             </div>
           )}
         </div>

@@ -14,7 +14,9 @@ for (const [slug, lots] of [
       route.abort(),
     )
     await page.goto('/parks/' + slug)
-    await expect(page.getByRole('link', { name: 'Parkside home' })).toBeVisible()
+    await expect(
+      page.getByRole('link', { name: 'Parkside home' }),
+    ).toBeVisible()
     await expect(page.getByRole('heading', { name: 'Weather' })).toHaveCount(0)
     await expect(page.getByText('Park alerts · Unavailable')).toBeVisible()
     await expect(page.getByLabel('Start date')).toHaveValue(
@@ -54,7 +56,8 @@ for (const [slug, lots] of [
     await expect(page.locator('.caption')).toContainText('Visitor Center')
     await expect(page.locator('#terrain .access.chosen')).toHaveCount(1)
     await page.locator('.stop button').first().click()
-    await expect(page.locator('#terrain .chosen')).toHaveCount(1)
+    await expect(page.locator('#terrain .pin.chosen')).toHaveCount(1)
+    await expect(page.locator('#terrain')).toBeInViewport({ ratio: 0.9 })
     expect(
       await page
         .locator('body')
@@ -130,4 +133,18 @@ test('summit safety and long drives show without opening a stop', async ({
   await expect(
     page.getByLabel('Add stop on day 1').locator('option[value=dog]'),
   ).toHaveCount(0)
+})
+test('show on map frames the stop and its parking', async ({ page }) => {
+  await page.route('**/api/parks/**', (route) => route.abort())
+  await page.goto('/parks/guadalupe-mountains')
+  await page.getByRole('button', { name: 'Summit day' }).click()
+  await page.getByRole('button', { name: /^Show Guadalupe Peak/ }).click()
+  await expect(page.locator('#terrain')).toBeInViewport({ ratio: 0.9 })
+  await expect(page.locator('#terrain .pin.chosen')).toBeInViewport()
+  await expect(
+    page.locator('#terrain .access.chosen .access-badge'),
+  ).toBeInViewport({ ratio: 1 })
+  await expect(page.locator('.caption')).toContainText(
+    'Park at Pine Springs Trailhead',
+  )
 })

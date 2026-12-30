@@ -35,7 +35,7 @@ export default function Guide({ park: p }: { park: Park }) {
   const base = '/api/parks/' + p.slug
   const alerts = useFeed<NonNullable<Alerts['data']>>(base + '/conditions')
   const weather = useFeed<NonNullable<Forecast['data']>>(base + '/weather')
-  const [focus, setFocus] = useState<{ id: string }>()
+  const [focus, setFocus] = useState<{ id: string; lot: string | null }>()
   const [route, setRoute] = useState<string[]>([])
   return (
     <>
@@ -44,10 +44,7 @@ export default function Guide({ park: p }: { park: Park }) {
         park={p}
         alerts={alerts?.data ?? []}
         weather={weather?.status === 'fresh' ? (weather.data ?? []) : []}
-        focus={(id) => {
-          setFocus({ id })
-          document.querySelector('#map')?.scrollIntoView()
-        }}
+        focus={(id, lot) => setFocus({ id, lot })}
         route={setRoute}
       />
       <Explorer park={p} focus={focus} route={route} />

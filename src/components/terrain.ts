@@ -33,6 +33,7 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
   ).addTo(map)
   let bounds = L.latLngBounds(p.places)
   let selected = ''
+  let parked = ''
   const reset = () =>
     map.fitBounds(bounds, { padding: [45, 68], animate: false })
   reset()
@@ -115,7 +116,7 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
     })
   const drawLots = accessLayer(map, p, pick)
   const layout = () => {
-    drawLots(selected)
+    drawLots(parked || selected)
     arrangeLabels(node.parentElement!)
   }
   map.on('zoomend', layout)
@@ -126,8 +127,10 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
     layout()
   })
   observer.observe(node)
-  function render(active: string, route: string[]) {
+  function render(active: string, route: string[], lotName: string | null) {
     selected = active
+    const stopLot = p.parking.findIndex((l) => l.name === lotName)
+    parked = stopLot >= 0 ? 'lot' + stopLot : ''
     layer.clearLayers()
     for (const row of p.places) {
       const content = document.createElement('span')
@@ -162,7 +165,12 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
       el.dataset.side = row.side
       el.setAttribute('aria-label', row.name)
       marker.on('click', () => pick(row.id))
-      if (active === row.id) map.setView(row, 15, { animate: false })
+      if (active === row.id)
+        map.fitBounds(L.latLngBounds([row, p.parking[stopLot] ?? row]), {
+          padding: [70, 70],
+          maxZoom: 15,
+          animate: false,
+        })
     }
     const lot = p.parking.find((_, i) => active === 'lot' + i)
     if (lot) map.setView(lot, 16, { animate: false })

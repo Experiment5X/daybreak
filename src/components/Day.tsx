@@ -5,7 +5,7 @@ import { clock, schedule, dayInfo, closed } from '../plan'
 import type { Alerts, Forecast } from '../server/feeds'
 export type Inputs = {
   park: Park
-  focus: (id: string) => void
+  focus: (id: string, lot: string | null) => void
   alerts: NonNullable<Alerts['data']>
   weather: NonNullable<Forecast['data']>
 }

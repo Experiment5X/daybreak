@@ -102,7 +102,7 @@ export default function Stop({
         <button
           title="Show on map"
           aria-label={'Show ' + a.title + ' on map'}
-          onClick={() => focus(a.place)}
+          onClick={() => focus(a.place, a.lot)}
         >
           <Icon name="map" />
         </button>
