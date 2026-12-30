@@ -35,3 +35,28 @@ test('trip lengths and park-local daylight', () => {
     assert.ok(sunrise > 300 && sunrise < 540 && sunset >= 960 && sunset <= 1200)
   }
 })
+test('only alerts about the park itself close every stop', () => {
+  const guide = park('hawaii-volcanoes')!
+  const shut = (title: string) =>
+    guide.activities.every((a) =>
+      closed(guide, a.id, [{ title, category: 'Park Closure' }]),
+    )
+  for (const title of [
+    'Park Closed',
+    'The entire park is temporarily closed',
+    'Hawaii Volcanoes National Park is closed',
+    'Park-wide closure',
+  ])
+    assert.ok(shut(title), title)
+  for (const title of [
+    'Muliwai a Pele Overlook Closed Until Repairs Are Complete',
+    'Part of the park is closed',
+    'Park Store closed',
+  ])
+    assert.ok(
+      guide.activities.every(
+        (a) => !closed(guide, a.id, [{ title, category: 'Park Closure' }]),
+      ),
+      title,
+    )
+})

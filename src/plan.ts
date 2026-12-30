@@ -98,6 +98,15 @@ export function restore(p: Park, value: string) {
     }
   } catch {}
 }
+// NPS files single overlooks under "Park Closure" too, so the title must say
+// the park itself is closed.
+function parkWide(p: Park, title: string) {
+  const plain = (s: string) => s.toLowerCase().replace(/[ʻ‘’'`]/g, '')
+  const name = [p.officialName, p.name, 'park'].map(plain).join('|')
+  return new RegExp(
+    `^(the )?(entire |whole |all of )?(the )?(${name})( is| will be| remains| temporarily| currently)*[ -]*(wide )?(closed|closure|closing)`,
+  ).test(plain(title))
+}
 export function closed(
   p: Park,
   id: string,
@@ -107,7 +116,7 @@ export function closed(
   const name = p.places.find((x) => x.id === activity.place)!.name
   return alerts.some(
     (a) =>
-      a.category === 'Park Closure' ||
+      (a.category === 'Park Closure' && parkWide(p, a.title)) ||
       [activity.title, name, activity.lot].some(
         (label) =>
           label &&
