@@ -30,36 +30,42 @@ export default function Planner(
   return (
     <section id="stay">
       <h2>Trip ideas</h2>
-      <div className="tools">
-        <select
-          aria-label="Length of stay"
-          value={stay}
-          onChange={(e) => {
-            setStay(e.target.value)
-            pick(undefined)
-            edit([])
-            say('')
-          }}
-        >
-          {[...new Set(p.trips.map(duration))].map((s) => (
-            <option key={s}>{s}</option>
-          ))}
-        </select>
-        <select
-          aria-label="Hiking difficulty"
-          value={level}
-          onChange={(e) => {
-            setLevel(e.target.value)
-            pick(undefined)
-            edit([])
-            say('')
-          }}
-        >
-          <option value="">All levels</option>
-          {levels.map((l) => (
-            <option key={l}>{l}</option>
-          ))}
-        </select>
+      <div className="filters">
+        <label>
+          Length of stay
+          <select
+            aria-label="Length of stay"
+            value={stay}
+            onChange={(e) => {
+              setStay(e.target.value)
+              pick(undefined)
+              edit([])
+              say('')
+            }}
+          >
+            {[...new Set(p.trips.map(duration))].map((s) => (
+              <option key={s}>{s}</option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Hiking difficulty
+          <select
+            aria-label="Hiking difficulty"
+            value={level}
+            onChange={(e) => {
+              setLevel(e.target.value)
+              pick(undefined)
+              edit([])
+              say('')
+            }}
+          >
+            <option value="">All levels</option>
+            {levels.map((l) => (
+              <option key={l}>{l}</option>
+            ))}
+          </select>
+        </label>
         <label>
           Start date{' '}
           <input
@@ -82,11 +88,12 @@ export default function Planner(
             <b>{t.title}</b>
             {difficulty(p, t)} · {t.days.flat().length}{' '}
             {t.days.flat().length === 1 ? 'stop' : 'stops'}
-            <br />
-            {t.days
-              .flat()
-              .map((id) => p.activities.find((a) => a.id === id)!.title)
-              .join(' · ')}
+            <span>
+              {t.days
+                .flat()
+                .map((id) => p.activities.find((a) => a.id === id)!.title)
+                .join(' · ')}
+            </span>
           </button>
         ))}
       </div>

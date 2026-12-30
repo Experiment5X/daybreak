@@ -1,0 +1,43 @@
+import { test, expect } from '@playwright/test'
+for (const [slug, lots] of [
+  ['guadalupe-mountains', 7],
+  ['hawaii-volcanoes', 8],
+] as const) {
+  test(slug, async ({ page }) => {
+    await page.route('**/api/parks/**', (route) =>
+      route.fulfill({
+        json: { status: 'unavailable', checkedAt: null, data: null },
+      }),
+    )
+    await page.route('https://server.arcgisonline.com/**', (route) =>
+      route.abort(),
+    )
+    await page.goto('/parks/' + slug)
+    await expect(page.getByText('Park alerts · Unavailable')).toBeVisible()
+    await expect(page.getByLabel('Start date')).toHaveValue(
+      /^\d{4}-\d{2}-\d{2}$/,
+    )
+    await expect(page.getByLabel('Length of stay')).toHaveValue('1 day')
+    await expect(page.getByLabel('Hiking difficulty')).toHaveValue('')
+    await page.getByLabel('Length of stay').selectOption({ label: '2 days' })
+    await page.locator('.options button').first().press('Enter')
+    await expect(page.locator('.day')).toHaveCount(2)
+    const remove = page.getByRole('button', { name: /Remove / })
+    const original = await remove.count()
+    await remove.first().click()
+    await page.getByRole('button', { name: 'Save', exact: true }).click()
+    await page.reload()
+    await expect(remove).toHaveCount(original - 1)
+    await page.getByRole('button', { name: 'Copy link' }).click()
+    await expect(page).toHaveURL(/plan=/)
+    await page.getByRole('button', { name: 'Parking lots' }).click()
+    await expect(page.locator('#terrain .pin')).toHaveCount(lots)
+    await page.locator('.stop button').first().click()
+    await expect(page.locator('#terrain .chosen')).toHaveCount(1)
+    expect(
+      await page
+        .locator('body')
+        .evaluate((b) => b.scrollWidth <= window.innerWidth),
+    ).toBe(true)
+  })
+}

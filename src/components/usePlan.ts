@@ -6,7 +6,11 @@ export function usePlan(p: Park, route: (ids: string[]) => void) {
   const [trip, pick] = useState<Trip>()
   const [days, edit] = useState<string[][]>([])
   const [date, setDate] = useState('')
-  const [stay, setStay] = useState('1 day')
+  const [stay, setStay] = useState(
+    p.trips.some((t) => duration(t) === '1 day')
+      ? '1 day'
+      : duration(p.trips[0]),
+  )
   const [level, setLevel] = useState('')
   const [message, say] = useState('')
   function select(t: Trip) {
@@ -15,6 +19,10 @@ export function usePlan(p: Park, route: (ids: string[]) => void) {
     say('')
   }
   useEffect(() => {
+    const today = new Intl.DateTimeFormat('sv-SE', {
+      timeZone: p.timeZone,
+    }).format(new Date())
+    setDate(today)
     try {
       const value =
         new URLSearchParams(location.search).get('plan') ||
@@ -27,7 +35,7 @@ export function usePlan(p: Park, route: (ids: string[]) => void) {
       }
       pick(saved.trip)
       edit(saved.days)
-      setDate(saved.date)
+      setDate(saved.date || today)
       setStay(duration(saved.trip))
     } catch {
       say('Local storage unavailable.')
