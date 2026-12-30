@@ -20,6 +20,5 @@ export function illustration(id:string) {
   const foreground = id in islandArt ? "" : `<path fill="#72a17b" d="M3 54Q13 41 26 49Q38 43 49 52Q65 43 71 49Q90 37 97 54Z"/><path d="M14 56L8 44 15 49 17 38 20 51 26 46 21 56Z" fill="#287063"/>`
   return `<svg aria-hidden="true" viewBox="0 0 100 62" fill="none" stroke="#193d36"
     stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4">
-    <circle cx="75" cy="16" r="12" fill="#ffb32e" stroke="none"/>
     ${islandArt[id] ?? drawings[id]}${foreground}</svg>`
 }
