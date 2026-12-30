@@ -6,14 +6,19 @@ Illustrated guides to US national parks. Each one has editable day-by-day trip i
 
 | Park                   | Landmarks | Trip ideas |
 | ---------------------- | --------- | ---------- |
+| Acadia                 | 13        | 13         |
+| Carlsbad Caverns       | 11        | 10         |
 | Death Valley           | 13        | 10         |
 | Guadalupe Mountains    | 8         | 10         |
+| Haleakalā              | 14        | 11         |
 | Hawaiʻi Volcanoes      | 9         | 10         |
+| Indiana Dunes          | 13        | 11         |
 | Joshua Tree            | 13        | 13         |
 | Pinnacles              | 10        | 11         |
 | Redwood                | 12        | 13         |
 | Saguaro                | 12        | 12         |
 | Sequoia & Kings Canyon | 12        | 14         |
+| White Sands            | 10        | 11         |
 | Yosemite               | 13        | 15         |
 
 Daybreak is independent and not affiliated with the National Park Service (NPS).
@@ -101,7 +106,7 @@ The browser tests run against the latest build on port 3160 and don't call the a
 - **Closures:** a trip is hidden only when an alert's title names one of its stops as closed, or says the whole park is closed. Always read the full alerts. Seasonal closures use typical months, so check the real opening dates.
 - **Roads:** the map shows a snapshot of OpenStreetMap, not current closures. Very rough backcountry roads are left out.
 - **Timings:** days are estimates. They use a set drive time where a stop has one, and straight-line distance everywhere else. Drive times come from NPS where it publishes them. The rest are estimates, from the OSRM routing service for the newer parks.
-- **Parking:** the app doesn't know how full a lot is. Capacities come from the NPS pages for [Guadalupe Mountains](https://www.nps.gov/gumo/planyourvisit/parking.htm) and [Hawaiʻi Volcanoes](https://www.nps.gov/havo/planyourvisit/parking.htm), and the NPS API for Pinnacles, Yosemite, Sequoia & Kings Canyon and Joshua Tree. None were found for Death Valley, Redwood or Saguaro.
+- **Parking:** the app doesn't know how full a lot is. Capacities come from the NPS pages for [Guadalupe Mountains](https://www.nps.gov/gumo/planyourvisit/parking.htm) and [Hawaiʻi Volcanoes](https://www.nps.gov/havo/planyourvisit/parking.htm), and the NPS API for Pinnacles, Yosemite, Sequoia & Kings Canyon, Joshua Tree, Acadia and Indiana Dunes. None were found for the other parks.
 
 ## Credits
 

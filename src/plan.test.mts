@@ -90,10 +90,15 @@ test('trip lengths and park-local daylight', () => {
     park('redwood')!,
     park('joshua-tree')!,
     park('saguaro')!,
+    park('acadia')!,
+    park('white-sands')!,
+    park('carlsbad-caverns')!,
+    park('indiana-dunes')!,
+    park('haleakala')!,
   ]) {
     assert.equal(new Set(guide.trips.map(duration)).size, 5)
     const { sunset, sunrise } = dayInfo(guide, '2026-12-30', 1)
-    assert.ok(sunrise > 300 && sunrise < 540 && sunset >= 960 && sunset <= 1200)
+    assert.ok(sunrise > 300 && sunrise < 540 && sunset >= 945 && sunset <= 1200)
   }
 })
 test('only alerts about the park itself close every stop', () => {

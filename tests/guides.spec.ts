@@ -9,6 +9,11 @@ for (const [slug, lots] of [
   ['redwood', 12],
   ['joshua-tree', 13],
   ['saguaro', 11],
+  ['acadia', 14],
+  ['white-sands', 9],
+  ['carlsbad-caverns', 3],
+  ['indiana-dunes', 13],
+  ['haleakala', 8],
 ] as const) {
   test(slug, async ({ page }) => {
     await page.route('**/api/parks/**', (route) =>

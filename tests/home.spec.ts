@@ -11,7 +11,7 @@ test('home lists every park and fits its art', async ({ page }) => {
     'Plan a national park trip',
   )
   const cards = page.locator('.catalog > li:not(.next)')
-  await expect(cards).toHaveCount(9)
+  await expect(cards).toHaveCount(14)
   for (const card of await cards.all()) {
     await card.scrollIntoViewIfNeeded()
     await expect(card.locator('.sights li')).toHaveCount(3)
