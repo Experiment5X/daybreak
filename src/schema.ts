@@ -39,6 +39,7 @@ const activity = z.object({
   meters: count.optional(),
   ascent: count.nullish(),
   terrain: text.optional(),
+  safety: z.object({ note: text, source: z.url() }).optional(),
   access: z
     .object({
       days: z.array(count.max(6)),

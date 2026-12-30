@@ -65,6 +65,13 @@
 .stop-info {
   font-size: 14px;
 }
+.stop .stop-info > p {
+  margin-top: 8px;
+}
+#stay .stop-info > p:not(.warn) a {
+  display: block;
+  width: fit-content;
+}
 .stop-info details[open] summary {
   margin-bottom: 14px;
 }

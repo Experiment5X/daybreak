@@ -52,13 +52,17 @@ export default function Stop({
                   {(a.meters / 1609).toFixed(1)} mi
                 </span>
               )}
+              {!!a.ascent && (
+                <span>
+                  <Icon name="up" />
+                  {Math.round(a.ascent * 3.281).toLocaleString('en-US')} ft
+                  climb
+                </span>
+              )}
               {a.difficulty}
             </span>
           </summary>
-          <p>
-            {a.terrain || place.note}
-            {a.ascent ? ' · ' + Math.round(a.ascent * 3.281) + ' ft gain' : ''}
-          </p>
+          <p>{a.terrain || place.note}</p>
           {lot && (
             <p>
               Parking · {lot.name} · {lot.capacity ?? 'Unknown'} total spaces
@@ -71,6 +75,11 @@ export default function Stop({
           </p>
           {a.access && <a href={a.access.source}>{a.access.label} ↗</a>}
         </details>
+        {a.safety && (
+          <p>
+            {a.safety.note} <a href={a.safety.source}>NPS trail advice ↗</a>
+          </p>
+        )}
         {a.drive && (
           <p>
             About {a.drive.minutes} min drive from {a.drive.from}.{' '}

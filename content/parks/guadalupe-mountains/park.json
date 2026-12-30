@@ -211,6 +211,10 @@
       "meters": 13520,
       "ascent": 914,
       "terrain": "Strenuous ascent with exposed switchbacks",
+      "safety": {
+        "note": "Carry at least a gallon of water per person and turn around once half is gone. Be ready to turn back in high wind, and head lower if storms build.",
+        "source": "https://www.nps.gov/thingstodo/gumo_hike_guadalupe_peak.htm"
+      },
       "difficulty": "Tough"
     },
     {

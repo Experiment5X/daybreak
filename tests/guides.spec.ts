@@ -116,3 +116,18 @@ for (const [title, message, trips] of [
     )
   })
 }
+test('summit safety and long drives show without opening a stop', async ({
+  page,
+}) => {
+  await page.route('**/api/parks/**', (route) => route.abort())
+  await page.goto('/parks/guadalupe-mountains')
+  await page.getByRole('button', { name: 'Summit day' }).click()
+  await expect(page.getByText('2,999 ft climb')).toBeVisible()
+  await expect(page.getByText('gallon of water')).toBeVisible()
+  await page.getByLabel('Length of stay').selectOption('4 days')
+  await page.locator('.options button').first().click()
+  await expect(page.getByText('About 120 min drive')).toBeVisible()
+  await expect(
+    page.getByLabel('Add stop on day 1').locator('option[value=dog]'),
+  ).toHaveCount(0)
+})
