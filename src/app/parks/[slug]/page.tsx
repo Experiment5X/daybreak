@@ -1,5 +1,6 @@
 import { park, slugs } from '../../../server/parks'
 import { notFound } from 'next/navigation'
+import Brand from '../../../components/Brand'
 import Guide from '../../../components/Guide'
 export function generateStaticParams() {
   return slugs.map((slug) => ({ slug }))
@@ -15,19 +16,7 @@ export default async function ParkPage({
   return (
     <>
       <header>
-        <strong>
-          <a href="/" aria-label="Parkside home">
-            <svg width="42" height="26" viewBox="0 0 42 26" aria-hidden="true">
-              <path
-                d="M2 23L14 9L24 21M18 14L27 4L40 23"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="5"
-              />
-            </svg>{' '}
-            Parkside
-          </a>
-        </strong>
+        <Brand />
         <a href="#overview">Overview</a>
         <a href="#stay">Trip ideas</a>
         <a href="#map">Map</a>

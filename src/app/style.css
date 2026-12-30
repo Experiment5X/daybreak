@@ -13,20 +13,6 @@ header strong a,
 header strong a {
   gap: 6px;
 }
-.home {
-  width: min(90%, 1050px);
-  margin: 60px auto;
-}
-.home a {
-  display: block;
-  margin: 40px auto;
-}
-.home img {
-  width: 100%;
-  border-radius: 16px;
-  aspect-ratio: 5/1;
-  object-fit: cover;
-}
 #alerts a,
 #stay a,
 #map p a {

@@ -4,7 +4,12 @@ import '../../design/layouts.css'
 import '../../design/map.css'
 import './style.css'
 import './timeline.css'
-export const metadata = { title: 'Parkside · National park guides' }
+import './home.css'
+export const metadata = {
+  title: 'Parkside · National park guides',
+  description:
+    'Illustrated national park guides with day-by-day plans, maps and current park alerts. Free, with no sign-in.',
+}
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">

@@ -16,7 +16,19 @@ export function park(slug: string) {
 }
 export function catalog() {
   return slugs.map((slug) => {
-    const { name, region, heroAlt, code } = park(slug)!
-    return { slug, name, region, heroAlt, code }
+    const { name, region, heroAlt, code, overview, places } = park(slug)!
+    return {
+      slug,
+      name,
+      region,
+      heroAlt,
+      code,
+      // The opening sentence introduces the park on its own.
+      hook: overview.match(/^.+?[.!?](?=\s|$)/)?.[0] ?? overview,
+      landmarks: places
+        .filter((x) => x.icon !== 'visitor-center')
+        .slice(0, 3)
+        .map(({ name, icon }) => ({ name, icon })),
+    }
   })
 }
