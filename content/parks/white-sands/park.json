@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 1,
+  "slug": "white-sands",
+  "code": "whsa",
+  "name": "White Sands",
+  "officialName": "White Sands National Park",
+  "region": "Tularosa Basin, New Mexico · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    35,
+    -106.326,
+    32.78
+  ],
+  "heroAlt": "Illustrated white gypsum dunes with yucca plants, rippled sand and purple mountains",
+  "locatorAlt": "Contiguous United States with New Mexico highlighted and the park marked in the south",
+  "overview": "Wind has piled gypsum sand into bright white dunes that cover much of the Tularosa Basin. Drive among them, sled down their sides, and walk out until only sand and mountains remain in view.",
+  "stay": "1 day",
+  "reason": "One day covers the Dunes Drive, a dune hike and sledding. Stay a second day for the longer Alkali Flat Trail, or to see the dunes in different light. Missile tests can close the road for up to three hours.",
+  "places": [
+    {
+      "id": "visitor",
+      "name": "White Sands Visitor Center",
+      "lat": 32.7796593,
+      "lng": -106.1723908,
+      "note": "Rangers, maps, water and sled sales",
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "dunelife",
+      "name": "Dune Life Nature Trail",
+      "lat": 32.791,
+      "lng": -106.213,
+      "note": "A loop where desert plants meet the dunes",
+      "side": "below",
+      "icon": "dunelife"
+    },
+    {
+      "id": "playa",
+      "name": "Ice Age Trail",
+      "lat": 32.7972,
+      "lng": -106.2115,
+      "note": "A short loop by an ancient lakebed",
+      "side": "above",
+      "icon": "playa"
+    },
+    {
+      "id": "interdune",
+      "name": "Interdune Boardwalk",
+      "lat": 32.795,
+      "lng": -106.2388,
+      "note": "A raised path over fragile ground",
+      "side": "below",
+      "icon": "interdune"
+    },
+    {
+      "id": "heart",
+      "name": "Heart of the Sands",
+      "lat": 32.811,
+      "lng": -106.2619,
+      "note": "White dunes on every side",
+      "side": "right",
+      "icon": "heart"
+    },
+    {
+      "id": "roadrunner",
+      "name": "Roadrunner Picnic Area",
+      "lat": 32.814583,
+      "lng": -106.261683,
+      "note": "Curved shelters and sledding slopes",
+      "side": "right",
+      "icon": "roadrunner"
+    },
+    {
+      "id": "yucca",
+      "name": "Yucca Picnic Area",
+      "lat": 32.814166,
+      "lng": -106.266686,
+      "note": "A small picnic spot among yuccas",
+      "side": "left",
+      "icon": "yucca"
+    },
+    {
+      "id": "backcountry",
+      "name": "Backcountry Camping Trail",
+      "lat": 32.8075,
+      "lng": -106.269,
+      "note": "A two-mile loop through tall dunes",
+      "side": "left",
+      "icon": "backcountry"
+    },
+    {
+      "id": "amphitheater",
+      "name": "White Sands Amphitheater",
+      "lat": 32.820433,
+      "lng": -106.26375,
+      "note": "The setting for evening programs",
+      "side": "right",
+      "icon": "amphitheater"
+    },
+    {
+      "id": "alkali",
+      "name": "Alkali Flat",
+      "lat": 32.833,
+      "lng": -106.289,
+      "note": "The far edge of the dunes",
+      "side": "above",
+      "icon": "alkali"
+    }
+  ],
+  "parking": [
+    {
+      "name": "White Sands Visitor Center",
+      "lat": 32.7793,
+      "lng": -106.1722,
+      "capacity": null,
+      "accessible": null,
+      "center": "White Sands Visitor Center"
+    },
+    {
+      "name": "Dune Life Parking",
+      "lat": 32.793556,
+      "lng": -106.212602,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Ice Age Trail Parking",
+      "lat": 32.795635,
+      "lng": -106.211594,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Interdune Boardwalk Parking",
+      "lat": 32.793911,
+      "lng": -106.239063,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Backcountry Trail Parking",
+      "lat": 32.810157,
+      "lng": -106.264152,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Primrose Picnic Parking",
+      "lat": 32.812811,
+      "lng": -106.260981,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Roadrunner Picnic Parking",
+      "lat": 32.814443,
+      "lng": -106.262693,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Yucca Picnic Parking",
+      "lat": 32.814166,
+      "lng": -106.266686,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Alkali Flat Parking",
+      "lat": 32.820057,
+      "lng": -106.272847,
+      "capacity": null,
+      "accessible": null
+    }
+  ],
+  "parkingChecked": "2026-12-29",
+  "parkingSource": "https://www.nps.gov/whsa/planyourvisit/directions.htm",
+  "activities": [
+    {
+      "id": "visitor",
+      "title": "White Sands Visitor Center",
+      "place": "visitor",
+      "lot": "White Sands Visitor Center",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 540,
+        "end": 1020,
+        "label": "Visitor center · daily 9 AM–5 PM",
+        "source": "https://www.nps.gov/whsa/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "dunelife",
+      "title": "Dune Life Nature Trail",
+      "place": "dunelife",
+      "lot": "Dune Life Parking",
+      "drive": {
+        "minutes": 7,
+        "from": "White Sands Visitor Center",
+        "road": "Dunes Drive",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Medium",
+      "meters": 1609,
+      "ascent": null,
+      "terrain": "A sandy loop over dunes up to 30 feet high",
+      "safety": {
+        "note": "Follow the trail markers. If you cannot see the next one, turn back. Wind can hide the way.",
+        "source": "https://www.nps.gov/thingstodo/hiking-alkali-flat-trail.htm"
+      }
+    },
+    {
+      "id": "playa",
+      "title": "Ice Age Trail",
+      "place": "playa",
+      "lot": "Ice Age Trail Parking",
+      "drive": {
+        "minutes": 7,
+        "from": "White Sands Visitor Center",
+        "road": "Dunes Drive",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 50,
+      "difficulty": "Casual",
+      "meters": 1287,
+      "ascent": null,
+      "terrain": "A short loop with green trail markers"
+    },
+    {
+      "id": "heartwalk",
+      "title": "Dune walk from Primrose",
+      "place": "heart",
+      "lot": "Primrose Picnic Parking",
+      "drive": {
+        "minutes": 18,
+        "from": "White Sands Visitor Center",
+        "road": "Dunes Drive",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Casual",
+      "terrain": "Open sand with no set trail",
+      "safety": {
+        "note": "Keep your car or a landmark in sight. Dunes look alike.",
+        "source": "https://www.nps.gov/whsa/planyourvisit/safety.htm"
+      }
+    },
+    {
+      "id": "sledding",
+      "title": "Sledding at Roadrunner",
+      "place": "roadrunner",
+      "lot": "Roadrunner Picnic Parking",
+      "drive": {
+        "minutes": 20,
+        "from": "White Sands Visitor Center",
+        "road": "Dunes Drive",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 90,
+      "difficulty": "Casual",
+      "terrain": "Dune slopes about 40 feet high",
+      "safety": {
+        "note": "Sled feet first on an open slope, away from the road and parking lots.",
+        "source": "https://www.nps.gov/whsa/planyourvisit/sledding.htm"
+      }
+    },
+    {
+      "id": "picnic",
+      "title": "Picnic among the yuccas",
+      "place": "yucca",
+      "lot": "Yucca Picnic Parking",
+      "drive": {
+        "minutes": 21,
+        "from": "White Sands Visitor Center",
+        "road": "Dunes Drive",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Casual",
+      "terrain": "Shaded tables beside the dunes"
+    },
+    {
+      "id": "backcountry",
+      "title": "Backcountry Camping Trail",
+      "place": "backcountry",
+      "lot": "Backcountry Trail Parking",
+      "drive": {
+        "minutes": 17,
+        "from": "White Sands Visitor Center",
+        "road": "Dunes Drive",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 150,
+      "difficulty": "Medium",
+      "meters": 3219,
+      "ascent": null,
+      "terrain": "A loop over dunes of 40 to 50 feet",
+      "safety": {
+        "note": "Follow the trail markers. If you cannot see the next one, turn back. Wind can hide the way.",
+        "source": "https://www.nps.gov/thingstodo/hiking-alkali-flat-trail.htm"
+      }
+    },
+    {
+      "id": "alkali",
+      "title": "Alkali Flat Trail",
+      "place": "alkali",
+      "lot": "Alkali Flat Parking",
+      "drive": {
+        "minutes": 25,
+        "from": "White Sands Visitor Center",
+        "road": "Dunes Drive",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 240,
+      "difficulty": "Tough",
+      "meters": 8047,
+      "ascent": null,
+      "terrain": "Constant climbs over dunes up to 60 feet high",
+      "safety": {
+        "note": "Follow the trail markers. If you cannot see the next one, turn back. Wind can hide the way.",
+        "source": "https://www.nps.gov/thingstodo/hiking-alkali-flat-trail.htm"
+      }
+    },
+    {
+      "id": "alkalisled",
+      "title": "Tall dunes at Alkali Flat",
+      "place": "alkali",
+      "lot": "Alkali Flat Parking",
+      "drive": {
+        "minutes": 25,
+        "from": "White Sands Visitor Center",
+        "road": "Dunes Drive",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 75,
+      "difficulty": "Casual",
+      "terrain": "Steep sledding slopes beside the parking lot",
+      "safety": {
+        "note": "Sled feet first on an open slope, away from the road and parking lots.",
+        "source": "https://www.nps.gov/whsa/planyourvisit/sledding.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "half-first",
+      "title": "First look at the dunes",
+      "halfDay": true,
+      "days": [
+        [
+          "dunelife",
+          "visitor"
+        ]
+      ]
+    },
+    {
+      "id": "half-sled",
+      "title": "Sledding morning",
+      "halfDay": true,
+      "days": [
+        [
+          "sledding",
+          "picnic"
+        ]
+      ]
+    },
+    {
+      "id": "one-family",
+      "title": "Easy walks and sledding",
+      "halfDay": false,
+      "days": [
+        [
+          "playa",
+          "visitor",
+          "sledding",
+          "picnic"
+        ]
+      ]
+    },
+    {
+      "id": "one-loop",
+      "title": "Nature trail and tall dunes",
+      "halfDay": false,
+      "days": [
+        [
+          "dunelife",
+          "heartwalk",
+          "picnic",
+          "alkalisled"
+        ]
+      ]
+    },
+    {
+      "id": "one-alkali",
+      "title": "Across the Alkali Flat",
+      "halfDay": false,
+      "days": [
+        [
+          "alkali",
+          "picnic"
+        ]
+      ]
+    },
+    {
+      "id": "two-easy",
+      "title": "Two slow days in the sand",
+      "halfDay": false,
+      "days": [
+        [
+          "playa",
+          "visitor",
+          "heartwalk"
+        ],
+        [
+          "sledding",
+          "picnic"
+        ]
+      ]
+    },
+    {
+      "id": "two-hikes",
+      "title": "Two dune hikes",
+      "halfDay": false,
+      "days": [
+        [
+          "dunelife",
+          "picnic",
+          "sledding"
+        ],
+        [
+          "backcountry",
+          "heartwalk"
+        ]
+      ]
+    },
+    {
+      "id": "two-tough",
+      "title": "Long trail, short trail",
+      "halfDay": false,
+      "days": [
+        [
+          "alkali",
+          "visitor"
+        ],
+        [
+          "backcountry",
+          "picnic"
+        ]
+      ]
+    },
+    {
+      "id": "three-days",
+      "title": "Walk, sled and roam",
+      "halfDay": false,
+      "days": [
+        [
+          "dunelife",
+          "visitor",
+          "picnic"
+        ],
+        [
+          "backcountry",
+          "sledding"
+        ],
+        [
+          "alkali"
+        ]
+      ]
+    },
+    {
+      "id": "three-gentle",
+      "title": "Three easy days",
+      "halfDay": false,
+      "days": [
+        [
+          "playa",
+          "visitor"
+        ],
+        [
+          "sledding",
+          "picnic"
+        ],
+        [
+          "heartwalk",
+          "alkalisled"
+        ]
+      ]
+    },
+    {
+      "id": "four-days",
+      "title": "Four unhurried days",
+      "halfDay": false,
+      "days": [
+        [
+          "dunelife",
+          "visitor"
+        ],
+        [
+          "sledding",
+          "picnic"
+        ],
+        [
+          "alkali"
+        ],
+        [
+          "backcountry",
+          "heartwalk"
+        ]
+      ]
+    }
+  ]
+}
