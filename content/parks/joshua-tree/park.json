@@ -1,0 +1,734 @@
+{
+  "schemaVersion": 1,
+  "slug": "joshua-tree",
+  "code": "jotr",
+  "name": "Joshua Tree",
+  "officialName": "Joshua Tree National Park",
+  "region": "Southern California · USA",
+  "timeZone": "America/Los_Angeles",
+  "locator": [
+    6,
+    -116.168,
+    34.012
+  ],
+  "heroAlt": "Illustrated Joshua trees among rounded granite boulders, with desert mountains behind",
+  "locatorAlt": "Contiguous United States with California highlighted and the park marked in the southern desert",
+  "overview": "Two deserts meet here, the high Mojave and the lower Colorado. Wander between piles of giant boulders, climb to wide desert views and stay after dark for the stars.",
+  "stay": "2 days",
+  "reason": "Give yourself one day for the boulders around Hidden Valley and another for the east side or a longer hike. October through April is the most comfortable time to walk.",
+  "places": [
+    {
+      "id": "hidden",
+      "name": "Hidden Valley",
+      "lat": 34.012445,
+      "lng": -116.16811,
+      "note": "A loop inside a ring of boulders",
+      "side": "left",
+      "icon": "hidden"
+    },
+    {
+      "id": "ryan",
+      "name": "Ryan Mountain",
+      "lat": 33.986,
+      "lng": -116.136,
+      "note": "A steep climb to wide views",
+      "side": "below",
+      "icon": "ryan"
+    },
+    {
+      "id": "keys",
+      "name": "Keys View",
+      "lat": 33.926902,
+      "lng": -116.18747,
+      "note": "A crest above the Coachella Valley",
+      "side": "left",
+      "icon": "keys"
+    },
+    {
+      "id": "skull",
+      "name": "Skull Rock",
+      "lat": 33.997869,
+      "lng": -116.05993,
+      "note": "A boulder shaped like a skull",
+      "side": "below",
+      "icon": "skull"
+    },
+    {
+      "id": "barker",
+      "name": "Barker Dam",
+      "lat": 34.0277,
+      "lng": -116.147,
+      "note": "An old ranching reservoir in the rocks",
+      "side": "above",
+      "icon": "barker"
+    },
+    {
+      "id": "caprock",
+      "name": "Cap Rock",
+      "lat": 33.989198,
+      "lng": -116.16375,
+      "note": "A boulder balanced on a granite dome",
+      "side": "left",
+      "icon": "caprock"
+    },
+    {
+      "id": "split",
+      "name": "Split Rock",
+      "lat": 34.009607,
+      "lng": -116.055916,
+      "note": "A huge boulder split down the middle",
+      "side": "right",
+      "icon": "split"
+    },
+    {
+      "id": "arch",
+      "name": "Arch Rock",
+      "lat": 33.990171,
+      "lng": -116.02249,
+      "note": "A natural granite arch",
+      "side": "right",
+      "icon": "arch"
+    },
+    {
+      "id": "cholla",
+      "name": "Cholla Cactus Garden",
+      "lat": 33.925252,
+      "lng": -115.92888,
+      "note": "A dense patch of spiny cholla",
+      "side": "right",
+      "icon": "cholla"
+    },
+    {
+      "id": "oasis",
+      "name": "Fortynine Palms Oasis",
+      "lat": 34.105921,
+      "lng": -116.10509,
+      "note": "Fan palms hidden in a canyon",
+      "side": "above",
+      "icon": "oasis"
+    },
+    {
+      "id": "mine",
+      "name": "Lost Horse Mine",
+      "lat": 33.94109,
+      "lng": -116.13671,
+      "note": "A well-preserved gold mine",
+      "side": "below",
+      "icon": "mine"
+    },
+    {
+      "id": "cottonwood",
+      "name": "Cottonwood Spring",
+      "lat": 33.737054,
+      "lng": -115.81074,
+      "note": "Palms and cottonwoods in the south",
+      "side": "below",
+      "icon": "cottonwood"
+    },
+    {
+      "id": "center",
+      "name": "Joshua Tree Visitor Center",
+      "lat": 34.133872,
+      "lng": -116.31546,
+      "note": "Maps and advice at the west entrance",
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Joshua Tree Visitor Center",
+      "lat": 34.133872,
+      "lng": -116.31546,
+      "capacity": null,
+      "accessible": null,
+      "center": "Joshua Tree Visitor Center"
+    },
+    {
+      "name": "Hidden Valley Parking",
+      "lat": 34.012445,
+      "lng": -116.168109,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Barker Dam Parking",
+      "lat": 34.024773,
+      "lng": -116.142199,
+      "capacity": 62,
+      "accessible": 4
+    },
+    {
+      "name": "Cap Rock Parking",
+      "lat": 33.989192,
+      "lng": -116.163732,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Ryan Mountain Parking",
+      "lat": 34.002528,
+      "lng": -116.135929,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Keys View Parking",
+      "lat": 33.927099,
+      "lng": -116.18737,
+      "capacity": 30,
+      "accessible": 2
+    },
+    {
+      "name": "Skull Rock Parking",
+      "lat": 33.997783,
+      "lng": -116.059446,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Split Rock Parking",
+      "lat": 34.009531,
+      "lng": -116.055854,
+      "capacity": 28,
+      "accessible": 0
+    },
+    {
+      "name": "Twin Tanks Parking",
+      "lat": 33.989502,
+      "lng": -116.02293,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Cholla Cactus Garden Parking",
+      "lat": 33.925252,
+      "lng": -115.928882,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Fortynine Palms Parking",
+      "lat": 34.119567,
+      "lng": -116.112167,
+      "capacity": 26,
+      "accessible": 0
+    },
+    {
+      "name": "Lost Horse Mine Parking",
+      "lat": 33.950939,
+      "lng": -116.16128,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Cottonwood Spring Parking",
+      "lat": 33.736868,
+      "lng": -115.810609,
+      "capacity": null,
+      "accessible": null
+    }
+  ],
+  "parkingChecked": "2026-12-29",
+  "parkingSource": "https://www.nps.gov/jotr/planyourvisit/conditions.htm",
+  "activities": [
+    {
+      "id": "center",
+      "title": "Joshua Tree Visitor Center",
+      "place": "center",
+      "lot": "Joshua Tree Visitor Center",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 450,
+        "end": 1020,
+        "label": "Visitor center · daily 7:30 AM–5 PM",
+        "source": "https://www.nps.gov/jotr/planyourvisit/visitorcenters.htm"
+      }
+    },
+    {
+      "id": "hidden",
+      "title": "Hidden Valley loop",
+      "place": "hidden",
+      "lot": "Hidden Valley Parking",
+      "drive": {
+        "minutes": 25,
+        "from": "Joshua Tree Visitor Center",
+        "road": "Park Boulevard",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Casual",
+      "meters": 1600,
+      "ascent": 30,
+      "terrain": "Easy loop among boulders",
+      "safety": {
+        "note": "In summer, start before 10 AM. There is little shade and no water, so bring plenty.",
+        "source": "https://www.nps.gov/thingstodo/hike-hidden-valley-trail.htm"
+      }
+    },
+    {
+      "id": "barker",
+      "title": "Barker Dam",
+      "place": "barker",
+      "lot": "Barker Dam Parking",
+      "drive": {
+        "minutes": 30,
+        "from": "Joshua Tree Visitor Center",
+        "road": "Park Boulevard",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Casual",
+      "meters": 1800,
+      "ascent": null,
+      "terrain": "Mostly flat loop. The reservoir is often dry",
+      "safety": {
+        "note": "In summer, start before 10 AM. There is little shade and no water, so bring plenty.",
+        "source": "https://www.nps.gov/thingstodo/hike-barker-dam-trail.htm"
+      }
+    },
+    {
+      "id": "caprock",
+      "title": "Cap Rock",
+      "place": "caprock",
+      "lot": "Cap Rock Parking",
+      "drive": {
+        "minutes": 30,
+        "from": "Joshua Tree Visitor Center",
+        "road": "Park Boulevard",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 30,
+      "difficulty": "Casual",
+      "meters": 650,
+      "ascent": null,
+      "terrain": "Easy, level loop past Joshua trees"
+    },
+    {
+      "id": "ryan",
+      "title": "Ryan Mountain",
+      "place": "ryan",
+      "lot": "Ryan Mountain Parking",
+      "drive": {
+        "minutes": 35,
+        "from": "Joshua Tree Visitor Center",
+        "road": "Park Boulevard",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 150,
+      "difficulty": "Tough",
+      "meters": 4800,
+      "ascent": 320,
+      "terrain": "Steep, exposed climb on rock steps",
+      "safety": {
+        "note": "In summer, start before 10 AM. There is little shade and no water, so bring plenty.",
+        "source": "https://www.nps.gov/thingstodo/hike-ryan-mountain.htm"
+      }
+    },
+    {
+      "id": "keys",
+      "title": "Keys View",
+      "place": "keys",
+      "lot": "Keys View Parking",
+      "drive": {
+        "minutes": 40,
+        "from": "Joshua Tree Visitor Center",
+        "road": "Park Boulevard",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 30,
+      "difficulty": "Casual",
+      "meters": 400,
+      "ascent": null,
+      "terrain": "Short paved loop at the overlook"
+    },
+    {
+      "id": "mine",
+      "title": "Lost Horse Mine",
+      "place": "mine",
+      "lot": "Lost Horse Mine Parking",
+      "drive": {
+        "minutes": 50,
+        "from": "Joshua Tree Visitor Center",
+        "road": "Park Boulevard",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 150,
+      "difficulty": "Medium",
+      "meters": 6400,
+      "ascent": 168,
+      "terrain": "Old mine road to a stamp mill. Stay outside the fences",
+      "safety": {
+        "note": "In summer, start before 10 AM. There is little shade and no water, so bring plenty.",
+        "source": "https://www.nps.gov/thingstodo/hike-lost-horse-mine.htm"
+      }
+    },
+    {
+      "id": "skull",
+      "title": "Skull Rock loop",
+      "place": "skull",
+      "lot": "Skull Rock Parking",
+      "drive": {
+        "minutes": 45,
+        "from": "Joshua Tree Visitor Center",
+        "road": "Park Boulevard",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 90,
+      "difficulty": "Casual",
+      "meters": 2700,
+      "ascent": 46,
+      "terrain": "Loop through boulders and washes",
+      "safety": {
+        "note": "In summer, start before 10 AM. There is little shade and no water, so bring plenty.",
+        "source": "https://www.nps.gov/thingstodo/hike-skull-rock.htm"
+      }
+    },
+    {
+      "id": "split",
+      "title": "Split Rock loop",
+      "place": "split",
+      "lot": "Split Rock Parking",
+      "drive": {
+        "minutes": 45,
+        "from": "Joshua Tree Visitor Center",
+        "road": "Park Boulevard",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 120,
+      "difficulty": "Medium",
+      "meters": 4000,
+      "ascent": 46,
+      "terrain": "Sandy washes and rocky stretches",
+      "safety": {
+        "note": "In summer, start before 10 AM. There is little shade and no water, so bring plenty.",
+        "source": "https://www.nps.gov/thingstodo/hikesplitrock.htm"
+      }
+    },
+    {
+      "id": "arch",
+      "title": "Arch Rock",
+      "place": "arch",
+      "lot": "Twin Tanks Parking",
+      "drive": {
+        "minutes": 50,
+        "from": "Joshua Tree Visitor Center",
+        "road": "Park Boulevard",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 75,
+      "difficulty": "Casual",
+      "meters": 2250,
+      "ascent": 30,
+      "terrain": "Sandy trail to a short loop past the arch",
+      "safety": {
+        "note": "In summer, start before 10 AM. There is little shade and no water, so bring plenty.",
+        "source": "https://www.nps.gov/thingstodo/hikearchrock.htm"
+      }
+    },
+    {
+      "id": "cholla",
+      "title": "Cholla Cactus Garden",
+      "place": "cholla",
+      "lot": "Cholla Cactus Garden Parking",
+      "drive": {
+        "minutes": 65,
+        "from": "Joshua Tree Visitor Center",
+        "road": "Park Boulevard",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 30,
+      "difficulty": "Casual",
+      "meters": 400,
+      "ascent": null,
+      "terrain": "Flat loop. Wear closed shoes and don’t touch the cactus"
+    },
+    {
+      "id": "palms",
+      "title": "Fortynine Palms Oasis",
+      "place": "oasis",
+      "lot": "Fortynine Palms Parking",
+      "drive": {
+        "minutes": 25,
+        "from": "Joshua Tree Visitor Center",
+        "road": "Highway 62",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 150,
+      "difficulty": "Tough",
+      "meters": 4800,
+      "ascent": 183,
+      "terrain": "Rocky trail over a ridge, with a climb both ways",
+      "safety": {
+        "note": "In summer, start before 10 AM. There is little shade and no water, so bring plenty.",
+        "source": "https://www.nps.gov/thingstodo/hike-fortynine-palms-oasis.htm"
+      }
+    },
+    {
+      "id": "spring",
+      "title": "Cottonwood Spring",
+      "place": "cottonwood",
+      "lot": "Cottonwood Spring Parking",
+      "drive": {
+        "minutes": 100,
+        "from": "Joshua Tree Visitor Center",
+        "road": "Park Boulevard",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 20,
+      "difficulty": "Casual",
+      "meters": 160,
+      "ascent": null,
+      "terrain": "Very short walk to the palms"
+    },
+    {
+      "id": "mastodon",
+      "title": "Mastodon Peak",
+      "place": "cottonwood",
+      "lot": "Cottonwood Spring Parking",
+      "drive": {
+        "minutes": 100,
+        "from": "Joshua Tree Visitor Center",
+        "road": "Park Boulevard",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 150,
+      "difficulty": "Medium",
+      "meters": 4800,
+      "ascent": 114,
+      "terrain": "Loop past an old mine to a craggy granite peak",
+      "safety": {
+        "note": "In summer, start before 10 AM. There is little shade and no water, so bring plenty.",
+        "source": "https://www.nps.gov/thingstodo/hike-mastodon-peak.htm"
+      }
+    },
+    {
+      "id": "lostpalms",
+      "title": "Lost Palms Oasis",
+      "place": "cottonwood",
+      "lot": "Cottonwood Spring Parking",
+      "drive": {
+        "minutes": 100,
+        "from": "Joshua Tree Visitor Center",
+        "road": "Park Boulevard",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 300,
+      "difficulty": "Tough",
+      "meters": 12100,
+      "ascent": 152,
+      "terrain": "Rolling desert trail with a rocky climb out",
+      "safety": {
+        "note": "In summer, start before 10 AM. There is little shade and no water, so bring plenty.",
+        "source": "https://www.nps.gov/thingstodo/hike-lost-palms-oasis.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "hidden-barker",
+      "title": "Boulders and Barker Dam",
+      "halfDay": true,
+      "days": [
+        [
+          "hidden",
+          "barker"
+        ]
+      ]
+    },
+    {
+      "id": "caprock-keys",
+      "title": "Cap Rock and Keys View",
+      "halfDay": true,
+      "days": [
+        [
+          "caprock",
+          "keys"
+        ]
+      ]
+    },
+    {
+      "id": "ryan",
+      "title": "Ryan Mountain morning",
+      "halfDay": true,
+      "days": [
+        [
+          "ryan"
+        ]
+      ]
+    },
+    {
+      "id": "park-boulevard",
+      "title": "Park Boulevard highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "hidden",
+          "caprock",
+          "keys",
+          "skull"
+        ]
+      ]
+    },
+    {
+      "id": "ryan-hidden",
+      "title": "Summit and boulders",
+      "halfDay": false,
+      "days": [
+        [
+          "ryan",
+          "hidden",
+          "barker"
+        ]
+      ]
+    },
+    {
+      "id": "rocks-day",
+      "title": "Skulls, splits and arches",
+      "halfDay": false,
+      "days": [
+        [
+          "skull",
+          "split",
+          "arch"
+        ]
+      ]
+    },
+    {
+      "id": "palms",
+      "title": "Oasis hike",
+      "halfDay": false,
+      "days": [
+        [
+          "palms"
+        ]
+      ]
+    },
+    {
+      "id": "two-easy",
+      "title": "Two easy desert days",
+      "halfDay": false,
+      "days": [
+        [
+          "hidden",
+          "barker",
+          "keys"
+        ],
+        [
+          "skull",
+          "arch"
+        ]
+      ]
+    },
+    {
+      "id": "two-active",
+      "title": "Boulders, then a summit",
+      "halfDay": false,
+      "days": [
+        [
+          "hidden",
+          "caprock",
+          "keys"
+        ],
+        [
+          "ryan",
+          "split"
+        ]
+      ]
+    },
+    {
+      "id": "three-days",
+      "title": "High desert to low desert",
+      "halfDay": false,
+      "days": [
+        [
+          "hidden",
+          "barker",
+          "caprock"
+        ],
+        [
+          "split",
+          "skull",
+          "arch"
+        ],
+        [
+          "spring",
+          "mastodon"
+        ]
+      ]
+    },
+    {
+      "id": "three-hiker",
+      "title": "Three days of hikes",
+      "halfDay": false,
+      "days": [
+        [
+          "ryan",
+          "hidden"
+        ],
+        [
+          "mine",
+          "keys"
+        ],
+        [
+          "palms"
+        ]
+      ]
+    },
+    {
+      "id": "four-easy",
+      "title": "Four relaxed days",
+      "halfDay": false,
+      "days": [
+        [
+          "center",
+          "hidden"
+        ],
+        [
+          "barker",
+          "caprock",
+          "keys"
+        ],
+        [
+          "skull",
+          "arch"
+        ],
+        [
+          "spring"
+        ]
+      ]
+    },
+    {
+      "id": "four-days",
+      "title": "Two deserts in four days",
+      "halfDay": false,
+      "days": [
+        [
+          "hidden",
+          "barker",
+          "keys"
+        ],
+        [
+          "ryan",
+          "skull"
+        ],
+        [
+          "palms"
+        ],
+        [
+          "lostpalms"
+        ]
+      ]
+    }
+  ]
+}
