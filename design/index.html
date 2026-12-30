@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guadalupe Mountains · Design review</title>
+<style>
+body{background:#f4f3ef;color:#192c27;font:16px system-ui;margin:2vw}
+h1{font-size:clamp(22px,3vw,36px);margin:0}
+nav{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:0;background:#f4f3ef;padding:12px 0}
+a{color:inherit;text-decoration:none}
+nav a{background:white;padding:8px 14px;border-radius:20px}
+nav a:hover,body:not(:has(section:target)) nav a:first-child,
+body:has(#A:target) [href="#A"],
+body:has(#B:target) [href="#B"],
+body:has(#C:target) [href="#C"],
+body:has(#D:target) [href="#D"]{background:#193e34;color:white}
+main{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+section{scroll-margin-top:130px}
+main:has(:target){display:block;max-width:1536px;margin:auto}
+main:has(:target) section:not(:target){display:none}
+img{display:block;width:100%;margin-top:10px;border-radius:8px}
+@media(max-width:760px){main{display:block}section{margin-bottom:20px}nav{position:static}}</style>
+<h1>Guadalupe Mountains</h1>
+<p>Design studies · Sample maps and visitor information. Select a concept to enlarge it.</p>
+<nav><a href="#">Compare all</a>
+<a href="#A">A · Vintage Americana</a>
+<a href="#B">B · Illustrated adventure</a>
+<a href="#C">C · Modern outdoors</a>
+<a href="#D">D · Minimalist</a>
+</nav><main>
+<section id="A"><a href="#A"><strong>A · Vintage Americana</strong><img src="A.png" alt="Vintage Americana park guide with map and itinerary"></a></section>
+<section id="B"><a href="#B"><strong>B · Illustrated adventure</strong><img src="B.png" alt="Illustrated adventure park guide with map and itinerary"></a></section>
+<section id="C"><a href="#C"><strong>C · Modern outdoors</strong><img src="C.png" alt="Modern outdoors park guide with map and itinerary"></a></section>
+<section id="D"><a href="#D"><strong>D · Minimalist</strong><img src="D.png" alt="Minimalist park guide with map and itinerary"></a></section>
+</main></html>
