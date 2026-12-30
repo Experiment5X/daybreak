@@ -148,3 +148,29 @@ test('show on map frames the stop and its parking', async ({ page }) => {
     'Park at Pine Springs Trailhead',
   )
 })
+test('every stop number is visible on the map', async ({ page }) => {
+  await page.route('**/api/parks/**', (route) => route.abort())
+  await page.goto('/parks/guadalupe-mountains')
+  await page.getByRole('button', { name: 'Fossils and canyon' }).click()
+  await page.locator('#terrain').scrollIntoViewIfNeeded()
+  const numbers = page.locator('#terrain .numbered em')
+  await expect(numbers).toHaveCount(3)
+  await expect
+    .poll(() =>
+      numbers.evaluateAll((els) =>
+        els.every((el) => {
+          const r = el.getBoundingClientRect()
+          return (
+            document.elementFromPoint(
+              r.x + r.width / 2,
+              r.y + r.height / 2,
+            ) === el
+          )
+        }),
+      ),
+    )
+    .toBe(true)
+  await expect(
+    page.getByRole('button', { name: 'Stop 1: Pine Springs Visitor Center' }),
+  ).toBeAttached()
+})

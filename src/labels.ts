@@ -6,7 +6,7 @@ function overlaps(a:DOMRect,b:DOMRect) {
 export function arrangeLabels(frame:HTMLElement) {
   const box=frame.getBoundingClientRect()
   const pins=Array.from(frame.querySelectorAll<HTMLElement>('.pin'))
-  const occupied=Array.from(frame.querySelectorAll('.leaflet-control, #reset, .access-badge, .expand, .caption'),
+  const occupied=Array.from(frame.querySelectorAll('.leaflet-control, #reset, .access-badge, .expand, .caption, .badged em'),
     el=>el.getBoundingClientRect())
   const dots=pins.map(pin=>pin.getBoundingClientRect())
   pins.sort((a,b)=>Number(b.matches('.chosen'))-Number(a.matches('.chosen')))

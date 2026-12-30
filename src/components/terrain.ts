@@ -117,6 +117,20 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
   const drawLots = accessLayer(map, p, pick)
   const layout = () => {
     drawLots(parked || selected)
+    // Lift stop numbers clear of the badges they would otherwise cover.
+    const badges = [...node.querySelectorAll('.access-badge')].map((b) =>
+      b.getBoundingClientRect(),
+    )
+    for (const pin of node.querySelectorAll('.pin.numbered')) {
+      const { x, y } = pin.getBoundingClientRect()
+      pin.classList.toggle(
+        'badged',
+        badges.some(
+          (b) =>
+            x + 12 > b.left && x < b.right && y + 12 > b.top && y < b.bottom,
+        ),
+      )
+    }
     arrangeLabels(node.parentElement!)
   }
   map.on('zoomend', layout)
@@ -144,9 +158,12 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
       const label = document.createElement('b')
       label.textContent = row.name
       content.append(label)
-      const n = route.indexOf(row.id)
+      const numbers = route.flatMap((id, i) => (id === row.id ? [i + 1] : []))
       const dot = document.createElement('em')
-      dot.textContent = n >= 0 ? String(n + 1) : ''
+      dot.textContent = numbers.join(', ')
+      const name = numbers.length
+        ? 'Stop ' + dot.textContent + ': ' + row.name
+        : row.name
       const icon = L.divIcon({
         className:
           'pin' +
@@ -157,13 +174,14 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
       })
       const marker = L.marker(row, {
         icon,
-        title: row.name,
-        zIndexOffset: row.id === active ? 1000 : 0,
+        title: name,
+        // Clear the access badges at 800 plus their vertical position.
+        zIndexOffset: row.id === active ? 4000 : numbers.length ? 2500 : 0,
       }).addTo(layer)
       const el = marker.getElement()!
       el.append(dot)
       el.dataset.side = row.side
-      el.setAttribute('aria-label', row.name)
+      el.setAttribute('aria-label', name)
       marker.on('click', () => pick(row.id))
       if (active === row.id)
         map.fitBounds(L.latLngBounds([row, p.parking[stopLot] ?? row]), {
