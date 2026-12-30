@@ -1,0 +1,773 @@
+{
+  "schemaVersion": 1,
+  "slug": "sequoia-kings-canyon",
+  "code": "seki",
+  "name": "Sequoia & Kings Canyon",
+  "officialName": "Sequoia & Kings Canyon National Parks",
+  "region": "Southern Sierra, California · USA",
+  "timeZone": "America/Los_Angeles",
+  "locator": [
+    6,
+    -118.7727,
+    36.5647
+  ],
+  "heroAlt": "Illustrated giant sequoias with broad red trunks in front of a granite dome and snowy Sierra peaks",
+  "locatorAlt": "Contiguous United States with California highlighted and the parks marked in the southern Sierra Nevada",
+  "overview": "Some of the largest trees on Earth grow in these two neighboring parks. Walk among giant sequoias, climb a granite dome and, in the warmer months, drive deep into Kings Canyon.",
+  "stay": "2–3 days",
+  "reason": "Give yourself one day for Giant Forest and another for Grant Grove. When Highway 180 is open, usually late April to mid-November, add a day for Kings Canyon.",
+  "places": [
+    {
+      "id": "sherman",
+      "name": "General Sherman Tree",
+      "lat": 36.581685,
+      "lng": -118.75144,
+      "note": "The largest tree on Earth by volume",
+      "side": "right",
+      "icon": "sherman"
+    },
+    {
+      "id": "moro",
+      "name": "Moro Rock",
+      "lat": 36.544152,
+      "lng": -118.76506,
+      "note": "A granite dome with 350 steps to the top",
+      "side": "below",
+      "icon": "moro"
+    },
+    {
+      "id": "crescent",
+      "name": "Crescent Meadow",
+      "lat": 36.555025,
+      "lng": -118.74913,
+      "note": "A green meadow ringed by sequoias",
+      "side": "right",
+      "icon": "crescent"
+    },
+    {
+      "id": "log",
+      "name": "Tunnel Log",
+      "lat": 36.552538,
+      "lng": -118.76144,
+      "note": "A fallen sequoia you can drive through",
+      "side": "left",
+      "icon": "log"
+    },
+    {
+      "id": "tokopah",
+      "name": "Tokopah Falls",
+      "lat": 36.6107,
+      "lng": -118.692,
+      "note": "A cascade below granite cliffs",
+      "side": "right",
+      "icon": "tokopah"
+    },
+    {
+      "id": "baldy",
+      "name": "Little Baldy",
+      "lat": 36.6176,
+      "lng": -118.8068,
+      "note": "A dome with a view in every direction",
+      "side": "left",
+      "icon": "baldy"
+    },
+    {
+      "id": "buena",
+      "name": "Buena Vista Peak",
+      "lat": 36.705,
+      "lng": -118.8985,
+      "note": "A short climb past granite boulders",
+      "side": "below",
+      "icon": "buena"
+    },
+    {
+      "id": "grant",
+      "name": "General Grant Tree",
+      "lat": 36.747855,
+      "lng": -118.97129,
+      "note": "The second-largest tree on Earth",
+      "side": "left",
+      "icon": "grant"
+    },
+    {
+      "id": "panoramic",
+      "name": "Panoramic Point",
+      "lat": 36.75436,
+      "lng": -118.9442,
+      "note": "Views across Kings Canyon’s peaks",
+      "side": "above",
+      "icon": "panoramic"
+    },
+    {
+      "id": "zumwalt",
+      "name": "Zumwalt Meadow",
+      "lat": 36.790268,
+      "lng": -118.59703,
+      "note": "A river meadow below canyon walls",
+      "side": "above",
+      "icon": "zumwalt"
+    },
+    {
+      "id": "roaring",
+      "name": "Roaring River Falls",
+      "lat": 36.781801,
+      "lng": -118.62186,
+      "note": "A short walk to a powerful waterfall",
+      "side": "below",
+      "icon": "roaring"
+    },
+    {
+      "id": "museum",
+      "name": "Giant Forest Museum",
+      "lat": 36.564687,
+      "lng": -118.772683,
+      "note": "How giant sequoias live and grow",
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Giant Forest Museum Parking",
+      "lat": 36.565228,
+      "lng": -118.773643,
+      "capacity": 180,
+      "accessible": 2,
+      "center": "Giant Forest Museum"
+    },
+    {
+      "name": "Sherman Tree Main Parking",
+      "lat": 36.585807,
+      "lng": -118.749327,
+      "capacity": 275,
+      "accessible": 6
+    },
+    {
+      "name": "Moro Rock Parking",
+      "lat": 36.547168,
+      "lng": -118.765779,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Crescent Meadow Parking",
+      "lat": 36.554912,
+      "lng": -118.749777,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Tokopah Falls Trailhead",
+      "lat": 36.604516,
+      "lng": -118.723524,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Little Baldy Trailhead",
+      "lat": 36.6245,
+      "lng": -118.8095,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Buena Vista Trailhead",
+      "lat": 36.717667,
+      "lng": -118.897022,
+      "capacity": 8,
+      "accessible": 0
+    },
+    {
+      "name": "General Grant Tree Parking",
+      "lat": 36.74678,
+      "lng": -118.972862,
+      "capacity": 33,
+      "accessible": 4
+    },
+    {
+      "name": "Grant Grove Village Parking",
+      "lat": 36.740015,
+      "lng": -118.963419,
+      "capacity": 24,
+      "accessible": 1,
+      "center": "Kings Canyon Visitor Center"
+    },
+    {
+      "name": "Big Stump Parking",
+      "lat": 36.721205,
+      "lng": -118.970775,
+      "capacity": 38,
+      "accessible": 2
+    },
+    {
+      "name": "Panoramic Point Parking",
+      "lat": 36.753911,
+      "lng": -118.946528,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Zumwalt Meadow Parking",
+      "lat": 36.793739,
+      "lng": -118.598694,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Roaring River Falls Parking",
+      "lat": 36.783171,
+      "lng": -118.622866,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Roads End Parking",
+      "lat": 36.795097,
+      "lng": -118.586184,
+      "capacity": null,
+      "accessible": null
+    }
+  ],
+  "parkingChecked": "2026-12-29",
+  "parkingSource": "https://www.nps.gov/seki/planyourvisit/conditions.htm",
+  "activities": [
+    {
+      "id": "museum",
+      "title": "Giant Forest Museum",
+      "place": "museum",
+      "lot": "Giant Forest Museum Parking",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 540,
+        "end": 1080,
+        "label": "Museum · typically daily 9 AM–6 PM",
+        "source": "https://www.nps.gov/seki/planyourvisit/visitorcenters.htm"
+      }
+    },
+    {
+      "id": "bigtrees",
+      "title": "Big Trees Trail",
+      "place": "museum",
+      "lot": "Giant Forest Museum Parking",
+      "minutes": 60,
+      "difficulty": "Casual",
+      "meters": 1600,
+      "ascent": null,
+      "terrain": "Easy loop around a meadow lined with sequoias"
+    },
+    {
+      "id": "sherman",
+      "title": "General Sherman Tree",
+      "place": "sherman",
+      "lot": "Sherman Tree Main Parking",
+      "drive": {
+        "minutes": 10,
+        "from": "Giant Forest Museum",
+        "road": "Generals Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Casual",
+      "meters": 1600,
+      "ascent": 61,
+      "terrain": "Paved path with stairs down to the tree. The climb is on the way back"
+    },
+    {
+      "id": "congress",
+      "title": "Congress Trail",
+      "place": "sherman",
+      "lot": "Sherman Tree Main Parking",
+      "drive": {
+        "minutes": 10,
+        "from": "Giant Forest Museum",
+        "road": "Generals Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 120,
+      "difficulty": "Medium",
+      "meters": 4300,
+      "ascent": null,
+      "terrain": "Paved loop from the Sherman Tree past the President and House groups"
+    },
+    {
+      "id": "moro",
+      "title": "Moro Rock",
+      "place": "moro",
+      "lot": "Moro Rock Parking",
+      "drive": {
+        "minutes": 10,
+        "from": "Giant Forest Museum",
+        "road": "Crescent Meadow Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Medium",
+      "meters": 800,
+      "ascent": 91,
+      "terrain": "350 steps with railings and long drops",
+      "safety": {
+        "note": "Stay off the rock during thunderstorms and when the steps are icy.",
+        "source": "https://www.nps.gov/thingstodo/moro-rock.htm"
+      },
+      "season": {
+        "from": 5,
+        "to": 10,
+        "note": "Crescent Meadow Road closes to cars in winter."
+      }
+    },
+    {
+      "id": "log",
+      "title": "Tunnel Log",
+      "place": "log",
+      "lot": null,
+      "drive": {
+        "minutes": 10,
+        "from": "Giant Forest Museum",
+        "road": "Crescent Meadow Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 15,
+      "difficulty": "Casual",
+      "terrain": "Drive through if your vehicle is under 8 feet tall, or use the bypass",
+      "season": {
+        "from": 5,
+        "to": 10,
+        "note": "Crescent Meadow Road closes to cars in winter."
+      }
+    },
+    {
+      "id": "crescent",
+      "title": "Crescent Meadow loop",
+      "place": "crescent",
+      "lot": "Crescent Meadow Parking",
+      "drive": {
+        "minutes": 10,
+        "from": "Giant Forest Museum",
+        "road": "Crescent Meadow Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 75,
+      "difficulty": "Casual",
+      "meters": 2400,
+      "ascent": null,
+      "terrain": "Flat loop around the meadow",
+      "season": {
+        "from": 5,
+        "to": 10,
+        "note": "Crescent Meadow Road closes to cars in winter."
+      }
+    },
+    {
+      "id": "tokopah",
+      "title": "Tokopah Falls",
+      "place": "tokopah",
+      "lot": "Tokopah Falls Trailhead",
+      "drive": {
+        "minutes": 15,
+        "from": "Giant Forest Museum",
+        "road": "Generals Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 150,
+      "difficulty": "Medium",
+      "meters": 5500,
+      "ascent": null,
+      "terrain": "Gentle climb beside the river to a cascade",
+      "season": {
+        "from": 5,
+        "to": 10,
+        "note": "Snow usually covers this trail in winter."
+      }
+    },
+    {
+      "id": "baldy",
+      "title": "Little Baldy",
+      "place": "baldy",
+      "lot": "Little Baldy Trailhead",
+      "drive": {
+        "minutes": 20,
+        "from": "Giant Forest Museum",
+        "road": "Generals Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 150,
+      "difficulty": "Medium",
+      "meters": 5500,
+      "ascent": 241,
+      "terrain": "Switchbacks to the top of a granite dome",
+      "season": {
+        "from": 6,
+        "to": 10,
+        "note": "Snow usually covers this trail outside summer and fall."
+      }
+    },
+    {
+      "id": "buena",
+      "title": "Buena Vista Peak",
+      "place": "buena",
+      "lot": "Buena Vista Trailhead",
+      "drive": {
+        "minutes": 45,
+        "from": "Giant Forest Museum",
+        "road": "Generals Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 90,
+      "difficulty": "Medium",
+      "meters": 3200,
+      "ascent": 122,
+      "terrain": "Forest trail past boulders to an open summit",
+      "season": {
+        "from": 6,
+        "to": 10,
+        "note": "Snow usually covers this trail outside summer and fall."
+      }
+    },
+    {
+      "id": "stump",
+      "title": "Big Stump Trail",
+      "place": "grant",
+      "lot": "Big Stump Parking",
+      "drive": {
+        "minutes": 55,
+        "from": "Giant Forest Museum",
+        "road": "Generals Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 75,
+      "difficulty": "Casual",
+      "meters": 3200,
+      "ascent": null,
+      "terrain": "Walk to the Mark Twain Stump and climb on top"
+    },
+    {
+      "id": "grant",
+      "title": "General Grant Tree",
+      "place": "grant",
+      "lot": "General Grant Tree Parking",
+      "drive": {
+        "minutes": 60,
+        "from": "Giant Forest Museum",
+        "road": "Generals Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 45,
+      "difficulty": "Casual",
+      "meters": 800,
+      "ascent": null,
+      "terrain": "Easy paved loop through the grove"
+    },
+    {
+      "id": "panoramic",
+      "title": "Panoramic Point",
+      "place": "panoramic",
+      "lot": "Panoramic Point Parking",
+      "drive": {
+        "minutes": 70,
+        "from": "Giant Forest Museum",
+        "road": "Generals Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 40,
+      "difficulty": "Casual",
+      "terrain": "Short paved walk to the overlook",
+      "season": {
+        "from": 5,
+        "to": 10,
+        "note": "Panoramic Point Road closes in winter."
+      }
+    },
+    {
+      "id": "roaring",
+      "title": "Roaring River Falls",
+      "place": "roaring",
+      "lot": "Roaring River Falls Parking",
+      "drive": {
+        "minutes": 110,
+        "from": "Giant Forest Museum",
+        "road": "Generals Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Short paved walk to the falls",
+      "season": {
+        "from": 5,
+        "to": 10,
+        "note": "Highway 180 into the canyon usually closes from mid-November to late April."
+      }
+    },
+    {
+      "id": "zumwalt",
+      "title": "Zumwalt Meadow",
+      "place": "zumwalt",
+      "lot": "Zumwalt Meadow Parking",
+      "drive": {
+        "minutes": 115,
+        "from": "Giant Forest Museum",
+        "road": "Generals Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 75,
+      "difficulty": "Casual",
+      "meters": 2400,
+      "ascent": null,
+      "terrain": "Riverside loop with a rocky stretch",
+      "season": {
+        "from": 5,
+        "to": 10,
+        "note": "Highway 180 into the canyon usually closes from mid-November to late April."
+      }
+    },
+    {
+      "id": "mist",
+      "title": "Mist Falls",
+      "place": "zumwalt",
+      "lot": "Roads End Parking",
+      "drive": {
+        "minutes": 115,
+        "from": "Giant Forest Museum",
+        "road": "Generals Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 300,
+      "difficulty": "Tough",
+      "meters": 12900,
+      "ascent": 183,
+      "terrain": "Long, mostly level walk with a climb in the last mile",
+      "safety": {
+        "note": "Rocks near the falls are slippery. Stay out of the river.",
+        "source": "https://www.nps.gov/thingstodo/mist-falls.htm"
+      },
+      "season": {
+        "from": 5,
+        "to": 10,
+        "note": "Highway 180 into the canyon usually closes from mid-November to late April."
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "museum-sherman",
+      "title": "Biggest tree first",
+      "halfDay": true,
+      "days": [
+        [
+          "museum",
+          "sherman"
+        ]
+      ]
+    },
+    {
+      "id": "bigtrees-congress",
+      "title": "Among the giants",
+      "halfDay": true,
+      "days": [
+        [
+          "bigtrees",
+          "congress"
+        ]
+      ]
+    },
+    {
+      "id": "moro-crescent",
+      "title": "Moro Rock and Crescent Meadow",
+      "halfDay": true,
+      "days": [
+        [
+          "moro",
+          "log",
+          "crescent"
+        ]
+      ]
+    },
+    {
+      "id": "forest-day",
+      "title": "A day in Giant Forest",
+      "halfDay": false,
+      "days": [
+        [
+          "museum",
+          "bigtrees",
+          "sherman"
+        ]
+      ]
+    },
+    {
+      "id": "congress-day",
+      "title": "Congress Trail day",
+      "halfDay": false,
+      "days": [
+        [
+          "museum",
+          "bigtrees",
+          "congress"
+        ]
+      ]
+    },
+    {
+      "id": "grant-day",
+      "title": "Grant Grove day",
+      "halfDay": false,
+      "days": [
+        [
+          "grant",
+          "stump"
+        ]
+      ]
+    },
+    {
+      "id": "forest-summer",
+      "title": "Granite and giants",
+      "halfDay": false,
+      "days": [
+        [
+          "moro",
+          "log",
+          "crescent",
+          "sherman"
+        ]
+      ]
+    },
+    {
+      "id": "tokopah-day",
+      "title": "Falls and big trees",
+      "halfDay": false,
+      "days": [
+        [
+          "tokopah",
+          "sherman"
+        ]
+      ]
+    },
+    {
+      "id": "forest-then-grant",
+      "title": "Two groves in two days",
+      "halfDay": false,
+      "days": [
+        [
+          "museum",
+          "bigtrees",
+          "sherman"
+        ],
+        [
+          "grant",
+          "stump"
+        ]
+      ]
+    },
+    {
+      "id": "forest-then-canyon",
+      "title": "Giant Forest to Kings Canyon",
+      "halfDay": false,
+      "days": [
+        [
+          "moro",
+          "crescent",
+          "congress"
+        ],
+        [
+          "zumwalt",
+          "roaring",
+          "grant"
+        ]
+      ]
+    },
+    {
+      "id": "three-groves",
+      "title": "Three easy days",
+      "halfDay": false,
+      "days": [
+        [
+          "museum",
+          "bigtrees"
+        ],
+        [
+          "sherman"
+        ],
+        [
+          "grant",
+          "stump"
+        ]
+      ]
+    },
+    {
+      "id": "three-summer",
+      "title": "Domes, trees and canyon",
+      "halfDay": false,
+      "days": [
+        [
+          "moro",
+          "log",
+          "crescent",
+          "sherman"
+        ],
+        [
+          "baldy",
+          "tokopah"
+        ],
+        [
+          "grant",
+          "zumwalt",
+          "roaring"
+        ]
+      ]
+    },
+    {
+      "id": "four-easy",
+      "title": "Four slow days with the trees",
+      "halfDay": false,
+      "days": [
+        [
+          "museum",
+          "bigtrees"
+        ],
+        [
+          "sherman"
+        ],
+        [
+          "congress"
+        ],
+        [
+          "grant",
+          "stump"
+        ]
+      ]
+    },
+    {
+      "id": "four-summer",
+      "title": "Both parks in four days",
+      "halfDay": false,
+      "days": [
+        [
+          "moro",
+          "log",
+          "crescent",
+          "congress"
+        ],
+        [
+          "tokopah",
+          "baldy"
+        ],
+        [
+          "buena",
+          "panoramic",
+          "grant"
+        ],
+        [
+          "mist"
+        ]
+      ]
+    }
+  ]
+}
