@@ -1,28 +1,102 @@
 # Parkside
 
-A Next.js park guide with an illustrated Leaflet map, official alerts and forecasts, and editable trip ideas. Use Node 24 and npm.
+Illustrated guides to US national parks. Each one has editable day-by-day trip ideas, a map, current park alerts and a weather forecast. Free, with no sign-in.
+
+![Illustrated Death Valley landscape with golden badlands, snowy peaks, dunes and salt flats](public/parks/death-valley/hero.png)
+
+| Park                | Landmarks | Trip ideas |
+| ------------------- | --------- | ---------- |
+| Death Valley        | 13        | 10         |
+| Guadalupe Mountains | 8         | 10         |
+| Hawaiʻi Volcanoes   | 9         | 10         |
+| Pinnacles           | 10        | 11         |
+
+Parkside is independent and not affiliated with the National Park Service (NPS).
+
+## Run it
+
+You need Node 24 (`nvm use` picks it up) and npm.
 
 ```sh
 npm ci
-npm run validate
 npm run dev
 ```
 
-Open [the local index](http://localhost:3000). For a production build run `npm run build` then `npm start`. The HTML files in design are historical prototypes.
+Then open [localhost:3000](http://localhost:3000). For a production build, run `npm run build` and then `npm start`.
+
+### Settings
+
+Both are optional. Put them in `.env.local`, which Git ignores, and restart the app. They stay on the server.
+
+| Variable        | What it does                                                                                                                                                               |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `NPS_API_KEY`   | Loads park alerts reliably. Without it the app uses a shared demo key that often hits its limit. [Get a free key](https://www.nps.gov/subjects/developer/get-started.htm). |
+| `WEATHER_AGENT` | Identifies your copy of the app to the National Weather Service. Use a short description with contact information.                                                         |
+
+## How it works
+
+- **Next.js and React** render every park from one page, `src/app/parks/[slug]/page.tsx`. **Leaflet** draws the map.
+- **There is no database.** Each park is a `park.json` file plus a folder of pictures and map data. Saved plans stay in the visitor's browser, and shared links carry the plan in the URL.
+- **Alerts and forecasts** are fetched when someone opens a park, then kept in memory for 15 minutes. After a failure the app waits five minutes before trying again.
+
+| Path                             | What's there                                                              |
+| -------------------------------- | ------------------------------------------------------------------------- |
+| `content/parks/<slug>/park.json` | Landmarks, parking, activities and trips                                  |
+| `public/parks/<slug>/`           | Hero picture, icons, boundary and roads                                   |
+| `src/schema.ts`                  | The rules every `park.json` must follow                                   |
+| `src/plan.ts`                    | Day timings, closures and saved plans                                     |
+| `src/server/`                    | Park loading, alerts, forecasts and caching                               |
+| `src/components/`                | The page, planner and map                                                 |
+| `design/`                        | Early prototypes. The app still uses some of its stylesheets, so keep it. |
+
+The same data is available as JSON from `/api/parks`, `/api/parks/<slug>`, `/api/parks/<slug>/conditions` and `/api/parks/<slug>/weather`.
 
 ## Add a park
 
-1. Run `npm run ingest -- gumo` with the desired four-letter NPS code. This writes a new ignored draft with the official park record and boundary for review. The command reads exported environment variables.
-2. Copy [the Guadalupe Mountains guide](content/parks/guadalupe-mountains/park.json) to `content/parks/<slug>/park.json`. Update identifiers, editorial copy, local time zone and locator [state FIPS number, longitude, latitude]. Keep IDs stable when editing. Use unique activity IDs for different walks at the same place.
-3. Put hero.png, boundary.geojson and trusted SVG illustrations named by icon ID in `public/parks/<slug>/`. The boundary is the draft's boundary FeatureCollection. Then run `npm run roads -- <slug>` to write roads.geojson, the OpenStreetMap visitor roads clipped to that boundary, and review the result on the map. Keep parking names consistent with activity references. Use null for missing capacities and set parkingSource to the park's official parking page. If parts of the park are not linked by road, or are hours apart, give the activities an area so a day never mixes them. Where a road is much longer than the straight line, set drive to the NPS drive time from the main visitor area, and give stops along the same road a shared drive road. Recheck NPS parking, trail details, hours and seasonal restrictions before publishing.
-4. Group activity IDs by day in trips. Use minutes for estimated visits and local gate windows, meters for hike lengths and ascent, and Sunday = 0 for weekdays. Run `npm run validate` to check references and generate locator.svg. Rebuild to publish locally.
+1. **Get the official record.** Find the park's four-letter NPS code and run the command below. It saves the park record and boundary to `drafts/`, which Git ignores. Leave out `--env-file` if you have no `.env.local`.
 
-## Data and limits
+   ```sh
+   node --env-file=.env.local src/ingest.mts gumo
+   ```
 
-The server exposes GET /api/parks, /api/parks/[slug], /api/parks/[slug]/conditions and /api/parks/[slug]/weather. Set NPS_API_KEY for regular use. The shared DEMO_KEY fallback is rate limited. Set WEATHER_AGENT to a descriptive NWS user agent with contact information. Keep both server-side. Alerts and forecasts refresh on demand after 15 minutes, with a per-process cache and five-minute retry after failures.
+2. **Write the guide.** Copy [the Guadalupe Mountains guide](content/parks/guadalupe-mountains/park.json) to `content/parks/<slug>/park.json` and replace its contents. See the notes below.
+3. **Add the pictures and boundary** to `public/parks/<slug>/`: `hero.png` (2172 × 724), one SVG per landmark icon, and `boundary.geojson` from the draft's `boundary`.
+4. **Add the roads.** `npm run roads -- <slug>` writes `roads.geojson` from OpenStreetMap, clipped to the boundary. Check the result on the map.
+5. **Validate.** `npm run validate` checks every guide and draws `locator.svg`. Restart the app to see the new park.
+6. **Update the tests.** Add the park to `tests/guides.spec.ts` and `src/plan.test.mts`, and raise the park count in `tests/home.spec.ts`.
 
-Capacity snapshots come from the [Guadalupe Mountains](https://www.nps.gov/gumo/planyourvisit/parking.htm) and [Hawaiʻi Volcanoes](https://www.nps.gov/havo/planyourvisit/parking.htm) NPS parking pages, and from the NPS API parkinglots records for Pinnacles. Death Valley publishes no capacities. Live occupancy is unknown. Only explicit closure title matches and park-wide closures filter trip suggestions. Always check the complete alerts. The timeline uses NPS drive times where a stop has one, approximate distance-based travel buffers elsewhere, and selected regular gate hours. Map numbers show stops. Highlighted roads are an OpenStreetMap snapshot and do not show current closures. No road routing or trail lines are inferred. Saved plans are local to a browser, and shared URLs include selected dates and stops.
+### Notes on park.json
+
+- **Units:** minutes for visits and opening hours (480 is 8 AM), meters for distance and climb, and Sunday = 0 for weekdays.
+- **`locator`:** state FIPS number, longitude, latitude. It also sets where the forecast is for.
+- **IDs:** keep them the same once published, because saved plans refer to them.
+- **`trips`:** each day is a list of activity IDs.
+- **`parking`:** use `null` when a capacity is unknown. Activities refer to lots by name.
+- **`area`:** set it when parts of the park aren't linked by road or are hours apart. A day never mixes areas.
+- **`drive`:** set it when the road is much longer than the straight line. Give the time from the main visitor area, and the same `road` to stops along one road.
+
+Check trail details, hours and seasonal closures with NPS before publishing.
 
 ## Checks
 
-Run `npm run lint`, `npm run typecheck`, `npm test` and `npm run build`. Install Chromium with `npx playwright install chromium` then run `npm run test:browser`. Browser tests use a separate server on port 3160 and simulate unavailable feeds.
+```sh
+npm run lint
+npm run typecheck
+npm test
+npx playwright install chromium
+npm run build
+npm run test:browser
+```
+
+The browser tests run against the latest build on port 3160 and don't call the alert or forecast services. GitHub Actions runs every check on each push and pull request.
+
+## Limits
+
+- **Closures:** a trip is hidden only when an alert's title names one of its stops as closed, or says the whole park is closed. Always read the full alerts.
+- **Roads:** the map shows a snapshot of OpenStreetMap, not current closures. Very rough backcountry roads are left out.
+- **Timings:** days are estimates. They use a set drive time where a stop has one, and straight-line distance everywhere else. Some Death Valley drive times are our own estimates.
+- **Parking:** the app doesn't know how full a lot is. Capacities come from the NPS pages for [Guadalupe Mountains](https://www.nps.gov/gumo/planyourvisit/parking.htm) and [Hawaiʻi Volcanoes](https://www.nps.gov/havo/planyourvisit/parking.htm), and the NPS API for Pinnacles. None were found for Death Valley.
+
+## Credits
+
+Boundaries, alerts and park information come from the National Park Service, forecasts from the National Weather Service, and roads from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Map tiles are from Esri.
