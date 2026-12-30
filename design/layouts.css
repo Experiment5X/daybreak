@@ -24,7 +24,10 @@ main>section{border-top:1px solid #ddd;padding:20px 0}
 h3{font-size:21px;letter-spacing:-.6px;margin:16px 0}
 #map{grid-area:map}
 @media(max-width:760px){
-  header{gap:12px;font-size:13px;height:64px;flex-wrap:wrap}
+  header{gap:0;font-size:14px;height:64px;flex-wrap:wrap}
+  header a{display:flex;align-items:center;min-height:44px}
+  header>a{padding:0 8px}
+  header>a:last-child{margin-right:-8px}
   header>a:first-of-type{display:none}
   strong{font-size:20px;gap:3px}header svg{width:26px}
   main{grid-template-columns:100%;gap:24px;grid-template-areas:"art" "intro" "tip" "stay" "map"}
@@ -32,7 +35,7 @@ h3{font-size:21px;letter-spacing:-.6px;margin:16px 0}
   #stay>div{grid-template-columns:1fr}
   h1{font-size:clamp(32px,9vw,44px)}
 }
-@media(max-width:390px){strong svg{display:none}header{gap:8px;font-size:12px}}
+@media(max-width:390px){strong svg{display:none}header>a{padding:0 6px}header>a:last-child{margin-right:-6px}}
 .locator{float:left;width:clamp(100px,12vw,155px);margin:0 20px 8px 0}
 article p{clear:left}
 h1{font-size:clamp(32px,3.45vw,49px)}

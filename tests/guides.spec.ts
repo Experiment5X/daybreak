@@ -161,10 +161,8 @@ test('every stop number is visible on the map', async ({ page }) => {
         els.every((el) => {
           const r = el.getBoundingClientRect()
           return (
-            document.elementFromPoint(
-              r.x + r.width / 2,
-              r.y + r.height / 2,
-            ) === el
+            document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2) ===
+            el
           )
         }),
       ),
@@ -173,4 +171,28 @@ test('every stop number is visible on the map', async ({ page }) => {
   await expect(
     page.getByRole('button', { name: 'Stop 1: Pine Springs Visitor Center' }),
   ).toBeAttached()
+})
+test('phones show every landmark and roomy header links', async ({ page }) => {
+  await page.route('**/api/parks/**', (route) => route.abort())
+  for (const width of [320, 375, 390]) {
+    await page.setViewportSize({ width, height: 812 })
+    await page.goto('/parks/guadalupe-mountains')
+    const list = page.locator('#landmarks')
+    expect(
+      await list.evaluate((el) => el.scrollHeight <= el.clientHeight),
+    ).toBe(true)
+    const links = page.locator('header a:visible')
+    await expect(links).toHaveCount(4)
+    const boxes = await links.evaluateAll((els) =>
+      els.map((el) => {
+        const r = el.getBoundingClientRect()
+        return { y: r.y, height: r.height, right: r.right }
+      }),
+    )
+    for (const box of boxes) {
+      expect(box.height).toBeGreaterThanOrEqual(44)
+      expect(box.y).toBe(boxes[0].y)
+      expect(box.right).toBeLessThanOrEqual(width)
+    }
+  }
 })
