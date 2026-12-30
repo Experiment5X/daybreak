@@ -162,6 +162,13 @@
   border-color: white;
   background: #8f4a1f;
 }
+.legend i.trail {
+  height: 0;
+  border: 0;
+  border-top: 2px dashed #7a285c;
+  border-radius: 0;
+  background: none;
+}
 #map .bar button {
   font-size: 14px;
 }

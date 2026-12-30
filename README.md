@@ -52,7 +52,7 @@ Both are optional. Put them in `.env.local`, which Git ignores, and restart the 
 | Path                             | What's there                                                              |
 | -------------------------------- | ------------------------------------------------------------------------- |
 | `content/parks/<slug>/park.json` | Landmarks, parking, activities and trips                                  |
-| `public/parks/<slug>/`           | Hero picture, icons, boundary and roads                                   |
+| `public/parks/<slug>/`           | Hero picture, icons, boundary, roads, trails                              |
 | `src/schema.ts`                  | The rules every `park.json` must follow                                   |
 | `src/plan.ts`                    | Day timings, closures and saved plans                                     |
 | `src/server/`                    | Park loading, alerts, forecasts and caching                               |
@@ -71,7 +71,7 @@ The same data is available as JSON from `/api/parks`, `/api/parks/<slug>`, `/api
 
 2. **Write the guide.** Copy [the Guadalupe Mountains guide](content/parks/guadalupe-mountains/park.json) to `content/parks/<slug>/park.json` and replace its contents. See the notes below.
 3. **Add the pictures and boundary** to `public/parks/<slug>/`: `hero.png` (2172 × 724) and `boundary.geojson` from the draft's `boundary`. Draw the landmark icons in `content/parks/<slug>/icons.mts` with the shapes in `src/shapes.mts`, then run `npm run icons -- <slug>` to write the SVGs and a preview in `drafts/`. In Claude Code, the `landmark-icons` skill covers this step.
-4. **Add the roads.** `npm run roads -- <slug>` writes `roads.geojson` from OpenStreetMap, clipped to the boundary. Check the result on the map.
+4. **Add the roads.** `npm run roads -- <slug>` writes `roads.geojson` from OpenStreetMap, clipped to the boundary. Check the result on the map. Then `npm run trails -- <slug>` does the same for named trails.
 5. **Validate.** `npm run validate` checks every guide and draws `locator.svg`. Restart the app to see the new park.
 6. **Update the tests.** Add the park to `tests/guides.spec.ts` and `src/plan.test.mts`, and raise the park count in `tests/home.spec.ts`.
 
@@ -105,12 +105,13 @@ The browser tests run against the latest build on port 3160 and don't call the a
 
 - **Closures:** a trip is hidden only when an alert's title names one of its stops as closed, or says the whole park is closed. Always read the full alerts. Seasonal closures use typical months, so check the real opening dates.
 - **Roads:** the map shows a snapshot of OpenStreetMap, not current closures. Very rough backcountry roads are left out.
+- **Trails:** also from OpenStreetMap, which volunteers maintain. Unnamed paths are left out, and lines are for planning, not navigation.
 - **Timings:** days are estimates. They use a set drive time where a stop has one, and straight-line distance everywhere else. Drive times come from NPS where it publishes them. The rest are estimates, from the OSRM routing service for the newer parks.
 - **Parking:** the app doesn't know how full a lot is. Capacities come from the NPS pages for [Guadalupe Mountains](https://www.nps.gov/gumo/planyourvisit/parking.htm) and [Hawaiʻi Volcanoes](https://www.nps.gov/havo/planyourvisit/parking.htm), and the NPS API for Pinnacles, Yosemite, Sequoia & Kings Canyon, Joshua Tree, Acadia and Indiana Dunes. None were found for the other parks.
 
 ## Credits
 
-Boundaries, alerts and park information come from the National Park Service, forecasts from the National Weather Service, and roads from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Map tiles are from Esri.
+Boundaries, alerts and park information come from the National Park Service, forecasts from the National Weather Service, and roads and trails from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Map tiles are from Esri.
 
 ## License
 

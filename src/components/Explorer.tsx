@@ -132,6 +132,9 @@ export default function Explorer({
         <span>
           <i className="unpaved" /> Unpaved roads
         </span>
+        <span>
+          <i className="trail" /> Trails
+        </span>
       </div>
       {parking && (
         <p>

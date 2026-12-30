@@ -12,6 +12,10 @@ const geometry = z.discriminatedUnion('type', [
     coordinates: z.array(poly).min(1),
   }),
 ])
+const lines = z.object({
+  type: z.literal('MultiLineString'),
+  coordinates: z.array(z.array(z.tuple([z.number(), z.number()])).min(2)),
+})
 for (const slug of slugs) {
   const p = park(slug)!
   const dir = 'public/parks/' + slug + '/'
@@ -26,16 +30,21 @@ for (const slug of slugs) {
       .array(
         z.object({
           properties: z.object({ minor: z.boolean(), unpaved: z.boolean() }),
-          geometry: z.object({
-            type: z.literal('MultiLineString'),
-            coordinates: z.array(
-              z.array(z.tuple([z.number(), z.number()])).min(2),
-            ),
-          }),
+          geometry: lines,
         }),
       )
       .min(1),
   }).parse(JSON.parse(readFileSync(dir + 'roads.geojson', 'utf8')))
+  z.object({
+    features: z
+      .array(
+        z.object({
+          properties: z.object({ name: z.string().min(1) }),
+          geometry: lines,
+        }),
+      )
+      .min(1),
+  }).parse(JSON.parse(readFileSync(dir + 'trails.geojson', 'utf8')))
   writeFileSync(dir + 'locator.svg', locator(...p.locator))
   console.log(slug, p.places.length, 'places,', p.trips.length, 'trips')
 }

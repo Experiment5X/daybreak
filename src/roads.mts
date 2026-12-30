@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs'
-type Point = [number, number]
-type Way = {
+export type Point = [number, number]
+export type Way = {
   id: number
   tags: Record<string, string>
   geometry: { lat: number; lon: number }[]
@@ -82,18 +82,18 @@ export const unpaved = (t: Way['tags']) =>
     t.surface ?? '',
   )
 
-if (import.meta.main) {
-  const slug = process.argv[2]
-  if (!/^[a-z0-9-]+$/.test(slug || ''))
-    throw Error('Usage: npm run roads -- guadalupe-mountains')
-  const dir = 'public/parks/' + slug + '/'
+export function parkRings(dir: string): Point[][] {
   const boundary = JSON.parse(readFileSync(dir + 'boundary.geojson', 'utf8'))
-  const rings: Point[][] = boundary.features.flatMap(
+  return boundary.features.flatMap(
     (f: { geometry: { type: string; coordinates: never[] } }) =>
       f.geometry.type === 'Polygon'
         ? f.geometry.coordinates
         : f.geometry.coordinates.flat(),
   )
+}
+
+// Every OpenStreetMap way matching the filter near the park.
+export async function ways(rings: Point[][], filter: string) {
   const xs = rings.flat().map((p) => p[0]),
     ys = rings.flat().map((p) => p[1])
   const box = [
@@ -106,7 +106,7 @@ if (import.meta.main) {
     method: 'POST',
     headers: { 'User-Agent': 'Daybreak/1.0 (local park guide)' },
     body: new URLSearchParams({
-      data: `[out:json][timeout:90];way[highway](${box});out tags geom;`,
+      data: `[out:json][timeout:90];way${filter}(${box});out tags geom;`,
     }),
   })
   if (!res.ok) throw Error('Overpass ' + res.status)
@@ -115,6 +115,16 @@ if (import.meta.main) {
     remark?: string
   }
   if (remark) throw Error(remark)
+  return elements
+}
+
+if (import.meta.main) {
+  const slug = process.argv[2]
+  if (!/^[a-z0-9-]+$/.test(slug || ''))
+    throw Error('Usage: npm run roads -- guadalupe-mountains')
+  const dir = 'public/parks/' + slug + '/'
+  const rings = parkRings(dir)
+  const elements = await ways(rings, '[highway]')
   const visitor = elements.filter(
     (w) => visitorRoad(w.tags) && !rangeRoads.includes(w.id),
   )

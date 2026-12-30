@@ -1,5 +1,5 @@
 import { Deck, MapView, type Layer } from '@deck.gl/core'
-import { MaskExtension } from '@deck.gl/extensions'
+import { MaskExtension, PathStyleExtension } from '@deck.gl/extensions'
 import { TileLayer } from '@deck.gl/geo-layers'
 import { BitmapLayer, PathLayer, SolidPolygonLayer } from '@deck.gl/layers'
 import type {
@@ -21,6 +21,7 @@ type Road = {
   minor: boolean
   unpaved: boolean
 }
+type Trail = { path: Position[]; name: string }
 const line = (road: Road) => road.path as [number, number][]
 const width = (road: Road) => (road.minor ? 2 : 3.5)
 
@@ -66,6 +67,7 @@ export function init(
   let parked = ''
   let view = around(node, bounds, 45, 68)
   let boundary: Layer[] = []
+  let trails: Layer[] = []
   let roads: Layer[] = []
   let markers: { point: Point; element: HTMLElement; lift: number }[] = []
   let settle: ReturnType<typeof setTimeout>
@@ -119,7 +121,7 @@ export function init(
   const credit = document.createElement('div')
   credit.className = 'credit map-control'
   credit.textContent =
-    'Tiles © Esri, USGS, National Geographic, GIS community · Boundary © NPS · Roads © OpenStreetMap contributors'
+    'Tiles © Esri, USGS, National Geographic, GIS community · Boundary © NPS · Roads and trails © OpenStreetMap contributors'
   node.append(pins, zoom, credit)
 
   function place() {
@@ -214,7 +216,7 @@ export function init(
         if (controller.signal.aborted) return
         draw(geo)
         // The boundary hugs some roads, so roads always draw above it.
-        deck.setProps({ layers: [tiles, ...boundary, ...roads] })
+        deck.setProps({ layers: [tiles, ...boundary, ...trails, ...roads] })
       })
       .catch(() => {
         if (!controller.signal.aborted)
@@ -265,6 +267,39 @@ export function init(
     ]
     if (!selected) reset()
   })
+  load<FeatureCollection<MultiLineString, { name: string }>>(
+    'trails.geojson',
+    (geo) => {
+      const shared = {
+        data: geo.features.flatMap((f) =>
+          f.geometry.coordinates.map((path) => ({ ...f.properties, path })),
+        ),
+        getPath: (d: Trail) => d.path as [number, number][],
+        widthUnits: 'pixels',
+        jointRounded: true,
+      } as const
+      trails = [
+        // A pale line underneath keeps the dashes clear of the terrain.
+        new PathLayer<Trail>({
+          ...shared,
+          id: 'trail-casings',
+          pickable: true,
+          getWidth: 3,
+          getColor: [255, 255, 255, 170],
+        }),
+        new PathLayer<Trail>({
+          ...shared,
+          id: 'trails',
+          getWidth: 1.6,
+          getColor: [122, 40, 92],
+          extensions: [
+            new PathStyleExtension({ dash: true, dashMode: 'path' }),
+          ],
+          ...{ getDashArray: [6, 4], dashUnits: 'pixels' },
+        }),
+      ]
+    },
+  )
   load<FeatureCollection<MultiLineString, Omit<Road, 'path'>>>(
     'roads.geojson',
     (geo) => {

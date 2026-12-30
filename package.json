@@ -14,6 +14,7 @@
     "typecheck": "tsc --noEmit",
     "ingest": "node src/ingest.mts",
     "roads": "node src/roads.mts",
+    "trails": "node src/trails.mts",
     "icons": "node src/icons.mts",
     "test:browser": "playwright test"
   },
