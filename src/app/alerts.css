@@ -1,0 +1,40 @@
+.conditions {
+  grid-area: live;
+  min-width: 0;
+  font-size: 14px;
+}
+.condition-bar,
+.condition-bar button {
+  display: flex;
+  align-items: center;
+}
+.condition-bar {
+  justify-content: space-between;
+
+  border-radius: 12px;
+
+  gap: 4px;
+}
+.condition-bar button {
+  font-weight: 600;
+  gap: 8px;
+  border: 0;
+  background: #edf5f0;
+  color: #164f43;
+  min-height: 44px;
+  padding: 6px 12px;
+}
+.condition-bar button:hover,
+.condition-bar button[aria-expanded="true"] {
+  background: #dcece4;
+  color: #164f43;
+}
+.condition-bar button[aria-expanded="true"] svg:last-child {
+  transform: rotate(180deg);
+}
+.condition-bar svg {
+  flex: none;
+}
+#alerts {
+  padding: 20px 12px 0;
+}

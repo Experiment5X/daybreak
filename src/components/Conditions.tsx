@@ -1,10 +1,8 @@
 import { useState } from 'react'
 import Icon from './Icon'
-import Weather from './Weather'
-import Sky from './Sky'
 import type { Park } from '../schema'
-import type { Alerts, Forecast } from '../server/feeds'
-function stamp(park: Park, value?: Alerts | Forecast | null) {
+import type { Alerts } from '../server/feeds'
+function stamp(park: Park, value?: Alerts | null) {
   if (value === undefined) return 'Checking…'
   if (!value?.checkedAt) return 'Unavailable'
   return (
@@ -67,54 +65,5 @@ export default function Conditions({
         <a href={base + 'hours.htm'}>Hours ↗</a>
       </div>
     </div>
-  )
-}
-export function ParkWeather({
-  park,
-  weather,
-}: {
-  park: Park
-  weather?: Forecast | null
-}) {
-  const [expanded, setExpanded] = useState(false)
-  const now = weather?.data?.[0]
-  const href =
-    'https://forecast.weather.gov/MapClick.php?lat=' +
-    park.locator[2] +
-    '&lon=' +
-    park.locator[1]
-  return (
-    <section className="park-weather" aria-labelledby="weather-heading">
-      <div className="condition-bar">
-        <h2 id="weather-heading">Weather</h2>
-        <button
-          aria-expanded={expanded}
-          aria-controls="weather"
-          onClick={() => setExpanded(!expanded)}
-        >
-          {now ? (
-            <>
-              <Sky text={now.shortForecast} night={!now.isDaytime} />
-              <span>
-                {now.name} · {now.temperature}°{now.temperatureUnit}{' '}
-                <span className="sky-text">{now.shortForecast}</span>
-                {weather?.status === 'stale' && ' · Outdated'}
-              </span>
-            </>
-          ) : (
-            'Forecast · ' + stamp(park, weather)
-          )}
-          <Icon name="chevron" />
-        </button>
-      </div>{' '}
-      <div id="weather" hidden={!expanded}>
-        <Weather
-          weather={weather}
-          zone={park.timeZone}
-          href={href}
-          stamp={stamp(park, weather)}
-        />
-      </div>
-    </section>
   )
 }
