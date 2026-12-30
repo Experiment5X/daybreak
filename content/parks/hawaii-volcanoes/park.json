@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "slug": "hawaii-volcanoes",
+  "code": "havo",
+  "name": "Hawaiʻi Volcanoes",
+  "officialName": "Hawaiʻi Volcanoes National Park",
+  "region": "Hawaiʻi Island · USA",
+  "timeZone": "Pacific/Honolulu",
+  "locator": [
+    15,
+    -155.29,
+    19.41
+  ],
+  "heroAlt": "Illustrated steam rising over Kīlauea, framed by tree ferns and ʻōhiʻa blossoms",
+  "locatorAlt": "Eight main Hawaiian Islands with the park marked on Hawaiʻi Island",
+  "overview": "At Kīlauea, rainforest gives way to a vast volcanic crater. Follow the slopes toward the Pacific to see how successive lava flows have reshaped the coast.",
+  "stay": "1–2 days",
+  "reason": "Spend one day exploring the crater rim and coast. Add another for a hike across the floor of Kīlauea Iki.",
+  "places": [
+    {
+      "id": "caldera",
+      "name": "Kīlauea",
+      "lat": 19.420228,
+      "lng": -155.288968,
+      "note": "Caldera views from Uēkahuna",
+      "side": "above",
+      "icon": "caldera"
+    },
+    {
+      "id": "shield",
+      "name": "Mauna Loa",
+      "lat": 19.475,
+      "lng": -155.608,
+      "note": "A broad shield volcano",
+      "side": "above",
+      "icon": "shield"
+    },
+    {
+      "id": "arch",
+      "name": "Hōlei Sea Arch",
+      "lat": 19.295,
+      "lng": -155.098,
+      "note": "A lava arch carved by waves",
+      "side": "below",
+      "icon": "arch"
+    },
+    {
+      "id": "ranch",
+      "name": "Kahuku",
+      "lat": 19.06435,
+      "lng": -155.67807,
+      "note": "Former ranchland on Mauna Loa",
+      "side": "right",
+      "icon": "ranch"
+    },
+    {
+      "id": "crater",
+      "name": "Kīlauea Iki",
+      "lat": 19.416584,
+      "lng": -155.242891,
+      "note": "Overlook above the former lava lake",
+      "side": "above",
+      "icon": "crater"
+    },
+    {
+      "id": "tube",
+      "name": "Nāhuku",
+      "lat": 19.41359,
+      "lng": -155.238811,
+      "note": "Rainforest walk to a lava tube",
+      "side": "right",
+      "icon": "tube"
+    },
+    {
+      "id": "cone",
+      "name": "Puʻupuaʻi",
+      "lat": 19.411314,
+      "lng": -155.249661,
+      "note": "A cinder cone from the 1959 eruption",
+      "side": "below",
+      "icon": "cone"
+    },
+    {
+      "id": "tree",
+      "name": "Devastation Trail",
+      "lat": 19.40647,
+      "lng": -155.252939,
+      "note": "Trailhead for a walk through a recovering forest",
+      "side": "below",
+      "icon": "tree"
+    },
+    {
+      "id": "house",
+      "name": "Kīlauea Visitor Center",
+      "lat": 19.429496,
+      "lng": -155.257103,
+      "note": "Visitor information near the crater rim",
+      "side": "above",
+      "icon": "house"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Kīlauea Visitor Center Parking",
+      "lat": 19.429496,
+      "lng": -155.257103,
+      "capacity": 38,
+      "accessible": 1
+    },
+    {
+      "name": "Uēkahuna Parking",
+      "lat": 19.420228,
+      "lng": -155.288968,
+      "capacity": 70,
+      "accessible": 4
+    },
+    {
+      "name": "Kīlauea Overlook Parking",
+      "lat": 19.423602,
+      "lng": -155.284341,
+      "capacity": 36,
+      "accessible": 2
+    },
+    {
+      "name": "Kīlauea Iki Overlook Parking Lot",
+      "lat": 19.416584,
+      "lng": -155.242891,
+      "capacity": 64,
+      "accessible": 3
+    },
+    {
+      "name": "Nāhuku (Lava Tube)",
+      "lat": 19.41359,
+      "lng": -155.238811,
+      "capacity": 14,
+      "accessible": 2
+    },
+    {
+      "name": "Puʻupuaʻi Parking Lot",
+      "lat": 19.4113139228,
+      "lng": -155.249661297,
+      "capacity": 28,
+      "accessible": 2
+    },
+    {
+      "name": "Devastation Trail Parking Lot",
+      "lat": 19.40647,
+      "lng": -155.252939,
+      "capacity": 30,
+      "accessible": 1
+    },
+    {
+      "name": "End of Chain of Craters Road Parking",
+      "lat": 19.295039,
+      "lng": -155.098597,
+      "capacity": 37,
+      "accessible": 3
+    }
+  ],
+  "parkingChecked": "2026-12-30",
+  "activities": [
+    {
+      "id": "rim",
+      "place": "caldera",
+      "lot": "Kīlauea Visitor Center Parking",
+      "title": "Uēkahuna overlook",
+      "minutes": 40,
+      "difficulty": "Casual"
+    },
+    {
+      "id": "iki",
+      "place": "crater",
+      "lot": "Kīlauea Iki Overlook Parking Lot",
+      "title": "Kīlauea Iki overlook",
+      "minutes": 25,
+      "difficulty": "Casual"
+    },
+    {
+      "id": "tube",
+      "place": "tube",
+      "lot": "Nāhuku (Lava Tube)",
+      "title": "Nāhuku lava tube",
+      "minutes": 45,
+      "difficulty": "Casual"
+    },
+    {
+      "id": "tree",
+      "place": "tree",
+      "lot": "Devastation Trail Parking Lot",
+      "title": "Devastation Trail",
+      "minutes": 60,
+      "meters": 1600,
+      "ascent": null,
+      "terrain": "Paved path across the cinder field",
+      "difficulty": "Casual"
+    },
+    {
+      "id": "sea",
+      "place": "arch",
+      "lot": "End of Chain of Craters Road Parking",
+      "title": "Chain of Craters Road and coast",
+      "minutes": 100,
+      "difficulty": "Casual"
+    },
+    {
+      "id": "loop",
+      "place": "crater",
+      "lot": "Kīlauea Iki Overlook Parking Lot",
+      "title": "Kīlauea Iki loop",
+      "minutes": 210,
+      "meters": 5300,
+      "ascent": 122,
+      "terrain": "Steep forest descent and uneven lava rock",
+      "difficulty": "Tough"
+    },
+    {
+      "id": "kahuku",
+      "place": "ranch",
+      "lot": null,
+      "title": "Kahuku Unit walks",
+      "minutes": 150,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "cone",
+      "place": "cone",
+      "lot": "Puʻupuaʻi Parking Lot",
+      "title": "Puʻupuaʻi overlook",
+      "minutes": 25,
+      "difficulty": "Casual"
+    }
+  ],
+  "trips": [
+    {
+      "id": "rim-iki",
+      "title": "Rim overlooks",
+      "halfDay": true,
+      "days": [
+        [
+          "rim",
+          "iki"
+        ]
+      ]
+    },
+    {
+      "id": "tube-tree",
+      "title": "Lava tube and forest",
+      "halfDay": true,
+      "days": [
+        [
+          "tube",
+          "tree"
+        ]
+      ]
+    },
+    {
+      "id": "loop",
+      "title": "Crater floor",
+      "halfDay": true,
+      "days": [
+        [
+          "loop"
+        ]
+      ]
+    },
+    {
+      "id": "rim-iki-tree-sea",
+      "title": "Rim to coast",
+      "halfDay": false,
+      "days": [
+        [
+          "rim",
+          "iki",
+          "tree",
+          "sea"
+        ]
+      ]
+    },
+    {
+      "id": "tube-tree-cone-sea",
+      "title": "Forest and coast",
+      "halfDay": false,
+      "days": [
+        [
+          "tube",
+          "tree",
+          "cone",
+          "sea"
+        ]
+      ]
+    },
+    {
+      "id": "loop-rim",
+      "title": "Crater hike and overlooks",
+      "halfDay": false,
+      "days": [
+        [
+          "loop",
+          "rim"
+        ]
+      ]
+    },
+    {
+      "id": "rim-tree-sea-then-loop-tube",
+      "title": "Two sides of Kīlauea",
+      "halfDay": false,
+      "days": [
+        [
+          "rim",
+          "tree",
+          "sea"
+        ],
+        [
+          "loop",
+          "tube"
+        ]
+      ]
+    },
+    {
+      "id": "rim-iki-then-tube-tree-sea",
+      "title": "A slower look",
+      "halfDay": false,
+      "days": [
+        [
+          "rim",
+          "iki"
+        ],
+        [
+          "tube",
+          "tree",
+          "sea"
+        ]
+      ]
+    },
+    {
+      "id": "rim-tree-then-loop-tube-then-sea-cone",
+      "title": "Three volcanic landscapes",
+      "halfDay": false,
+      "days": [
+        [
+          "rim",
+          "tree"
+        ],
+        [
+          "loop",
+          "tube"
+        ],
+        [
+          "sea",
+          "cone"
+        ]
+      ]
+    },
+    {
+      "id": "rim-tree-then-loop-tube-then-sea-cone-then-kahuku",
+      "title": "From rim to ranch",
+      "halfDay": false,
+      "days": [
+        [
+          "rim",
+          "tree"
+        ],
+        [
+          "loop",
+          "tube"
+        ],
+        [
+          "sea",
+          "cone"
+        ],
+        [
+          "kahuku"
+        ]
+      ]
+    }
+  ]
+}

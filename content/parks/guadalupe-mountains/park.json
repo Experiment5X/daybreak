@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "slug": "guadalupe-mountains",
+  "code": "gumo",
+  "name": "Guadalupe Mountains",
+  "officialName": "Guadalupe Mountains National Park",
+  "region": "West Texas · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    48,
+    -104.86,
+    31.93
+  ],
+  "heroAlt": "Illustrated limestone cliffs rising over the West Texas desert",
+  "locatorAlt": "Contiguous United States with Texas highlighted and the park marked in West Texas",
+  "overview": "These West Texas cliffs were once part of a vast ocean reef. Today, you can look for fossils along the McKittrick Canyon Nature Trail or take on the climb to Guadalupe Peak.",
+  "stay": "1–2 days",
+  "reason": "Give yourself a day for short walks and canyon views. Add a second day if you want to climb Guadalupe Peak.",
+  "places": [
+    {
+      "id": "peak",
+      "name": "Guadalupe Peak",
+      "lat": 31.89148,
+      "lng": -104.86075,
+      "note": "The highest point in Texas",
+      "side": "above",
+      "icon": "peak"
+    },
+    {
+      "id": "cliff",
+      "name": "El Capitan",
+      "lat": 31.87756,
+      "lng": -104.8581,
+      "note": "A sheer limestone face above the desert",
+      "side": "below",
+      "icon": "cliff"
+    },
+    {
+      "id": "house",
+      "name": "Pine Springs",
+      "lat": 31.89341,
+      "lng": -104.82262,
+      "note": "Visitor center and the Pinery Trail",
+      "side": "right",
+      "icon": "house"
+    },
+    {
+      "id": "canyon",
+      "name": "McKittrick Canyon",
+      "lat": 31.97728,
+      "lng": -104.75208,
+      "note": "Trailhead for canyon walks and fossils",
+      "side": "below",
+      "icon": "canyon"
+    },
+    {
+      "id": "dunes",
+      "name": "Salt Basin Dunes",
+      "lat": 31.924,
+      "lng": -105.00619,
+      "note": "Trailhead for the white gypsum dunes",
+      "side": "below",
+      "icon": "dunes"
+    },
+    {
+      "id": "forest",
+      "name": "Dog Canyon",
+      "lat": 31.993681,
+      "lng": -104.834114,
+      "note": "Wooded trails on the north side",
+      "side": "below",
+      "icon": "forest"
+    },
+    {
+      "id": "ranch",
+      "name": "Frijole Ranch",
+      "lat": 31.90662,
+      "lng": -104.80155,
+      "note": "Historic ranch and spring-fed grounds",
+      "side": "above",
+      "icon": "ranch"
+    },
+    {
+      "id": "ruins",
+      "name": "The Pinery",
+      "lat": 31.893099,
+      "lng": -104.816953,
+      "note": "Access to the old stagecoach station ruins",
+      "side": "below",
+      "icon": "ruins"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Dog Canyon Trailhead",
+      "lat": 31.99368140707135,
+      "lng": -104.83411431892216,
+      "capacity": 8,
+      "accessible": null
+    },
+    {
+      "name": "Frijole Ranch",
+      "lat": 31.90662,
+      "lng": -104.80155,
+      "capacity": 19,
+      "accessible": 2
+    },
+    {
+      "name": "McKittrick Canyon Visitor Center and Trailhead",
+      "lat": 31.97728,
+      "lng": -104.75208,
+      "capacity": 40,
+      "accessible": 4
+    },
+    {
+      "name": "Pine Springs Trailhead",
+      "lat": 31.896423326,
+      "lng": -104.827874864,
+      "capacity": 44,
+      "accessible": 2
+    },
+    {
+      "name": "Pine Springs Visitor Center",
+      "lat": 31.89341,
+      "lng": -104.82262,
+      "capacity": 47,
+      "accessible": 3
+    },
+    {
+      "name": "Pinery Parking Area",
+      "lat": 31.8930987747,
+      "lng": -104.816952611,
+      "capacity": 15,
+      "accessible": 1
+    },
+    {
+      "name": "Salt Basin Dunes Trailhead",
+      "lat": 31.924,
+      "lng": -105.00619,
+      "capacity": 11,
+      "accessible": 1
+    }
+  ],
+  "parkingChecked": "2026-12-30",
+  "activities": [
+    {
+      "id": "pinery",
+      "place": "house",
+      "lot": "Pine Springs Visitor Center",
+      "title": "Pinery Trail",
+      "minutes": 50,
+      "meters": 1200,
+      "ascent": null,
+      "terrain": "Paved walk to the station ruins",
+      "difficulty": "Casual"
+    },
+    {
+      "id": "ranch",
+      "place": "ranch",
+      "lot": "Frijole Ranch",
+      "title": "Frijole Ranch grounds",
+      "minutes": 45,
+      "difficulty": "Casual"
+    },
+    {
+      "id": "canyon",
+      "place": "canyon",
+      "lot": "McKittrick Canyon Visitor Center and Trailhead",
+      "title": "McKittrick Canyon Nature Trail",
+      "minutes": 75,
+      "meters": 1450,
+      "ascent": null,
+      "terrain": "Rocky desert loop",
+      "difficulty": "Casual"
+    },
+    {
+      "id": "smith",
+      "place": "ranch",
+      "lot": "Frijole Ranch",
+      "title": "Smith Spring loop",
+      "minutes": 135,
+      "meters": 3700,
+      "ascent": 122,
+      "terrain": "Rocky climb to a shaded spring",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "peak",
+      "place": "peak",
+      "lot": "Pine Springs Trailhead",
+      "title": "Guadalupe Peak round trip",
+      "minutes": 480,
+      "meters": 13520,
+      "ascent": 914,
+      "terrain": "Strenuous ascent with exposed switchbacks",
+      "difficulty": "Tough"
+    },
+    {
+      "id": "dunes",
+      "place": "dunes",
+      "lot": "Salt Basin Dunes Trailhead",
+      "title": "Salt Basin Dunes walk",
+      "minutes": 180,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "dog",
+      "place": "forest",
+      "lot": "Dog Canyon Trailhead",
+      "title": "Dog Canyon trailhead and picnic",
+      "minutes": 75,
+      "difficulty": "Casual"
+    }
+  ],
+  "trips": [
+    {
+      "id": "pinery-ranch",
+      "title": "A taste of the desert",
+      "halfDay": true,
+      "days": [
+        [
+          "pinery",
+          "ranch"
+        ]
+      ]
+    },
+    {
+      "id": "smith",
+      "title": "Spring walk",
+      "halfDay": true,
+      "days": [
+        [
+          "smith"
+        ]
+      ]
+    },
+    {
+      "id": "pinery-ranch-canyon",
+      "title": "Fossils and canyon views",
+      "halfDay": false,
+      "days": [
+        [
+          "pinery",
+          "ranch",
+          "canyon"
+        ]
+      ]
+    },
+    {
+      "id": "smith-canyon",
+      "title": "Springs and fossils",
+      "halfDay": false,
+      "days": [
+        [
+          "smith",
+          "canyon"
+        ]
+      ]
+    },
+    {
+      "id": "peak",
+      "title": "Summit day",
+      "halfDay": false,
+      "days": [
+        [
+          "peak"
+        ]
+      ]
+    },
+    {
+      "id": "pinery-canyon-then-peak",
+      "title": "A day for the summit",
+      "halfDay": false,
+      "days": [
+        [
+          "pinery",
+          "canyon"
+        ],
+        [
+          "peak"
+        ]
+      ]
+    },
+    {
+      "id": "pinery-ranch-then-canyon",
+      "title": "Desert history",
+      "halfDay": false,
+      "days": [
+        [
+          "pinery",
+          "ranch"
+        ],
+        [
+          "canyon"
+        ]
+      ]
+    },
+    {
+      "id": "smith-canyon-then-dunes",
+      "title": "Springs and dunes",
+      "halfDay": false,
+      "days": [
+        [
+          "smith",
+          "canyon"
+        ],
+        [
+          "dunes"
+        ]
+      ]
+    },
+    {
+      "id": "pinery-canyon-then-peak-then-dunes",
+      "title": "Mountains and dunes",
+      "halfDay": false,
+      "days": [
+        [
+          "pinery",
+          "canyon"
+        ],
+        [
+          "peak"
+        ],
+        [
+          "dunes"
+        ]
+      ]
+    },
+    {
+      "id": "pinery-canyon-then-peak-then-dunes-then-dog",
+      "title": "Four park landscapes",
+      "halfDay": false,
+      "days": [
+        [
+          "pinery",
+          "canyon"
+        ],
+        [
+          "peak"
+        ],
+        [
+          "dunes"
+        ],
+        [
+          "dog"
+        ]
+      ]
+    }
+  ]
+}

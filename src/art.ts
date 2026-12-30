@@ -1,5 +1,5 @@
-import { extraArt } from "./extra-art"
-import { islandArt } from "./island-art"
+import { extraArt } from "./extra-art.ts"
+import { islandArt } from "./island-art.ts"
 const drawings: Record<string,string> = { ...extraArt,
   peak: `<path fill="#efb569" d="M4 53L28 27 36 31 52 6 64 24 69 22 94 53Z"/>
   <path fill="#b85e39" d="M52 6L46 30 55 25 45 48 75 47 62 33 64 24Z"/>

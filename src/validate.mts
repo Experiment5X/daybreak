@@ -1,0 +1,19 @@
+import {readFileSync,writeFileSync,accessSync} from 'node:fs'
+import {slugs,park} from './server/parks.ts'
+import {locator} from './locator.mts'
+import {z} from 'zod'
+const ring=z.array(z.tuple([z.number(),z.number()])).min(4)
+const poly=z.array(ring).min(1)
+const geometry=z.discriminatedUnion('type',[
+ z.object({type:z.literal('Polygon'),coordinates:poly}),
+ z.object({type:z.literal('MultiPolygon'),coordinates:z.array(poly).min(1)})
+])
+for(const slug of slugs){
+ const p=park(slug)!
+ const dir='public/parks/'+slug+'/'
+ accessSync(dir+'hero.png')
+ for(const place of p.places)accessSync(dir+place.icon+'.svg')
+ z.object({features:z.array(z.object({geometry})).min(1)}).parse(JSON.parse(readFileSync(dir+'boundary.geojson','utf8')))
+ writeFileSync(dir+'locator.svg',locator(...p.locator))
+ console.log(slug,p.places.length,'places,',p.trips.length,'trips')
+}
