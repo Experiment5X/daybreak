@@ -18,7 +18,7 @@ export function cached<T>(load: (id: string) => Promise<T>, ttl = 900000) {
         return { status: 'fresh' as const, data, checkedAt }
       })
       .catch(() => {
-        retry.set(id, Date.now() + 60000)
+        retry.set(id, Date.now() + 300000)
         return last?.data != null
           ? { ...last, status: 'stale' as const }
           : { status: 'unavailable' as const, data: null, checkedAt: null }

@@ -19,7 +19,7 @@ Open [the local index](http://localhost:3000). For a production build run `npm r
 
 ## Data and limits
 
-The server exposes GET /api/parks, /api/parks/[slug], /api/parks/[slug]/conditions and /api/parks/[slug]/weather. Set NPS_API_KEY for regular use. The shared DEMO_KEY fallback is rate limited. Set WEATHER_AGENT to a descriptive NWS user agent with contact information. Keep both server-side. Alerts and forecasts refresh on demand after 15 minutes, with a per-process cache and one-minute retry after failures.
+The server exposes GET /api/parks, /api/parks/[slug], /api/parks/[slug]/conditions and /api/parks/[slug]/weather. Set NPS_API_KEY for regular use. The shared DEMO_KEY fallback is rate limited. Set WEATHER_AGENT to a descriptive NWS user agent with contact information. Keep both server-side. Alerts and forecasts refresh on demand after 15 minutes, with a per-process cache and five-minute retry after failures.
 
 Capacity snapshots come from the [Guadalupe Mountains](https://www.nps.gov/gumo/planyourvisit/parking.htm) and [Hawaiʻi Volcanoes](https://www.nps.gov/havo/planyourvisit/parking.htm) NPS parking pages. Live occupancy is unknown. Only explicit closure title matches and park-wide closures filter trip suggestions. Always check the complete alerts. The timeline uses approximate distance-based travel buffers and selected regular gate hours. Map numbers show stops. Highlighted roads are an OpenStreetMap snapshot and do not show current closures. No road routing or trail lines are inferred. Saved plans are local to a browser, and shared URLs include selected dates and stops.
 
