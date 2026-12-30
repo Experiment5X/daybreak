@@ -48,6 +48,7 @@ export default function Conditions({
           </svg>
           {alerts?.data ? alerts.data.length + ' park alerts' : 'Park alerts'}
           {!alerts?.data && ' · ' + stamp(park, alerts)}
+          {alerts?.data && alerts.status === 'stale' && ' · Outdated'}
           <Icon name="chevron" />
         </button>
       </div>

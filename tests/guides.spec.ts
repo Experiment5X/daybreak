@@ -62,3 +62,31 @@ for (const [slug, lots] of [
     ).toBe(true)
   })
 }
+test('a failed refresh keeps the last alerts', async ({ page }) => {
+  await page.clock.install()
+  let online = true
+  await page.route('**/api/parks/**', (route) =>
+    online && route.request().url().endsWith('/conditions')
+      ? route.fulfill({
+          json: {
+            status: 'fresh',
+            checkedAt: Date.now(),
+            data: [
+              {
+                title: 'Guadalupe Peak closed today',
+                description: 'High wind.',
+                category: 'Park Closure',
+                url: '',
+              },
+            ],
+          },
+        })
+      : route.abort(),
+  )
+  await page.goto('/parks/guadalupe-mountains')
+  await expect(page.getByText('1 park alerts')).toBeVisible()
+  online = false
+  await page.clock.runFor(900000)
+  await expect(page.getByText('1 park alerts · Outdated')).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Summit day' })).toHaveCount(0)
+})
