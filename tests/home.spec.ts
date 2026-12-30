@@ -11,7 +11,7 @@ test('home lists every park and fits its art', async ({ page }) => {
     'Plan a national park trip',
   )
   const cards = page.locator('.catalog > li:not(.next)')
-  await expect(cards).toHaveCount(3)
+  await expect(cards).toHaveCount(4)
   for (const card of await cards.all()) {
     await card.scrollIntoViewIfNeeded()
     await expect(card.locator('.sights li')).toHaveCount(3)
@@ -38,7 +38,10 @@ test('a park opens from its picture and from the keyboard', async ({
   await page.keyboard.press('Enter')
   await expect(page).toHaveURL(/\/parks\/pinnacles$/)
   await page.goto('/')
-  const art = page.locator('.catalog .art').first()
+  const art = page
+    .locator('.catalog > li', { hasText: 'Guadalupe Mountains' })
+    .locator('.art')
+  await art.scrollIntoViewIfNeeded()
   const box = (await art.boundingBox())!
   await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
   await expect(page).toHaveURL(/\/parks\/guadalupe-mountains$/)

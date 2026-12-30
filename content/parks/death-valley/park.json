@@ -1,0 +1,624 @@
+{
+  "schemaVersion": 1,
+  "slug": "death-valley",
+  "code": "deva",
+  "name": "Death Valley",
+  "officialName": "Death Valley National Park",
+  "region": "California and Nevada · USA",
+  "timeZone": "America/Los_Angeles",
+  "locator": [
+    6,
+    -116.87,
+    36.46
+  ],
+  "heroAlt": "Illustrated salt flats below golden badlands, sand dunes and snow-dusted mountains",
+  "locatorAlt": "Contiguous United States with California highlighted and the park marked near the Nevada border",
+  "overview": "Death Valley drops to the lowest point in North America, with salt flats and sand dunes below mountains that can hold snow in winter. Record summer heat and rare floods still shape the land.",
+  "stay": "2–3 days",
+  "reason": "Give yourself one day for the salt flats and badlands, and another for the dunes and Mosaic Canyon. Low-elevation hikes are best from November through March, when it’s cooler.",
+  "places": [
+    {
+      "id": "basin",
+      "name": "Badwater Basin",
+      "lat": 36.2299,
+      "lng": -116.7672,
+      "note": "Salt flats 282 feet below sea level",
+      "side": "left",
+      "icon": "basin"
+    },
+    {
+      "id": "badlands",
+      "name": "Zabriskie Point",
+      "lat": 36.42005,
+      "lng": -116.81226,
+      "note": "Golden badlands, best at sunrise or sunset",
+      "side": "right",
+      "icon": "badlands"
+    },
+    {
+      "id": "dantes",
+      "name": "Dantes View",
+      "lat": 36.220563,
+      "lng": -116.726453,
+      "note": "High overlook above the salt flats",
+      "side": "right",
+      "icon": "dantes"
+    },
+    {
+      "id": "golden",
+      "name": "Golden Canyon",
+      "lat": 36.42061,
+      "lng": -116.84698,
+      "note": "Short canyon walks between yellow walls",
+      "side": "left",
+      "icon": "golden"
+    },
+    {
+      "id": "palette",
+      "name": "Artists Palette",
+      "lat": 36.363167,
+      "lng": -116.799006,
+      "note": "Hills colored by volcanic minerals",
+      "side": "right",
+      "icon": "palette"
+    },
+    {
+      "id": "bridge",
+      "name": "Natural Bridge",
+      "lat": 36.284969,
+      "lng": -116.765091,
+      "note": "Rock bridge across a narrow canyon",
+      "side": "right",
+      "icon": "bridge"
+    },
+    {
+      "id": "dunes",
+      "name": "Mesquite Flat Sand Dunes",
+      "lat": 36.60604,
+      "lng": -117.11558,
+      "note": "Rolling dunes near Stovepipe Wells",
+      "side": "above",
+      "icon": "dunes"
+    },
+    {
+      "id": "mosaic",
+      "name": "Mosaic Canyon",
+      "lat": 36.57212,
+      "lng": -117.14446,
+      "note": "Polished marble narrows",
+      "side": "below",
+      "icon": "mosaic"
+    },
+    {
+      "id": "creek",
+      "name": "Salt Creek",
+      "lat": 36.59089,
+      "lng": -116.98993,
+      "note": "Boardwalk beside a salty desert stream",
+      "side": "above",
+      "icon": "creek"
+    },
+    {
+      "id": "crater",
+      "name": "Ubehebe Crater",
+      "lat": 37.009981,
+      "lng": -117.450269,
+      "note": "Wide volcanic crater in the north",
+      "side": "above",
+      "icon": "crater"
+    },
+    {
+      "id": "borax",
+      "name": "Harmony Borax Works",
+      "lat": 36.480093,
+      "lng": -116.873277,
+      "note": "Ruins from the twenty-mule team days",
+      "side": "right",
+      "icon": "borax"
+    },
+    {
+      "id": "telescope",
+      "name": "Telescope Peak",
+      "lat": 36.169793,
+      "lng": -117.08942,
+      "note": "The park’s highest point at 11,049 feet",
+      "side": "below",
+      "icon": "telescope"
+    },
+    {
+      "id": "house",
+      "name": "Furnace Creek Visitor Center",
+      "lat": 36.461796,
+      "lng": -116.866673,
+      "note": "Rangers, exhibits and the park film",
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Furnace Creek Visitor Center",
+      "lat": 36.46139,
+      "lng": -116.86683,
+      "capacity": null,
+      "accessible": null,
+      "center": "Furnace Creek Visitor Center"
+    },
+    {
+      "name": "Harmony Borax Works Parking",
+      "lat": 36.48019,
+      "lng": -116.87313,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Zabriskie Point Parking",
+      "lat": 36.4209,
+      "lng": -116.80963,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Dantes View Parking",
+      "lat": 36.22065,
+      "lng": -116.72648,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Golden Canyon Parking",
+      "lat": 36.42061,
+      "lng": -116.84698,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Artists Palette Parking",
+      "lat": 36.36351,
+      "lng": -116.80274,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Natural Bridge Parking",
+      "lat": 36.28113,
+      "lng": -116.77004,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Badwater Basin Parking",
+      "lat": 36.2299,
+      "lng": -116.7672,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Mesquite Flat Sand Dunes Parking",
+      "lat": 36.60604,
+      "lng": -117.11558,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Mosaic Canyon Parking",
+      "lat": 36.57212,
+      "lng": -117.14446,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Salt Creek Parking",
+      "lat": 36.59089,
+      "lng": -116.98993,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Ubehebe Crater Parking",
+      "lat": 37.01095,
+      "lng": -117.45497,
+      "capacity": null,
+      "accessible": null
+    }
+  ],
+  "parkingChecked": "2026-12-29",
+  "parkingSource": "https://www.nps.gov/deva/planyourvisit/hiking.htm",
+  "activities": [
+    {
+      "id": "visitor",
+      "title": "Furnace Creek Visitor Center",
+      "place": "house",
+      "lot": "Furnace Creek Visitor Center",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 480,
+        "end": 1020,
+        "label": "Visitor center · daily 8 AM–5 PM",
+        "source": "https://www.nps.gov/deva/planyourvisit/safety.htm"
+      }
+    },
+    {
+      "id": "borax",
+      "title": "Harmony Borax Works",
+      "place": "borax",
+      "lot": "Harmony Borax Works Parking",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "meters": 600,
+      "ascent": 15,
+      "terrain": "Paved loop past the ruins"
+    },
+    {
+      "id": "zabriskie",
+      "title": "Zabriskie Point",
+      "place": "badlands",
+      "lot": "Zabriskie Point Parking",
+      "drive": {
+        "minutes": 15,
+        "from": "Furnace Creek",
+        "road": "Highway 190 east",
+        "source": "https://www.nps.gov/places/zabriskie-point-scenic-viewpoint.htm"
+      },
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Quarter-mile paved walk uphill to the view"
+    },
+    {
+      "id": "dantes",
+      "title": "Dantes View",
+      "place": "dantes",
+      "lot": "Dantes View Parking",
+      "drive": {
+        "minutes": 45,
+        "from": "Furnace Creek",
+        "road": "Highway 190 east",
+        "source": "https://www.nps.gov/places/dantes-view.htm"
+      },
+      "minutes": 40,
+      "difficulty": "Casual",
+      "terrain": "Overlook beside the parking area"
+    },
+    {
+      "id": "ridge",
+      "title": "Dantes Ridge",
+      "place": "dantes",
+      "lot": "Dantes View Parking",
+      "drive": {
+        "minutes": 45,
+        "from": "Furnace Creek",
+        "road": "Highway 190 east",
+        "source": "https://www.nps.gov/places/dantes-view.htm"
+      },
+      "minutes": 300,
+      "difficulty": "Tough",
+      "meters": 14500,
+      "ascent": 637,
+      "terrain": "Unmarked ridge route toward Mount Perry",
+      "safety": {
+        "note": "Not advised after 10 AM in summer. Carry at least 2 liters of water, or a gallon in warm weather.",
+        "source": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+      }
+    },
+    {
+      "id": "golden",
+      "title": "Golden Canyon",
+      "place": "golden",
+      "lot": "Golden Canyon Parking",
+      "drive": {
+        "minutes": 10,
+        "from": "Furnace Creek",
+        "road": "Badwater Road",
+        "source": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+      },
+      "minutes": 120,
+      "difficulty": "Medium",
+      "meters": 4800,
+      "ascent": 163,
+      "terrain": "Gravel canyon floor with loose rock",
+      "safety": {
+        "note": "Not advised after 10 AM in summer. Carry at least 2 liters of water, or a gallon in warm weather.",
+        "source": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+      }
+    },
+    {
+      "id": "palette",
+      "title": "Artists Drive",
+      "place": "palette",
+      "lot": "Artists Palette Parking",
+      "drive": {
+        "minutes": 20,
+        "from": "Furnace Creek",
+        "road": "Badwater Road",
+        "source": "https://www.nps.gov/places/artists-palette.htm"
+      },
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "One-way road. Vehicles must be 25 feet or shorter",
+      "safety": {
+        "note": "Closed by flood damage when this guide was last checked. Confirm the road is open before you go.",
+        "source": "https://www.nps.gov/deva/planyourvisit/conditions.htm"
+      }
+    },
+    {
+      "id": "bridge",
+      "title": "Natural Bridge",
+      "place": "bridge",
+      "lot": "Natural Bridge Parking",
+      "drive": {
+        "minutes": 25,
+        "from": "Furnace Creek",
+        "road": "Badwater Road",
+        "source": "https://www.nps.gov/places/natural-bridge.htm"
+      },
+      "minutes": 45,
+      "difficulty": "Casual",
+      "meters": 1600,
+      "ascent": 26,
+      "terrain": "Rocky walk up a wide wash",
+      "safety": {
+        "note": "Not advised after 10 AM in summer. Carry at least 2 liters of water, or a gallon in warm weather.",
+        "source": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+      }
+    },
+    {
+      "id": "badwater",
+      "title": "Badwater salt flat",
+      "place": "basin",
+      "lot": "Badwater Basin Parking",
+      "drive": {
+        "minutes": 30,
+        "from": "Furnace Creek",
+        "road": "Badwater Road",
+        "source": "https://www.nps.gov/places/badwater-basin.htm"
+      },
+      "minutes": 60,
+      "difficulty": "Casual",
+      "meters": 1600,
+      "ascent": null,
+      "terrain": "Flat walk across the salt",
+      "safety": {
+        "note": "Not advised after 10 AM in summer. Carry at least 2 liters of water, or a gallon in warm weather.",
+        "source": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+      }
+    },
+    {
+      "id": "dunes",
+      "title": "Mesquite Flat dunes walk",
+      "place": "dunes",
+      "lot": "Mesquite Flat Sand Dunes Parking",
+      "drive": {
+        "minutes": 30,
+        "from": "Furnace Creek",
+        "road": "Highway 190 west",
+        "source": "https://www.nps.gov/places/mesquite-flat-sand-dunes.htm"
+      },
+      "minutes": 90,
+      "difficulty": "Medium",
+      "meters": 3200,
+      "ascent": 56,
+      "terrain": "Soft sand with no marked trail",
+      "safety": {
+        "note": "Not advised after 10 AM in summer. Carry at least 2 liters of water, or a gallon in warm weather.",
+        "source": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+      }
+    },
+    {
+      "id": "mosaic",
+      "title": "Mosaic Canyon",
+      "place": "mosaic",
+      "lot": "Mosaic Canyon Parking",
+      "drive": {
+        "minutes": 40,
+        "from": "Furnace Creek",
+        "road": "Highway 190 west",
+        "source": "https://www.nps.gov/places/mosaic-canyon.htm"
+      },
+      "minutes": 150,
+      "difficulty": "Medium",
+      "meters": 6400,
+      "ascent": 366,
+      "terrain": "Smooth marble narrows with some scrambling",
+      "safety": {
+        "note": "Not advised after 10 AM in summer. Carry at least 2 liters of water, or a gallon in warm weather.",
+        "source": "https://www.nps.gov/deva/planyourvisit/hiking.htm"
+      }
+    },
+    {
+      "id": "creek",
+      "title": "Salt Creek boardwalk",
+      "place": "creek",
+      "lot": "Salt Creek Parking",
+      "drive": {
+        "minutes": 20,
+        "from": "Furnace Creek",
+        "road": "Highway 190 west",
+        "source": "https://www.nps.gov/places/salt-creek.htm"
+      },
+      "minutes": 30,
+      "difficulty": "Casual",
+      "meters": 800,
+      "ascent": null,
+      "terrain": "Level boardwalk. Water usually flows November to May"
+    },
+    {
+      "id": "crater",
+      "title": "Ubehebe Crater rim",
+      "place": "crater",
+      "lot": "Ubehebe Crater Parking",
+      "drive": {
+        "minutes": 60,
+        "from": "Furnace Creek",
+        "road": "North Highway",
+        "source": "https://www.nps.gov/places/ubehebe-crater.htm"
+      },
+      "minutes": 60,
+      "difficulty": "Medium",
+      "meters": 2400,
+      "ascent": 152,
+      "terrain": "Loose, exposed path around the rim",
+      "safety": {
+        "note": "Stay back from the crater edge and expect strong wind.",
+        "source": "https://www.nps.gov/places/ubehebe-crater.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visitor-borax-zabriskie",
+      "title": "Furnace Creek highlights",
+      "halfDay": true,
+      "days": [
+        [
+          "visitor",
+          "borax",
+          "zabriskie"
+        ]
+      ]
+    },
+    {
+      "id": "golden",
+      "title": "Golden Canyon morning",
+      "halfDay": true,
+      "days": [
+        [
+          "golden"
+        ]
+      ]
+    },
+    {
+      "id": "dunes-creek",
+      "title": "Dunes and Salt Creek",
+      "halfDay": true,
+      "days": [
+        [
+          "dunes",
+          "creek"
+        ]
+      ]
+    },
+    {
+      "id": "zabriskie-bridge-badwater",
+      "title": "Badlands to salt flats",
+      "halfDay": false,
+      "days": [
+        [
+          "zabriskie",
+          "bridge",
+          "badwater"
+        ]
+      ]
+    },
+    {
+      "id": "dunes-mosaic-creek",
+      "title": "Dunes and marble narrows",
+      "halfDay": false,
+      "days": [
+        [
+          "dunes",
+          "mosaic",
+          "creek"
+        ]
+      ]
+    },
+    {
+      "id": "ridge-zabriskie",
+      "title": "High ridge day",
+      "halfDay": false,
+      "days": [
+        [
+          "ridge",
+          "zabriskie"
+        ]
+      ]
+    },
+    {
+      "id": "visitor-badwater-then-creek-dantes",
+      "title": "An easy first visit",
+      "halfDay": false,
+      "days": [
+        [
+          "visitor",
+          "bridge",
+          "badwater"
+        ],
+        [
+          "creek",
+          "borax",
+          "dantes"
+        ]
+      ]
+    },
+    {
+      "id": "golden-badwater-then-dunes-mosaic",
+      "title": "Salt, sand and canyons",
+      "halfDay": false,
+      "days": [
+        [
+          "zabriskie",
+          "golden",
+          "badwater"
+        ],
+        [
+          "dunes",
+          "mosaic",
+          "creek"
+        ]
+      ]
+    },
+    {
+      "id": "valley-then-dunes-then-crater",
+      "title": "Across the valley",
+      "halfDay": false,
+      "days": [
+        [
+          "zabriskie",
+          "golden",
+          "badwater"
+        ],
+        [
+          "dunes",
+          "mosaic"
+        ],
+        [
+          "crater",
+          "borax"
+        ]
+      ]
+    },
+    {
+      "id": "valley-then-dunes-then-crater-then-ridge",
+      "title": "Valley floor to high ridge",
+      "halfDay": false,
+      "days": [
+        [
+          "golden",
+          "bridge",
+          "badwater"
+        ],
+        [
+          "dunes",
+          "mosaic",
+          "creek"
+        ],
+        [
+          "crater",
+          "borax"
+        ],
+        [
+          "ridge"
+        ]
+      ]
+    }
+  ]
+}

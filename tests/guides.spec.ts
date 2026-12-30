@@ -3,6 +3,7 @@ for (const [slug, lots] of [
   ['guadalupe-mountains', 7],
   ['hawaii-volcanoes', 8],
   ['pinnacles', 9],
+  ['death-valley', 12],
 ] as const) {
   test(slug, async ({ page }) => {
     await page.route('**/api/parks/**', (route) =>
