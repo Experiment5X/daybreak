@@ -1,6 +1,11 @@
 import { accessLayer } from './access'
 import * as L from 'leaflet'
-import type { FeatureCollection, Polygon, MultiPolygon } from 'geojson'
+import type {
+  FeatureCollection,
+  Polygon,
+  MultiPolygon,
+  MultiLineString,
+} from 'geojson'
 import type { Park } from '../schema'
 import { arrangeLabels } from '../labels'
 export type Controller = ReturnType<typeof init>
@@ -70,6 +75,43 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
     .catch(() => {
       if (!controller.signal.aborted)
         map.attributionControl.addAttribution('Boundary unavailable')
+    })
+  // The boundary hugs McKittrick Road, so roads always draw above it.
+  map.createPane('roads').style.zIndex = '410'
+  fetch(base + 'roads.geojson', { signal: controller.signal })
+    .then((r) => r.json())
+    .then(
+      (
+        geo: FeatureCollection<
+          MultiLineString,
+          { minor: boolean; unpaved: boolean }
+        >,
+      ) => {
+        if (controller.signal.aborted) return
+        // Draw every casing first so junctions stay joined.
+        for (const casing of [true, false])
+          L.geoJSON(geo, {
+            pane: 'roads',
+            interactive: false,
+            attribution: 'Roads © OpenStreetMap contributors',
+            style: (f) => ({
+              className: f?.properties.unpaved ? 'road unpaved' : 'road',
+              color: f?.properties.unpaved
+                ? casing
+                  ? '#ffffff'
+                  : '#8f4a1f'
+                : casing
+                  ? '#5a3d0c'
+                  : '#ffc629',
+              weight: (f?.properties.minor ? 2 : 3.5) + (casing ? 2.5 : 0),
+              opacity: 1,
+            }),
+          }).addTo(map)
+      },
+    )
+    .catch(() => {
+      if (!controller.signal.aborted)
+        map.attributionControl.addAttribution('Roads unavailable')
     })
   const drawLots = accessLayer(map, p, pick)
   const layout = () => {

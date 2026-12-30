@@ -108,6 +108,12 @@ export default function Explorer({
         <span>
           <b>P</b> Parking
         </span>
+        <span>
+          <i /> Park roads
+        </span>
+        <span>
+          <i className="unpaved" /> Unpaved roads
+        </span>
       </div>
       {parking && (
         <p>
@@ -116,10 +122,8 @@ export default function Explorer({
             href={
               'https://www.nps.gov/' + p.code + '/planyourvisit/parking.htm'
             }
-          >
-            NPS parking ↗
-          </a>{' '}
-          · Reviewed {p.parkingChecked}
+          >NPS parking ↗</a> · Reviewed{' '}
+          {p.parkingChecked}
         </p>
       )}
       <div className="explore">

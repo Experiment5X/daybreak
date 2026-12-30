@@ -46,6 +46,8 @@ for (const [slug, lots] of [
         .first(),
     ).toBeVisible()
     await expect(page.locator('#terrain .pin').first()).toBeAttached()
+    await expect(page.locator('#terrain path.road').first()).toBeAttached()
+    await expect(page.locator('#terrain path.unpaved').first()).toBeAttached()
     await page.locator('#map .bar button').first().click()
     await expect(page.locator('.caption')).toContainText('Visitor Center')
     await expect(page.locator('#terrain .access.chosen')).toHaveCount(1)

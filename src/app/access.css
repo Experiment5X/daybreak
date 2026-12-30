@@ -56,6 +56,7 @@
   outline: 3px solid #d56e2c;
 }
 .legend {
+  flex-wrap: wrap;
   margin-top: 12px;
   gap: 18px;
   font-size: 13px;
@@ -63,6 +64,17 @@
 }
 .legend span {
   gap: 6px;
+}
+.legend i {
+  width: 26px;
+  height: 4px;
+  border: 1.25px solid #5a3d0c;
+  border-radius: 4px;
+  background: #ffc629;
+}
+.legend i.unpaved {
+  border-color: white;
+  background: #8f4a1f;
 }
 #map .bar button {
   font-size: 14px;

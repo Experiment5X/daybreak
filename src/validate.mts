@@ -21,6 +21,21 @@ for (const slug of slugs) {
   z.object({ features: z.array(z.object({ geometry })).min(1) }).parse(
     JSON.parse(readFileSync(dir + 'boundary.geojson', 'utf8')),
   )
+  z.object({
+    features: z
+      .array(
+        z.object({
+          properties: z.object({ minor: z.boolean(), unpaved: z.boolean() }),
+          geometry: z.object({
+            type: z.literal('MultiLineString'),
+            coordinates: z.array(
+              z.array(z.tuple([z.number(), z.number()])).min(2),
+            ),
+          }),
+        }),
+      )
+      .min(1),
+  }).parse(JSON.parse(readFileSync(dir + 'roads.geojson', 'utf8')))
   writeFileSync(dir + 'locator.svg', locator(...p.locator))
   console.log(slug, p.places.length, 'places,', p.trips.length, 'trips')
 }

@@ -1,0 +1,147 @@
+import { readFileSync, writeFileSync } from 'node:fs'
+type Point = [number, number]
+type Way = {
+  tags: Record<string, string>
+  geometry: { lat: number; lon: number }[]
+}
+
+// Split each line where it crosses the boundary and keep the inside pieces.
+// Even-odd counting preserves holes and multiple polygons.
+export function clip(line: Point[], rings: Point[][]) {
+  const edges = rings.flatMap((r) => r.slice(1).map((b, i) => [r[i], b]))
+  const inside = ([x, y]: Point) =>
+    edges.filter(
+      ([a, b]) =>
+        a[1] > y !== b[1] > y &&
+        x < ((b[0] - a[0]) * (y - a[1])) / (b[1] - a[1]) + a[0],
+    ).length %
+      2 ===
+    1
+  const pieces: Point[][] = []
+  let piece: Point[] = []
+  for (const [i, end] of line.slice(1).entries()) {
+    const start = line[i]
+    const [dx, dy] = [end[0] - start[0], end[1] - start[1]]
+    const at = (t: number): Point => [start[0] + dx * t, start[1] + dy * t]
+    const cuts = [0, 1]
+    for (const [a, b] of edges) {
+      const [ex, ey] = [b[0] - a[0], b[1] - a[1]]
+      const cross = dx * ey - dy * ex
+      if (!cross) continue
+      const [ox, oy] = [a[0] - start[0], a[1] - start[1]]
+      const t = (ox * ey - oy * ex) / cross
+      const u = (ox * dy - oy * dx) / cross
+      if (t > 0 && t < 1 && u >= 0 && u <= 1) cuts.push(t)
+    }
+    cuts.sort((a, b) => a - b)
+    for (const [j, to] of cuts.slice(1).entries()) {
+      const from = cuts[j]
+      if (from === to) continue
+      if (inside(at((from + to) / 2))) {
+        if (!piece.length) piece.push(at(from))
+        piece.push(at(to))
+      } else if (piece.length) {
+        pieces.push(piece)
+        piece = []
+      }
+    }
+  }
+  if (piece.length) pieces.push(piece)
+  return pieces
+}
+
+const main = /^(motorway|trunk|primary|secondary|tertiary|unclassified)$/
+// Residential streets here are staff housing, except the Dog Canyon entrance.
+// OSM's Butterfield Trail is the gated 4WD route to Williams Ranch.
+export function visitorRoad(t: Way['tags']) {
+  if (
+    [t.access, t.motor_vehicle].some((v) =>
+      /^(no|private|permissive|forestry)$/.test(v ?? ''),
+    )
+  )
+    return false
+  return (
+    main.test(t.highway) ||
+    t.name === 'Dog Canyon Road' ||
+    (t.highway === 'service' && !t.service && t.name !== 'Butterfield Trail')
+  )
+}
+
+// Roads without a surface tag stay in the default color.
+export const unpaved = (t: Way['tags']) =>
+  /^(unpaved|compacted|gravel|fine_gravel|pebblestone|rock|dirt|earth|ground|sand|mud|grass|cinder)$/.test(
+    t.surface ?? '',
+  )
+
+if (import.meta.main) {
+  const slug = process.argv[2]
+  if (!/^[a-z0-9-]+$/.test(slug || ''))
+    throw Error('Usage: npm run roads -- guadalupe-mountains')
+  const dir = 'public/parks/' + slug + '/'
+  const boundary = JSON.parse(readFileSync(dir + 'boundary.geojson', 'utf8'))
+  const rings: Point[][] = boundary.features.flatMap(
+    (f: { geometry: { type: string; coordinates: never[] } }) =>
+      f.geometry.type === 'Polygon'
+        ? f.geometry.coordinates
+        : f.geometry.coordinates.flat(),
+  )
+  const xs = rings.flat().map((p) => p[0]),
+    ys = rings.flat().map((p) => p[1])
+  const box = [
+    Math.min(...ys),
+    Math.min(...xs),
+    Math.max(...ys),
+    Math.max(...xs),
+  ]
+  const res = await fetch('https://overpass-api.de/api/interpreter', {
+    method: 'POST',
+    headers: { 'User-Agent': 'Parkside/1.0 (local park guide)' },
+    body: new URLSearchParams({
+      data: `[out:json][timeout:90];way[highway](${box});out tags geom;`,
+    }),
+  })
+  if (!res.ok) throw Error('Overpass ' + res.status)
+  const { elements, remark } = (await res.json()) as {
+    elements: Way[]
+    remark?: string
+  }
+  if (remark) throw Error(remark)
+  const roads = elements.filter((w) => visitorRoad(w.tags))
+  const uses = new Map<string, number>()
+  const nodes = (w: Way) => new Set(w.geometry.map((p) => p.lat + ',' + p.lon))
+  for (const w of roads)
+    for (const n of nodes(w)) uses.set(n, (uses.get(n) ?? 0) + 1)
+  const features = roads
+    // Unnamed service roads that meet no other visitor road are ranch or utility spurs.
+    .filter(
+      (w) =>
+        w.tags.highway !== 'service' ||
+        w.tags.name ||
+        [...nodes(w)].some((n) => uses.get(n)! > 1),
+    )
+    .flatMap((w) => {
+      const coordinates = clip(
+        w.geometry.map((p): Point => [p.lon, p.lat]),
+        rings,
+      ).map((l) => l.map((p) => p.map((n) => +n.toFixed(6))))
+      return coordinates.length
+        ? [
+            {
+              type: 'Feature',
+              properties: {
+                name: w.tags.name ?? null,
+                minor: w.tags.highway === 'service',
+                unpaved: unpaved(w.tags),
+              },
+              geometry: { type: 'MultiLineString', coordinates },
+            },
+          ]
+        : []
+    })
+  if (!features.length) throw Error('No roads found')
+  writeFileSync(
+    dir + 'roads.geojson',
+    JSON.stringify({ type: 'FeatureCollection', features }) + '\n',
+  )
+  console.log(slug, features.length, 'road segments')
+}

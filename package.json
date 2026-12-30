@@ -12,6 +12,7 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "ingest": "node src/ingest.mts",
+    "roads": "node src/roads.mts",
     "test:browser": "playwright test"
   },
   "dependencies": {
