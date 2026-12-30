@@ -1,0 +1,786 @@
+{
+  "schemaVersion": 1,
+  "slug": "yosemite",
+  "code": "yose",
+  "name": "Yosemite",
+  "officialName": "Yosemite National Park",
+  "region": "Sierra Nevada, California · USA",
+  "timeZone": "America/Los_Angeles",
+  "locator": [
+    6,
+    -119.584,
+    37.746
+  ],
+  "heroAlt": "Illustrated granite valley with El Capitan, a tall waterfall and Half Dome above a green meadow and river",
+  "locatorAlt": "Contiguous United States with California highlighted and the park marked in the Sierra Nevada",
+  "overview": "Glaciers carved Yosemite Valley and left granite walls more than 3,000 feet high. Waterfalls pour over the cliffs in spring, giant sequoias grow to the south, and high meadows open when the snow melts.",
+  "stay": "3–4 days",
+  "reason": "Give yourself two days for the Valley’s waterfalls and trails. In summer and early fall, add Glacier Point and Tuolumne Meadows. Snow closes both roads for the rest of the year.",
+  "places": [
+    {
+      "id": "falls",
+      "name": "Yosemite Falls",
+      "lat": 37.750018,
+      "lng": -119.59556,
+      "note": "A 2,425-foot waterfall, fullest in spring",
+      "side": "above",
+      "icon": "falls"
+    },
+    {
+      "id": "elcap",
+      "name": "El Capitan",
+      "lat": 37.734,
+      "lng": -119.6377,
+      "note": "A granite wall over 3,000 feet high",
+      "side": "above",
+      "icon": "elcap"
+    },
+    {
+      "id": "halfdome",
+      "name": "Half Dome",
+      "lat": 37.746,
+      "lng": -119.5332,
+      "note": "The Valley’s best-known granite dome",
+      "side": "right",
+      "icon": "halfdome"
+    },
+    {
+      "id": "bridalveil",
+      "name": "Bridalveil Fall",
+      "lat": 37.717593,
+      "lng": -119.64829,
+      "note": "A 620-foot fall near the Valley entrance",
+      "side": "below",
+      "icon": "bridalveil"
+    },
+    {
+      "id": "tunnel",
+      "name": "Tunnel View",
+      "lat": 37.715533,
+      "lng": -119.67687,
+      "note": "The classic view into Yosemite Valley",
+      "side": "left",
+      "icon": "tunnel"
+    },
+    {
+      "id": "mirror",
+      "name": "Mirror Lake",
+      "lat": 37.746913,
+      "lng": -119.55091,
+      "note": "A seasonal lake below Half Dome",
+      "side": "above",
+      "icon": "mirror"
+    },
+    {
+      "id": "vernal",
+      "name": "Vernal Fall",
+      "lat": 37.7274,
+      "lng": -119.5437,
+      "note": "Steep granite steps beside the spray",
+      "side": "right",
+      "icon": "vernal"
+    },
+    {
+      "id": "glacier",
+      "name": "Glacier Point",
+      "lat": 37.730665,
+      "lng": -119.57378,
+      "note": "An overlook 3,214 feet above the Valley",
+      "side": "below",
+      "icon": "glacier"
+    },
+    {
+      "id": "sentinel",
+      "name": "Sentinel Dome",
+      "lat": 37.7231,
+      "lng": -119.5844,
+      "note": "A granite dome with views all around",
+      "side": "below",
+      "icon": "sentinel"
+    },
+    {
+      "id": "grove",
+      "name": "Mariposa Grove",
+      "lat": 37.501594,
+      "lng": -119.61087,
+      "note": "Over 500 mature giant sequoias",
+      "side": "below",
+      "icon": "grove"
+    },
+    {
+      "id": "tuolumne",
+      "name": "Tuolumne Meadows",
+      "lat": 37.875122,
+      "lng": -119.36149,
+      "note": "Wide meadows in the high country",
+      "side": "above",
+      "icon": "tuolumne"
+    },
+    {
+      "id": "hetch",
+      "name": "Hetch Hetchy",
+      "lat": 37.946499,
+      "lng": -119.78749,
+      "note": "A quiet reservoir with spring waterfalls",
+      "side": "above",
+      "icon": "hetch"
+    },
+    {
+      "id": "welcome",
+      "name": "Yosemite Valley Welcome Center",
+      "lat": 37.746508,
+      "lng": -119.584449,
+      "note": "Rangers, maps and trip advice",
+      "side": "below",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Yosemite Valley Welcome Center",
+      "lat": 37.746508,
+      "lng": -119.584449,
+      "capacity": 140,
+      "accessible": 9,
+      "center": "Yosemite Valley Welcome Center"
+    },
+    {
+      "name": "Yosemite Falls Parking",
+      "lat": 37.740587,
+      "lng": -119.601858,
+      "capacity": 300,
+      "accessible": 9
+    },
+    {
+      "name": "Valley Trailhead Parking",
+      "lat": 37.734967,
+      "lng": -119.566518,
+      "capacity": 190,
+      "accessible": 0
+    },
+    {
+      "name": "Bridalveil Fall Parking",
+      "lat": 37.716668,
+      "lng": -119.65189,
+      "capacity": 84,
+      "accessible": 4
+    },
+    {
+      "name": "Tunnel View Parking",
+      "lat": 37.715533,
+      "lng": -119.67687,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Glacier Point Parking",
+      "lat": 37.726955,
+      "lng": -119.575298,
+      "capacity": 195,
+      "accessible": 8
+    },
+    {
+      "name": "Sentinel Dome Parking",
+      "lat": 37.712551,
+      "lng": -119.58634,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Mariposa Grove Welcome Plaza",
+      "lat": 37.506623,
+      "lng": -119.629245,
+      "capacity": 304,
+      "accessible": 10
+    },
+    {
+      "name": "Tuolumne Meadows Parking",
+      "lat": 37.871567,
+      "lng": -119.374178,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Olmsted Point Parking",
+      "lat": 37.810666,
+      "lng": -119.48555,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Tenaya Lake Parking",
+      "lat": 37.833197,
+      "lng": -119.46452,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Hetch Hetchy Parking",
+      "lat": 37.946304,
+      "lng": -119.787744,
+      "capacity": 80,
+      "accessible": 0
+    }
+  ],
+  "parkingChecked": "2026-12-29",
+  "parkingSource": "https://www.nps.gov/yose/planyourvisit/parking.htm",
+  "activities": [
+    {
+      "id": "welcome",
+      "title": "Yosemite Valley Welcome Center",
+      "place": "welcome",
+      "lot": "Yosemite Valley Welcome Center",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 540,
+        "end": 1020,
+        "label": "Welcome center · daily 9 AM–5 PM",
+        "source": "https://www.nps.gov/yose/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "lowerfall",
+      "title": "Lower Yosemite Fall",
+      "place": "falls",
+      "lot": "Yosemite Falls Parking",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "meters": 1600,
+      "ascent": 15,
+      "terrain": "Mostly paved loop to the base of the fall"
+    },
+    {
+      "id": "columbia",
+      "title": "Columbia Rock",
+      "place": "falls",
+      "lot": "Yosemite Falls Parking",
+      "minutes": 150,
+      "difficulty": "Medium",
+      "meters": 3200,
+      "ascent": 305,
+      "terrain": "Dozens of switchbacks to a Valley overlook",
+      "safety": {
+        "note": "Start early in summer. The trail is hot and has no water.",
+        "source": "https://www.nps.gov/yose/planyourvisit/yosemitefallstrail.htm"
+      }
+    },
+    {
+      "id": "upperfall",
+      "title": "Top of Yosemite Falls",
+      "place": "falls",
+      "lot": "Yosemite Falls Parking",
+      "minutes": 420,
+      "difficulty": "Tough",
+      "meters": 11600,
+      "ascent": 823,
+      "terrain": "Long, steep climb with loose rock",
+      "safety": {
+        "note": "Carry 4 liters of water, start early and stay out of the creek above the fall.",
+        "source": "https://www.nps.gov/yose/planyourvisit/yosemitefallstrail.htm"
+      }
+    },
+    {
+      "id": "elcap",
+      "title": "El Capitan Meadow",
+      "place": "elcap",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Watch for climbers on the wall from the meadow"
+    },
+    {
+      "id": "cooks",
+      "title": "Cook’s Meadow loop",
+      "place": "halfdome",
+      "lot": "Yosemite Valley Welcome Center",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "meters": 1600,
+      "ascent": null,
+      "terrain": "Flat loop with views of Half Dome and Yosemite Falls"
+    },
+    {
+      "id": "bridalveil",
+      "title": "Bridalveil Fall",
+      "place": "bridalveil",
+      "lot": "Bridalveil Fall Parking",
+      "drive": {
+        "minutes": 15,
+        "from": "Yosemite Valley",
+        "road": "Wawona Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 40,
+      "difficulty": "Casual",
+      "meters": 800,
+      "ascent": 24,
+      "terrain": "Short paved walk. Expect spray in spring"
+    },
+    {
+      "id": "tunnel",
+      "title": "Tunnel View",
+      "place": "tunnel",
+      "lot": "Tunnel View Parking",
+      "drive": {
+        "minutes": 20,
+        "from": "Yosemite Valley",
+        "road": "Wawona Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 20,
+      "difficulty": "Casual",
+      "terrain": "Overlook beside the parking area"
+    },
+    {
+      "id": "mirror",
+      "title": "Mirror Lake",
+      "place": "mirror",
+      "lot": "Valley Trailhead Parking",
+      "minutes": 75,
+      "difficulty": "Casual",
+      "meters": 3200,
+      "ascent": 30,
+      "terrain": "Paved service road from shuttle stop 17. The lake is often dry by late summer"
+    },
+    {
+      "id": "footbridge",
+      "title": "Vernal Fall footbridge",
+      "place": "vernal",
+      "lot": "Valley Trailhead Parking",
+      "minutes": 90,
+      "difficulty": "Medium",
+      "meters": 2600,
+      "ascent": 120,
+      "terrain": "Steep paved path. Walk or take the shuttle to Happy Isles",
+      "safety": {
+        "note": "Granite steps can be wet, icy and crowded. Stay on the trail and out of the river.",
+        "source": "https://www.nps.gov/yose/planyourvisit/vernalnevadatrail.htm"
+      }
+    },
+    {
+      "id": "vernal",
+      "title": "Top of Vernal Fall",
+      "place": "vernal",
+      "lot": "Valley Trailhead Parking",
+      "minutes": 180,
+      "difficulty": "Tough",
+      "meters": 3900,
+      "ascent": 300,
+      "terrain": "Over 600 granite steps on the Mist Trail. Winter hikers use another route",
+      "safety": {
+        "note": "Granite steps can be wet, icy and crowded. Stay on the trail and out of the river.",
+        "source": "https://www.nps.gov/yose/planyourvisit/vernalnevadatrail.htm"
+      }
+    },
+    {
+      "id": "nevada",
+      "title": "Top of Nevada Fall",
+      "place": "vernal",
+      "lot": "Valley Trailhead Parking",
+      "minutes": 330,
+      "difficulty": "Tough",
+      "meters": 8700,
+      "ascent": 610,
+      "terrain": "Steep, rocky switchbacks past two waterfalls",
+      "safety": {
+        "note": "Granite steps can be wet, icy and crowded. Stay on the trail and out of the river.",
+        "source": "https://www.nps.gov/yose/planyourvisit/vernalnevadatrail.htm"
+      }
+    },
+    {
+      "id": "glacier",
+      "title": "Glacier Point",
+      "place": "glacier",
+      "lot": "Glacier Point Parking",
+      "drive": {
+        "minutes": 60,
+        "from": "Yosemite Valley",
+        "road": "Glacier Point Road",
+        "source": "https://www.nps.gov/places/000/glacier-point.htm"
+      },
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Short paved walk to the overlook. A shuttle may be required when parking fills",
+      "season": {
+        "from": 6,
+        "to": 10,
+        "note": "Snow closes Glacier Point Road from about November to late May."
+      }
+    },
+    {
+      "id": "sentinel",
+      "title": "Sentinel Dome",
+      "place": "sentinel",
+      "lot": "Sentinel Dome Parking",
+      "drive": {
+        "minutes": 50,
+        "from": "Yosemite Valley",
+        "road": "Glacier Point Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 90,
+      "difficulty": "Medium",
+      "meters": 3200,
+      "ascent": 120,
+      "terrain": "Easy trail with a short scramble to the top",
+      "safety": {
+        "note": "Stay off domes during thunderstorms.",
+        "source": "https://www.nps.gov/yose/planyourvisit/glacierhikes.htm"
+      },
+      "season": {
+        "from": 6,
+        "to": 10,
+        "note": "Snow closes Glacier Point Road from about November to late May."
+      }
+    },
+    {
+      "id": "grove",
+      "title": "Grizzly Giant loop",
+      "place": "grove",
+      "lot": "Mariposa Grove Welcome Plaza",
+      "drive": {
+        "minutes": 65,
+        "from": "Yosemite Valley",
+        "road": "Wawona Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 150,
+      "difficulty": "Medium",
+      "meters": 3200,
+      "ascent": 90,
+      "terrain": "Forest loop past the Grizzly Giant and California Tunnel Tree. Includes shuttle time",
+      "season": {
+        "from": 5,
+        "to": 10,
+        "note": "The shuttle stops from about November to mid-April. Without it, the walk adds 4 miles."
+      }
+    },
+    {
+      "id": "soda",
+      "title": "Soda Springs",
+      "place": "tuolumne",
+      "lot": "Tuolumne Meadows Parking",
+      "drive": {
+        "minutes": 110,
+        "from": "Yosemite Valley",
+        "road": "Tioga Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 75,
+      "difficulty": "Casual",
+      "meters": 2300,
+      "ascent": null,
+      "terrain": "Mostly flat meadow walk to a historic lodge",
+      "season": {
+        "from": 6,
+        "to": 10,
+        "note": "Snow closes Tioga Road from about November to late May or June."
+      }
+    },
+    {
+      "id": "olmsted",
+      "title": "Olmsted Point",
+      "place": "tuolumne",
+      "lot": "Olmsted Point Parking",
+      "drive": {
+        "minutes": 90,
+        "from": "Yosemite Valley",
+        "road": "Tioga Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 25,
+      "difficulty": "Casual",
+      "terrain": "Roadside view of Half Dome and Tenaya Lake",
+      "season": {
+        "from": 6,
+        "to": 10,
+        "note": "Snow closes Tioga Road from about November to late May or June."
+      }
+    },
+    {
+      "id": "tenaya",
+      "title": "Tenaya Lake",
+      "place": "tuolumne",
+      "lot": "Tenaya Lake Parking",
+      "drive": {
+        "minutes": 95,
+        "from": "Yosemite Valley",
+        "road": "Tioga Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Lakeshore stop among granite domes",
+      "season": {
+        "from": 6,
+        "to": 10,
+        "note": "Snow closes Tioga Road from about November to late May or June."
+      }
+    },
+    {
+      "id": "wapama",
+      "title": "Wapama Falls",
+      "place": "hetch",
+      "lot": "Hetch Hetchy Parking",
+      "drive": {
+        "minutes": 75,
+        "from": "Yosemite Valley",
+        "road": "Hetch Hetchy Road",
+        "source": "https://www.nps.gov/yose/planyourvisit/hh.htm"
+      },
+      "minutes": 180,
+      "difficulty": "Medium",
+      "meters": 8000,
+      "ascent": 155,
+      "terrain": "Rolling trail across the dam and along the reservoir",
+      "safety": {
+        "note": "Turn back if water is flowing over the footbridges. Watch for rattlesnakes.",
+        "source": "https://www.nps.gov/yose/planyourvisit/hetchhetchy.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "welcome-lowerfall-cooks",
+      "title": "First look at the Valley",
+      "halfDay": true,
+      "days": [
+        [
+          "welcome",
+          "lowerfall",
+          "cooks"
+        ]
+      ]
+    },
+    {
+      "id": "tunnel-bridalveil",
+      "title": "Tunnel View and Bridalveil",
+      "halfDay": true,
+      "days": [
+        [
+          "tunnel",
+          "bridalveil",
+          "elcap"
+        ]
+      ]
+    },
+    {
+      "id": "footbridge",
+      "title": "Vernal Fall morning",
+      "halfDay": true,
+      "days": [
+        [
+          "footbridge"
+        ]
+      ]
+    },
+    {
+      "id": "valley-classics",
+      "title": "Valley classics",
+      "halfDay": false,
+      "days": [
+        [
+          "tunnel",
+          "bridalveil",
+          "lowerfall",
+          "cooks"
+        ]
+      ]
+    },
+    {
+      "id": "vernal-mirror",
+      "title": "Mist Trail and Mirror Lake",
+      "halfDay": false,
+      "days": [
+        [
+          "vernal",
+          "mirror"
+        ]
+      ]
+    },
+    {
+      "id": "nevada",
+      "title": "Two waterfall climb",
+      "halfDay": false,
+      "days": [
+        [
+          "nevada"
+        ]
+      ]
+    },
+    {
+      "id": "glacier-day",
+      "title": "Glacier Point and Sentinel Dome",
+      "halfDay": false,
+      "days": [
+        [
+          "sentinel",
+          "glacier",
+          "tunnel"
+        ]
+      ]
+    },
+    {
+      "id": "valley-two",
+      "title": "Two easy Valley days",
+      "halfDay": false,
+      "days": [
+        [
+          "tunnel",
+          "bridalveil",
+          "elcap",
+          "lowerfall"
+        ],
+        [
+          "welcome",
+          "cooks",
+          "mirror"
+        ]
+      ]
+    },
+    {
+      "id": "valley-then-vernal",
+      "title": "Valley views and the Mist Trail",
+      "halfDay": false,
+      "days": [
+        [
+          "tunnel",
+          "bridalveil",
+          "lowerfall"
+        ],
+        [
+          "vernal",
+          "cooks"
+        ]
+      ]
+    },
+    {
+      "id": "valley-then-glacier",
+      "title": "Valley floor to Glacier Point",
+      "halfDay": false,
+      "days": [
+        [
+          "bridalveil",
+          "lowerfall",
+          "cooks"
+        ],
+        [
+          "sentinel",
+          "glacier"
+        ]
+      ]
+    },
+    {
+      "id": "valley-vernal-hetch",
+      "title": "Waterfalls and Hetch Hetchy",
+      "halfDay": false,
+      "days": [
+        [
+          "tunnel",
+          "bridalveil",
+          "lowerfall",
+          "cooks"
+        ],
+        [
+          "vernal",
+          "mirror"
+        ],
+        [
+          "wapama"
+        ]
+      ]
+    },
+    {
+      "id": "valley-glacier-tuolumne",
+      "title": "Valley to the high country",
+      "halfDay": false,
+      "days": [
+        [
+          "tunnel",
+          "bridalveil",
+          "lowerfall"
+        ],
+        [
+          "sentinel",
+          "glacier"
+        ],
+        [
+          "olmsted",
+          "tenaya",
+          "soda"
+        ]
+      ]
+    },
+    {
+      "id": "valley-four",
+      "title": "Four days without the high roads",
+      "halfDay": false,
+      "days": [
+        [
+          "tunnel",
+          "bridalveil",
+          "elcap"
+        ],
+        [
+          "welcome",
+          "lowerfall",
+          "cooks",
+          "mirror"
+        ],
+        [
+          "vernal"
+        ],
+        [
+          "wapama"
+        ]
+      ]
+    },
+    {
+      "id": "grand-four",
+      "title": "Sequoias, summits and meadows",
+      "halfDay": false,
+      "days": [
+        [
+          "tunnel",
+          "bridalveil",
+          "lowerfall",
+          "cooks"
+        ],
+        [
+          "vernal",
+          "mirror"
+        ],
+        [
+          "glacier",
+          "sentinel"
+        ],
+        [
+          "olmsted",
+          "tenaya",
+          "soda"
+        ]
+      ]
+    },
+    {
+      "id": "grove-day",
+      "title": "Mariposa Grove and Tunnel View",
+      "halfDay": false,
+      "days": [
+        [
+          "grove",
+          "tunnel"
+        ]
+      ]
+    }
+  ]
+}
