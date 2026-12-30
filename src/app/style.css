@@ -107,7 +107,7 @@ button:disabled {
   border: 1px solid #bed0cb;
 }
 #landmarks img {
-  width: 30%;
+  width: 100%;
   /* Holds the space until the picture loads. */
   aspect-ratio: auto 100 / 62;
 }

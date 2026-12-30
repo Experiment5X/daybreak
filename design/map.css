@@ -6,7 +6,7 @@
 #map #reset{position:absolute;top:14px;right:14px;z-index:500;padding:10px 16px;
   box-shadow:0 1px 6px #1233;border-radius:8px;font-size:14px;font-weight:600}
 #landmarks{display:grid;gap:6px}
-#map #landmarks button{display:flex;align-items:center;text-align:left;gap:14px;border-radius:12px;
+#map #landmarks button{display:grid;grid-template-columns:30% minmax(0,1fr);align-items:center;text-align:left;gap:14px;border-radius:12px;
   padding:14px;color:#53635e;font-size:14px;line-height:1.4}
 #landmarks svg{flex:none;width:30%}
 #landmarks b{display:block;color:#172622;font-size:18px;letter-spacing:-.5px;margin-bottom:4px}
