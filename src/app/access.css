@@ -1,0 +1,67 @@
+#terrain .leaflet-tile-pane {
+  filter: saturate(0.68) sepia(0.11);
+}
+#terrain .pin .above {
+  bottom: 21px;
+}
+#terrain .pin .below {
+  top: 21px;
+}
+#terrain .pin .left {
+  left: -22px;
+}
+#terrain .pin .right {
+  left: 32px;
+}
+.access-badge,
+.legend,
+.legend span {
+  display: flex;
+  align-items: center;
+}
+.access-badge {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  border-radius: 8px;
+  background: white;
+  padding: 2px;
+  gap: 2px;
+  box-shadow: 0 1px 4px #17362e40;
+}
+.access-badge :is(i, b),
+.legend :is(i, b) {
+  display: grid;
+  place-items: center;
+  min-width: 21px;
+  padding: 0 4px;
+  box-sizing: border-box;
+  height: 21px;
+  color: white;
+  border-radius: 5px;
+  background: #25568a;
+  font: 700 13px Arial;
+}
+.access-badge i,
+.legend i {
+  background: #11604e;
+  font: italic 700 18px Georgia;
+}
+.access:is(:focus-visible, :hover, .chosen) .access-badge {
+  outline: 3px solid #d56e2c;
+}
+.legend {
+  margin-top: 12px;
+  gap: 18px;
+  font-size: 13px;
+  color: #34504a;
+}
+.legend span {
+  gap: 6px;
+}
+#map .bar button {
+  font-size: 14px;
+}
+#map .bar .tools {
+  gap: 6px;
+}

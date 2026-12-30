@@ -37,19 +37,19 @@
     },
     {
       "id": "house",
-      "name": "Pine Springs",
+      "name": "Pine Springs Visitor Center",
       "lat": 31.89341,
       "lng": -104.82262,
-      "note": "Visitor center and the Pinery Trail",
+      "note": "Visitor center access · 47 parking spaces",
       "side": "right",
       "icon": "house"
     },
     {
       "id": "canyon",
-      "name": "McKittrick Canyon",
+      "name": "McKittrick Canyon Visitor Center",
       "lat": 31.97728,
       "lng": -104.75208,
-      "note": "Trailhead for canyon walks and fossils",
+      "note": "Visitor center access · 40 parking spaces",
       "side": "below",
       "icon": "canyon"
     },
@@ -110,7 +110,8 @@
       "lat": 31.97728,
       "lng": -104.75208,
       "capacity": 40,
-      "accessible": 4
+      "accessible": 4,
+      "center": "McKittrick Canyon Visitor Center"
     },
     {
       "name": "Pine Springs Trailhead",
@@ -124,7 +125,8 @@
       "lat": 31.89341,
       "lng": -104.82262,
       "capacity": 47,
-      "accessible": 3
+      "accessible": 3,
+      "center": "Pine Springs Visitor Center"
     },
     {
       "name": "Pinery Parking Area",

@@ -40,6 +40,7 @@ export default function Explorer({
           .then(({ init }) => {
             if (stop) return
             instance = init(node, p, (id) => {
+              toggle(/^lot\d+$/.test(id))
               set(id)
               document
                 .getElementById('row-' + id)
@@ -65,7 +66,7 @@ export default function Explorer({
     }
   }, [focus])
   useEffect(() => {
-    controller?.render(parking, active, route)
+    controller?.render(active, route)
   }, [controller, parking, active, route, focus])
   return (
     <section id="map">
@@ -73,14 +74,38 @@ export default function Explorer({
         <h2>
           {parking ? 'Parking' : 'Landmarks'} ({rows.length})
         </h2>
-        <button
-          onClick={() => {
-            toggle(!parking)
-            set('')
-          }}
-        >
-          {parking ? 'Show landmarks' : 'Parking lots'}
-        </button>
+        <div className="tools">
+          {p.parking
+            .filter((l) => l.center)
+            .map((lot) => (
+              <button
+                key={lot.name}
+                onClick={() => {
+                  toggle(true)
+                  set('lot' + p.parking.indexOf(lot))
+                  frame.current?.scrollIntoView({ block: 'nearest' })
+                }}
+              >
+                {lot.center}
+              </button>
+            ))}
+          <button
+            onClick={() => {
+              toggle(!parking)
+              set('')
+            }}
+          >
+            {parking ? 'Show landmarks' : 'Parking lots'}
+          </button>
+        </div>
+      </div>
+      <div className="legend">
+        <span>
+          <i>i</i> Visitor center access
+        </span>
+        <span>
+          <b>P</b> Parking
+        </span>
       </div>
       {parking && (
         <p>

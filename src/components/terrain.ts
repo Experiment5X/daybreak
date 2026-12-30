@@ -1,3 +1,4 @@
+import { accessLayer } from './access'
 import * as L from 'leaflet'
 import type { FeatureCollection, Polygon, MultiPolygon } from 'geojson'
 import type { Park } from '../schema'
@@ -10,12 +11,18 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
     scrollWheelZoom: false,
     zoomSnap: 0.25,
     minZoom: 6,
-    maxZoom: 16,
+    maxZoom: 17,
   })
   const layer = L.layerGroup().addTo(map)
   L.tileLayer(
     'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',
     {
+      // Render 256px source tiles at 128 CSS pixels for finer terrain detail.
+      tileSize: 128,
+      zoomOffset: 1,
+      maxZoom: 17,
+      keepBuffer: 1,
+      updateWhenIdle: true,
       attribution: 'Tiles © Esri, USGS, National Geographic, GIS community',
     },
   ).addTo(map)
@@ -64,26 +71,23 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
       if (!controller.signal.aborted)
         map.attributionControl.addAttribution('Boundary unavailable')
     })
-  const layout = () => arrangeLabels(node.parentElement!)
-  map.on('moveend zoomend', layout)
+  const drawLots = accessLayer(map, p, pick)
+  const layout = () => {
+    drawLots(selected)
+    arrangeLabels(node.parentElement!)
+  }
+  map.on('zoomend', layout)
+  map.on('moveend', () => arrangeLabels(node.parentElement!))
   const observer = new ResizeObserver(() => {
     map.invalidateSize()
     if (!selected) reset()
     layout()
   })
   observer.observe(node)
-  function render(parking: boolean, active: string, route: string[]) {
+  function render(active: string, route: string[]) {
     selected = active
     layer.clearLayers()
-    const rows = parking
-      ? p.parking.map((x, i) => ({
-          ...x,
-          id: 'lot' + i,
-          icon: '',
-          side: 'below',
-        }))
-      : p.places
-    for (const row of rows) {
+    for (const row of p.places) {
       const content = document.createElement('span')
       content.className = row.side
       if (row.icon) {
@@ -93,13 +97,11 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
         content.append(img)
       }
       const label = document.createElement('b')
-      label.textContent = parking
-        ? 'P · ' + ('capacity' in row ? (row.capacity ?? '?') : '') + ' spaces'
-        : row.name
+      label.textContent = row.name
       content.append(label)
       const n = route.indexOf(row.id)
       const dot = document.createElement('em')
-      dot.textContent = parking ? 'P' : n >= 0 ? String(n + 1) : ''
+      dot.textContent = n >= 0 ? String(n + 1) : ''
       const icon = L.divIcon({
         className:
           'pin' +
@@ -120,6 +122,8 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
       marker.on('click', () => pick(row.id))
       if (active === row.id) map.setView(row, 15, { animate: false })
     }
+    const lot = p.parking.find((_, i) => active === 'lot' + i)
+    if (lot) map.setView(lot, 16, { animate: false })
     if (!active) reset()
     layout()
   }

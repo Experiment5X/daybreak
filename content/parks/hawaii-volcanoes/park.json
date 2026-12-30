@@ -94,7 +94,7 @@
       "name": "Kīlauea Visitor Center",
       "lat": 19.429496,
       "lng": -155.257103,
-      "note": "Visitor information near the crater rim",
+      "note": "Visitor center access · 38 parking spaces",
       "side": "above",
       "icon": "house"
     }
@@ -105,7 +105,8 @@
       "lat": 19.429496,
       "lng": -155.257103,
       "capacity": 38,
-      "accessible": 1
+      "accessible": 1,
+      "center": "Kīlauea Visitor Center"
     },
     {
       "name": "Uēkahuna Parking",

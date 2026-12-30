@@ -14,6 +14,7 @@ const place = z.object({
   icon: id,
 })
 const lot = z.object({
+  center: text.optional(),
   name: text,
   lat,
   lng,
