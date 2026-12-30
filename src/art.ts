@@ -1,5 +1,6 @@
+import { extraArt } from "./extra-art"
 import { islandArt } from "./island-art"
-const drawings: Record<string,string> = {
+const drawings: Record<string,string> = { ...extraArt,
   peak: `<path fill="#efb569" d="M4 53L28 27 36 31 52 6 64 24 69 22 94 53Z"/>
   <path fill="#b85e39" d="M52 6L46 30 55 25 45 48 75 47 62 33 64 24Z"/>
   <path fill="#fff1cc" d="M52 6L40 25 50 21 54 25 60 18Z"/>`,

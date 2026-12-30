@@ -1,3 +1,4 @@
+import { arrangeLabels } from './labels'
 import { shadeOutside } from './boundary'
 import * as L from 'leaflet'
 import { illustration } from './art'
@@ -10,7 +11,9 @@ L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map
   attribution:'Tiles © Esri, USGS, National Geographic, GIS community'
 }).addTo(map)
 
-const list = document.querySelector('#landmarks')!
+const list = document.querySelector<HTMLElement>('#landmarks')!
+document.querySelector('#map h2')!.textContent = `Landmarks (${places.length})`
+const layout = () => arrangeLabels(map.getContainer().parentElement!)
 const bounds = shadeOutside(map,volcanoes)
 function overview() {
   map.fitBounds(bounds,volcanoes ? {paddingTopLeft:[32,96],paddingBottomRight:[62,92],animate:false} : {paddingTopLeft:[24,36],paddingBottomRight:[96,110],animate:false})
@@ -27,7 +30,9 @@ const items = places.map(place => {
     html:`<span class="${place.side}">${art}<b>${place.name}</b></span>`
   })
   const marker = L.marker(place,{icon,title:place.name}).addTo(map)
-  marker.getElement()?.setAttribute('aria-label',place.name)
+  const pin = marker.getElement()!
+  pin.setAttribute('aria-label',place.name)
+  pin.dataset.side = place.side
   function select() {
     for (const item of items) {
       const active = item.button === button
@@ -35,9 +40,13 @@ const items = places.map(place => {
       item.marker.getElement()?.classList.toggle('chosen',active)
       item.marker.setZIndexOffset(active ? 1000 : 0)
     }
-    map.setView(place,14)
+    map.setView(place,15)
+    layout()
   }
-  marker.on('click',select)
+  marker.on('click',()=>{
+    select()
+    button.scrollIntoView({block:'nearest'})
+  })
   button.onclick = () => {
     select()
     map.getContainer().scrollIntoView({block:'nearest'})
@@ -51,6 +60,10 @@ document.querySelector<HTMLButtonElement>('#reset')!.onclick = () => {
     marker.setZIndexOffset(0)
   }
   overview()
+  list.scrollTop=0
+  layout()
 }
 map.on('resize',overview)
 new ResizeObserver(() => map.invalidateSize()).observe(map.getContainer())
+map.on('moveend zoomend',layout)
+layout()
