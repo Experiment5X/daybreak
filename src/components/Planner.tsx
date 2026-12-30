@@ -1,5 +1,5 @@
 import { usePlan } from './usePlan'
-import { levels, difficulty, duration, closed } from '../plan'
+import { levels, difficulty, duration, closure, shut } from '../plan'
 import Day, { type Inputs } from './Day'
 export default function Planner(
   props: Inputs & { route: (ids: string[]) => void },
@@ -21,12 +21,21 @@ export default function Planner(
     select,
     save,
   } = usePlan(p, route)
-  const available = p.trips.filter(
-    (t) =>
-      duration(t) === stay &&
-      (!level || difficulty(p, t) === level) &&
-      !t.days.flat().some((id) => closed(p, id, alerts)),
+  const matching = p.trips.filter(
+    (t) => duration(t) === stay && (!level || difficulty(p, t) === level),
   )
+  const available = matching.filter(
+    (t) => !t.days.flat().some((id) => closure(p, id, alerts)),
+  )
+  const hidden = matching.length - available.length
+  const parkClosed = shut(p, alerts)
+  const causes = parkClosed
+    ? [parkClosed]
+    : alerts.filter((a) =>
+        matching.some((t) =>
+          t.days.flat().some((id) => closure(p, id, alerts) === a),
+        ),
+      )
   return (
     <section id="stay">
       <h2>Trip ideas</h2>
@@ -97,7 +106,32 @@ export default function Planner(
           </button>
         ))}
       </div>
-      {!available.length && (
+      {causes.length > 0 && (
+        <p className="warn">
+          {parkClosed
+            ? 'The park is reported closed, so trip ideas are hidden.'
+            : hidden +
+              (hidden === 1 ? ' trip is' : ' trips are') +
+              ' hidden because of a reported closure.'}
+          {causes.map((a) => (
+            <span key={a.title}>
+              {' '}
+              <a
+                href={
+                  a.url.startsWith('https://')
+                    ? a.url
+                    : 'https://www.nps.gov/' +
+                      p.code +
+                      '/planyourvisit/conditions.htm'
+                }
+              >
+                {a.title} ↗
+              </a>
+            </span>
+          ))}
+        </p>
+      )}
+      {!matching.length && !parkClosed && (
         <p>No matching trips. Try another stay or select all levels.</p>
       )}
       <span role="status">{message}</span>

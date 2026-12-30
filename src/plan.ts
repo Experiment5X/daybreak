@@ -107,20 +107,26 @@ function parkWide(p: Park, title: string) {
     `^(the )?(entire |whole |all of )?(the )?(${name})( is| will be| remains| temporarily| currently)*[ -]*(wide )?(closed|closure|closing)`,
   ).test(plain(title))
 }
-export function closed(
-  p: Park,
-  id: string,
-  alerts: { title: string; category: string }[],
-) {
+type Notice = { title: string; category: string }
+export function shut<T extends Notice>(p: Park, alerts: T[]) {
+  return alerts.find(
+    (a) => a.category === 'Park Closure' && parkWide(p, a.title),
+  )
+}
+export function closure<T extends Notice>(p: Park, id: string, alerts: T[]) {
   const activity = p.activities.find((a) => a.id === id)!
   const name = p.places.find((x) => x.id === activity.place)!.name
-  return alerts.some(
-    (a) =>
-      (a.category === 'Park Closure' && parkWide(p, a.title)) ||
+  return (
+    shut(p, alerts) ??
+    alerts.find((a) =>
       [activity.title, name, activity.lot].some(
         (label) =>
           label &&
           a.title.toLowerCase().startsWith(label.toLowerCase() + ' closed'),
       ),
+    )
   )
+}
+export function closed(p: Park, id: string, alerts: Notice[]) {
+  return !!closure(p, id, alerts)
 }

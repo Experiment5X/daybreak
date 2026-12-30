@@ -90,3 +90,29 @@ test('a failed refresh keeps the last alerts', async ({ page }) => {
   await expect(page.getByText('1 park alerts · Outdated')).toBeVisible()
   await expect(page.getByRole('button', { name: 'Summit day' })).toHaveCount(0)
 })
+for (const [title, message, trips] of [
+  ['Park Closed', 'The park is reported closed', 0],
+  ['Guadalupe Peak closed today', '1 trip is hidden', 2],
+] as const) {
+  test('explains hidden trips: ' + title, async ({ page }) => {
+    await page.route('**/api/parks/**', (route) =>
+      route.fulfill({
+        json: {
+          status: 'fresh',
+          checkedAt: Date.now(),
+          data: route.request().url().endsWith('/conditions')
+            ? [{ title, description: '', category: 'Park Closure', url: '' }]
+            : [],
+        },
+      }),
+    )
+    await page.goto('/parks/guadalupe-mountains')
+    await expect(page.getByText(message)).toBeVisible()
+    await expect(page.getByText('No matching trips')).toHaveCount(0)
+    await expect(page.locator('.options button')).toHaveCount(trips)
+    await expect(page.getByRole('link', { name: title })).toHaveAttribute(
+      'href',
+      'https://www.nps.gov/gumo/planyourvisit/conditions.htm',
+    )
+  })
+}
