@@ -1,0 +1,113 @@
+import type { Park, Trip, Activity } from './schema'
+import { getTimes } from 'suncalc'
+export const levels = ['Casual', 'Medium', 'Tough']
+export function difficulty(p: Park, t: Trip) {
+  return levels[
+    Math.max(
+      ...t.days
+        .flat()
+        .map((id) =>
+          levels.indexOf(p.activities.find((a) => a.id === id)!.difficulty),
+        ),
+    )
+  ]
+}
+export function duration(t: Trip) {
+  return t.halfDay
+    ? 'Half day'
+    : t.days.length === 1
+      ? '1 day'
+      : t.days.length + ' days'
+}
+export function clock(min: number) {
+  return (
+    (Math.floor(min / 60) % 12 || 12) +
+    ':' +
+    String(min % 60).padStart(2, '0') +
+    (min % 1440 >= 720 ? ' PM' : ' AM')
+  )
+}
+export function schedule(p: Park, day: string[]) {
+  let time = 480
+  const stops = day.map((id, i) => {
+    const activity = p.activities.find((a) => a.id === id)!
+    const point = (a: Activity) =>
+      p.parking.find((l) => l.name === a.lot) ??
+      p.places.find((x) => x.id === a.place)!
+    const previous = point(
+        p.activities.find((a) => a.id === day[i - 1]) ?? activity,
+      ),
+      next = point(activity)
+    const km = Math.hypot(
+      (next.lat - previous.lat) * 111,
+      (next.lng - previous.lng) * 111 * Math.cos((next.lat * Math.PI) / 180),
+    )
+    const transfer = i ? Math.ceil((10 + km * 2) / 5) * 5 : 15
+    const pause = i && time >= 660 && time < 750 ? 30 : 0
+    const start = time + transfer + pause
+    time = start + activity.minutes
+    return { activity, start, transfer, pause }
+  })
+  return { stops, end: time }
+}
+export function dayInfo(p: Park, date: string, offset: number) {
+  const instant = new Date(date + 'T20:00:00Z')
+  instant.setUTCDate(instant.getUTCDate() + offset)
+  const [, lon, lat] = p.locator
+  const times = getTimes(instant, lat, lon)
+  const fmt = new Intl.DateTimeFormat('en-GB', {
+    hour: '2-digit',
+    minute: '2-digit',
+    timeZone: p.timeZone,
+  })
+  function minutes(t: Date) {
+    if (!Number.isFinite(+t)) return NaN
+    const [h, m] = fmt.format(t).split(':').map(Number)
+    return h * 60 + m
+  }
+  return {
+    instant,
+    sunrise: minutes(times.sunrise),
+    sunset: minutes(times.sunset),
+  }
+}
+export function restore(p: Park, value: string) {
+  try {
+    const data = JSON.parse(value)
+    const trip = p.trips.find((t) => t.id === data.id)
+    if (
+      trip &&
+      Array.isArray(data.days) &&
+      data.days.length === trip.days.length &&
+      data.days.every(
+        (d: unknown) =>
+          Array.isArray(d) &&
+          d.length <= 20 &&
+          d.every((id) => p.activities.some((a) => a.id === id)),
+      ) &&
+      typeof data.date === 'string' &&
+      (!data.date ||
+        (/^\d{4}-\d\d-\d\d$/.test(data.date) &&
+          Number.isFinite(Date.parse(data.date))))
+    ) {
+      return { trip, days: data.days as string[][], date: data.date as string }
+    }
+  } catch {}
+}
+export function closed(
+  p: Park,
+  id: string,
+  alerts: { title: string; category: string }[],
+) {
+  const activity = p.activities.find((a) => a.id === id)!
+  const name = p.places.find((x) => x.id === activity.place)!.name
+  return alerts.some(
+    (a) =>
+      a.category === 'Park Closure' ||
+      [activity.title, name, activity.lot].some(
+        (label) =>
+          label &&
+          a.title.toLowerCase().startsWith(label.toLowerCase() + ' closed'),
+      ),
+  )
+}

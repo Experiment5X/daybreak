@@ -1,0 +1,161 @@
+import { useState, useEffect, useRef } from 'react'
+import type { Park } from '../schema'
+import type { Controller } from './terrain'
+export default function Explorer({
+  park: p,
+  focus,
+  route,
+}: {
+  park: Park
+  focus?: { id: string }
+  route: string[]
+}) {
+  const [parking, toggle] = useState(false)
+  const [active, set] = useState('')
+  const [expanded, expand] = useState(false)
+  const [controller, ready] = useState<Controller>()
+  const [error, fail] = useState(false)
+  const frame = useRef<HTMLDivElement>(null)
+  const rows = parking
+    ? p.parking.map((lot, i) => ({
+        ...lot,
+        id: 'lot' + i,
+        icon: '',
+        note:
+          (lot.capacity === null
+            ? 'Capacity unknown'
+            : lot.capacity + ' total spaces') +
+          (lot.accessible ? ' · ' + lot.accessible + ' accessible' : ''),
+      }))
+    : p.places
+  useEffect(() => {
+    const node = frame.current!
+    let instance: Controller | undefined,
+      stop = false
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return
+        observer.disconnect()
+        import('./terrain')
+          .then(({ init }) => {
+            if (stop) return
+            instance = init(node, p, (id) => {
+              set(id)
+              document
+                .getElementById('row-' + id)
+                ?.scrollIntoView({ block: 'nearest' })
+            })
+            ready(instance)
+          })
+          .catch(() => fail(true))
+      },
+      { rootMargin: '350px' },
+    )
+    observer.observe(node)
+    return () => {
+      stop = true
+      observer.disconnect()
+      instance?.destroy()
+    }
+  }, [p])
+  useEffect(() => {
+    if (focus) {
+      toggle(false)
+      set(focus.id)
+    }
+  }, [focus])
+  useEffect(() => {
+    controller?.render(parking, active, route)
+  }, [controller, parking, active, route, focus])
+  return (
+    <section id="map">
+      <div className="bar">
+        <h2>
+          {parking ? 'Parking' : 'Landmarks'} ({rows.length})
+        </h2>
+        <button
+          onClick={() => {
+            toggle(!parking)
+            set('')
+          }}
+        >
+          {parking ? 'Show landmarks' : 'Parking lots'}
+        </button>
+      </div>
+      {parking && (
+        <p>
+          Lot capacity only. Live availability unknown.{' '}
+          <a
+            href={
+              'https://www.nps.gov/' + p.code + '/planyourvisit/parking.htm'
+            }
+          >
+            NPS parking ↗
+          </a>{' '}
+          · Reviewed {p.parkingChecked}
+        </p>
+      )}
+      <div className="explore">
+        <div id="landmarks">
+          {rows.map((x) => (
+            <button
+              id={'row-' + x.id}
+              key={x.id}
+              aria-pressed={active === x.id}
+              onClick={() => {
+                set(x.id)
+                frame.current?.scrollIntoView({ block: 'nearest' })
+              }}
+            >
+              {x.icon ? (
+                <img
+                  alt=""
+                  width="80"
+                  src={'/parks/' + p.slug + '/' + x.icon + '.svg'}
+                />
+              ) : (
+                <strong>P</strong>
+              )}
+              <span>
+                <b>{x.name}</b>
+                {x.note}
+              </span>
+            </button>
+          ))}
+        </div>
+        <div
+          className={'frame' + (expanded ? ' expanded' : '')}
+          onKeyDown={(e) => {
+            if (e.key === 'Escape') expand(false)
+          }}
+        >
+          <div
+            ref={frame}
+            id="terrain"
+            role="region"
+            aria-label="Interactive park map"
+          />
+          {error && <p>Map unavailable</p>}
+          <button
+            id="reset"
+            onClick={() => {
+              set('')
+              controller?.reset()
+            }}
+          >
+            Show all
+          </button>
+          <button className="expand" onClick={() => expand(!expanded)}>
+            {expanded ? 'Close' : 'Full screen'}
+          </button>
+          {active && (
+            <div className="caption">
+              {rows.find((x) => x.id === active)?.name} ·{' '}
+              {rows.find((x) => x.id === active)?.note}
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+  )
+}

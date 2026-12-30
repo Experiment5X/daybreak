@@ -4,3 +4,4 @@ node_modules/
 .env*
 *.tsbuildinfo
 drafts/
+next-env.d.ts

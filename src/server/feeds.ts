@@ -1,29 +1,57 @@
-import {z} from 'zod'
-import {cached} from './cache'
-import {park} from './parks'
-async function json(url:string){
- const res=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(8500),headers:{'User-Agent':process.env.WEATHER_AGENT||'Parkside/1.0 (local park guide)'}})
- if(!res.ok)throw Error('Upstream '+res.status)
- return res.json()
+import { z } from 'zod'
+import { cached } from './cache'
+import { park } from './parks'
+async function json(url: string) {
+  const res = await fetch(url, {
+    cache: 'no-store',
+    signal: AbortSignal.timeout(8500),
+    headers: {
+      'User-Agent':
+        process.env.WEATHER_AGENT || 'Parkside/1.0 (local park guide)',
+    },
+  })
+  if (!res.ok) throw Error('Upstream ' + res.status)
+  return res.json()
 }
-const alert=z.object({title:z.string(),description:z.string(),category:z.string(),url:z.string(),lastIndexedDate:z.string().optional()})
-export const conditions=cached(async slug=>{
- const {code}=park(slug)!
- const key=encodeURIComponent(process.env.NPS_API_KEY||'DEMO_KEY')
- const response=await json('https://developer.nps.gov/api/v1/alerts?parkCode='+code+'&api_key='+key)
- return z.array(alert).parse(response.data)
+const alert = z.object({
+  title: z.string(),
+  description: z.string(),
+  category: z.string(),
+  url: z.string(),
+  lastIndexedDate: z.string().optional(),
 })
-const period=z.object({name:z.string(),startTime:z.iso.datetime({offset:true}),endTime:z.iso.datetime({offset:true}),temperature:z.number(),temperatureUnit:z.string(),shortForecast:z.string()})
-export const weather=cached(async slug=>{
- const [,,lat]=park(slug)!.locator
- const lon=park(slug)!.locator[1]
- const point=await json('https://api.weather.gov/points/'+lat+','+lon)
- const url=new URL(point.properties.forecast)
- if(url.origin!=='https://api.weather.gov')throw Error('Forecast host')
- const res=await json(url.href)
- const periods=z.array(period).parse(res.properties.periods).filter(p=>Date.parse(p.endTime)>Date.now())
- if(!periods.length)throw Error('Expired forecast')
- return periods
+export const conditions = cached(async (slug) => {
+  const { code } = park(slug)!
+  const key = encodeURIComponent(process.env.NPS_API_KEY || 'DEMO_KEY')
+  const response = await json(
+    'https://developer.nps.gov/api/v1/alerts?parkCode=' +
+      code +
+      '&api_key=' +
+      key,
+  )
+  return z.array(alert).parse(response.data)
 })
-export type Alerts=Awaited<ReturnType<typeof conditions>>
-export type Forecast=Awaited<ReturnType<typeof weather>>
+const period = z.object({
+  name: z.string(),
+  startTime: z.iso.datetime({ offset: true }),
+  endTime: z.iso.datetime({ offset: true }),
+  temperature: z.number(),
+  temperatureUnit: z.string(),
+  shortForecast: z.string(),
+})
+export const weather = cached(async (slug) => {
+  const [, , lat] = park(slug)!.locator
+  const lon = park(slug)!.locator[1]
+  const point = await json('https://api.weather.gov/points/' + lat + ',' + lon)
+  const url = new URL(point.properties.forecast)
+  if (url.origin !== 'https://api.weather.gov') throw Error('Forecast host')
+  const res = await json(url.href)
+  const periods = z
+    .array(period)
+    .parse(res.properties.periods)
+    .filter((p) => Date.parse(p.endTime) > Date.now())
+  if (!periods.length) throw Error('Expired forecast')
+  return periods
+})
+export type Alerts = Awaited<ReturnType<typeof conditions>>
+export type Forecast = Awaited<ReturnType<typeof weather>>
