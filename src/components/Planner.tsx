@@ -2,7 +2,7 @@ import { usePlan } from './usePlan'
 import { levels, difficulty, duration, closed } from '../plan'
 import Day, { type Inputs } from './Day'
 export default function Planner(
-  props: Inputs & { heading: React.ReactNode; route: (ids: string[]) => void },
+  props: Inputs & { route: (ids: string[]) => void },
 ) {
   const { park: p, alerts, route } = props
   const {
@@ -29,7 +29,7 @@ export default function Planner(
   )
   return (
     <section id="stay">
-      {props.heading}
+      <h2>Trip ideas</h2>
       <div className="filters">
         <label>
           Length of stay

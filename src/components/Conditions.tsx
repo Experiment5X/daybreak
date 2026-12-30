@@ -69,7 +69,7 @@ export default function Conditions({
     </div>
   )
 }
-export function TripWeather({
+export function ParkWeather({
   park,
   weather,
 }: {
@@ -84,9 +84,9 @@ export function TripWeather({
     '&lon=' +
     park.locator[1]
   return (
-    <>
-      <div className="condition-bar trip-heading">
-        <h2>Trip ideas</h2>
+    <section className="park-weather" aria-labelledby="weather-heading">
+      <div className="condition-bar">
+        <h2 id="weather-heading">Weather</h2>
         <button
           aria-expanded={expanded}
           aria-controls="weather"
@@ -102,7 +102,7 @@ export function TripWeather({
               </span>
             </>
           ) : (
-            'Weather · ' + stamp(park, weather)
+            'Forecast · ' + stamp(park, weather)
           )}
           <Icon name="chevron" />
         </button>
@@ -115,6 +115,6 @@ export function TripWeather({
           stamp={stamp(park, weather)}
         />
       </div>
-    </>
+    </section>
   )
 }

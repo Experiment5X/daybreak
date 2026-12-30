@@ -71,6 +71,10 @@ test('weather pairs days and nights without moving alerts', async ({
   await page.goto('/parks/guadalupe-mountains')
   const button = page.getByRole('button', { name: /Today/ })
   await expect(button).toBeVisible()
+  await expect(
+    page.getByRole('region', { name: 'Weather' }).getByRole('button'),
+  ).toBeVisible()
+  await expect(page.locator('#stay #weather')).toHaveCount(0)
   const alerts = page.getByRole('button', { name: /0 park alerts/ })
   const before = await alerts.boundingBox()
   await button.click()

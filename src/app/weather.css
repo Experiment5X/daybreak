@@ -123,22 +123,26 @@
 .conditions .condition-bar button {
   background: #edf5f0;
 }
-#stay .trip-heading {
+.park-weather .condition-bar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
 }
-#stay .trip-heading button {
+.park-weather .condition-bar button {
   border: 1px solid #dce5df;
   border-radius: 24px;
   padding: 5px 14px;
 }
-#stay #weather {
+.park-weather #weather {
   display: block;
   font-size: 14px;
   padding-bottom: 10px;
 }
-#stay #weather[hidden] {
+.park-weather #weather[hidden] {
   display: none;
+}
+main > .park-weather {
+  grid-area: weather;
+  padding-bottom: 0;
 }
