@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "slug": "carlsbad-caverns",
+  "code": "cave",
+  "name": "Carlsbad Caverns",
+  "officialName": "Carlsbad Caverns National Park",
+  "region": "Chihuahuan Desert, New Mexico · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    35,
+    -104.444,
+    32.175
+  ],
+  "heroAlt": "Illustrated cavern with hanging stalactites, tall stalagmites, a still pool and daylight at the entrance",
+  "locatorAlt": "Contiguous United States with New Mexico highlighted and the park marked in the southeast",
+  "overview": "Below the desert lies one of the largest cave chambers in North America. Walk down through the Natural Entrance, circle the Big Room among giant formations, and watch bats leave at dusk in the warm months.",
+  "stay": "1 day",
+  "reason": "Most people see the cavern in one day. Book a timed entry before you go. Add a second day for a ranger tour, desert trails and Rattlesnake Springs.",
+  "places": [
+    {
+      "id": "visitor",
+      "name": "Carlsbad Caverns Visitor Center",
+      "lat": 32.1754815,
+      "lng": -104.4442232,
+      "note": "Tickets, rangers and the cavern elevators",
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "entrance",
+      "name": "Natural Entrance",
+      "lat": 32.176925,
+      "lng": -104.441255,
+      "note": "A steep path into the cave mouth",
+      "side": "right",
+      "icon": "entrance"
+    },
+    {
+      "id": "bigroom",
+      "name": "Big Room",
+      "lat": 32.1722,
+      "lng": -104.4478,
+      "note": "A vast chamber of giant formations",
+      "side": "below",
+      "icon": "bigroom"
+    },
+    {
+      "id": "kings",
+      "name": "King’s Palace",
+      "lat": 32.1772,
+      "lng": -104.4465,
+      "note": "Ornate chambers seen on a ranger tour",
+      "side": "left",
+      "icon": "kings"
+    },
+    {
+      "id": "bats",
+      "name": "Bat Flight Amphitheater",
+      "lat": 32.1779,
+      "lng": -104.4408,
+      "note": "Bats leave at dusk, late May to October",
+      "side": "above",
+      "icon": "bats"
+    },
+    {
+      "id": "nature",
+      "name": "Desert Nature Trail",
+      "lat": 32.175,
+      "lng": -104.4405,
+      "note": "Labeled desert plants and a wide view",
+      "side": "right",
+      "icon": "nature"
+    },
+    {
+      "id": "overlook",
+      "name": "Walnut Canyon Overlook",
+      "lat": 32.182077,
+      "lng": -104.434,
+      "note": "A paved walk to a canyon view",
+      "side": "above",
+      "icon": "overlook"
+    },
+    {
+      "id": "guano",
+      "name": "Old Guano Trail",
+      "lat": 32.1757,
+      "lng": -104.418,
+      "note": "An old mining road down the escarpment",
+      "side": "right",
+      "icon": "guano"
+    },
+    {
+      "id": "desertdrive",
+      "name": "Walnut Canyon Desert Drive",
+      "lat": 32.188,
+      "lng": -104.472,
+      "note": "A gravel loop, often closed by floods",
+      "side": "above",
+      "icon": "desertdrive"
+    },
+    {
+      "id": "springs",
+      "name": "Rattlesnake Springs",
+      "lat": 32.111419,
+      "lng": -104.465716,
+      "note": "A shady oasis known for birds",
+      "side": "below",
+      "icon": "springs"
+    },
+    {
+      "id": "slaughter",
+      "name": "Slaughter Canyon",
+      "lat": 32.110597,
+      "lng": -104.562938,
+      "note": "A remote canyon with rough access",
+      "side": "left",
+      "icon": "slaughter"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Carlsbad Caverns Visitor Center",
+      "lat": 32.175452,
+      "lng": -104.444241,
+      "capacity": null,
+      "accessible": null,
+      "center": "Carlsbad Caverns Visitor Center"
+    },
+    {
+      "name": "Walnut Canyon Overlook Parking",
+      "lat": 32.1818,
+      "lng": -104.4342,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Rattlesnake Springs Parking",
+      "lat": 32.1112,
+      "lng": -104.466,
+      "capacity": null,
+      "accessible": null
+    }
+  ],
+  "parkingChecked": "2026-12-29",
+  "parkingSource": "https://www.nps.gov/cave/planyourvisit/directions.htm",
+  "activities": [
+    {
+      "id": "visitor",
+      "title": "Carlsbad Caverns Visitor Center",
+      "place": "visitor",
+      "lot": "Carlsbad Caverns Visitor Center",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 540,
+        "end": 1020,
+        "label": "Visitor center · 9 AM–5 PM; closed on some holidays",
+        "source": "https://www.nps.gov/cave/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "entrance",
+      "title": "Natural Entrance Trail",
+      "place": "entrance",
+      "lot": "Carlsbad Caverns Visitor Center",
+      "minutes": 75,
+      "difficulty": "Tough",
+      "meters": 2012,
+      "ascent": null,
+      "terrain": "A paved path that drops 750 feet, very steep",
+      "safety": {
+        "note": "Wear closed-toe shoes with grip. Do not wear or carry anything used in another cave.",
+        "source": "https://www.nps.gov/cave/planyourvisit/hiking.htm"
+      },
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 570,
+        "end": 1005,
+        "label": "Timed entry · enter 9:30 AM–2:30 PM",
+        "source": "https://www.nps.gov/cave/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "bigroom",
+      "title": "Big Room Trail",
+      "place": "bigroom",
+      "lot": "Carlsbad Caverns Visitor Center",
+      "minutes": 90,
+      "difficulty": "Casual",
+      "meters": 2012,
+      "ascent": null,
+      "terrain": "A mostly flat, dim path; the elevator returns to the surface",
+      "safety": {
+        "note": "Reserve an entry time before you visit, then buy entrance tickets at the visitor center.",
+        "source": "https://www.nps.gov/cave/planyourvisit/hours.htm"
+      },
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 570,
+        "end": 1005,
+        "label": "Timed entry · enter 9:30 AM–2:30 PM",
+        "source": "https://www.nps.gov/cave/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "kings",
+      "title": "King’s Palace Tour",
+      "place": "kings",
+      "lot": "Carlsbad Caverns Visitor Center",
+      "minutes": 90,
+      "difficulty": "Medium",
+      "meters": 1609,
+      "ascent": null,
+      "terrain": "A ranger tour with a steep hill at the end",
+      "safety": {
+        "note": "This tour runs only when staffing allows. Ask for walk-up tickets that morning.",
+        "source": "https://www.nps.gov/cave/planyourvisit/conditions.htm"
+      },
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 570,
+        "end": 1005,
+        "label": "Timed entry · enter 9:30 AM–2:30 PM",
+        "source": "https://www.nps.gov/cave/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "nature",
+      "title": "Chihuahuan Desert Nature Trail",
+      "place": "nature",
+      "lot": "Carlsbad Caverns Visitor Center",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "meters": 1127,
+      "ascent": null,
+      "terrain": "A desert loop, partly paved"
+    },
+    {
+      "id": "overlook",
+      "title": "Walnut Canyon Overlook",
+      "place": "overlook",
+      "lot": "Walnut Canyon Overlook Parking",
+      "drive": {
+        "minutes": 4,
+        "from": "Carlsbad Caverns Visitor Center",
+        "road": "Carlsbad Caverns Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 20,
+      "difficulty": "Casual",
+      "meters": 330,
+      "ascent": 7,
+      "terrain": "A short paved path"
+    },
+    {
+      "id": "guano",
+      "title": "Old Guano Trail, out and back",
+      "place": "guano",
+      "lot": "Carlsbad Caverns Visitor Center",
+      "minutes": 240,
+      "difficulty": "Tough",
+      "meters": 11909,
+      "ascent": 229,
+      "terrain": "An open desert track with a climb on the way back",
+      "safety": {
+        "note": "There is no shade or water. Start early and avoid summer heat.",
+        "source": "https://www.nps.gov/cave/planyourvisit/hiking.htm"
+      }
+    },
+    {
+      "id": "springs",
+      "title": "Rattlesnake Springs picnic and birding",
+      "place": "springs",
+      "lot": "Rattlesnake Springs Parking",
+      "drive": {
+        "minutes": 28,
+        "from": "Carlsbad Caverns Visitor Center",
+        "road": "Carlsbad Caverns Highway",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 75,
+      "difficulty": "Casual",
+      "terrain": "Level ground under tall trees"
+    }
+  ],
+  "trips": [
+    {
+      "id": "half-cave",
+      "title": "Desert view and the Big Room",
+      "halfDay": true,
+      "days": [
+        [
+          "nature",
+          "overlook",
+          "bigroom"
+        ]
+      ]
+    },
+    {
+      "id": "half-desert",
+      "title": "Rattlesnake Springs morning",
+      "halfDay": true,
+      "days": [
+        [
+          "springs",
+          "overlook"
+        ]
+      ]
+    },
+    {
+      "id": "one-classic",
+      "title": "Walk in, circle the Big Room",
+      "halfDay": false,
+      "days": [
+        [
+          "nature",
+          "overlook",
+          "entrance",
+          "bigroom"
+        ]
+      ]
+    },
+    {
+      "id": "one-easy",
+      "title": "Elevator down, easy walks",
+      "halfDay": false,
+      "days": [
+        [
+          "nature",
+          "overlook",
+          "visitor",
+          "bigroom"
+        ]
+      ]
+    },
+    {
+      "id": "one-palace",
+      "title": "Big Room and King’s Palace",
+      "halfDay": false,
+      "days": [
+        [
+          "nature",
+          "overlook",
+          "bigroom",
+          "kings"
+        ]
+      ]
+    },
+    {
+      "id": "two-cave",
+      "title": "Cavern and oasis",
+      "halfDay": false,
+      "days": [
+        [
+          "nature",
+          "overlook",
+          "entrance",
+          "bigroom"
+        ],
+        [
+          "springs"
+        ]
+      ]
+    },
+    {
+      "id": "two-easy",
+      "title": "Two easy days",
+      "halfDay": false,
+      "days": [
+        [
+          "nature",
+          "overlook",
+          "visitor",
+          "bigroom"
+        ],
+        [
+          "springs"
+        ]
+      ]
+    },
+    {
+      "id": "two-desert",
+      "title": "Cave day, desert day",
+      "halfDay": false,
+      "days": [
+        [
+          "nature",
+          "overlook",
+          "entrance",
+          "bigroom"
+        ],
+        [
+          "guano"
+        ]
+      ]
+    },
+    {
+      "id": "three-days",
+      "title": "Cavern, palace and desert",
+      "halfDay": false,
+      "days": [
+        [
+          "nature",
+          "overlook",
+          "entrance",
+          "bigroom"
+        ],
+        [
+          "springs",
+          "kings"
+        ],
+        [
+          "guano"
+        ]
+      ]
+    },
+    {
+      "id": "four-days",
+      "title": "Four days above and below",
+      "halfDay": false,
+      "days": [
+        [
+          "nature",
+          "overlook",
+          "entrance",
+          "bigroom"
+        ],
+        [
+          "springs",
+          "kings"
+        ],
+        [
+          "guano"
+        ],
+        [
+          "overlook",
+          "nature"
+        ]
+      ]
+    }
+  ]
+}
