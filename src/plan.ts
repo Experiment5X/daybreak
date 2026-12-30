@@ -34,7 +34,11 @@ export function schedule(p: Park, day: string[]) {
   const point = (a: Activity) =>
     p.parking.find((l) => l.name === a.lot) ??
     p.places.find((x) => x.id === a.place)!
+  // Remote stops are reached by way of the main visitor area.
   function travel(a: Activity, b: Activity) {
+    if (a.lot && a.lot === b.lot) return 0
+    if (a.drive || b.drive)
+      return 10 + (a.drive?.minutes ?? 0) + (b.drive?.minutes ?? 0)
     const previous = point(a),
       next = point(b)
     const km = Math.hypot(
@@ -44,14 +48,22 @@ export function schedule(p: Park, day: string[]) {
     return km === 0 ? 0 : Math.ceil((10 + km * 2) / 5) * 5
   }
   const stops = items.map((activity, i) => {
-    const transfer = i ? travel(items[i - 1], activity) : 15
+    const transfer = i
+      ? travel(items[i - 1], activity)
+      : activity.drive
+        ? 10 + activity.drive.minutes
+        : 15
     const pause = i && time >= 660 && !rested ? 30 : 0
     if (pause) rested = true
     const start = time + transfer + pause
     time = start + activity.minutes
     return { activity, start, transfer, pause }
   })
-  const back = items.length > 1 ? travel(items.at(-1)!, items[0]) : 0
+  const back = items[0]?.drive
+    ? (items.at(-1)!.drive?.minutes ?? 0)
+    : items.length > 1
+      ? travel(items.at(-1)!, items[0])
+      : 0
   return { stops, back, end: time + back }
 }
 export function dayInfo(p: Park, date: string, offset: number) {

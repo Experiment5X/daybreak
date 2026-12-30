@@ -71,6 +71,12 @@ export default function Stop({
           </p>
           {a.access && <a href={a.access.source}>{a.access.label} ↗</a>}
         </details>
+        {a.drive && (
+          <p>
+            About {a.drive.minutes} min drive from {a.drive.from}.{' '}
+            <a href={a.drive.source}>NPS directions ↗</a>
+          </p>
+        )}
         {outside && (
           <p className="warn">
             Outside regular access hours.{' '}

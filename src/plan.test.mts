@@ -1,12 +1,29 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { park } from './server/parks.ts'
+import { parkSchema } from './schema.ts'
 import { schedule, dayInfo, restore, closed, duration } from './plan.ts'
 const p = park('guadalupe-mountains')!
 test('multi-stop days include travel back to the starting point', () => {
   const day = schedule(p, ['pinery', 'ranch'])
   assert.equal(day.back, day.stops[1].transfer)
   assert.ok(day.end > schedule(p, ['pinery']).end)
+})
+test('remote stops use published drive times both ways', () => {
+  const dog = schedule(p, ['dog'])
+  assert.equal(dog.stops[0].transfer, 130)
+  assert.equal(dog.back, 120)
+  assert.equal(dog.end, 480 + 130 + 75 + 120)
+  const mixed = schedule(p, ['pinery', 'dunes'])
+  assert.equal(mixed.stops[1].transfer, 70)
+  assert.equal(mixed.back, 70)
+  assert.equal(schedule(p, ['dunes', 'pinery']).back, 0)
+  assert.equal(schedule(p, []).back, 0)
+})
+test('Dog Canyon cannot share a day with Pine Springs', () => {
+  const guide = park('guadalupe-mountains')!
+  guide.trips[0].days = [['pinery', 'dog']]
+  assert.equal(parkSchema.safeParse(guide).success, false)
 })
 test('restore edited days but reject removed stops', () => {
   const data = { id: p.trips[0].id, days: [['smith']], date: '2026-12-30' }

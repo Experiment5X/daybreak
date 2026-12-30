@@ -217,6 +217,11 @@
       "id": "dunes",
       "place": "dunes",
       "lot": "Salt Basin Dunes Trailhead",
+      "drive": {
+        "minutes": 60,
+        "from": "Pine Springs",
+        "source": "https://www.nps.gov/thingstodo/gumo_drive2dunes.htm"
+      },
       "title": "Salt Basin Dunes walk",
       "minutes": 180,
       "difficulty": "Medium"
@@ -225,6 +230,12 @@
       "id": "dog",
       "place": "forest",
       "lot": "Dog Canyon Trailhead",
+      "area": "north",
+      "drive": {
+        "minutes": 120,
+        "from": "Pine Springs",
+        "source": "https://www.nps.gov/gumo/planyourvisit/dogcanyon.htm"
+      },
       "title": "Dog Canyon trailhead and picnic",
       "minutes": 75,
       "difficulty": "Casual"

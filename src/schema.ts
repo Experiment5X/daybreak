@@ -25,9 +25,15 @@ const activity = z.object({
   id,
   title: text,
   place: id,
-  // Set when no road links parts of the park. A day stays within one area.
+  // Set when parts of the park are too far apart by road, or not linked, to
+  // share a day. A day stays within one area.
   area: text.optional(),
   lot: text.nullable(),
+  // Published drive from the main visitor area, for stops where straight-line
+  // distance badly understates the road.
+  drive: z
+    .object({ minutes: z.int().positive(), from: text, source: z.url() })
+    .optional(),
   minutes: z.int().positive(),
   difficulty: z.enum(['Casual', 'Medium', 'Tough']),
   meters: count.optional(),
