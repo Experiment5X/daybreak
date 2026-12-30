@@ -4,46 +4,37 @@ import Weather from './Weather'
 import Sky from './Sky'
 import type { Park } from '../schema'
 import type { Alerts, Forecast } from '../server/feeds'
+function stamp(park: Park, value?: Alerts | Forecast | null) {
+  if (value === undefined) return 'Checking…'
+  if (!value?.checkedAt) return 'Unavailable'
+  return (
+    (value.status === 'stale' ? 'Outdated · ' : 'Checked ') +
+    new Date(value.checkedAt).toLocaleString('en-US', {
+      timeZone: park.timeZone,
+      month: 'short',
+      day: 'numeric',
+      hour: 'numeric',
+      minute: '2-digit',
+      timeZoneName: 'short',
+    })
+  )
+}
 export default function Conditions({
   park,
   alerts,
-  weather,
 }: {
   park: Park
   alerts?: Alerts | null
-  weather?: Forecast | null
 }) {
   const base = 'https://www.nps.gov/' + park.code + '/planyourvisit/'
-  function stamp(value?: Alerts | Forecast | null) {
-    if (value === undefined) return 'Checking…'
-    if (!value?.checkedAt) return 'Unavailable'
-    return (
-      (value.status === 'stale' ? 'Outdated · ' : 'Checked ') +
-      new Date(value.checkedAt).toLocaleString('en-US', {
-        timeZone: park.timeZone,
-        month: 'short',
-        day: 'numeric',
-        hour: 'numeric',
-        minute: '2-digit',
-        timeZoneName: 'short',
-      })
-    )
-  }
-  const now = weather?.data?.[0]
-  const [panel, open] = useState('')
-  const href =
-    'https://forecast.weather.gov/MapClick.php?lat=' +
-    park.locator[2] +
-    '&lon=' +
-    park.locator[1]
-  const toggle = (id: string) => open(panel === id ? '' : id)
+  const [expanded, setExpanded] = useState(false)
   return (
     <div className="conditions">
       <div className="condition-bar">
         <button
-          aria-expanded={panel === 'alerts'}
+          aria-expanded={expanded}
           aria-controls="alerts"
-          onClick={() => toggle('alerts')}
+          onClick={() => setExpanded(!expanded)}
         >
           <svg
             width="20"
@@ -58,31 +49,12 @@ export default function Conditions({
             <path d="M12 6v8m0 2v2" />
           </svg>
           {alerts?.data ? alerts.data.length + ' park alerts' : 'Park alerts'}
-          {!alerts?.data && ' · ' + stamp(alerts)}
-          <Icon name="chevron" />
-        </button>
-        <button
-          aria-expanded={panel === 'weather'}
-          aria-controls="weather"
-          onClick={() => toggle('weather')}
-        >
-          {now ? (
-            <>
-              <Sky text={now.shortForecast} night={!now.isDaytime} />
-              <span>
-                {now.name} · {now.temperature}°{now.temperatureUnit}{' '}
-                <span className="sky-text">{now.shortForecast}</span>
-                {weather?.status === 'stale' && ' · Outdated'}
-              </span>
-            </>
-          ) : (
-            'Weather · ' + stamp(weather)
-          )}
+          {!alerts?.data && ' · ' + stamp(park, alerts)}
           <Icon name="chevron" />
         </button>
       </div>
-      <div id="alerts" hidden={panel !== 'alerts'}>
-        {stamp(alerts)}
+      <div id="alerts" hidden={!expanded}>
+        {stamp(park, alerts)}
         {alerts?.data?.map((a) => (
           <div key={a.title}>
             <h3>{a.title}</h3>
@@ -94,14 +66,55 @@ export default function Conditions({
         <a href={base + 'fees.htm'}>Fees and passes ↗</a> ·{' '}
         <a href={base + 'hours.htm'}>Hours ↗</a>
       </div>
-      <div id="weather" hidden={panel !== 'weather'}>
+    </div>
+  )
+}
+export function TripWeather({
+  park,
+  weather,
+}: {
+  park: Park
+  weather?: Forecast | null
+}) {
+  const [expanded, setExpanded] = useState(false)
+  const now = weather?.data?.[0]
+  const href =
+    'https://forecast.weather.gov/MapClick.php?lat=' +
+    park.locator[2] +
+    '&lon=' +
+    park.locator[1]
+  return (
+    <>
+      <div className="condition-bar trip-heading">
+        <h2>Trip ideas</h2>
+        <button
+          aria-expanded={expanded}
+          aria-controls="weather"
+          onClick={() => setExpanded(!expanded)}
+        >
+          {now ? (
+            <>
+              <Sky text={now.shortForecast} night={!now.isDaytime} />
+              <span>
+                {now.name} · {now.temperature}°{now.temperatureUnit}{' '}
+                <span className="sky-text">{now.shortForecast}</span>
+                {weather?.status === 'stale' && ' · Outdated'}
+              </span>
+            </>
+          ) : (
+            'Weather · ' + stamp(park, weather)
+          )}
+          <Icon name="chevron" />
+        </button>
+      </div>{' '}
+      <div id="weather" hidden={!expanded}>
         <Weather
           weather={weather}
           zone={park.timeZone}
           href={href}
-          stamp={stamp(weather)}
+          stamp={stamp(park, weather)}
         />
       </div>
-    </div>
+    </>
   )
 }

@@ -12,9 +12,9 @@
 }
 .condition-bar {
   justify-content: space-between;
-  background: #edf5f0;
+
   border-radius: 12px;
-  padding: 4px 8px;
+
   gap: 4px;
 }
 .condition-bar button {
@@ -118,4 +118,27 @@
     grid-row: 1;
     font-size: 16px;
   }
+}
+
+.conditions .condition-bar button {
+  background: #edf5f0;
+}
+#stay .trip-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+#stay .trip-heading button {
+  border: 1px solid #dce5df;
+  border-radius: 24px;
+  padding: 5px 14px;
+}
+#stay #weather {
+  display: block;
+  font-size: 14px;
+  padding-bottom: 10px;
+}
+#stay #weather[hidden] {
+  display: none;
 }

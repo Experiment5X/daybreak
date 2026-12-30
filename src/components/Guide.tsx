@@ -4,7 +4,7 @@ import type { Park } from '../schema'
 import type { Alerts, Forecast } from '../server/feeds'
 import Explorer from './Explorer'
 import Planner from './Planner'
-import Conditions from './Conditions'
+import Conditions, { TripWeather } from './Conditions'
 
 function useFeed<T>(path: string) {
   const [result, set] = useState<T | null>()
@@ -36,8 +36,9 @@ export default function Guide({ park: p }: { park: Park }) {
   const [route, setRoute] = useState<string[]>([])
   return (
     <>
-      <Conditions park={p} alerts={alerts} weather={weather} />
+      <Conditions park={p} alerts={alerts} />
       <Planner
+        heading={<TripWeather park={p} weather={weather} />}
         park={p}
         alerts={alerts?.data ?? []}
         weather={weather?.status === 'fresh' ? (weather.data ?? []) : []}

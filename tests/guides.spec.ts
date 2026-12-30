@@ -78,6 +78,9 @@ test('weather pairs days and nights without moving alerts', async ({
   await expect(page.locator('.degrees').first()).toHaveText('55°38°')
   await expect(button).toHaveCSS('color', 'rgb(22, 79, 67)')
   expect((await alerts.boundingBox())?.x).toBe(before?.x)
+  await alerts.click()
+  await expect(page.locator('#weather')).toBeVisible()
+  await expect(page.locator('#alerts')).toBeVisible()
   expect(
     await page
       .locator('body')
