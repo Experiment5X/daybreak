@@ -5,7 +5,7 @@ const paths = {
   sunset: 'M2 17h20M5 21h14M6 17a6 6 0 0 1 12 0M12 4v4M4 8l2 2M20 8l-2 2',
   more: 'M5 12h.1M12 12h.1M19 12h.1',
   up: 'M12 20V4m-7 7 7-7 7 7',
-  climb: 'M2 20l5-7 3 3 4-6 3 2 5-8M16 4h6v6',
+  climb: 'M2 18l7-8 4 5 9-10M16 5h6v6',
   down: 'M12 4v16m-7-7 7 7 7-7',
   remove: 'M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7M14 10v7',
   chevron: 'M6 9l6 6 6-6',
