@@ -54,7 +54,7 @@ export default function Stop({
               )}
               {!!a.ascent && (
                 <span>
-                  <Icon name="up" />
+                  <Icon name="climb" />
                   {Math.round(a.ascent * 3.281).toLocaleString('en-US')} ft
                   climb
                 </span>
