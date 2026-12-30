@@ -85,7 +85,7 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
       (
         geo: FeatureCollection<
           MultiLineString,
-          { minor: boolean; unpaved: boolean }
+          { name: string | null; minor: boolean; unpaved: boolean }
         >,
       ) => {
         if (controller.signal.aborted) return
@@ -108,6 +108,17 @@ export function init(node: HTMLElement, p: Park, pick: (id: string) => void) {
               opacity: 1,
             }),
           }).addTo(map)
+        // The drawn lines are thin, so a wide invisible one catches the pointer.
+        L.geoJSON(geo, {
+          pane: 'roads',
+          filter: (f) => !!f.properties.name,
+          style: { className: 'road-name', weight: 16, opacity: 0 },
+          onEachFeature: (f, line) => {
+            const name = document.createElement('b')
+            name.textContent = f.properties.name
+            line.bindTooltip(name, { sticky: true })
+          },
+        }).addTo(map)
       },
     )
     .catch(() => {

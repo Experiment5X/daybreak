@@ -58,6 +58,16 @@ for (const [slug, lots] of [
     await expect(page.locator('#terrain .pin').first()).toBeAttached()
     await expect(page.locator('#terrain path.road').first()).toBeAttached()
     await expect(page.locator('#terrain path.unpaved').first()).toBeAttached()
+    // Markers and labels can cover a road, so hover its line directly.
+    await page
+      .locator('#terrain path.road-name')
+      .first()
+      .dispatchEvent('mouseover')
+    await expect(page.locator('.leaflet-tooltip')).toHaveText(/\w/)
+    await page.getByRole('button', { name: 'Full screen' }).click()
+    await expect(page.locator('.frame.expanded')).toHaveCount(1)
+    await page.getByRole('button', { name: 'Close full screen' }).click()
+    await expect(page.locator('.frame.expanded')).toHaveCount(0)
     await page.locator('#map .bar button').first().click()
     await expect(page.locator('.caption')).toContainText(
       /Visitor Center|Welcome Center|Museum/,

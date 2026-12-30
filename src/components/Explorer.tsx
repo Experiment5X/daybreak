@@ -1,4 +1,5 @@
 import { iconPath } from '../iconPath'
+import Icon from './Icon'
 import { useState, useEffect, useRef } from 'react'
 import type { Park } from '../schema'
 import type { Controller } from './terrain'
@@ -182,8 +183,13 @@ export default function Explorer({
           >
             Show all
           </button>
-          <button className="expand" onClick={() => expand(!expanded)}>
-            {expanded ? 'Close' : 'Full screen'}
+          <button
+            className="expand"
+            title={expanded ? 'Close full screen' : 'Full screen'}
+            aria-label={expanded ? 'Close full screen' : 'Full screen'}
+            onClick={() => expand(!expanded)}
+          >
+            <Icon name={expanded ? 'close' : 'expand'} />
           </button>
           {active && (
             <div className="caption">

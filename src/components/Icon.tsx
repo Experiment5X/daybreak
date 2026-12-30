@@ -9,6 +9,8 @@ const paths = {
   down: 'M12 4v16m-7-7 7 7 7-7',
   remove: 'M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7M14 10v7',
   chevron: 'M6 9l6 6 6-6',
+  expand: 'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5',
+  close: 'M6 6l12 12M18 6L6 18',
 }
 export default function Icon({ name }: { name: keyof typeof paths }) {
   return (
