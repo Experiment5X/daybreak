@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 type Point = [number, number]
 type Way = {
+  id: number
   tags: Record<string, string>
   geometry: { lat: number; lon: number }[]
 }
@@ -53,6 +54,8 @@ export function clip(line: Point[], rings: Point[][]) {
 const main = /^(motorway|trunk|primary|secondary|tertiary|unclassified)$/
 // Residential streets here are staff housing, except the Dog Canyon entrance.
 // OSM's Butterfield Trail is the gated 4WD route to Williams Ranch.
+// White Sands Missile Range roads that OSM maps without an access restriction.
+const rangeRoads = [14540314, 802251901, 802251904, 802260087]
 export function visitorRoad(t: Way['tags']) {
   if (
     [t.access, t.motor_vehicle].some((v) =>
@@ -112,7 +115,9 @@ if (import.meta.main) {
     remark?: string
   }
   if (remark) throw Error(remark)
-  const visitor = elements.filter((w) => visitorRoad(w.tags))
+  const visitor = elements.filter(
+    (w) => visitorRoad(w.tags) && !rangeRoads.includes(w.id),
+  )
   // One rough stretch rules out the whole named road, so no fragments remain.
   const skip = new Set(
     visitor.filter((w) => rough(w.tags)).map((w) => w.tags.name),
@@ -142,7 +147,7 @@ if (import.meta.main) {
             {
               type: 'Feature',
               properties: {
-                name: w.tags.name ?? null,
+                name: w.tags.name ?? w.tags.ref ?? null,
                 minor: w.tags.highway === 'service',
                 unpaved: unpaved(w.tags),
               },
