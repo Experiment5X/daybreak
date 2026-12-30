@@ -1,0 +1,758 @@
+{
+  "schemaVersion": 1,
+  "slug": "acadia",
+  "code": "acad",
+  "name": "Acadia",
+  "officialName": "Acadia National Park",
+  "region": "Mount Desert Island, Maine · USA",
+  "timeZone": "America/New_York",
+  "locator": [
+    23,
+    -68.273,
+    44.338
+  ],
+  "heroAlt": "Illustrated pink granite shore with crashing waves, dark spruce trees, a lighthouse and rounded mountains",
+  "locatorAlt": "Contiguous United States with Maine highlighted and the park marked on the Atlantic coast",
+  "overview": "Granite mountains meet the Atlantic on Mount Desert Island. Walk beside sea cliffs and clear ponds, climb to open summits, and watch waves break on the rocky shore.",
+  "stay": "2–3 days",
+  "reason": "Spend one day on the Ocean Path and Sand Beach and another around Jordan Pond. Add a third for the quieter west side or the Schoodic Peninsula. Most of the Park Loop Road closes to cars from December to mid-April.",
+  "places": [
+    {
+      "id": "jordan",
+      "name": "Jordan Pond",
+      "lat": 44.3222,
+      "lng": -68.254,
+      "note": "Clear water below two rounded peaks",
+      "side": "below",
+      "icon": "jordan"
+    },
+    {
+      "id": "bubbles",
+      "name": "The Bubbles",
+      "lat": 44.341,
+      "lng": -68.2535,
+      "note": "Twin granite summits and a balanced boulder",
+      "side": "left",
+      "icon": "bubbles"
+    },
+    {
+      "id": "cadillac",
+      "name": "Cadillac Mountain",
+      "lat": 44.35289,
+      "lng": -68.224554,
+      "note": "The park’s highest peak, at 1,530 feet",
+      "side": "above",
+      "icon": "cadillac"
+    },
+    {
+      "id": "sieur",
+      "name": "Sieur de Monts",
+      "lat": 44.362094,
+      "lng": -68.207891,
+      "note": "A spring, a nature center and a birch-lined path",
+      "side": "above",
+      "icon": "sieur"
+    },
+    {
+      "id": "beehive",
+      "name": "The Beehive",
+      "lat": 44.3333,
+      "lng": -68.1885,
+      "note": "A cliff climb on iron rungs",
+      "side": "left",
+      "icon": "beehive"
+    },
+    {
+      "id": "sandbeach",
+      "name": "Sand Beach",
+      "lat": 44.329968,
+      "lng": -68.184081,
+      "note": "A sandy cove between granite headlands",
+      "side": "right",
+      "icon": "sandbeach"
+    },
+    {
+      "id": "thunder",
+      "name": "Thunder Hole",
+      "lat": 44.321003,
+      "lng": -68.189047,
+      "note": "A narrow inlet where waves boom",
+      "side": "below",
+      "icon": "thunder"
+    },
+    {
+      "id": "barisland",
+      "name": "Bar Island",
+      "lat": 44.398529,
+      "lng": -68.207039,
+      "note": "An island you can walk to at low tide",
+      "side": "above",
+      "icon": "barisland"
+    },
+    {
+      "id": "acadiamtn",
+      "name": "Acadia Mountain",
+      "lat": 44.3236,
+      "lng": -68.32,
+      "note": "Views over Somes Sound",
+      "side": "above",
+      "icon": "acadiamtn"
+    },
+    {
+      "id": "wonderland",
+      "name": "Wonderland",
+      "lat": 44.2265,
+      "lng": -68.3165,
+      "note": "An easy walk to tide pools",
+      "side": "right",
+      "icon": "wonderland"
+    },
+    {
+      "id": "lighthouse",
+      "name": "Bass Harbor Head Light",
+      "lat": 44.222105,
+      "lng": -68.3373,
+      "note": "A lighthouse on the cliffs",
+      "side": "left",
+      "icon": "lighthouse"
+    },
+    {
+      "id": "schoodic",
+      "name": "Schoodic Point",
+      "lat": 44.332867,
+      "lng": -68.060395,
+      "note": "Wave-washed granite on the mainland",
+      "side": "above",
+      "icon": "schoodic"
+    },
+    {
+      "id": "hullscove",
+      "name": "Hulls Cove Visitor Center",
+      "lat": 44.408487,
+      "lng": -68.246027,
+      "note": "Rangers, maps and passes, May to October",
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Hulls Cove Visitor Center",
+      "lat": 44.4085419,
+      "lng": -68.2461367,
+      "capacity": null,
+      "accessible": null,
+      "center": "Hulls Cove Visitor Center"
+    },
+    {
+      "name": "Jordan Pond Parking",
+      "lat": 44.321547,
+      "lng": -68.251892,
+      "capacity": 152,
+      "accessible": 2
+    },
+    {
+      "name": "Bubbles Divide Parking",
+      "lat": 44.341079,
+      "lng": -68.25047,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Cadillac Mountain Parking",
+      "lat": 44.3526,
+      "lng": -68.2251,
+      "capacity": 145,
+      "accessible": 6
+    },
+    {
+      "name": "Sieur de Monts Parking",
+      "lat": 44.36221,
+      "lng": -68.20762,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Sand Beach Parking",
+      "lat": 44.330185,
+      "lng": -68.183989,
+      "capacity": 101,
+      "accessible": 5
+    },
+    {
+      "name": "Thunder Hole Parking",
+      "lat": 44.3213,
+      "lng": -68.1897,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Gorham Mountain Parking",
+      "lat": 44.3166,
+      "lng": -68.1915,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Bar Harbor street parking",
+      "lat": 44.3917,
+      "lng": -68.209,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Acadia Mountain Parking",
+      "lat": 44.321793,
+      "lng": -68.332737,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Wonderland Parking",
+      "lat": 44.233833,
+      "lng": -68.32,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Ship Harbor Parking",
+      "lat": 44.231783,
+      "lng": -68.325612,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Bass Harbor Head Light Parking",
+      "lat": 44.223,
+      "lng": -68.337,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Schoodic Point Parking",
+      "lat": 44.3335,
+      "lng": -68.06,
+      "capacity": null,
+      "accessible": null
+    }
+  ],
+  "parkingChecked": "2026-12-29",
+  "parkingSource": "https://www.nps.gov/acad/planyourvisit/hours.htm",
+  "activities": [
+    {
+      "id": "hullscove",
+      "title": "Hulls Cove Visitor Center",
+      "place": "hullscove",
+      "lot": "Hulls Cove Visitor Center",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 510,
+        "end": 990,
+        "label": "Visitor center · May to October, 8:30 AM–4:30 PM",
+        "source": "https://www.nps.gov/acad/planyourvisit/hours.htm"
+      },
+      "season": {
+        "from": 5,
+        "to": 10,
+        "note": "The visitor center closes from November to April."
+      }
+    },
+    {
+      "id": "jordanpath",
+      "title": "Jordan Pond Path",
+      "place": "jordan",
+      "lot": "Jordan Pond Parking",
+      "drive": {
+        "minutes": 19,
+        "from": "Hulls Cove Visitor Center",
+        "road": "Park Loop Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 120,
+      "difficulty": "Medium",
+      "meters": 5311,
+      "ascent": null,
+      "terrain": "A loop on rocks, footbridges and narrow boardwalks",
+      "safety": {
+        "note": "Swimming and wading are not allowed because the pond supplies drinking water.",
+        "source": "https://www.nps.gov/thingstodo/hike-jordan-pond-path.htm"
+      }
+    },
+    {
+      "id": "bubbles",
+      "title": "Bubble Rock and the Bubbles",
+      "place": "bubbles",
+      "lot": "Bubbles Divide Parking",
+      "drive": {
+        "minutes": 14,
+        "from": "Hulls Cove Visitor Center",
+        "road": "Park Loop Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 90,
+      "difficulty": "Medium",
+      "meters": 2414,
+      "ascent": null,
+      "terrain": "Forest path, steps and steep open granite",
+      "season": {
+        "from": 5,
+        "to": 11,
+        "note": "This part of the Park Loop Road is closed to cars from December 1 to April 14."
+      }
+    },
+    {
+      "id": "cadillac",
+      "title": "Cadillac Summit Loop",
+      "place": "cadillac",
+      "lot": "Cadillac Mountain Parking",
+      "drive": {
+        "minutes": 18,
+        "from": "Hulls Cove Visitor Center",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Casual",
+      "terrain": "A short paved loop around the summit",
+      "safety": {
+        "note": "Cars need a separate Cadillac Summit Road reservation from late May to late October.",
+        "source": "https://www.nps.gov/acad/planyourvisit/vehicle_reservations.htm"
+      },
+      "season": {
+        "from": 5,
+        "to": 11,
+        "note": "Cadillac Summit Road is closed to cars from December 1 to April 14."
+      }
+    },
+    {
+      "id": "jesup",
+      "title": "Jesup and Hemlock paths",
+      "place": "sieur",
+      "lot": "Sieur de Monts Parking",
+      "drive": {
+        "minutes": 12,
+        "from": "Hulls Cove Visitor Center",
+        "road": "Park Loop Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 45,
+      "difficulty": "Casual",
+      "meters": 2414,
+      "ascent": null,
+      "terrain": "Flat path and boardwalk through birch and hemlock"
+    },
+    {
+      "id": "beehive",
+      "title": "Beehive Loop",
+      "place": "beehive",
+      "lot": "Sand Beach Parking",
+      "drive": {
+        "minutes": 17,
+        "from": "Hulls Cove Visitor Center",
+        "road": "Park Loop Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 120,
+      "difficulty": "Tough",
+      "meters": 2253,
+      "ascent": 137,
+      "terrain": "Exposed cliff ledges with iron rungs",
+      "safety": {
+        "note": "Skip this climb if you fear heights, or if the rock is wet or icy.",
+        "source": "https://www.nps.gov/thingstodo/hike-beehive-loop.htm"
+      },
+      "season": {
+        "from": 5,
+        "to": 11,
+        "note": "The Park Service lists this cliff climb for spring through fall."
+      }
+    },
+    {
+      "id": "oceanpath",
+      "title": "Ocean Path",
+      "place": "sandbeach",
+      "lot": "Sand Beach Parking",
+      "drive": {
+        "minutes": 17,
+        "from": "Hulls Cove Visitor Center",
+        "road": "Park Loop Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 180,
+      "difficulty": "Medium",
+      "meters": 7081,
+      "ascent": null,
+      "terrain": "A shoreline path, uneven in places",
+      "safety": {
+        "note": "Stay back from the edge. Waves can sweep over the rocks.",
+        "source": "https://www.nps.gov/thingstodo/hike-ocean-path-trail.htm"
+      }
+    },
+    {
+      "id": "sandbeach",
+      "title": "Sand Beach",
+      "place": "sandbeach",
+      "lot": "Sand Beach Parking",
+      "drive": {
+        "minutes": 17,
+        "from": "Hulls Cove Visitor Center",
+        "road": "Park Loop Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Stairs lead down to the sand"
+    },
+    {
+      "id": "thunder",
+      "title": "Thunder Hole",
+      "place": "thunder",
+      "lot": "Thunder Hole Parking",
+      "drive": {
+        "minutes": 19,
+        "from": "Hulls Cove Visitor Center",
+        "road": "Park Loop Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Railings and steps beside the surf",
+      "safety": {
+        "note": "Watch from behind the railing when the surf is high.",
+        "source": "https://www.nps.gov/thingstodo/hike-ocean-path-trail.htm"
+      }
+    },
+    {
+      "id": "gorham",
+      "title": "Gorham Mountain Loop",
+      "place": "thunder",
+      "lot": "Gorham Mountain Parking",
+      "drive": {
+        "minutes": 19,
+        "from": "Hulls Cove Visitor Center",
+        "road": "Park Loop Road",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 150,
+      "difficulty": "Medium",
+      "meters": 5633,
+      "ascent": null,
+      "terrain": "Open granite ridge above the sea"
+    },
+    {
+      "id": "barisland",
+      "title": "Bar Island",
+      "place": "barisland",
+      "lot": "Bar Harbor street parking",
+      "drive": {
+        "minutes": 7,
+        "from": "Hulls Cove Visitor Center",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 75,
+      "difficulty": "Casual",
+      "meters": 3058,
+      "ascent": null,
+      "terrain": "A gravel bar and an old road",
+      "safety": {
+        "note": "Cross only within 1.5 hours of low tide. The sea covers the bar and can strand you.",
+        "source": "https://www.nps.gov/thingstodo/hike-bar-island-trail.htm"
+      }
+    },
+    {
+      "id": "acadiamtn",
+      "title": "St. Sauveur and Acadia Mountain",
+      "place": "acadiamtn",
+      "lot": "Acadia Mountain Parking",
+      "drive": {
+        "minutes": 25,
+        "from": "Hulls Cove Visitor Center",
+        "road": "Route 102",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 210,
+      "difficulty": "Tough",
+      "meters": 6276,
+      "ascent": null,
+      "terrain": "Steep, rocky climbs to open ledges"
+    },
+    {
+      "id": "wonderland",
+      "title": "Wonderland",
+      "place": "wonderland",
+      "lot": "Wonderland Parking",
+      "drive": {
+        "minutes": 37,
+        "from": "Hulls Cove Visitor Center",
+        "road": "Route 102",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Casual",
+      "meters": 2253,
+      "ascent": null,
+      "terrain": "Old gravel road to a rocky shore"
+    },
+    {
+      "id": "shipharbor",
+      "title": "Ship Harbor Trail",
+      "place": "wonderland",
+      "lot": "Ship Harbor Parking",
+      "drive": {
+        "minutes": 37,
+        "from": "Hulls Cove Visitor Center",
+        "road": "Route 102",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Casual",
+      "meters": 2092,
+      "ascent": null,
+      "terrain": "A figure-eight walk through spruce to the shore"
+    },
+    {
+      "id": "lighthouse",
+      "title": "Bass Harbor Head Light",
+      "place": "lighthouse",
+      "lot": "Bass Harbor Head Light Parking",
+      "drive": {
+        "minutes": 39,
+        "from": "Hulls Cove Visitor Center",
+        "road": "Route 102",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Short path and stairs"
+    },
+    {
+      "id": "schoodic",
+      "title": "Schoodic Loop Road and Point",
+      "place": "schoodic",
+      "lot": "Schoodic Point Parking",
+      "drive": {
+        "minutes": 79,
+        "from": "Hulls Cove Visitor Center",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 120,
+      "difficulty": "Casual",
+      "terrain": "A coastal drive with short walks on granite",
+      "safety": {
+        "note": "Stay off wet, dark rock near the waves.",
+        "source": "https://www.nps.gov/thingstodo/hike-schoodic.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "half-shore",
+      "title": "Morning on the shore",
+      "halfDay": true,
+      "days": [
+        [
+          "sandbeach",
+          "thunder"
+        ]
+      ]
+    },
+    {
+      "id": "half-pond",
+      "title": "Around Jordan Pond",
+      "halfDay": true,
+      "days": [
+        [
+          "jordanpath"
+        ]
+      ]
+    },
+    {
+      "id": "one-coast",
+      "title": "Ocean Path and Jordan Pond",
+      "halfDay": false,
+      "days": [
+        [
+          "oceanpath",
+          "jordanpath"
+        ]
+      ]
+    },
+    {
+      "id": "one-classic",
+      "title": "Summit, pond and shore",
+      "halfDay": false,
+      "days": [
+        [
+          "cadillac",
+          "jordanpath",
+          "sandbeach",
+          "thunder"
+        ]
+      ]
+    },
+    {
+      "id": "one-beehive",
+      "title": "Iron rungs and tide pools",
+      "halfDay": false,
+      "days": [
+        [
+          "beehive",
+          "thunder",
+          "bubbles"
+        ]
+      ]
+    },
+    {
+      "id": "one-west",
+      "title": "The quiet west side",
+      "halfDay": false,
+      "days": [
+        [
+          "wonderland",
+          "shipharbor",
+          "lighthouse"
+        ]
+      ]
+    },
+    {
+      "id": "two-shores",
+      "title": "East side, west side",
+      "halfDay": false,
+      "days": [
+        [
+          "oceanpath",
+          "jesup"
+        ],
+        [
+          "wonderland",
+          "shipharbor",
+          "lighthouse"
+        ]
+      ]
+    },
+    {
+      "id": "two-peaks",
+      "title": "Pond and open summits",
+      "halfDay": false,
+      "days": [
+        [
+          "cadillac",
+          "bubbles",
+          "jordanpath"
+        ],
+        [
+          "gorham",
+          "sandbeach"
+        ]
+      ]
+    },
+    {
+      "id": "two-tough",
+      "title": "Cliffs and Somes Sound",
+      "halfDay": false,
+      "days": [
+        [
+          "beehive",
+          "thunder"
+        ],
+        [
+          "acadiamtn",
+          "lighthouse"
+        ]
+      ]
+    },
+    {
+      "id": "three-easy",
+      "title": "Shore, pond and lighthouse",
+      "halfDay": false,
+      "days": [
+        [
+          "sandbeach",
+          "thunder",
+          "jesup"
+        ],
+        [
+          "jordanpath",
+          "barisland"
+        ],
+        [
+          "wonderland",
+          "lighthouse"
+        ]
+      ]
+    },
+    {
+      "id": "three-full",
+      "title": "Best of Mount Desert Island",
+      "halfDay": false,
+      "days": [
+        [
+          "cadillac",
+          "jordanpath"
+        ],
+        [
+          "beehive",
+          "thunder",
+          "jesup"
+        ],
+        [
+          "acadiamtn",
+          "lighthouse"
+        ]
+      ]
+    },
+    {
+      "id": "four-year",
+      "title": "Four days by the sea",
+      "halfDay": false,
+      "days": [
+        [
+          "oceanpath",
+          "jesup"
+        ],
+        [
+          "jordanpath",
+          "barisland"
+        ],
+        [
+          "wonderland",
+          "shipharbor",
+          "lighthouse"
+        ],
+        [
+          "schoodic"
+        ]
+      ]
+    },
+    {
+      "id": "four-summits",
+      "title": "Summits and Schoodic",
+      "halfDay": false,
+      "days": [
+        [
+          "cadillac",
+          "bubbles"
+        ],
+        [
+          "gorham",
+          "thunder"
+        ],
+        [
+          "acadiamtn"
+        ],
+        [
+          "schoodic"
+        ]
+      ]
+    }
+  ]
+}
