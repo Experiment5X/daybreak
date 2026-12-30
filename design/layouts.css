@@ -23,21 +23,17 @@ main>section{border-top:1px solid #ddd;padding:20px 0}
 #stay section{border-top:2px solid #162622}
 h3{font-size:21px;letter-spacing:-.6px;margin:16px 0}
 #map{grid-area:map}
-iframe{width:100%;height:clamp(360px,48vw,600px);border:0;border-radius:12px;margin-top:12px}
 @media(max-width:760px){
   header{gap:12px;font-size:13px;height:64px;flex-wrap:wrap}
   header a:first-of-type{display:none}
-  strong{font-size:20px;gap:3px}svg{width:26px}
+  strong{font-size:20px;gap:3px}header svg{width:26px}
   main{grid-template-columns:100%;gap:24px;grid-template-areas:"art" "intro" "tip" "stay" "map"}
   article p{font-size:17px}aside{padding-left:18px}
   #stay>div{grid-template-columns:1fr}
   h1{font-size:clamp(32px,9vw,44px)}
 }
 @media(max-width:390px){strong svg{display:none}header{gap:8px;font-size:12px}}
-.locator{float:right;width:40%;max-width:160px;margin:0 0 10px 10px}
-aside p{clear:both}
-@media(min-width:761px) and (max-width:1020px){
-  .locator{width:35%;margin-left:4px}
-  aside small{letter-spacing:.5px;font-size:10px}
-  aside h2{font-size:29px}
-}
+.locator{float:left;width:clamp(100px,12vw,155px);margin:0 20px 8px 0}
+article p{clear:left}
+h1{font-size:clamp(32px,3.45vw,49px)}
+@media(max-width:940px){.locator{margin-right:12px}h1{font-size:30px}}

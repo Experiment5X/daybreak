@@ -1,0 +1,32 @@
+.explore{display:grid;grid-template-columns:32% 1fr;gap:24px;margin:24px 0}
+.frame{position:relative;isolation:isolate}
+#terrain{height:100%;min-height:490px;border-radius:14px;background:#f4f1de}
+#terrain .leaflet-tile-pane{filter:grayscale(.75) sepia(.23) contrast(.84) brightness(1.07)}
+#map button{font:inherit;background:white;color:#163d34;cursor:pointer;border:0}
+#map #reset{position:absolute;top:14px;right:14px;z-index:500;padding:10px 16px;
+  box-shadow:0 1px 6px #1233;border-radius:8px;font-size:14px;font-weight:600}
+#landmarks{display:grid;gap:6px}
+#map #landmarks button{display:flex;align-items:center;text-align:left;gap:14px;border-radius:12px;
+  padding:14px;color:#53635e;font-size:14px;line-height:1.4}
+#landmarks svg{flex:none;width:30%}
+#landmarks b{display:block;color:#172622;font-size:18px;letter-spacing:-.5px;margin-bottom:4px}
+#map #landmarks button:is(:hover,[aria-pressed=true]){background:#edf5ef}
+.pin{background:#104a43;border:2px solid white;border-radius:50%;box-shadow:0 1px 4px #0006}
+.pin span{position:absolute;left:50%;text-align:center;width:max-content;transform:translateX(-50%)}
+.pin .above{bottom:12px}
+.pin .below{top:12px}
+.pin .right{left:14px;top:-34px;transform:none}
+.pin svg{display:block;width:70px;margin:auto;filter:drop-shadow(0 1px 1px white)}
+.pin b{display:block;font:600 13px "Helvetica Neue",Arial,sans-serif;background:white;
+  color:#183a30;padding:4px 7px;border-radius:6px;box-shadow:0 2px 6px #15382626}
+.pin.chosen,.pin.chosen b,.pin:hover b{background:#13564a;color:white}
+@media(max-width:850px){
+  .explore{grid-template-columns:100%}
+  #landmarks{grid-template-columns:repeat(2,1fr)}
+  #map #landmarks button{padding:6px;gap:8px;font-size:12px}
+  #landmarks b{font-size:15px}
+  .pin svg{width:50px}
+  .pin b{font-size:11px}
+  #terrain{min-height:420px}
+}
+.explore{grid-template-columns:minmax(0,32%) minmax(0,1fr)}@media(max-width:850px){.explore{grid-template-columns:100%}}

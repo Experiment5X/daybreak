@@ -4,27 +4,29 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Guadalupe Mountains · Parkside</title>
 <link rel="stylesheet" href="layouts.css">
+<link rel="stylesheet" href="leaflet.css">
+<link rel="stylesheet" href="map.css">
+<script defer src="map.js"></script>
 <body>
 <header>
   <strong><svg width="42" height="26" viewBox="0 0 42 26" aria-hidden="true"><path d="M2 23L14 9L24 21M18 14L27 4L40 23" fill="none" stroke="currentColor" stroke-width="5"/></svg> Parkside</strong>
-  <a href="#overview">Overview</a><a href="#stay">Itineraries</a><a href="#map">Map</a>
+  <a href="#overview">Overview</a><a href="#stay">Trip ideas</a><a href="#map">Map</a>
   <a href="https://www.nps.gov/gumo/planyourvisit/conditions.htm">Park alerts ↗</a>
 </header>
 <main id="overview">
   <img src="landscape.png" alt="Illustrated limestone cliffs rising over the West Texas desert">
   <article>
-    <small>West Texas</small>
+    <img class="locator" src="location.svg" alt="World map locating the park in West Texas"><small>West Texas · USA</small>
     <h1>Guadalupe Mountains</h1>
     <p>These West Texas cliffs were once part of a vast ocean reef. Today, you can look for fossils along the McKittrick Canyon Nature Trail or take on the climb to Guadalupe Peak.</p>
   </article>
   <aside>
-    <img class="locator" src="location.svg" alt="Guadalupe Mountains in far West Texas, near the New Mexico border, on a map of the contiguous United States">
     <small>Recommended stay</small>
     <h2>1–2 days</h2>
     <p>Give yourself a day for short walks and canyon views. Add a second day if you want to climb Guadalupe Peak.</p>
   </aside>
   <section id="stay">
-    <h2>Itineraries</h2>
+    <h2>Trip ideas</h2>
     <div>
       <section><h3>Half a day</h3><b>A taste of the desert</b><p>Start at Pine Springs and walk the Pinery Trail. Leave time to take in the cliffs from below.</p></section>
       <section><h3>One day</h3><b>Fossils and canyon views</b><p>Pair a morning at Pine Springs with a walk on the McKittrick Canyon Nature Trail. Check canyon gate hours before setting out.</p></section>
@@ -32,10 +34,14 @@
     </div>
   </section>
   <section id="map">
-    <h2>Park map</h2>
-    <iframe title="Interactive map of the Guadalupe Mountains in West Texas"
-      src="https://www.openstreetmap.org/export/embed.html?bbox=-104.98%2C31.84%2C-104.68%2C32.02&amp;layer=mapnik"
-      allowfullscreen></iframe>
+    <h2>Landmarks</h2>
+    <div class="explore">
+      <div id="landmarks" aria-label="Choose a landmark"></div>
+      <div class="frame">
+        <div id="terrain" role="region" aria-label="Interactive park map"></div>
+        <button id="reset">Show all</button>
+      </div>
+    </div>
   </section>
 </main>
 </body></html>

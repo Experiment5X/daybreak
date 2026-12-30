@@ -1,0 +1,53 @@
+import * as L from 'leaflet'
+import { illustration } from './art'
+import { places } from './places'
+
+const map = L.map('terrain', {scrollWheelZoom:false, zoomSnap:0.25, minZoom:9, maxZoom:16})
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{
+  attribution:'Tiles © Esri, USGS, National Geographic, GIS community'
+}).addTo(map)
+
+const list = document.querySelector('#landmarks')!
+const bounds = L.latLngBounds(places.map(p => L.latLng(p.lat,p.lng)))
+function overview() {
+  map.fitBounds(bounds,{paddingTopLeft:[74,95],paddingBottomRight:[76,95],animate:false})
+}
+overview()
+const items = places.map(place => {
+  const art = illustration(place.id)
+  const button = document.createElement('button')
+  button.innerHTML = `${art}<span><b>${place.name}</b>${place.note}</span>`
+  button.setAttribute('aria-pressed','false')
+  list.append(button)
+  const icon = L.divIcon({
+    className:'pin', iconSize:[12,12],
+    html:`<span class="${place.side}">${art}<b>${place.name}</b></span>`
+  })
+  const marker = L.marker(place,{icon,title:place.name}).addTo(map)
+  marker.getElement()?.setAttribute('aria-label',place.name)
+  function select() {
+    for (const item of items) {
+      const active = item.button === button
+      item.button.setAttribute('aria-pressed',String(active))
+      item.marker.getElement()?.classList.toggle('chosen',active)
+      item.marker.setZIndexOffset(active ? 1000 : 0)
+    }
+    map.setView(place,14)
+  }
+  marker.on('click',select)
+  button.onclick = () => {
+    select()
+    map.getContainer().scrollIntoView({block:'nearest'})
+  }
+  return {button,marker}
+})
+document.querySelector<HTMLButtonElement>('#reset')!.onclick = () => {
+  for(const {button,marker} of items){
+    button.setAttribute('aria-pressed','false')
+    marker.getElement()?.classList.remove('chosen')
+    marker.setZIndexOffset(0)
+  }
+  overview()
+}
+map.on('resize',overview)
+new ResizeObserver(() => map.invalidateSize()).observe(map.getContainer())
