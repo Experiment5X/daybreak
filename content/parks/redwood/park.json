@@ -1,0 +1,674 @@
+{
+  "schemaVersion": 1,
+  "slug": "redwood",
+  "code": "redw",
+  "name": "Redwood",
+  "officialName": "Redwood National and State Parks",
+  "region": "North Coast, California · USA",
+  "timeZone": "America/Los_Angeles",
+  "locator": [
+    6,
+    -124.0232,
+    41.3638
+  ],
+  "heroAlt": "Illustrated tall redwoods in coastal fog above ferns, with the Pacific Ocean and a sea stack beyond",
+  "locatorAlt": "Contiguous United States with California highlighted and the parks marked on the far north coast",
+  "overview": "The tallest trees in the world grow along this foggy stretch of coast. Walk through quiet redwood groves and a canyon covered in ferns, then watch for elk and whales by the ocean.",
+  "stay": "2–3 days",
+  "reason": "The parks stretch about 50 miles along the coast. Give yourself a day for the groves around Prairie Creek and another for the north near Crescent City.",
+  "places": [
+    {
+      "id": "bigtree",
+      "name": "Big Tree Wayside",
+      "lat": 41.37286,
+      "lng": -124.01392,
+      "note": "A huge redwood steps from the road",
+      "side": "right",
+      "icon": "bigtree"
+    },
+    {
+      "id": "prairie",
+      "name": "Prairie Creek",
+      "lat": 41.37,
+      "lng": -124.0215,
+      "note": "Creekside trails among tall redwoods",
+      "side": "left",
+      "icon": "prairie"
+    },
+    {
+      "id": "fern",
+      "name": "Fern Canyon",
+      "lat": 41.400627,
+      "lng": -124.06586,
+      "note": "Steep walls covered in ferns",
+      "side": "left",
+      "icon": "fern"
+    },
+    {
+      "id": "trillium",
+      "name": "Trillium Falls",
+      "lat": 41.3182,
+      "lng": -124.052,
+      "note": "A small waterfall in old-growth forest",
+      "side": "left",
+      "icon": "trillium"
+    },
+    {
+      "id": "ladybird",
+      "name": "Lady Bird Johnson Grove",
+      "lat": 41.304182,
+      "lng": -124.01855,
+      "note": "A level loop through a hilltop grove",
+      "side": "right",
+      "icon": "ladybird"
+    },
+    {
+      "id": "talltrees",
+      "name": "Tall Trees Grove",
+      "lat": 41.2077,
+      "lng": -124.0155,
+      "note": "A remote grove that needs a permit",
+      "side": "below",
+      "icon": "talltrees"
+    },
+    {
+      "id": "klamath",
+      "name": "Klamath River Overlook",
+      "lat": 41.554541,
+      "lng": -124.08657,
+      "note": "Where the river meets the Pacific",
+      "side": "right",
+      "icon": "klamath"
+    },
+    {
+      "id": "beach",
+      "name": "Crescent Beach Overlook",
+      "lat": 41.707137,
+      "lng": -124.14375,
+      "note": "Coast views and a chance to see whales",
+      "side": "left",
+      "icon": "beach"
+    },
+    {
+      "id": "simpson",
+      "name": "Simpson-Reed Grove",
+      "lat": 41.813141,
+      "lng": -124.10657,
+      "note": "An easy walk under old redwoods",
+      "side": "above",
+      "icon": "simpson"
+    },
+    {
+      "id": "stout",
+      "name": "Stout Memorial Grove",
+      "lat": 41.78919,
+      "lng": -124.08498,
+      "note": "Tall trees beside the Smith River",
+      "side": "right",
+      "icon": "stout"
+    },
+    {
+      "id": "titans",
+      "name": "Grove of Titans",
+      "lat": 41.772559,
+      "lng": -124.099566,
+      "note": "Giant redwoods along a raised boardwalk",
+      "side": "below",
+      "icon": "titans"
+    },
+    {
+      "id": "center",
+      "name": "Prairie Creek Visitor Center",
+      "lat": 41.363822,
+      "lng": -124.023153,
+      "note": "Maps, exhibits and trail advice",
+      "side": "below",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Prairie Creek Visitor Center",
+      "lat": 41.363822,
+      "lng": -124.023153,
+      "capacity": null,
+      "accessible": null,
+      "center": "Prairie Creek Visitor Center"
+    },
+    {
+      "name": "Big Tree Wayside Parking",
+      "lat": 41.373075,
+      "lng": -124.013718,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Fern Canyon Parking",
+      "lat": 41.400627,
+      "lng": -124.065868,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Elk Meadow Parking",
+      "lat": 41.322969,
+      "lng": -124.04482,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Lady Bird Johnson Grove Parking",
+      "lat": 41.304182,
+      "lng": -124.018551,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Tall Trees Trailhead",
+      "lat": 41.2083,
+      "lng": -123.993,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Klamath River Overlook Parking",
+      "lat": 41.554541,
+      "lng": -124.08657,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Crescent Beach Overlook Parking",
+      "lat": 41.707137,
+      "lng": -124.14375,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Simpson-Reed Trailhead",
+      "lat": 41.812509,
+      "lng": -124.108746,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Stout Grove Parking",
+      "lat": 41.78919,
+      "lng": -124.08498,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Grove of Titans Trailhead",
+      "lat": 41.772559,
+      "lng": -124.099566,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Boy Scout Tree Trailhead",
+      "lat": 41.769,
+      "lng": -124.11,
+      "capacity": null,
+      "accessible": null
+    }
+  ],
+  "parkingChecked": "2026-12-29",
+  "parkingSource": "https://www.nps.gov/redw/planyourvisit/conditions.htm",
+  "activities": [
+    {
+      "id": "center",
+      "title": "Prairie Creek Visitor Center",
+      "place": "center",
+      "lot": "Prairie Creek Visitor Center",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 600,
+        "end": 960,
+        "label": "Visitor center · 9 AM–5 PM in summer, 10 AM–4 PM Wednesday–Sunday in winter",
+        "source": "https://www.nps.gov/redw/planyourvisit/visitorcenters.htm"
+      }
+    },
+    {
+      "id": "bigtree",
+      "title": "Big Tree Wayside",
+      "place": "bigtree",
+      "lot": "Big Tree Wayside Parking",
+      "minutes": 20,
+      "difficulty": "Casual",
+      "terrain": "Under 200 yards from the parking area"
+    },
+    {
+      "id": "knapp",
+      "title": "Karl Knapp and Foothill loop",
+      "place": "prairie",
+      "lot": "Prairie Creek Visitor Center",
+      "minutes": 90,
+      "difficulty": "Casual",
+      "meters": 4000,
+      "ascent": null,
+      "terrain": "Mostly level gravel loop beside the creek"
+    },
+    {
+      "id": "irvine",
+      "title": "James Irvine Trail to Fern Canyon",
+      "place": "prairie",
+      "lot": "Prairie Creek Visitor Center",
+      "minutes": 360,
+      "difficulty": "Tough",
+      "meters": 19300,
+      "ascent": null,
+      "terrain": "All-day loop from redwoods to the beach and back",
+      "safety": {
+        "note": "Pick up a trail map first. Expect stream crossings in Fern Canyon.",
+        "source": "https://www.nps.gov/thingstodo/jamesirvine-ferncanyonloop.htm"
+      }
+    },
+    {
+      "id": "trillium",
+      "title": "Trillium Falls loop",
+      "place": "trillium",
+      "lot": "Elk Meadow Parking",
+      "drive": {
+        "minutes": 10,
+        "from": "Prairie Creek",
+        "road": "South",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 90,
+      "difficulty": "Medium",
+      "meters": 4500,
+      "ascent": 61,
+      "terrain": "Switchbacks up to a small waterfall, then a forest loop"
+    },
+    {
+      "id": "fern",
+      "title": "Fern Canyon loop",
+      "place": "fern",
+      "lot": "Fern Canyon Parking",
+      "drive": {
+        "minutes": 35,
+        "from": "Prairie Creek",
+        "road": "South",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Casual",
+      "meters": 1600,
+      "ascent": 46,
+      "terrain": "Creek crossings, so expect wet feet. The dirt road limits vehicles to 24 feet",
+      "safety": {
+        "note": "Drivers need a free reservation from May 15 to September 15. Keep well away from elk.",
+        "source": "https://www.nps.gov/thingstodo/ferncanyon.htm"
+      }
+    },
+    {
+      "id": "ladybird",
+      "title": "Lady Bird Johnson Grove",
+      "place": "ladybird",
+      "lot": "Lady Bird Johnson Grove Parking",
+      "drive": {
+        "minutes": 15,
+        "from": "Prairie Creek",
+        "road": "South",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Casual",
+      "meters": 2400,
+      "ascent": null,
+      "terrain": "Easy loop. The road up is narrow, so leave trailers behind"
+    },
+    {
+      "id": "talltrees",
+      "title": "Tall Trees Grove",
+      "place": "talltrees",
+      "lot": "Tall Trees Trailhead",
+      "drive": {
+        "minutes": 60,
+        "from": "Prairie Creek",
+        "road": "South",
+        "source": "https://www.nps.gov/thingstodo/talltreeshike.htm"
+      },
+      "minutes": 240,
+      "difficulty": "Tough",
+      "meters": 7200,
+      "ascent": 244,
+      "terrain": "Steep hike down to the creek and back up",
+      "safety": {
+        "note": "You need a free permit, booked online at least a day ahead. The last 7 miles are on a dirt road.",
+        "source": "https://www.nps.gov/thingstodo/talltreeshike.htm"
+      }
+    },
+    {
+      "id": "klamath",
+      "title": "Klamath River Overlook",
+      "place": "klamath",
+      "lot": "Klamath River Overlook Parking",
+      "drive": {
+        "minutes": 35,
+        "from": "Prairie Creek",
+        "road": "North",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 25,
+      "difficulty": "Casual",
+      "terrain": "Picnic tables high above the river mouth"
+    },
+    {
+      "id": "beach",
+      "title": "Crescent Beach Overlook",
+      "place": "beach",
+      "lot": "Crescent Beach Overlook Parking",
+      "drive": {
+        "minutes": 55,
+        "from": "Prairie Creek",
+        "road": "North",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Short path to an ocean overlook"
+    },
+    {
+      "id": "tidepools",
+      "title": "Enderts Beach tidepools",
+      "place": "beach",
+      "lot": "Crescent Beach Overlook Parking",
+      "drive": {
+        "minutes": 55,
+        "from": "Prairie Creek",
+        "road": "North",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 90,
+      "difficulty": "Medium",
+      "terrain": "Coastal trail with a 200-foot descent to a rocky beach",
+      "safety": {
+        "note": "Go only at low tide and never turn your back on the ocean.",
+        "source": "https://www.nps.gov/thingstodo/tidepoolendert.htm"
+      }
+    },
+    {
+      "id": "simpson",
+      "title": "Simpson-Reed Trail",
+      "place": "simpson",
+      "lot": "Simpson-Reed Trailhead",
+      "drive": {
+        "minutes": 65,
+        "from": "Prairie Creek",
+        "road": "North",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 45,
+      "difficulty": "Casual",
+      "meters": 1300,
+      "ascent": null,
+      "terrain": "Level loop through ferns and old redwoods. No RVs or trailers"
+    },
+    {
+      "id": "stout",
+      "title": "Stout Memorial Grove",
+      "place": "stout",
+      "lot": "Stout Grove Parking",
+      "drive": {
+        "minutes": 75,
+        "from": "Prairie Creek",
+        "road": "North",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Casual",
+      "meters": 800,
+      "ascent": null,
+      "terrain": "Short loop. Howland Hill Road is narrow and unpaved, with no RVs or trailers"
+    },
+    {
+      "id": "titans",
+      "title": "Grove of Titans",
+      "place": "titans",
+      "lot": "Grove of Titans Trailhead",
+      "drive": {
+        "minutes": 70,
+        "from": "Prairie Creek",
+        "road": "North",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 75,
+      "difficulty": "Casual",
+      "meters": 2400,
+      "ascent": null,
+      "terrain": "Loop with metal steps and a raised boardwalk"
+    },
+    {
+      "id": "boyscout",
+      "title": "Boy Scout Tree Trail",
+      "place": "titans",
+      "lot": "Boy Scout Tree Trailhead",
+      "drive": {
+        "minutes": 70,
+        "from": "Prairie Creek",
+        "road": "North",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 240,
+      "difficulty": "Medium",
+      "meters": 8900,
+      "ascent": null,
+      "terrain": "Rolling trail through old redwoods to a small waterfall"
+    }
+  ],
+  "trips": [
+    {
+      "id": "center-bigtree-knapp",
+      "title": "Prairie Creek morning",
+      "halfDay": true,
+      "days": [
+        [
+          "center",
+          "bigtree",
+          "knapp"
+        ]
+      ]
+    },
+    {
+      "id": "trillium-ladybird",
+      "title": "Falls and a famous grove",
+      "halfDay": true,
+      "days": [
+        [
+          "trillium",
+          "ladybird"
+        ]
+      ]
+    },
+    {
+      "id": "fern",
+      "title": "Fern Canyon morning",
+      "halfDay": true,
+      "days": [
+        [
+          "fern"
+        ]
+      ]
+    },
+    {
+      "id": "prairie-day",
+      "title": "Big trees and Fern Canyon",
+      "halfDay": false,
+      "days": [
+        [
+          "bigtree",
+          "knapp",
+          "fern"
+        ]
+      ]
+    },
+    {
+      "id": "south-day",
+      "title": "Southern groves",
+      "halfDay": false,
+      "days": [
+        [
+          "trillium",
+          "ladybird",
+          "bigtree"
+        ]
+      ]
+    },
+    {
+      "id": "irvine",
+      "title": "Redwoods to the sea",
+      "halfDay": false,
+      "days": [
+        [
+          "irvine"
+        ]
+      ]
+    },
+    {
+      "id": "north-day",
+      "title": "Northern groves and coast",
+      "halfDay": false,
+      "days": [
+        [
+          "klamath",
+          "stout",
+          "titans"
+        ]
+      ]
+    },
+    {
+      "id": "south-then-north",
+      "title": "South and north in two days",
+      "halfDay": false,
+      "days": [
+        [
+          "bigtree",
+          "ladybird",
+          "fern"
+        ],
+        [
+          "simpson",
+          "stout",
+          "titans"
+        ]
+      ]
+    },
+    {
+      "id": "groves-then-coast",
+      "title": "Groves and ocean views",
+      "halfDay": false,
+      "days": [
+        [
+          "knapp",
+          "trillium",
+          "ladybird"
+        ],
+        [
+          "klamath",
+          "beach",
+          "simpson"
+        ]
+      ]
+    },
+    {
+      "id": "three-days",
+      "title": "Forest, canyon and coast",
+      "halfDay": false,
+      "days": [
+        [
+          "bigtree",
+          "knapp",
+          "ladybird"
+        ],
+        [
+          "trillium",
+          "fern"
+        ],
+        [
+          "simpson",
+          "stout",
+          "titans"
+        ]
+      ]
+    },
+    {
+      "id": "three-hiker",
+      "title": "Three days on the trail",
+      "halfDay": false,
+      "days": [
+        [
+          "irvine"
+        ],
+        [
+          "trillium",
+          "ladybird"
+        ],
+        [
+          "boyscout",
+          "stout"
+        ]
+      ]
+    },
+    {
+      "id": "four-days",
+      "title": "The whole coast",
+      "halfDay": false,
+      "days": [
+        [
+          "bigtree",
+          "knapp",
+          "ladybird"
+        ],
+        [
+          "trillium",
+          "fern"
+        ],
+        [
+          "simpson",
+          "stout",
+          "titans"
+        ],
+        [
+          "klamath",
+          "tidepools"
+        ]
+      ]
+    },
+    {
+      "id": "four-tall",
+      "title": "Permits and tall trees",
+      "halfDay": false,
+      "days": [
+        [
+          "center",
+          "bigtree",
+          "knapp"
+        ],
+        [
+          "talltrees"
+        ],
+        [
+          "fern",
+          "trillium"
+        ],
+        [
+          "stout",
+          "titans",
+          "simpson"
+        ]
+      ]
+    }
+  ]
+}
