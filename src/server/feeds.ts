@@ -32,6 +32,7 @@ export const conditions = cached(async (slug) => {
   return z.array(alert).parse(response.data)
 })
 const period = z.object({
+  isDaytime: z.boolean(),
   name: z.string(),
   startTime: z.iso.datetime({ offset: true }),
   endTime: z.iso.datetime({ offset: true }),

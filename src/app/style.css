@@ -4,8 +4,7 @@ main {
 }
 header strong a,
 .bar,
-.tools,
-.conditions {
+.tools {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -28,18 +27,7 @@ header strong a {
   aspect-ratio: 5/1;
   object-fit: cover;
 }
-.conditions {
-  grid-area: live;
-  background: #edf5ef;
-  border-radius: 12px;
-  padding: 15px 20px;
-  font-size: 14px;
-  justify-content: space-between;
-}
-.conditions details[open] {
-  width: 100%;
-}
-.conditions a,
+#alerts a,
 #stay a,
 #map p a {
   display: inline-block;

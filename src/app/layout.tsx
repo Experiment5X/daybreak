@@ -1,3 +1,4 @@
+import './weather.css'
 import 'leaflet/dist/leaflet.css'
 import '../../design/layouts.css'
 import '../../design/map.css'
