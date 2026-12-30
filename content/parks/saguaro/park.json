@@ -1,0 +1,598 @@
+{
+  "schemaVersion": 1,
+  "slug": "saguaro",
+  "code": "sagu",
+  "name": "Saguaro",
+  "officialName": "Saguaro National Park",
+  "region": "Tucson, Arizona · USA",
+  "timeZone": "America/Phoenix",
+  "locator": [
+    4,
+    -111.17,
+    32.26
+  ],
+  "heroAlt": "Illustrated tall saguaro cactuses on a desert hillside with purple mountains behind",
+  "locatorAlt": "Contiguous United States with Arizona highlighted and the park marked near Tucson",
+  "overview": "Giant saguaros, the largest cacti in the country, cover the hills on both sides of Tucson. Drive a scenic loop, find ancient petroglyphs and stay for a desert sunset.",
+  "stay": "1–2 days",
+  "reason": "The park has two halves, 30 to 60 minutes apart across Tucson. Give each one its own day. November through March is the most comfortable time to hike.",
+  "places": [
+    {
+      "id": "signal",
+      "name": "Signal Hill",
+      "lat": 32.289768,
+      "lng": -111.20886,
+      "note": "Petroglyphs on a hill of dark rock",
+      "side": "above",
+      "icon": "signal"
+    },
+    {
+      "id": "valleyview",
+      "name": "Valley View Overlook",
+      "lat": 32.277055,
+      "lng": -111.19777,
+      "note": "A short walk to a wide cactus view",
+      "side": "right",
+      "icon": "valleyview"
+    },
+    {
+      "id": "wasson",
+      "name": "Wasson Peak",
+      "lat": 32.2737,
+      "lng": -111.1487,
+      "note": "The highest point on the west side",
+      "side": "above",
+      "icon": "wasson"
+    },
+    {
+      "id": "discovery",
+      "name": "Desert Discovery Trail",
+      "lat": 32.262561,
+      "lng": -111.21052,
+      "note": "A paved loop about desert life",
+      "side": "left",
+      "icon": "discovery"
+    },
+    {
+      "id": "canyon",
+      "name": "King Canyon",
+      "lat": 32.247339,
+      "lng": -111.16719,
+      "note": "A rocky wash with old stone walls",
+      "side": "below",
+      "icon": "canyon"
+    },
+    {
+      "id": "forest",
+      "name": "Cactus Forest Drive",
+      "lat": 32.184017,
+      "lng": -110.7108,
+      "note": "A scenic loop through tall saguaros",
+      "side": "right",
+      "icon": "forest"
+    },
+    {
+      "id": "homestead",
+      "name": "Freeman Homestead",
+      "lat": 32.169,
+      "lng": -110.73,
+      "note": "An old homestead site among saguaros",
+      "side": "left",
+      "icon": "homestead"
+    },
+    {
+      "id": "mica",
+      "name": "Mica View",
+      "lat": 32.21149,
+      "lng": -110.72463,
+      "note": "Easy walking on the desert floor",
+      "side": "above",
+      "icon": "mica"
+    },
+    {
+      "id": "ridge",
+      "name": "Tanque Verde Ridge",
+      "lat": 32.165431,
+      "lng": -110.72412,
+      "note": "Big views from a rocky ridge",
+      "side": "below",
+      "icon": "ridge"
+    },
+    {
+      "id": "ridgeview",
+      "name": "Ridge View Trail",
+      "lat": 32.133579,
+      "lng": -110.68728,
+      "note": "A quiet trail facing Rincon Peak",
+      "side": "below",
+      "icon": "ridgeview"
+    },
+    {
+      "id": "red",
+      "name": "Red Hills Visitor Center",
+      "lat": 32.254482,
+      "lng": -111.197318,
+      "note": "Start here on the west side",
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "rincon",
+      "name": "Rincon Mountain Visitor Center",
+      "lat": 32.179659,
+      "lng": -110.736031,
+      "note": "Start here on the east side",
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Red Hills Visitor Center",
+      "lat": 32.254482,
+      "lng": -111.197318,
+      "capacity": null,
+      "accessible": null,
+      "center": "Red Hills Visitor Center"
+    },
+    {
+      "name": "Rincon Mountain Visitor Center",
+      "lat": 32.179659,
+      "lng": -110.736031,
+      "capacity": null,
+      "accessible": null,
+      "center": "Rincon Mountain Visitor Center"
+    },
+    {
+      "name": "Desert Discovery Parking",
+      "lat": 32.262561,
+      "lng": -111.21052,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Valley View Trailhead",
+      "lat": 32.277055,
+      "lng": -111.19777,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Signal Hill Parking",
+      "lat": 32.289768,
+      "lng": -111.20886,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "King Canyon Trailhead",
+      "lat": 32.247339,
+      "lng": -111.16719,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Freeman Homestead Trailhead",
+      "lat": 32.171,
+      "lng": -110.7275,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Mica View Parking",
+      "lat": 32.21149,
+      "lng": -110.72463,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Javelina Picnic Area",
+      "lat": 32.166038,
+      "lng": -110.72326,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Loma Verde Trailhead",
+      "lat": 32.2017,
+      "lng": -110.7165,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Loma Alta Trailhead",
+      "lat": 32.133579,
+      "lng": -110.68728,
+      "capacity": null,
+      "accessible": null
+    }
+  ],
+  "parkingChecked": "2026-12-29",
+  "parkingSource": "https://www.nps.gov/sagu/planyourvisit/directionsandtransportation.htm",
+  "activities": [
+    {
+      "id": "red",
+      "title": "Red Hills Visitor Center",
+      "place": "red",
+      "area": "West",
+      "lot": "Red Hills Visitor Center",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 540,
+        "end": 1020,
+        "label": "Visitor center · daily 9 AM–5 PM, shorter in summer",
+        "source": "https://www.nps.gov/sagu/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "discovery",
+      "title": "Desert Discovery Trail",
+      "place": "discovery",
+      "area": "West",
+      "lot": "Desert Discovery Parking",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "meters": 800,
+      "ascent": null,
+      "terrain": "Paved, accessible loop with signs about desert life"
+    },
+    {
+      "id": "valleyview",
+      "title": "Valley View Overlook",
+      "place": "valleyview",
+      "area": "West",
+      "lot": "Valley View Trailhead",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "meters": 1300,
+      "ascent": null,
+      "terrain": "Easy trail across two washes. The road here is dirt"
+    },
+    {
+      "id": "signal",
+      "title": "Signal Hill petroglyphs",
+      "place": "signal",
+      "area": "West",
+      "lot": "Signal Hill Parking",
+      "minutes": 40,
+      "difficulty": "Casual",
+      "terrain": "Short climb to rock art. Don’t touch or climb on the rocks"
+    },
+    {
+      "id": "gould",
+      "title": "King Canyon and Gould Mine loop",
+      "place": "canyon",
+      "area": "West",
+      "lot": "King Canyon Trailhead",
+      "minutes": 90,
+      "difficulty": "Medium",
+      "meters": 3900,
+      "ascent": 116,
+      "terrain": "Sandy wash with rocky steps, then an old mine road",
+      "safety": {
+        "note": "In summer, avoid hiking between 10 AM and 4 PM. Drink a quart of water for every hour on the trail.",
+        "source": "https://www.nps.gov/sagu/planyourvisit/hiking-safety-information.htm"
+      }
+    },
+    {
+      "id": "wasson",
+      "title": "Wasson Peak",
+      "place": "wasson",
+      "area": "West",
+      "lot": "King Canyon Trailhead",
+      "minutes": 300,
+      "difficulty": "Tough",
+      "meters": 11300,
+      "ascent": null,
+      "terrain": "Long, exposed climb to the summit from King Canyon",
+      "safety": {
+        "note": "In summer, avoid hiking between 10 AM and 4 PM. Drink a quart of water for every hour on the trail.",
+        "source": "https://www.nps.gov/sagu/planyourvisit/hiking-safety-information.htm"
+      }
+    },
+    {
+      "id": "rincon",
+      "title": "Rincon Mountain Visitor Center",
+      "place": "rincon",
+      "area": "East",
+      "lot": "Rincon Mountain Visitor Center",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 540,
+        "end": 1020,
+        "label": "Visitor center · daily 9 AM–5 PM, shorter in summer",
+        "source": "https://www.nps.gov/sagu/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "drive",
+      "title": "Cactus Forest Drive",
+      "place": "forest",
+      "area": "East",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Casual",
+      "terrain": "Paved 8-mile loop with pullouts. Allow time to stop"
+    },
+    {
+      "id": "homestead",
+      "title": "Freeman Homestead Trail",
+      "place": "homestead",
+      "area": "East",
+      "lot": "Freeman Homestead Trailhead",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "meters": 1600,
+      "ascent": null,
+      "terrain": "Easy path to a homestead site and a cool wash",
+      "safety": {
+        "note": "In summer, avoid hiking between 10 AM and 4 PM. Drink a quart of water for every hour on the trail.",
+        "source": "https://www.nps.gov/sagu/planyourvisit/hiking-safety-information.htm"
+      }
+    },
+    {
+      "id": "mica",
+      "title": "Mica View Trail",
+      "place": "mica",
+      "area": "East",
+      "lot": "Mica View Parking",
+      "minutes": 60,
+      "difficulty": "Casual",
+      "meters": 3000,
+      "ascent": null,
+      "terrain": "Nearly level walk with views of the Rincon Mountains",
+      "safety": {
+        "note": "In summer, avoid hiking between 10 AM and 4 PM. Drink a quart of water for every hour on the trail.",
+        "source": "https://www.nps.gov/sagu/planyourvisit/hiking-safety-information.htm"
+      }
+    },
+    {
+      "id": "loma",
+      "title": "Loma Verde loop",
+      "place": "forest",
+      "area": "East",
+      "lot": "Loma Verde Trailhead",
+      "minutes": 120,
+      "difficulty": "Medium",
+      "meters": 6100,
+      "ascent": 18,
+      "terrain": "Mesquite groves, a wash and a cactus-covered bluff",
+      "safety": {
+        "note": "In summer, avoid hiking between 10 AM and 4 PM. Drink a quart of water for every hour on the trail.",
+        "source": "https://www.nps.gov/sagu/planyourvisit/hiking-safety-information.htm"
+      }
+    },
+    {
+      "id": "ridge",
+      "title": "Tanque Verde Ridge viewpoint",
+      "place": "ridge",
+      "area": "East",
+      "lot": "Javelina Picnic Area",
+      "minutes": 90,
+      "difficulty": "Medium",
+      "meters": 2400,
+      "ascent": null,
+      "terrain": "Rocky climb to the ridge, about three quarters of a mile up",
+      "safety": {
+        "note": "In summer, avoid hiking between 10 AM and 4 PM. Drink a quart of water for every hour on the trail.",
+        "source": "https://www.nps.gov/sagu/planyourvisit/hiking-safety-information.htm"
+      }
+    },
+    {
+      "id": "ridgeview",
+      "title": "Ridge View Trail",
+      "place": "ridgeview",
+      "area": "East",
+      "lot": "Loma Alta Trailhead",
+      "minutes": 90,
+      "difficulty": "Medium",
+      "meters": 3500,
+      "ascent": 91,
+      "terrain": "Quiet trail to a view of Rincon Peak",
+      "safety": {
+        "note": "In summer, avoid hiking between 10 AM and 4 PM. Drink a quart of water for every hour on the trail.",
+        "source": "https://www.nps.gov/sagu/planyourvisit/hiking-safety-information.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "west-morning",
+      "title": "West side sampler",
+      "halfDay": true,
+      "days": [
+        [
+          "discovery",
+          "valleyview",
+          "signal"
+        ]
+      ]
+    },
+    {
+      "id": "east-morning",
+      "title": "Cactus Forest morning",
+      "halfDay": true,
+      "days": [
+        [
+          "drive",
+          "homestead"
+        ]
+      ]
+    },
+    {
+      "id": "gould",
+      "title": "King Canyon morning",
+      "halfDay": true,
+      "days": [
+        [
+          "gould"
+        ]
+      ]
+    },
+    {
+      "id": "west-day",
+      "title": "A day on the west side",
+      "halfDay": false,
+      "days": [
+        [
+          "discovery",
+          "valleyview",
+          "signal",
+          "gould",
+          "red"
+        ]
+      ]
+    },
+    {
+      "id": "east-day",
+      "title": "A day on the east side",
+      "halfDay": false,
+      "days": [
+        [
+          "drive",
+          "homestead",
+          "mica",
+          "rincon"
+        ]
+      ]
+    },
+    {
+      "id": "wasson",
+      "title": "Wasson Peak climb",
+      "halfDay": false,
+      "days": [
+        [
+          "wasson"
+        ]
+      ]
+    },
+    {
+      "id": "east-hiker",
+      "title": "Ridge and desert floor",
+      "halfDay": false,
+      "days": [
+        [
+          "ridge",
+          "loma"
+        ]
+      ]
+    },
+    {
+      "id": "two-easy",
+      "title": "Both sides of Tucson",
+      "halfDay": false,
+      "days": [
+        [
+          "discovery",
+          "valleyview",
+          "signal",
+          "red"
+        ],
+        [
+          "drive",
+          "homestead",
+          "mica"
+        ]
+      ]
+    },
+    {
+      "id": "two-hiker",
+      "title": "Peak and ridge",
+      "halfDay": false,
+      "days": [
+        [
+          "wasson"
+        ],
+        [
+          "ridge",
+          "homestead",
+          "drive"
+        ]
+      ]
+    },
+    {
+      "id": "three-days",
+      "title": "Three desert days",
+      "halfDay": false,
+      "days": [
+        [
+          "discovery",
+          "valleyview",
+          "signal"
+        ],
+        [
+          "drive",
+          "homestead",
+          "mica"
+        ],
+        [
+          "gould",
+          "red"
+        ]
+      ]
+    },
+    {
+      "id": "three-hiker",
+      "title": "Three days of trails",
+      "halfDay": false,
+      "days": [
+        [
+          "wasson"
+        ],
+        [
+          "ridge",
+          "loma"
+        ],
+        [
+          "ridgeview",
+          "homestead"
+        ]
+      ]
+    },
+    {
+      "id": "four-days",
+      "title": "The full park in four days",
+      "halfDay": false,
+      "days": [
+        [
+          "discovery",
+          "valleyview",
+          "signal",
+          "red"
+        ],
+        [
+          "drive",
+          "homestead",
+          "mica"
+        ],
+        [
+          "gould"
+        ],
+        [
+          "ridge",
+          "ridgeview"
+        ]
+      ]
+    }
+  ]
+}
