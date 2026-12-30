@@ -1,0 +1,697 @@
+{
+  "schemaVersion": 1,
+  "slug": "indiana-dunes",
+  "code": "indu",
+  "name": "Indiana Dunes",
+  "officialName": "Indiana Dunes National Park",
+  "region": "Lake Michigan, Indiana · USA",
+  "timeZone": "America/Chicago",
+  "locator": [
+    18,
+    -87.054,
+    41.653
+  ],
+  "heroAlt": "Illustrated grassy sand dunes above the blue water and beach of Lake Michigan",
+  "locatorAlt": "Contiguous United States with Indiana highlighted and the park marked on Lake Michigan",
+  "overview": "Fifteen miles of Lake Michigan shore hold beaches, tall dunes, bogs, oak savanna and old farmsteads. Short trails move quickly from open sand to deep woods.",
+  "stay": "2 days",
+  "reason": "Use one day for West Beach and the western trails, and another for the dunes, marsh and beaches near Beverly Shores. Add a third for the longer Cowles Bog or Glenwood Dunes hikes.",
+  "places": [
+    {
+      "id": "visitor",
+      "name": "Indiana Dunes Visitor Center",
+      "lat": 41.633215,
+      "lng": -87.0543175,
+      "note": "Rangers, exhibits and trail maps",
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "westbeach",
+      "name": "West Beach",
+      "lat": 41.6262,
+      "lng": -87.2075,
+      "note": "Stairs climb the dunes above the beach",
+      "side": "above",
+      "icon": "westbeach"
+    },
+    {
+      "id": "miller",
+      "name": "Miller Woods",
+      "lat": 41.612,
+      "lng": -87.269,
+      "note": "Oak savanna, wetlands and open dunes",
+      "side": "above",
+      "icon": "miller"
+    },
+    {
+      "id": "tolleston",
+      "name": "Tolleston Dunes",
+      "lat": 41.613499,
+      "lng": -87.206679,
+      "note": "Old dunes with cactus and lupine",
+      "side": "below",
+      "icon": "tolleston"
+    },
+    {
+      "id": "portage",
+      "name": "Portage Lakefront",
+      "lat": 41.630994,
+      "lng": -87.178383,
+      "note": "A lakefront path and pavilion",
+      "side": "above",
+      "icon": "portage"
+    },
+    {
+      "id": "cowles",
+      "name": "Cowles Bog",
+      "lat": 41.6451,
+      "lng": -87.1,
+      "note": "Marsh, black oaks and a quiet beach",
+      "side": "above",
+      "icon": "cowles"
+    },
+    {
+      "id": "chellberg",
+      "name": "Chellberg Farm",
+      "lat": 41.626866,
+      "lng": -87.089439,
+      "note": "A Swedish immigrant farmstead",
+      "side": "below",
+      "icon": "chellberg"
+    },
+    {
+      "id": "porter",
+      "name": "Porter Beach",
+      "lat": 41.660106,
+      "lng": -87.071517,
+      "note": "A swimming beach with skyline views",
+      "side": "above",
+      "icon": "porter"
+    },
+    {
+      "id": "glenwood",
+      "name": "Glenwood Dunes",
+      "lat": 41.653,
+      "lng": -87.01,
+      "note": "Miles of loops through mature woods",
+      "side": "below",
+      "icon": "glenwood"
+    },
+    {
+      "id": "duneridge",
+      "name": "Dune Ridge",
+      "lat": 41.676,
+      "lng": -87.013,
+      "note": "A forested dune above the marsh",
+      "side": "left",
+      "icon": "duneridge"
+    },
+    {
+      "id": "marsh",
+      "name": "Great Marsh",
+      "lat": 41.675,
+      "lng": -86.985,
+      "note": "Boardwalk views and wetland birds",
+      "side": "right",
+      "icon": "marsh"
+    },
+    {
+      "id": "lakeview",
+      "name": "Lake View Beach",
+      "lat": 41.686332,
+      "lng": -86.996034,
+      "note": "Shoreline views and picnic shelters",
+      "side": "above",
+      "icon": "lakeview"
+    },
+    {
+      "id": "baldy",
+      "name": "Mount Baldy",
+      "lat": 41.7085,
+      "lng": -86.9285,
+      "note": "A moving dune about 120 feet high",
+      "side": "above",
+      "icon": "baldy"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Indiana Dunes Visitor Center",
+      "lat": 41.6334,
+      "lng": -87.0541,
+      "capacity": null,
+      "accessible": null,
+      "center": "Indiana Dunes Visitor Center"
+    },
+    {
+      "name": "West Beach Parking",
+      "lat": 41.622934,
+      "lng": -87.207747,
+      "capacity": 642,
+      "accessible": 11
+    },
+    {
+      "name": "Paul H. Douglas Center Parking",
+      "lat": 41.60641,
+      "lng": -87.268304,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Tolleston Dunes Parking",
+      "lat": 41.615056,
+      "lng": -87.192889,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Portage Lakefront Parking",
+      "lat": 41.6305,
+      "lng": -87.1786,
+      "capacity": 106,
+      "accessible": 8
+    },
+    {
+      "name": "Cowles Bog Parking",
+      "lat": 41.6451,
+      "lng": -87.08653,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Chellberg Farm Parking",
+      "lat": 41.624679,
+      "lng": -87.089502,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Porter Beach Parking",
+      "lat": 41.660272,
+      "lng": -87.069387,
+      "capacity": 72,
+      "accessible": 7
+    },
+    {
+      "name": "Glenwood Dunes Parking",
+      "lat": 41.648245,
+      "lng": -87.015382,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Kemil Beach Parking",
+      "lat": 41.677357,
+      "lng": -87.00895,
+      "capacity": 98,
+      "accessible": 2
+    },
+    {
+      "name": "Great Marsh Parking",
+      "lat": 41.673903,
+      "lng": -86.986694,
+      "capacity": null,
+      "accessible": null
+    },
+    {
+      "name": "Lake View Parking",
+      "lat": 41.686222,
+      "lng": -86.996077,
+      "capacity": 27,
+      "accessible": 2
+    },
+    {
+      "name": "Mount Baldy Parking",
+      "lat": 41.706852,
+      "lng": -86.929907,
+      "capacity": 92,
+      "accessible": 0
+    }
+  ],
+  "parkingChecked": "2026-12-29",
+  "parkingSource": "https://www.nps.gov/indu/planyourvisit/directions.htm",
+  "activities": [
+    {
+      "id": "visitor",
+      "title": "Indiana Dunes Visitor Center",
+      "place": "visitor",
+      "lot": "Indiana Dunes Visitor Center",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 480,
+        "end": 1080,
+        "label": "Visitor center · 8 AM–6 PM; closed on some holidays",
+        "source": "https://www.nps.gov/indu/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "succession",
+      "title": "Dune Succession Trail",
+      "place": "westbeach",
+      "lot": "West Beach Parking",
+      "drive": {
+        "minutes": 19,
+        "from": "Indiana Dunes Visitor Center",
+        "road": "US 12 west",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 45,
+      "difficulty": "Medium",
+      "meters": 1448,
+      "ascent": null,
+      "terrain": "Boardwalk, sand and long flights of stairs",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 360,
+        "end": 1260,
+        "label": "Beach · 6 AM–9 PM",
+        "source": "https://www.nps.gov/indu/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "westloops",
+      "title": "West Beach 3-Loop Trail",
+      "place": "westbeach",
+      "lot": "West Beach Parking",
+      "drive": {
+        "minutes": 19,
+        "from": "Indiana Dunes Visitor Center",
+        "road": "US 12 west",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 150,
+      "difficulty": "Tough",
+      "meters": 5472,
+      "ascent": null,
+      "terrain": "Loose sand, stairs and pine woods",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 360,
+        "end": 1260,
+        "label": "Beach · 6 AM–9 PM",
+        "source": "https://www.nps.gov/indu/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "miller",
+      "title": "Paul H. Douglas Trail",
+      "place": "miller",
+      "lot": "Paul H. Douglas Center Parking",
+      "drive": {
+        "minutes": 21,
+        "from": "Indiana Dunes Visitor Center",
+        "road": "US 12 west",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 120,
+      "difficulty": "Medium",
+      "meters": 5472,
+      "ascent": null,
+      "terrain": "Oak savanna, then loose sand to the lake"
+    },
+    {
+      "id": "tolleston",
+      "title": "Tolleston Dunes Trail",
+      "place": "tolleston",
+      "lot": "Tolleston Dunes Parking",
+      "drive": {
+        "minutes": 13,
+        "from": "Indiana Dunes Visitor Center",
+        "road": "US 12 west",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 120,
+      "difficulty": "Medium",
+      "meters": 4667,
+      "ascent": null,
+      "terrain": "Rolling sandy path"
+    },
+    {
+      "id": "portage",
+      "title": "Portage Lakefront Trail",
+      "place": "portage",
+      "lot": "Portage Lakefront Parking",
+      "drive": {
+        "minutes": 16,
+        "from": "Indiana Dunes Visitor Center",
+        "road": "US 12 west",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 45,
+      "difficulty": "Casual",
+      "meters": 1448,
+      "ascent": null,
+      "terrain": "A paved path by the lake"
+    },
+    {
+      "id": "cowles",
+      "title": "Cowles Bog Trail",
+      "place": "cowles",
+      "lot": "Cowles Bog Parking",
+      "drive": {
+        "minutes": 6,
+        "from": "Indiana Dunes Visitor Center",
+        "road": "US 12 west",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 240,
+      "difficulty": "Tough",
+      "meters": 7564,
+      "ascent": null,
+      "terrain": "Flat wetland paths, then steep loose sand"
+    },
+    {
+      "id": "chellberg",
+      "title": "Bailly Homestead and Chellberg Farm",
+      "place": "chellberg",
+      "lot": "Chellberg Farm Parking",
+      "drive": {
+        "minutes": 6,
+        "from": "Indiana Dunes Visitor Center",
+        "road": "US 12 west",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 150,
+      "difficulty": "Medium",
+      "meters": 5472,
+      "ascent": null,
+      "terrain": "Woods, river, prairie and historic buildings"
+    },
+    {
+      "id": "porter",
+      "title": "Porter Beach",
+      "place": "porter",
+      "lot": "Porter Beach Parking",
+      "drive": {
+        "minutes": 7,
+        "from": "Indiana Dunes Visitor Center",
+        "road": "US 12 west",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Casual",
+      "terrain": "Open sand",
+      "safety": {
+        "note": "Stay off shelf ice in winter. In summer, check for rip currents before you swim.",
+        "source": "https://www.nps.gov/indu/planyourvisit/swimming.htm"
+      },
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 360,
+        "end": 1260,
+        "label": "Beach · 6 AM–9 PM",
+        "source": "https://www.nps.gov/indu/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "glenwood",
+      "title": "Glenwood Dunes Trails",
+      "place": "glenwood",
+      "lot": "Glenwood Dunes Parking",
+      "drive": {
+        "minutes": 5,
+        "from": "Indiana Dunes Visitor Center",
+        "road": "US 12 east",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 240,
+      "difficulty": "Medium",
+      "meters": 10944,
+      "ascent": null,
+      "terrain": "Connected loops over wooded dunes"
+    },
+    {
+      "id": "duneridge",
+      "title": "Dune Ridge Trail",
+      "place": "duneridge",
+      "lot": "Kemil Beach Parking",
+      "drive": {
+        "minutes": 9,
+        "from": "Indiana Dunes Visitor Center",
+        "road": "US 12 east",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 30,
+      "difficulty": "Medium",
+      "meters": 1127,
+      "ascent": null,
+      "terrain": "A short climb over a wooded dune"
+    },
+    {
+      "id": "marsh",
+      "title": "Great Marsh Trail",
+      "place": "marsh",
+      "lot": "Great Marsh Parking",
+      "drive": {
+        "minutes": 9,
+        "from": "Indiana Dunes Visitor Center",
+        "road": "US 12 east",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Casual",
+      "meters": 2092,
+      "ascent": null,
+      "terrain": "Level paths beside the wetland"
+    },
+    {
+      "id": "lakeview",
+      "title": "Lake View Beach",
+      "place": "lakeview",
+      "lot": "Lake View Parking",
+      "drive": {
+        "minutes": 12,
+        "from": "Indiana Dunes Visitor Center",
+        "road": "US 12 east",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Picnic shelters above the sand",
+      "safety": {
+        "note": "Stay off shelf ice in winter. In summer, check for rip currents before you swim.",
+        "source": "https://www.nps.gov/indu/planyourvisit/swimming.htm"
+      }
+    },
+    {
+      "id": "baldy",
+      "title": "Mount Baldy Beach Trail",
+      "place": "baldy",
+      "lot": "Mount Baldy Parking",
+      "drive": {
+        "minutes": 15,
+        "from": "Indiana Dunes Visitor Center",
+        "road": "US 12 east",
+        "source": "https://project-osrm.org/"
+      },
+      "minutes": 60,
+      "difficulty": "Tough",
+      "meters": 1207,
+      "ascent": null,
+      "terrain": "A steep walk through loose sand",
+      "safety": {
+        "note": "Stay on the beach trail. The dune’s summit is open only on ranger-led hikes.",
+        "source": "https://www.nps.gov/indu/planyourvisit/mt-baldy.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "half-easy",
+      "title": "Marsh and lake view",
+      "halfDay": true,
+      "days": [
+        [
+          "marsh",
+          "lakeview"
+        ]
+      ]
+    },
+    {
+      "id": "half-west",
+      "title": "West Beach stairs",
+      "halfDay": true,
+      "days": [
+        [
+          "succession",
+          "portage"
+        ]
+      ]
+    },
+    {
+      "id": "one-easy",
+      "title": "Marsh, beach and lakefront",
+      "halfDay": false,
+      "days": [
+        [
+          "visitor",
+          "marsh",
+          "lakeview",
+          "porter"
+        ]
+      ]
+    },
+    {
+      "id": "one-west",
+      "title": "Western dunes",
+      "halfDay": false,
+      "days": [
+        [
+          "succession",
+          "tolleston",
+          "portage"
+        ]
+      ]
+    },
+    {
+      "id": "one-east",
+      "title": "Beverly Shores dunes",
+      "halfDay": false,
+      "days": [
+        [
+          "duneridge",
+          "marsh",
+          "lakeview",
+          "baldy"
+        ]
+      ]
+    },
+    {
+      "id": "one-bog",
+      "title": "Cowles Bog to the lake",
+      "halfDay": false,
+      "days": [
+        [
+          "cowles",
+          "porter"
+        ]
+      ]
+    },
+    {
+      "id": "two-easy",
+      "title": "Two easy days",
+      "halfDay": false,
+      "days": [
+        [
+          "visitor",
+          "marsh",
+          "lakeview"
+        ],
+        [
+          "portage",
+          "porter"
+        ]
+      ]
+    },
+    {
+      "id": "two-sides",
+      "title": "West side, east side",
+      "halfDay": false,
+      "days": [
+        [
+          "succession",
+          "miller",
+          "portage"
+        ],
+        [
+          "duneridge",
+          "marsh",
+          "chellberg"
+        ]
+      ]
+    },
+    {
+      "id": "two-tough",
+      "title": "Sand climbs",
+      "halfDay": false,
+      "days": [
+        [
+          "westloops",
+          "portage"
+        ],
+        [
+          "cowles",
+          "baldy"
+        ]
+      ]
+    },
+    {
+      "id": "three-days",
+      "title": "Beaches, woods and wetlands",
+      "halfDay": false,
+      "days": [
+        [
+          "succession",
+          "miller"
+        ],
+        [
+          "duneridge",
+          "marsh",
+          "lakeview"
+        ],
+        [
+          "chellberg",
+          "porter"
+        ]
+      ]
+    },
+    {
+      "id": "four-days",
+      "title": "The whole lakeshore",
+      "halfDay": false,
+      "days": [
+        [
+          "westloops",
+          "portage"
+        ],
+        [
+          "cowles"
+        ],
+        [
+          "duneridge",
+          "marsh",
+          "baldy"
+        ],
+        [
+          "glenwood",
+          "lakeview"
+        ]
+      ]
+    }
+  ]
+}
