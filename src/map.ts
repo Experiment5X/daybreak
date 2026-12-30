@@ -1,3 +1,4 @@
+import { shadeOutside } from './boundary'
 import * as L from 'leaflet'
 import { illustration } from './art'
 import { places } from './places'
@@ -8,9 +9,9 @@ L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map
 }).addTo(map)
 
 const list = document.querySelector('#landmarks')!
-const bounds = L.latLngBounds(places.map(p => L.latLng(p.lat,p.lng)))
+const bounds = shadeOutside(map)
 function overview() {
-  map.fitBounds(bounds,{paddingTopLeft:[74,95],paddingBottomRight:[76,95],animate:false})
+  map.fitBounds(bounds,{paddingTopLeft:[24,36],paddingBottomRight:[96,110],animate:false})
 }
 overview()
 const items = places.map(place => {
