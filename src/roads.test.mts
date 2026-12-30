@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { clip, unpaved, visitorRoad } from './roads.mts'
+import { clip, rough, unpaved, visitorRoad } from './roads.mts'
 const square = (a: number, b: number): [number, number][] => [
   [a, a],
   [b, a],
@@ -46,4 +46,10 @@ test('only roads tagged with a loose surface count as unpaved', () => {
   assert.ok(unpaved({ surface: 'gravel' }))
   assert.ok(!unpaved({ surface: 'asphalt' }))
   assert.ok(!unpaved({}))
+})
+test('very rough roads are left out', () => {
+  assert.ok(rough({ smoothness: 'very_bad' }))
+  assert.ok(rough({ tracktype: 'grade3' }))
+  assert.ok(!rough({ smoothness: 'bad', tracktype: 'grade2' }))
+  assert.ok(!rough({}))
 })

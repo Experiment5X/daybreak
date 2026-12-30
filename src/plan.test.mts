@@ -20,6 +20,17 @@ test('remote stops use published drive times both ways', () => {
   assert.equal(schedule(p, ['dunes', 'pinery']).back, 0)
   assert.equal(schedule(p, []).back, 0)
 })
+test('stops along one road skip the trip back to the visitor area', () => {
+  const guide = park('guadalupe-mountains')!
+  const [ranch, dunes] = ['ranch', 'dunes'].map((id) =>
+    guide.activities.find((a) => a.id === id)!,
+  )
+  dunes.drive!.road = 'West'
+  ranch.drive = { ...dunes.drive!, minutes: 20 }
+  assert.equal(schedule(guide, ['ranch', 'dunes']).stops[1].transfer, 50)
+  ranch.drive.road = 'East'
+  assert.equal(schedule(guide, ['ranch', 'dunes']).stops[1].transfer, 90)
+})
 test('Dog Canyon cannot share a day with Pine Springs', () => {
   const guide = park('guadalupe-mountains')!
   guide.trips[0].days = [['pinery', 'dog']]

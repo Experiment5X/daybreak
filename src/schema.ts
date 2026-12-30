@@ -32,7 +32,13 @@ const activity = z.object({
   // Published drive from the main visitor area, for stops where straight-line
   // distance badly understates the road.
   drive: z
-    .object({ minutes: z.int().positive(), from: text, source: z.url() })
+    .object({
+      minutes: z.int().positive(),
+      from: text,
+      // Stops that share a road are reached one after the other.
+      road: text.optional(),
+      source: z.url(),
+    })
     .optional(),
   minutes: z.int().positive(),
   difficulty: z.enum(['Casual', 'Medium', 'Tough']),

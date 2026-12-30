@@ -34,9 +34,11 @@ export function schedule(p: Park, day: string[]) {
   const point = (a: Activity) =>
     p.parking.find((l) => l.name === a.lot) ??
     p.places.find((x) => x.id === a.place)!
-  // Remote stops are reached by way of the main visitor area.
+  // Remote stops on different roads are reached by way of the main visitor area.
   function travel(a: Activity, b: Activity) {
     if (a.lot && a.lot === b.lot) return 0
+    if (a.drive?.road && a.drive.road === b.drive?.road)
+      return 10 + Math.abs(a.drive.minutes - b.drive.minutes)
     if (a.drive || b.drive)
       return 10 + (a.drive?.minutes ?? 0) + (b.drive?.minutes ?? 0)
     const previous = point(a),

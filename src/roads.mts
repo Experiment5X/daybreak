@@ -67,6 +67,12 @@ export function visitorRoad(t: Way['tags']) {
   )
 }
 
+// Mapped as very rough or a poor track: high-clearance routes, not park drives.
+export const rough = (t: Way['tags']) =>
+  /^(very_bad|horrible|very_horrible|impassable)$/.test(t.smoothness ?? '') ||
+  /^grade[345]$/.test(t.tracktype ?? '') ||
+  t['4wd_only'] === 'yes'
+
 // Roads without a surface tag stay in the default color.
 export const unpaved = (t: Way['tags']) =>
   /^(unpaved|compacted|gravel|fine_gravel|pebblestone|rock|dirt|earth|ground|sand|mud|grass|cinder)$/.test(
@@ -106,7 +112,14 @@ if (import.meta.main) {
     remark?: string
   }
   if (remark) throw Error(remark)
-  const roads = elements.filter((w) => visitorRoad(w.tags))
+  const visitor = elements.filter((w) => visitorRoad(w.tags))
+  // One rough stretch rules out the whole named road, so no fragments remain.
+  const skip = new Set(
+    visitor.filter((w) => rough(w.tags)).map((w) => w.tags.name),
+  )
+  const roads = visitor.filter(
+    (w) => !rough(w.tags) && !(w.tags.name && skip.has(w.tags.name)),
+  )
   const uses = new Map<string, number>()
   const nodes = (w: Way) => new Set(w.geometry.map((p) => p.lat + ',' + p.lon))
   for (const w of roads)
