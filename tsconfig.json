@@ -1,1 +1,1 @@
-{"compilerOptions":{"resolveJsonModule":true,"strict":true,"target":"ES2022","module":"ESNext","moduleResolution":"bundler"},"include":["src"]}
+{"compilerOptions":{"allowImportingTsExtensions":true,"noEmit":true,"resolveJsonModule":true,"strict":true,"target":"ES2022","module":"ESNext","moduleResolution":"bundler"},"include":["src"]}
