@@ -1,4 +1,4 @@
-# Parkside · MVP implementation plan
+# Daybreak · MVP implementation plan
 
 Build one responsive guide that renders a validated JSON document for each park. Launch with Guadalupe Mountains. Use Hawaiʻi Volcanoes as the second complete example to prove that the same page works with different terrain, island geography, names and landmark counts.
 

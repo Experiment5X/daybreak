@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import type { Park, Trip } from '../schema'
 import { duration, restore } from '../plan'
 export function usePlan(p: Park, route: (ids: string[]) => void) {
+  // The app's old name, kept so plans people already saved still load.
   const key = 'parkside-' + p.slug
   const [trip, pick] = useState<Trip>()
   const [days, edit] = useState<string[][]>([])

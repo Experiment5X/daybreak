@@ -6,7 +6,7 @@ test('home lists every park and fits its art', async ({ page }) => {
       bytes += (await r.body().catch(() => Buffer.alloc(0))).length
   })
   await page.goto('/')
-  await expect(page.getByRole('link', { name: 'Parkside home' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Daybreak home' })).toBeVisible()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(
     'Plan a national park trip',
   )

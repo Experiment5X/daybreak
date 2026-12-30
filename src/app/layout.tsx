@@ -6,7 +6,7 @@ import './style.css'
 import './timeline.css'
 import './home.css'
 export const metadata = {
-  title: 'Parkside · National park guides',
+  title: 'Daybreak · National park guides',
   description:
     'Illustrated national park guides with day-by-day plans, maps and current park alerts. Free, with no sign-in.',
 }

@@ -7,7 +7,7 @@ async function json(url: string) {
     signal: AbortSignal.timeout(8500),
     headers: {
       'User-Agent':
-        process.env.WEATHER_AGENT || 'Parkside/1.0 (local park guide)',
+        process.env.WEATHER_AGENT || 'Daybreak/1.0 (local park guide)',
     },
   })
   if (!res.ok) throw Error('Upstream ' + res.status)

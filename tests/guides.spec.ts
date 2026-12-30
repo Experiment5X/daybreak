@@ -16,7 +16,7 @@ for (const [slug, lots] of [
     )
     await page.goto('/parks/' + slug)
     await expect(
-      page.getByRole('link', { name: 'Parkside home' }),
+      page.getByRole('link', { name: 'Daybreak home' }),
     ).toBeVisible()
     await expect(page.getByRole('heading', { name: 'Weather' })).toHaveCount(0)
     await expect(page.getByText('Park alerts · Unavailable')).toBeVisible()

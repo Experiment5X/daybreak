@@ -49,7 +49,7 @@ export default function Home() {
         </ul>
       </main>
       <footer>
-        Parkside is independent and not affiliated with the National Park
+        Daybreak is independent and not affiliated with the National Park
         Service. Alerts come from the National Park Service and forecasts from
         the National Weather Service.
       </footer>

@@ -101,7 +101,7 @@ if (import.meta.main) {
   ]
   const res = await fetch('https://overpass-api.de/api/interpreter', {
     method: 'POST',
-    headers: { 'User-Agent': 'Parkside/1.0 (local park guide)' },
+    headers: { 'User-Agent': 'Daybreak/1.0 (local park guide)' },
     body: new URLSearchParams({
       data: `[out:json][timeout:90];way[highway](${box});out tags geom;`,
     }),

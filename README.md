@@ -1,4 +1,4 @@
-# Parkside
+# Daybreak
 
 Illustrated guides to US national parks. Each one has editable day-by-day trip ideas, a map, current park alerts and a weather forecast. Free, with no sign-in.
 
@@ -11,7 +11,7 @@ Illustrated guides to US national parks. Each one has editable day-by-day trip i
 | Hawaiʻi Volcanoes   | 9         | 10         |
 | Pinnacles           | 10        | 11         |
 
-Parkside is independent and not affiliated with the National Park Service (NPS).
+Daybreak is independent and not affiliated with the National Park Service (NPS).
 
 ## Run it
 
