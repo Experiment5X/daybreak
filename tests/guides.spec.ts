@@ -4,6 +4,11 @@ for (const [slug, lots] of [
   ['hawaii-volcanoes', 8],
   ['pinnacles', 9],
   ['death-valley', 12],
+  ['yosemite', 12],
+  ['sequoia-kings-canyon', 14],
+  ['redwood', 12],
+  ['joshua-tree', 13],
+  ['saguaro', 11],
 ] as const) {
   test(slug, async ({ page }) => {
     await page.route('**/api/parks/**', (route) =>
@@ -54,7 +59,9 @@ for (const [slug, lots] of [
     await expect(page.locator('#terrain path.road').first()).toBeAttached()
     await expect(page.locator('#terrain path.unpaved').first()).toBeAttached()
     await page.locator('#map .bar button').first().click()
-    await expect(page.locator('.caption')).toContainText('Visitor Center')
+    await expect(page.locator('.caption')).toContainText(
+      /Visitor Center|Welcome Center|Museum/,
+    )
     await expect(page.locator('#terrain .access.chosen')).toHaveCount(1)
     await page.locator('.stop button').first().click()
     await expect(page.locator('#terrain .pin.chosen')).toHaveCount(1)
@@ -120,6 +127,20 @@ for (const [title, message, trips] of [
     )
   })
 }
+test('trips on seasonal roads show only when the roads are open', async ({
+  page,
+}) => {
+  await page.route('**/api/parks/**', (route) => route.abort())
+  await page.goto('/parks/yosemite')
+  const trip = page.getByRole('button', { name: 'Glacier Point and Sentinel' })
+  await page.getByLabel('Start date').fill('2027-01-15')
+  await expect(trip).toHaveCount(0)
+  await expect(page.getByText('usually closed on these dates')).toBeVisible()
+  await page.getByLabel('Start date').fill('2027-07-15')
+  await trip.click()
+  await page.getByLabel('Start date').fill('2027-01-15')
+  await expect(page.getByText('Usually closed on this date')).toHaveCount(2)
+})
 test('summit safety and long drives show without opening a stop', async ({
   page,
 }) => {

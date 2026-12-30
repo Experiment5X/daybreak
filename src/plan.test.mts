@@ -85,6 +85,11 @@ test('trip lengths and park-local daylight', () => {
     park('hawaii-volcanoes')!,
     park('pinnacles')!,
     park('death-valley')!,
+    park('yosemite')!,
+    park('sequoia-kings-canyon')!,
+    park('redwood')!,
+    park('joshua-tree')!,
+    park('saguaro')!,
   ]) {
     assert.equal(new Set(guide.trips.map(duration)).size, 5)
     const { sunset, sunrise } = dayInfo(guide, '2026-12-30', 1)

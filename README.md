@@ -4,12 +4,17 @@ Illustrated guides to US national parks. Each one has editable day-by-day trip i
 
 ![Illustrated Death Valley landscape with golden badlands, snowy peaks, dunes and salt flats](public/parks/death-valley/hero.png)
 
-| Park                | Landmarks | Trip ideas |
-| ------------------- | --------- | ---------- |
-| Death Valley        | 13        | 10         |
-| Guadalupe Mountains | 8         | 10         |
-| Hawaiʻi Volcanoes   | 9         | 10         |
-| Pinnacles           | 10        | 11         |
+| Park                   | Landmarks | Trip ideas |
+| ---------------------- | --------- | ---------- |
+| Death Valley           | 13        | 10         |
+| Guadalupe Mountains    | 8         | 10         |
+| Hawaiʻi Volcanoes      | 9         | 10         |
+| Joshua Tree            | 13        | 13         |
+| Pinnacles              | 10        | 11         |
+| Redwood                | 12        | 13         |
+| Saguaro                | 12        | 12         |
+| Sequoia & Kings Canyon | 12        | 14         |
+| Yosemite               | 13        | 15         |
 
 Daybreak is independent and not affiliated with the National Park Service (NPS).
 
@@ -73,6 +78,7 @@ The same data is available as JSON from `/api/parks`, `/api/parks/<slug>`, `/api
 - **`trips`:** each day is a list of activity IDs.
 - **`parking`:** use `null` when a capacity is unknown. Activities refer to lots by name.
 - **`area`:** set it when parts of the park aren't linked by road or are hours apart. A day never mixes areas.
+- **`season`:** the first and last month a snowbound road or trail is usually open. Trips that need it are hidden on other dates.
 - **`drive`:** set it when the road is much longer than the straight line. Give the time from the main visitor area, and the same `road` to stops along one road.
 
 Check trail details, hours and seasonal closures with NPS before publishing.
@@ -92,10 +98,10 @@ The browser tests run against the latest build on port 3160 and don't call the a
 
 ## Limits
 
-- **Closures:** a trip is hidden only when an alert's title names one of its stops as closed, or says the whole park is closed. Always read the full alerts.
+- **Closures:** a trip is hidden only when an alert's title names one of its stops as closed, or says the whole park is closed. Always read the full alerts. Seasonal closures use typical months, so check the real opening dates.
 - **Roads:** the map shows a snapshot of OpenStreetMap, not current closures. Very rough backcountry roads are left out.
-- **Timings:** days are estimates. They use a set drive time where a stop has one, and straight-line distance everywhere else. Some Death Valley drive times are our own estimates.
-- **Parking:** the app doesn't know how full a lot is. Capacities come from the NPS pages for [Guadalupe Mountains](https://www.nps.gov/gumo/planyourvisit/parking.htm) and [Hawaiʻi Volcanoes](https://www.nps.gov/havo/planyourvisit/parking.htm), and the NPS API for Pinnacles. None were found for Death Valley.
+- **Timings:** days are estimates. They use a set drive time where a stop has one, and straight-line distance everywhere else. Drive times come from NPS where it publishes them. The rest are estimates, from the OSRM routing service for the newer parks.
+- **Parking:** the app doesn't know how full a lot is. Capacities come from the NPS pages for [Guadalupe Mountains](https://www.nps.gov/gumo/planyourvisit/parking.htm) and [Hawaiʻi Volcanoes](https://www.nps.gov/havo/planyourvisit/parking.htm), and the NPS API for Pinnacles, Yosemite, Sequoia & Kings Canyon and Joshua Tree. None were found for Death Valley, Redwood or Saguaro.
 
 ## Credits
 
