@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "slug": "pinnacles",
+  "code": "pinn",
+  "name": "Pinnacles",
+  "officialName": "Pinnacles National Park",
+  "region": "Central California · USA",
+  "timeZone": "America/Los_Angeles",
+  "locator": [
+    6,
+    -121.18,
+    36.49
+  ],
+  "heroAlt": "Illustrated rocky spires rising over golden hills, with a California condor overhead",
+  "locatorAlt": "Contiguous United States with California highlighted and the park marked in Central California",
+  "overview": "Volcanic eruptions around 23 million years ago left the rocky spires you see here today. Climb among the High Peaks, walk through caves formed by fallen boulders and watch for California condors overhead.",
+  "stay": "1–2 days",
+  "reason": "Give yourself a day for a cave walk and the High Peaks. Add a second day for the west side. No road crosses the park, so you’ll need to drive around between entrances.",
+  "places": [
+    {
+      "id": "peaks",
+      "name": "High Peaks",
+      "lat": 36.484768,
+      "lng": -121.198477,
+      "note": "Rocky spires along the Steep and Narrow trail",
+      "side": "above",
+      "icon": "peaks"
+    },
+    {
+      "id": "cave",
+      "name": "Bear Gulch Cave",
+      "lat": 36.474179,
+      "lng": -121.18642,
+      "note": "Boulder cave with seasonal closures for bats",
+      "side": "right",
+      "icon": "cave"
+    },
+    {
+      "id": "water",
+      "name": "Bear Gulch Reservoir",
+      "lat": 36.47225,
+      "lng": -121.18932,
+      "note": "A small reservoir above the cave",
+      "side": "below",
+      "icon": "water"
+    },
+    {
+      "id": "talus",
+      "name": "Balconies Cave",
+      "lat": 36.49909,
+      "lng": -121.2024,
+      "note": "A dark scramble below the Balconies cliffs",
+      "side": "above",
+      "icon": "talus"
+    },
+    {
+      "id": "condor",
+      "name": "Condor Gulch Overlook",
+      "lat": 36.48521,
+      "lng": -121.1925,
+      "note": "Views up to the High Peaks",
+      "side": "right",
+      "icon": "condor"
+    },
+    {
+      "id": "chalone",
+      "name": "North Chalone Peak",
+      "lat": 36.44766,
+      "lng": -121.195636,
+      "note": "Historic fire lookout above the valleys",
+      "side": "below",
+      "icon": "chalone"
+    },
+    {
+      "id": "prewett",
+      "name": "Prewett Point",
+      "lat": 36.4815,
+      "lng": -121.22169,
+      "note": "Easy walk to views of the wilderness",
+      "side": "below",
+      "icon": "prewett"
+    },
+    {
+      "id": "view",
+      "name": "Peaks View",
+      "lat": 36.48255,
+      "lng": -121.161924,
+      "note": "Roadside view with spotting scopes",
+      "side": "below",
+      "icon": "view"
+    },
+    {
+      "id": "house",
+      "name": "Pinnacles Visitor Center",
+      "lat": 36.493734,
+      "lng": -121.146456,
+      "note": "East side store and visitor information",
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "west",
+      "name": "West Pinnacles Visitor Contact Station",
+      "lat": 36.477513,
+      "lng": -121.225882,
+      "note": "West side visitor information",
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Visitor Center Overflow Parking",
+      "lat": 36.494383,
+      "lng": -121.145872,
+      "capacity": 150,
+      "accessible": 0,
+      "center": "Pinnacles Visitor Center"
+    },
+    {
+      "name": "West Visitor Contact Station Parking",
+      "lat": 36.478413,
+      "lng": -121.2263,
+      "capacity": 40,
+      "accessible": 2,
+      "center": "West Pinnacles Visitor Contact Station"
+    },
+    {
+      "name": "Bear Gulch Day Use Area",
+      "lat": 36.481315,
+      "lng": -121.181408,
+      "capacity": 64,
+      "accessible": 3
+    },
+    {
+      "name": "Moses Spring Parking Area",
+      "lat": 36.478534,
+      "lng": -121.18384,
+      "capacity": 10,
+      "accessible": 0
+    },
+    {
+      "name": "Old Pinnacles Parking Area",
+      "lat": 36.494906,
+      "lng": -121.173,
+      "capacity": 21,
+      "accessible": 0
+    },
+    {
+      "name": "Peaks View Parking Area",
+      "lat": 36.48255,
+      "lng": -121.161924,
+      "capacity": 43,
+      "accessible": 2
+    },
+    {
+      "name": "Manzanita Parking",
+      "lat": 36.485638,
+      "lng": -121.167172,
+      "capacity": 10,
+      "accessible": 0
+    },
+    {
+      "name": "Chaparral Parking Area",
+      "lat": 36.491841,
+      "lng": -121.209712,
+      "capacity": 43,
+      "accessible": 1
+    },
+    {
+      "name": "Jawbone Parking Area",
+      "lat": 36.488155,
+      "lng": -121.213718,
+      "capacity": 32,
+      "accessible": 2
+    }
+  ],
+  "parkingChecked": "2026-12-29",
+  "parkingSource": "https://www.nps.gov/pinn/planyourvisit/hours.htm",
+  "activities": [
+    {
+      "id": "visitor",
+      "title": "Pinnacles Visitor Center",
+      "place": "house",
+      "area": "east",
+      "lot": "Visitor Center Overflow Parking",
+      "minutes": 25,
+      "difficulty": "Casual"
+    },
+    {
+      "id": "view",
+      "title": "Peaks View scopes",
+      "place": "view",
+      "area": "east",
+      "lot": "Peaks View Parking Area",
+      "minutes": 25,
+      "difficulty": "Casual"
+    },
+    {
+      "id": "moses",
+      "title": "Moses Spring and Rim loop",
+      "place": "cave",
+      "area": "east",
+      "lot": "Bear Gulch Day Use Area",
+      "minutes": 90,
+      "difficulty": "Medium",
+      "meters": 3540,
+      "ascent": 152,
+      "terrain": "Cave and reservoir loop. Bring a flashlight. The cave usually closes mid-May to mid-July"
+    },
+    {
+      "id": "condor",
+      "title": "Condor Gulch Trail",
+      "place": "condor",
+      "area": "east",
+      "lot": "Bear Gulch Day Use Area",
+      "minutes": 150,
+      "difficulty": "Tough",
+      "meters": 5470,
+      "ascent": 335,
+      "terrain": "Steady climb toward the High Peaks and back"
+    },
+    {
+      "id": "loop",
+      "title": "High Peaks loop",
+      "place": "peaks",
+      "area": "east",
+      "lot": "Bear Gulch Day Use Area",
+      "minutes": 240,
+      "difficulty": "Tough",
+      "meters": 8530,
+      "ascent": 396,
+      "terrain": "Steep, narrow steps with handrails near the top"
+    },
+    {
+      "id": "chalone",
+      "title": "North Chalone Peak",
+      "place": "chalone",
+      "area": "east",
+      "lot": "Bear Gulch Day Use Area",
+      "minutes": 300,
+      "difficulty": "Tough",
+      "meters": 14480,
+      "ascent": 622,
+      "terrain": "Long climb to the fire lookout"
+    },
+    {
+      "id": "old",
+      "title": "Old Pinnacles Trail to Balconies Cave",
+      "place": "talus",
+      "area": "east",
+      "lot": "Old Pinnacles Parking Area",
+      "minutes": 240,
+      "difficulty": "Medium",
+      "meters": 8530,
+      "ascent": null,
+      "terrain": "Creekside walk to a dark cave. Bring a flashlight"
+    },
+    {
+      "id": "prewett",
+      "title": "Prewett Point Trail",
+      "place": "prewett",
+      "area": "west",
+      "lot": "West Visitor Contact Station Parking",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "meters": 1450,
+      "ascent": 21,
+      "terrain": "Short, gentle path to a viewpoint",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 450,
+        "end": 1200,
+        "label": "West entrance gate · daily 7:30 AM–8 PM",
+        "source": "https://www.nps.gov/pinn/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "balconies",
+      "title": "Balconies cliffs and cave loop",
+      "place": "talus",
+      "area": "west",
+      "lot": "Chaparral Parking Area",
+      "minutes": 90,
+      "difficulty": "Medium",
+      "meters": 3860,
+      "ascent": 30,
+      "terrain": "Scramble through a dark cave. Bring a flashlight",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 450,
+        "end": 1200,
+        "label": "West entrance gate · daily 7:30 AM–8 PM",
+        "source": "https://www.nps.gov/pinn/planyourvisit/hours.htm"
+      }
+    },
+    {
+      "id": "juniper",
+      "title": "Juniper Canyon loop",
+      "place": "peaks",
+      "area": "west",
+      "lot": "Chaparral Parking Area",
+      "minutes": 180,
+      "difficulty": "Tough",
+      "meters": 6920,
+      "ascent": 370,
+      "terrain": "Steep switchbacks and narrow steps",
+      "access": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 450,
+        "end": 1200,
+        "label": "West entrance gate · daily 7:30 AM–8 PM",
+        "source": "https://www.nps.gov/pinn/planyourvisit/hours.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visitor-view",
+      "title": "A first look",
+      "halfDay": true,
+      "days": [
+        [
+          "visitor",
+          "view"
+        ]
+      ]
+    },
+    {
+      "id": "moses",
+      "title": "Cave and reservoir",
+      "halfDay": true,
+      "days": [
+        [
+          "moses"
+        ]
+      ]
+    },
+    {
+      "id": "prewett-balconies",
+      "title": "West side views and cave",
+      "halfDay": true,
+      "days": [
+        [
+          "prewett",
+          "balconies"
+        ]
+      ]
+    },
+    {
+      "id": "visitor-moses-view",
+      "title": "Caves and peak views",
+      "halfDay": false,
+      "days": [
+        [
+          "visitor",
+          "moses",
+          "view"
+        ]
+      ]
+    },
+    {
+      "id": "old-view",
+      "title": "Creek to cave",
+      "halfDay": false,
+      "days": [
+        [
+          "old",
+          "view"
+        ]
+      ]
+    },
+    {
+      "id": "loop",
+      "title": "High Peaks day",
+      "halfDay": false,
+      "days": [
+        [
+          "loop",
+          "view"
+        ]
+      ]
+    },
+    {
+      "id": "balconies-juniper",
+      "title": "West side cave and spires",
+      "halfDay": false,
+      "days": [
+        [
+          "balconies",
+          "juniper"
+        ]
+      ]
+    },
+    {
+      "id": "moses-view-then-prewett-balconies",
+      "title": "Two caves, two sides",
+      "halfDay": false,
+      "days": [
+        [
+          "moses",
+          "view"
+        ],
+        [
+          "prewett",
+          "balconies"
+        ]
+      ]
+    },
+    {
+      "id": "moses-loop-then-prewett-balconies",
+      "title": "High Peaks and the west side",
+      "halfDay": false,
+      "days": [
+        [
+          "moses",
+          "loop"
+        ],
+        [
+          "prewett",
+          "balconies"
+        ]
+      ]
+    },
+    {
+      "id": "moses-view-then-loop-then-prewett-balconies",
+      "title": "Caves, condors and spires",
+      "halfDay": false,
+      "days": [
+        [
+          "moses",
+          "view"
+        ],
+        [
+          "loop"
+        ],
+        [
+          "prewett",
+          "balconies"
+        ]
+      ]
+    },
+    {
+      "id": "moses-view-then-loop-then-chalone-then-balconies",
+      "title": "Peak to peak",
+      "halfDay": false,
+      "days": [
+        [
+          "moses",
+          "view"
+        ],
+        [
+          "loop"
+        ],
+        [
+          "chalone"
+        ],
+        [
+          "prewett",
+          "balconies"
+        ]
+      ]
+    }
+  ]
+}

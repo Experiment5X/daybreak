@@ -25,6 +25,8 @@ const activity = z.object({
   id,
   title: text,
   place: id,
+  // Set when no road links parts of the park. A day stays within one area.
+  area: text.optional(),
   lot: text.nullable(),
   minutes: z.int().positive(),
   difficulty: z.enum(['Casual', 'Medium', 'Tough']),
@@ -67,6 +69,7 @@ export const parkSchema = z
     places: z.array(place).min(1),
     parking: z.array(lot),
     parkingChecked: z.iso.date(),
+    parkingSource: z.url(),
     activities: z.array(activity).min(1),
     trips: z.array(trip).min(1),
   })
@@ -98,6 +101,14 @@ export const parkSchema = z
           p.activities.some((a) => a.id === stop),
           'trips.' + i,
           'Unknown stop ' + stop,
+        )
+      for (const day of t.days)
+        check(
+          new Set(
+            day.map((stop) => p.activities.find((a) => a.id === stop)?.area),
+          ).size === 1,
+          'trips.' + i,
+          'Day mixes unconnected areas',
         )
     })
   })

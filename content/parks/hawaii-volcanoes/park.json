@@ -159,6 +159,7 @@
     }
   ],
   "parkingChecked": "2026-12-30",
+  "parkingSource": "https://www.nps.gov/havo/planyourvisit/parking.htm",
   "activities": [
     {
       "id": "rim",

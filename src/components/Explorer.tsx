@@ -118,11 +118,7 @@ export default function Explorer({
       {parking && (
         <p>
           Lot capacity only. Live availability unknown.{' '}
-          <a
-            href={
-              'https://www.nps.gov/' + p.code + '/planyourvisit/parking.htm'
-            }
-          >NPS parking ↗</a> · Reviewed{' '}
+          <a href={p.parkingSource}>NPS parking ↗</a> · Reviewed{' '}
           {p.parkingChecked}
         </p>
       )}

@@ -94,7 +94,12 @@ export default function Day({
             Add a stop
           </option>
           {p.activities
-            .filter((a) => !day.includes(a.id) && !closed(p, a.id, alerts))
+            .filter(
+              (a) =>
+                !day.includes(a.id) &&
+                !closed(p, a.id, alerts) &&
+                (!stops.length || a.area === stops[0].activity.area),
+            )
             .map((a) => (
               <option value={a.id} key={a.id}>
                 {a.title}

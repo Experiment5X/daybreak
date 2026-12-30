@@ -29,7 +29,7 @@ test('matched closures and unrelated notices', () => {
   )
 })
 test('trip lengths and park-local daylight', () => {
-  for (const guide of [p, park('hawaii-volcanoes')!]) {
+  for (const guide of [p, park('hawaii-volcanoes')!, park('pinnacles')!]) {
     assert.equal(new Set(guide.trips.map(duration)).size, 5)
     const { sunset, sunrise } = dayInfo(guide, '2026-12-30', 1)
     assert.ok(sunrise > 300 && sunrise < 540 && sunset >= 960 && sunset <= 1200)

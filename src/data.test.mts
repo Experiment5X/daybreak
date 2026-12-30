@@ -24,3 +24,11 @@ test('cache coalesces requests and preserves last success', async () => {
   assert.equal(stale.data, 'ok')
   assert.equal((await get('b')).status, 'unavailable')
 })
+test('a day cannot mix areas with no road between them', () => {
+  const p = park('pinnacles')!
+  p.trips[0].days = [['view', 'prewett']]
+  assert.equal(parkSchema.safeParse(p).success, false)
+  p.trips[0].halfDay = false
+  p.trips[0].days = [['view'], ['prewett']]
+  assert.equal(parkSchema.safeParse(p).success, true)
+})
