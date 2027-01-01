@@ -5,31 +5,15 @@ import Image from 'next/image'
 import Icon from './Icon'
 import type { MapPark, MapRegion } from '../server/parkMap'
 
-export default function ParkMap({
-  regions,
-  children,
-}: {
-  regions: MapRegion[]
-  children: React.ReactNode
-}) {
+export default function ParkMap({ regions }: { regions: MapRegion[] }) {
   const [selected, select] = useState<MapPark>()
   const card = useRef<HTMLElement>(null)
-  const fromMap = useRef(false)
-  const parks = regions
-    .flatMap((r) => r.parks)
-    .sort((a, b) => a.name.localeCompare(b.name))
 
   useEffect(() => {
     if (!selected) return
-    // The dropdown keeps focus so arrow keys can step through parks.
-    if (fromMap.current) card.current?.focus({ preventScroll: true })
+    card.current?.focus({ preventScroll: true })
     dot(selected)?.scrollIntoView({ block: 'nearest' })
   }, [selected])
-
-  function choose(p: MapPark) {
-    fromMap.current = true
-    select(p)
-  }
 
   function close() {
     if (selected) dot(selected)?.focus({ preventScroll: true })
@@ -42,27 +26,6 @@ export default function ParkMap({
         if (e.key === 'Escape' && selected) close()
       }}
     >
-      <div className="park-map-intro">
-        <div>{children}</div>
-        <div className="park-map-find">
-          <label htmlFor="park-map-select">Find a park</label>
-          <select
-            id="park-map-select"
-            value={selected?.id ?? ''}
-            onChange={(e) => {
-              fromMap.current = false
-              select(parks.find((p) => p.id === e.target.value))
-            }}
-          >
-            <option value="">Choose a park</option>
-            {parks.map((p) => (
-              <option key={p.id} value={p.id}>
-                {p.name}
-              </option>
-            ))}
-          </select>
-        </div>
-      </div>
       <div
         className="park-map-canvas"
         role="group"
@@ -71,7 +34,7 @@ export default function ParkMap({
         <ParkMapViewport
           region={regions[0]}
           selected={selected}
-          choose={choose}
+          choose={select}
           card={
             selected && (
               <section
@@ -121,7 +84,7 @@ export default function ParkMap({
               region={region}
               inset
               selected={selected}
-              choose={choose}
+              choose={select}
             />
           ))}
         </div>
@@ -221,20 +184,6 @@ function ParkMapViewport({
     return () => controller.abort()
     // Map dimensions are fixed for each region.
   }, [width, height])
-
-  // Bring a park chosen from the list into a zoomed map.
-  useEffect(() => {
-    const p = region.parks.find((p) => p.id === selected?.id)
-    const { x, y, scale } = current.current
-    if (
-      p &&
-      (p.originX < x ||
-        p.originX > x + width / scale ||
-        p.originY < y ||
-        p.originY > y + height / scale)
-    )
-      centerOn(p, scale)
-  }, [selected])
 
   function centerOn(p: MapPark, scale: number) {
     show({

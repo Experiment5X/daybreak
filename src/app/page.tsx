@@ -14,14 +14,13 @@ export default function Home() {
         <a href="/parks">All parks</a>
       </header>
       <main className="home park-map-home">
-        <ParkMap regions={regions}>
-          <h1>Explore the national parks</h1>
-          <p className="lede">
-            Discover all{' '}
-            {regions.reduce((count, region) => count + region.parks.length, 0)}{' '}
-            national parks and plan your next adventure.
-          </p>
-        </ParkMap>
+        <h1>Explore the national parks</h1>
+        <p className="lede">
+          Discover all{' '}
+          {regions.reduce((count, region) => count + region.parks.length, 0)}{' '}
+          national parks and plan your next adventure.
+        </p>
+        <ParkMap regions={regions} />
       </main>
       <footer>
         Daybreak is independent and not affiliated with the National Park

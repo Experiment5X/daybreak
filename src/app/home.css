@@ -117,25 +117,6 @@ header:has(+ .home) svg {
 header:has(+ .home) > a:first-of-type {
   display: flex;
 }
-.park-map-intro {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  gap: 24px;
-}
-.park-map-find {
-  flex: 0 0 260px;
-}
-.park-map-find label {
-  display: block;
-  margin-bottom: 8px;
-  color: #3e655b;
-  font-size: 14px;
-  font-weight: 600;
-}
-.park-map-find select {
-  width: 100%;
-}
 .park-map-canvas {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 210px;
@@ -373,12 +354,6 @@ header:has(+ .home) > a:first-of-type {
   }
 }
 @media (max-width: 760px) {
-  .park-map-intro {
-    display: block;
-  }
-  .park-map-find {
-    margin-top: 20px;
-  }
   .park-map-canvas {
     margin-top: 16px;
     padding: 5px;

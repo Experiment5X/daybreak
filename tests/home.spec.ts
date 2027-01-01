@@ -71,7 +71,9 @@ test('home maps all 65 parks and opens a selected guide', async ({ page }) => {
   await page.keyboard.press('Escape')
   await expect(card).toHaveCount(0)
   await expect(marker).toBeFocused()
-  await page.getByLabel('Find a park').selectOption('crater-lake')
+  await page
+    .getByRole('button', { name: 'Crater Lake', exact: true })
+    .press('Enter')
   await expect(
     page.getByRole('heading', { name: 'Crater Lake', exact: true }),
   ).toBeVisible()
@@ -105,11 +107,6 @@ test('a tap on crowded dots zooms in before choosing', async ({
   const dot = (await zion.boundingBox())!
   expect(dot.y).toBeGreaterThan(0)
   expect(dot.y + dot.height).toBeLessThan((await card.boundingBox())!.y)
-  // A park outside the zoomed view comes into it when chosen from the list.
-  await page.getByLabel('Find a park').selectOption('everglades')
-  await expect(
-    page.getByRole('button', { name: 'Everglades', exact: true }),
-  ).toBeVisible()
 })
 
 test('trackpad pinching zooms the home map around the pointer', async ({
