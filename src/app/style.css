@@ -340,14 +340,3 @@ main > * {
     flex-basis: 100%;
   }
 }
-.established {
-  margin-top: 20px;
-  padding-top: 18px;
-  border-top: 1px solid #ddd;
-}
-.established b {
-  display: block;
-  margin-top: 4px;
-  font-size: 16px;
-  font-weight: 500;
-}

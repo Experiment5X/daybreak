@@ -36,7 +36,10 @@ export default async function ParkPage({
             src={base + 'locator.svg'}
             alt={p.locatorAlt}
           />
-          <small>{p.region}</small>
+          <small>
+            {p.region.replace(/ · USA$/, '')} · Est.{' '}
+            {p.established.match(/\d{4}/)?.[0]}
+          </small>
           <h1>{p.name}</h1>
           <p>{p.overview}</p>
         </article>
@@ -44,10 +47,6 @@ export default async function ParkPage({
           <small>Recommended stay</small>
           <h2>{p.stay}</h2>
           <p>{p.reason}</p>
-          <div className="established">
-            <small>Established</small>
-            <b>{p.established}</b>
-          </div>
         </aside>
         {p.notices && (
           <div className="notices" role="region" aria-label="Before you go">
