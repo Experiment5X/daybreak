@@ -251,14 +251,14 @@ header:has(+ .home) > a:first-of-type {
   line-height: 1.2;
   white-space: nowrap;
   pointer-events: none;
-  visibility: hidden;
+  display: none;
 }
 [data-side='left'] > .park-map-name {
   right: calc(100% + 7px);
   left: auto;
 }
 .park-map-marker:focus-visible > .park-map-name {
-  visibility: visible;
+  display: block;
 }
 @media (hover: hover) {
   .park-map-marker:hover {
@@ -266,7 +266,7 @@ header:has(+ .home) > a:first-of-type {
     scale: 1.18;
   }
   .park-map-marker:hover > .park-map-name {
-    visibility: visible;
+    display: block;
   }
 }
 .park-map-marker:focus-visible {
@@ -288,10 +288,13 @@ header:has(+ .home) > a:first-of-type {
   font-weight: 600;
   color: #48514e;
 }
-.park-map-inset .park-map-marker {
-  width: 12px;
-  height: 12px;
-  border-width: 1.5px;
+/* The small maps are narrow, so names sit above their dots. */
+.park-map-inset .park-map-name {
+  top: auto;
+  right: auto;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  translate: -50%;
 }
 .park-map-popup {
   position: absolute;
@@ -393,6 +396,9 @@ header:has(+ .home) > a:first-of-type {
     translate: none !important;
   }
   .park-map-marker {
+    width: 12px;
+    height: 12px;
+    border-width: 1.5px;
     scroll-margin: 24px 0 400px;
   }
   .park-map-canvas:has(.park-map-card) {
@@ -414,15 +420,9 @@ header:has(+ .home) > a:first-of-type {
   .park-map-insets {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .park-map-main .park-map-marker {
-    width: 12px;
-    height: 12px;
-    border-width: 1.5px;
-  }
 }
 
 .park-map-geography {
-  overflow: clip;
   touch-action: pan-y;
 }
 .park-map-geography[data-zoomed='true'] {
@@ -533,6 +533,11 @@ header:has(+ .home) > a:first-of-type {
 [data-faded='true'] {
   opacity: 0.28;
 }
+/* A faded dot still shows its name clearly. */
+.park-map-marker:hover,
+.park-map-marker:focus-visible {
+  opacity: 1;
+}
 .passport-filter {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -621,6 +626,7 @@ header:has(+ .park-map-home) a:focus-visible {
   outline-offset: 2px;
 }
 .park-map-home {
+  overflow-x: clip;
   width: auto;
   padding-top: 0;
 }

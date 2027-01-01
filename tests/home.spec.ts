@@ -155,6 +155,23 @@ test('a passport region highlights its parks and opens one on the map', async ({
   }
 })
 
+test('park names show in full on the small maps', async ({
+  page,
+  isMobile,
+}) => {
+  test.skip(isMobile, 'Names appear on hover')
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Midwest' }).click()
+  const dots = page.locator('.park-map-inset .park-map-marker')
+  await expect(dots).toHaveCount(12)
+  for (const dot of await dots.all()) {
+    await dot.hover()
+    await expect(dot).toHaveCSS('opacity', '1')
+    // Just under 1, because the hovered dot's scaling rounds the measurement.
+    await expect(dot.locator('.park-map-name')).toBeInViewport({ ratio: 0.99 })
+  }
+})
+
 test('pressing outside the preview closes it', async ({ page }) => {
   await page.goto('/')
   const card = page.getByRole('region', { name: 'Acadia', exact: true })

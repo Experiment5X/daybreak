@@ -30,3 +30,17 @@ test('park dots stay apart and close to their true location', () => {
         )
     }
 })
+
+test('the American Samoa inset keeps its dot on a compact main island', () => {
+  const samoa = parkMap().find((r) => r.name === 'American Samoa')!
+  const points = samoa.land[0].paths[0]
+    .slice(1, -1)
+    .split(' ')
+    .map((p) => p.split(',').map(Number))
+  const xs = points.map((p) => p[0])
+  const ys = points.map((p) => p[1])
+  assert.ok(Math.max(...xs) - Math.min(...xs) <= 90)
+  const [{ x, y }] = samoa.parks
+  assert.ok(x > Math.min(...xs) && x < Math.max(...xs))
+  assert.ok(y > Math.min(...ys) && y < Math.max(...ys))
+})
