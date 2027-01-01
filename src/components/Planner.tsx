@@ -1,13 +1,5 @@
 import { usePlan } from './usePlan'
-import {
-  levels,
-  difficulty,
-  duration,
-  closure,
-  shut,
-  inSeason,
-  dayInfo,
-} from '../plan'
+import { levels, difficulty, duration, closure, shut } from '../plan'
 import Day, { type Inputs } from './Day'
 export default function Planner(
   props: Inputs & { route: (ids: string[]) => void },
@@ -34,29 +26,15 @@ export default function Planner(
       duration(t) === stay &&
       levels.indexOf(difficulty(p, t)) <= levels.indexOf(level),
   )
-  const matching = chosen.filter(
-    (t) =>
-      !date ||
-      t.days.every((day, i) => {
-        const { instant } = dayInfo(p, date, i)
-        return day.every((id) =>
-          inSeason(
-            p.activities.find((a) => a.id === id)!,
-            instant,
-          ),
-        )
-      }),
-  )
-  const offSeason = chosen.length - matching.length
-  const available = matching.filter(
+  const available = chosen.filter(
     (t) => !t.days.flat().some((id) => closure(p, id, alerts)),
   )
-  const hidden = matching.length - available.length
+  const hidden = chosen.length - available.length
   const parkClosed = shut(p, alerts)
   const causes = parkClosed
     ? [parkClosed]
     : alerts.filter((a) =>
-        matching.some((t) =>
+        chosen.some((t) =>
           t.days.flat().some((id) => closure(p, id, alerts) === a),
         ),
       )
@@ -106,17 +84,6 @@ export default function Planner(
             />
           </div>
         </label>
-        <label>
-          Start date{' '}
-          <input
-            type="date"
-            value={date}
-            onChange={(e) => {
-              setDate(e.target.value)
-              say('')
-            }}
-          />
-        </label>
       </div>
       <div className="options">
         {available.map((t) => (
@@ -162,13 +129,6 @@ export default function Planner(
           ))}
         </p>
       )}
-      {offSeason > 0 && !parkClosed && (
-        <p>
-          {offSeason +
-            (offSeason === 1 ? ' more trip needs' : ' more trips need') +
-            ' roads or trails usually closed on these dates.'}
-        </p>
-      )}
       {!chosen.length && !parkClosed && (
         <p>No matching trips. Try another stay or a higher difficulty.</p>
       )}
@@ -178,6 +138,17 @@ export default function Planner(
           <div className="bar">
             <h3>Your plan</h3>
             <div className="tools">
+              <label>
+                Start date
+                <input
+                  type="date"
+                  value={date}
+                  onChange={(e) => {
+                    setDate(e.target.value)
+                    say('')
+                  }}
+                />
+              </label>
               <button onClick={() => select(trip)}>Reset</button>
               <button onClick={() => save(false)}>Save</button>
               <button className="primary" onClick={() => save(true)}>

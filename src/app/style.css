@@ -215,7 +215,7 @@ main > * {
 }
 #stay .filters {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
   margin: 22px 0;
 }
@@ -331,13 +331,12 @@ main > * {
 }
 @media (max-width: 600px) {
   #stay .filters {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px 10px;
-  }
-  .filters label:last-child {
-    grid-column: 1/-1;
+    gap: 10px;
   }
   .filters label {
     font-size: 13px;
+  }
+  #stay .tools label {
+    flex-basis: 100%;
   }
 }

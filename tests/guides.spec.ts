@@ -104,9 +104,6 @@ for (const [slug, lots] of [
     ).toBeVisible()
     await expect(page.getByRole('heading', { name: 'Weather' })).toHaveCount(0)
     await expect(page.getByText('Park alerts · Unavailable')).toBeVisible()
-    await expect(page.getByLabel('Start date')).toHaveValue(
-      /^\d{4}-\d{2}-\d{2}$/,
-    )
     await expect(page.getByLabel('Length of stay')).toHaveValue('1 day')
     const slider = page.getByLabel('Max difficulty')
     await expect(slider).toHaveValue('1')
@@ -120,6 +117,9 @@ for (const [slug, lots] of [
     await page.getByLabel('Length of stay').selectOption({ label: '2 days' })
     await page.locator('.options button').first().press('Enter')
     await expect(page.locator('.day')).toHaveCount(2)
+    await expect(page.getByLabel('Start date')).toHaveValue(
+      /^\d{4}-\d{2}-\d{2}$/,
+    )
     const remove = page.getByRole('button', { name: /Remove / })
     const stops = page.locator('.stop')
     const original = await stops.count()
@@ -219,17 +219,13 @@ for (const [title, message, trips] of [
     )
   })
 }
-test('trips on seasonal roads show only when the roads are open', async ({
-  page,
-}) => {
+test('a plan warns when its seasonal roads are closed', async ({ page }) => {
   await page.route('**/api/parks/**', (route) => route.abort())
   await page.goto('/parks/yosemite')
   const trip = page.getByRole('button', { name: 'Glacier Point and Sentinel' })
-  await page.getByLabel('Start date').fill('2027-01-15')
-  await expect(trip).toHaveCount(0)
-  await expect(page.getByText('usually closed on these dates')).toBeVisible()
-  await page.getByLabel('Start date').fill('2027-07-15')
   await trip.click()
+  await page.getByLabel('Start date').fill('2027-07-15')
+  await expect(page.getByText('Usually closed on this date')).toHaveCount(0)
   await page.getByLabel('Start date').fill('2027-01-15')
   await expect(page.getByText('Usually closed on this date')).toHaveCount(2)
 })
