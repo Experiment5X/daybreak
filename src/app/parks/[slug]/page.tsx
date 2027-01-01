@@ -39,15 +39,15 @@ export default async function ParkPage({
           <small>{p.region}</small>
           <h1>{p.name}</h1>
           <p>{p.overview}</p>
-          <div className="established">
-            <small>Established</small>
-            <b>{p.established}</b>
-          </div>
         </article>
         <aside>
           <small>Recommended stay</small>
           <h2>{p.stay}</h2>
           <p>{p.reason}</p>
+          <div className="established">
+            <small>Established</small>
+            <b>{p.established}</b>
+          </div>
         </aside>
         {p.notices && (
           <div className="notices" role="region" aria-label="Before you go">
