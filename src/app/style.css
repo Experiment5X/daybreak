@@ -345,7 +345,7 @@ main > * {
 }
 .established b {
   display: block;
-  margin-top: 6px;
-  font-size: 21px;
-  letter-spacing: -0.6px;
+  margin-top: 4px;
+  font-size: 16px;
+  font-weight: 500;
 }
