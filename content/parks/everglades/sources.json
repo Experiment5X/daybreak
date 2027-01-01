@@ -1,0 +1,50 @@
+{
+  "park": "https://www.nps.gov/ever/index.htm",
+  "locations": [
+    {
+      "id": "anhinga-trail",
+      "url": "https://www.nps.gov/places/anhinga-trail.htm"
+    },
+    {
+      "id": "gumbo-limbo-trail",
+      "url": "https://www.nps.gov/places/gumbo-limbo-trail.htm"
+    },
+    {
+      "id": "mahogany-hammock",
+      "url": "https://www.nps.gov/places/mahogany-hammock.htm"
+    },
+    {
+      "id": "pa-hay-okee",
+      "url": "https://www.nps.gov/places/pa-hay-okee.htm"
+    },
+    {
+      "id": "flamingo-marina",
+      "url": "https://www.nps.gov/places/flamingo-marina.htm"
+    },
+    {
+      "id": "shark-valley-observation-tower",
+      "url": "https://www.nps.gov/places/shark-valley-observation-tower.htm"
+    },
+    {
+      "id": "eco-pond",
+      "url": "https://www.nps.gov/places/eco-pond.htm"
+    },
+    {
+      "id": "ernest-f-coe-visitor-center",
+      "url": "http://www.nps.gov/ever/planyourvisit/coedirections.htm"
+    },
+    {
+      "id": "guy-bradley-visitor-center-at-flamingo",
+      "url": "https://www.nps.gov/ever/planyourvisit/gbvc.htm"
+    },
+    {
+      "id": "shark-valley-visitor-center",
+      "url": "http://www.nps.gov/ever/planyourvisit/svdirections.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=ever",
+  "artwork": "Original generated illustration"
+}

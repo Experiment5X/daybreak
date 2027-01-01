@@ -1,0 +1,49 @@
+{
+  "park": "https://www.nps.gov/chis/index.htm",
+  "locations": [
+    {
+      "id": "arch-point",
+      "url": "https://www.nps.gov/places/000/arch-point.htm"
+    },
+    {
+      "id": "arch-rock-pasawaph-hoti-or-awastimoto",
+      "url": "https://www.nps.gov/places/000/arch-rock.htm"
+    },
+    {
+      "id": "cavern-point",
+      "url": "https://www.nps.gov/places/000/cavern-point.htm"
+    },
+    {
+      "id": "becher-s-bay",
+      "url": "https://www.nps.gov/places/000/bechers-bay.htm"
+    },
+    {
+      "id": "scorpion-ranch-visitor-center-on-santa-cruz-island",
+      "url": ""
+    },
+    {
+      "id": "anacapa-island-landing-dock",
+      "url": "https://www.nps.gov/places/000/anacapa-island-landing-dock.htm"
+    },
+    {
+      "id": "channel-islands-national-park-visitor-center",
+      "url": "http://www.nps.gov/chis/planyourvisit/visitorcenters.htm"
+    },
+    {
+      "id": "outdoors-santa-barbara-visitor-center",
+      "url": "http://outdoorsb.sbmm.org/"
+    },
+    {
+      "id": "visitor-center-anacapa-island",
+      "url": "https://www.nps.gov/chis/planyourvisit/visitorcenters.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": {
+    "source": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+    "status": "No features returned"
+  },
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=chis",
+  "artwork": "Original generated illustration"
+}

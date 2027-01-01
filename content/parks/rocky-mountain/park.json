@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "slug": "rocky-mountain",
+  "code": "romo",
+  "name": "Rocky Mountain",
+  "officialName": "Rocky Mountain National Park",
+  "region": "Colorado · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    8,
+    -105.6972879,
+    40.3556924
+  ],
+  "heroAlt": "Illustrated Longs Peak and rocky alpine mountains above a lake and pines",
+  "locatorAlt": "Map showing Colorado and the park location",
+  "overview": "Alpine peaks, meadows and glacial lakes fill the Colorado high country along the Continental Divide. Visit Bear Lake and Sprague Lake, explore the wildlife-rich valleys and take in Trail Ridge Road overlooks when the high-elevation road is open.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Bear Lake and another visiting Sprague Lake. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/romo/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "bear-lake",
+      "name": "Bear Lake",
+      "note": "Bear Lake Road ends 9.2 miles from the junction with Trail Ridge Road at the Parking Area for Bear Lake.",
+      "lat": 40.3119386675,
+      "lng": -105.645716169,
+      "side": "above",
+      "icon": "bear-lake"
+    },
+    {
+      "id": "sprague-lake",
+      "name": "Sprague Lake",
+      "note": "Sprague Lake is located along Bear Lake Road. Enjoy a walk around Sprague Lake, picnic tables, and restroom facilities.",
+      "lat": 40.32057512352887,
+      "lng": -105.60805607723631,
+      "side": "right",
+      "icon": "sprague-lake"
+    },
+    {
+      "id": "moraine-park",
+      "name": "Moraine Park",
+      "note": "Get awe-inspiring views of the Rocky Mountains! Moraine Park is located and accessed off of Bear Lake Road.",
+      "lat": 40.35822,
+      "lng": -105.590379,
+      "side": "below",
+      "icon": "moraine-park"
+    },
+    {
+      "id": "sheep-lakes",
+      "name": "Sheep Lakes",
+      "note": "A few miles from the Fall River Entrance, Sheep Lakes offers a dramatic view of Horseshoe Park.",
+      "lat": 40.4046,
+      "lng": -105.618908,
+      "side": "left",
+      "icon": "sheep-lakes"
+    },
+    {
+      "id": "alluvial-fan",
+      "name": "Alluvial Fan",
+      "note": "Located off the road to Endovalley, the Alluvial Fan is a beautiful cascade of water flowing down through a boulder field.",
+      "lat": 40.409824,
+      "lng": -105.632249,
+      "side": "above",
+      "icon": "alluvial-fan"
+    },
+    {
+      "id": "forest-canyon-overlook",
+      "name": "Forest Canyon Overlook",
+      "note": "At 11,716 feet, Forest Canyon Overlook offers a splendid panorama.",
+      "lat": 40.39576721191406,
+      "lng": -105.71388244628906,
+      "side": "right",
+      "icon": "forest-canyon-overlook"
+    },
+    {
+      "id": "many-parks-curve",
+      "name": "Many Parks Curve",
+      "note": "Get panoramic views of Rocky Mountain National Park!",
+      "lat": 40.3878041206,
+      "lng": -105.632800543,
+      "side": "below",
+      "icon": "many-parks-curve"
+    },
+    {
+      "id": "information-office",
+      "name": "Information Office",
+      "note": "Have questions about Rocky Mountain National Park?",
+      "lat": 40.366209433716016,
+      "lng": -105.56138991611078,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "fall-river-visitor-center",
+      "name": "Fall River Visitor Center",
+      "note": "Fall River Visitor Center is closed on Wed, Nov 18 and Thurs, Nov 19 for maintenance.",
+      "lat": 40.40180853344195,
+      "lng": -105.58649259838529,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "beaver-meadows-visitor-center",
+      "name": "Beaver Meadows Visitor Center",
+      "note": "Beaver Meadows Visitor Center is open year-round.",
+      "lat": 40.36623073698713,
+      "lng": -105.56096926388426,
+      "side": "right",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/romo/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "bear-lake",
+      "title": "Visit Bear Lake",
+      "place": "bear-lake",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Bear Lake Road ends 9.2 miles from the junction with Trail Ridge Road at the Parking Area for Bear Lake. From the parking area, take a short walk on a marked path to reach Bear Lake itself. Bear Lake offers spectacular scenic views of Bear Lake, Hallett Peak and the surrounding mountain peaks.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/bear-lake.htm"
+      }
+    },
+    {
+      "id": "sprague-lake",
+      "title": "Visit Sprague Lake",
+      "place": "sprague-lake",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Sprague Lake is located along Bear Lake Road. Enjoy a walk around Sprague Lake, picnic tables, and restroom facilities.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/sprague-lake.htm"
+      }
+    },
+    {
+      "id": "moraine-park",
+      "title": "Visit Moraine Park",
+      "place": "moraine-park",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Get awe-inspiring views of the Rocky Mountains! Moraine Park is located and accessed off of Bear Lake Road.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/romo_morainepark.htm"
+      }
+    },
+    {
+      "id": "sheep-lakes",
+      "title": "Visit Sheep Lakes",
+      "place": "sheep-lakes",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "A few miles from the Fall River Entrance, Sheep Lakes offers a dramatic view of Horseshoe Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/romo_sheeplakes.htm"
+      }
+    },
+    {
+      "id": "alluvial-fan",
+      "title": "Visit Alluvial Fan",
+      "place": "alluvial-fan",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Located off the road to Endovalley, the Alluvial Fan is a beautiful cascade of water flowing down through a boulder field.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/romo_alluvialfan.htm"
+      }
+    },
+    {
+      "id": "forest-canyon-overlook",
+      "title": "Visit Forest Canyon Overlook",
+      "place": "forest-canyon-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "At 11,716 feet, Forest Canyon Overlook offers a splendid panorama. Take a five minute walk down the paved asphalt trail to see Forest Canyon and its tributary canyons, Hayden Gorge and Gorge Lakes.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/romo_forestcanyon.htm"
+      }
+    },
+    {
+      "id": "many-parks-curve",
+      "title": "Visit Many Parks Curve",
+      "place": "many-parks-curve",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Get panoramic views of Rocky Mountain National Park! Along the Trail Ridge Road, use this pull out to see a scenic vista of ‘many parks’, meaning low-land meadows.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/romo_manyparkscurve.htm"
+      }
+    },
+    {
+      "id": "information-office",
+      "title": "Visit Information Office",
+      "place": "information-office",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Have questions about Rocky Mountain National Park? Call the Information Office! NPS staff and volunteers are available to help your plan your trips, learn about the park, and more! Call us at 970-586-1206 or email us at romo_information@nps.gov.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/romo/contacts.htm"
+      }
+    },
+    {
+      "id": "fall-river-visitor-center",
+      "title": "Visit Fall River Visitor Center",
+      "place": "fall-river-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Fall River Visitor Center is closed on Wed, Nov 18 and Thurs, Nov 19 for maintenance. The Fall River Visitor Center is located west of the town of Estes Park on U.S. Highway 34, just before the Fall River Entrance to RMNP. Find park information, learn about programs, and more. Explore Rocky Mountain Conservancy's Nature Store.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/romo/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "beaver-meadows-visitor-center",
+      "title": "Visit Beaver Meadows Visitor Center",
+      "place": "beaver-meadows-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Beaver Meadows Visitor Center is open year-round. This visitor center is located on the east side of RMNP near the town of Estes Park, along U.S. Highway 36 approximately 1 mile east of the Beaver Meadows Entrance to RMNP. Inside the visitor center, meet with park staff, enjoy the park's movie, and visit the Rocky Mountain Conservancy Nature Store.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/romo/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-bear-lake",
+      "title": "Visit Bear Lake",
+      "halfDay": true,
+      "days": [
+        [
+          "bear-lake"
+        ]
+      ]
+    },
+    {
+      "id": "visit-sprague-lake",
+      "title": "Visit Sprague Lake",
+      "halfDay": true,
+      "days": [
+        [
+          "sprague-lake"
+        ]
+      ]
+    },
+    {
+      "id": "visit-moraine-park",
+      "title": "Visit Moraine Park",
+      "halfDay": true,
+      "days": [
+        [
+          "moraine-park"
+        ]
+      ]
+    },
+    {
+      "id": "visit-sheep-lakes",
+      "title": "Visit Sheep Lakes",
+      "halfDay": true,
+      "days": [
+        [
+          "sheep-lakes"
+        ]
+      ]
+    },
+    {
+      "id": "visit-alluvial-fan",
+      "title": "Visit Alluvial Fan",
+      "halfDay": true,
+      "days": [
+        [
+          "alluvial-fan"
+        ]
+      ]
+    },
+    {
+      "id": "visit-forest-canyon-overlook",
+      "title": "Visit Forest Canyon Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "forest-canyon-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-many-parks-curve",
+      "title": "Visit Many Parks Curve",
+      "halfDay": true,
+      "days": [
+        [
+          "many-parks-curve"
+        ]
+      ]
+    },
+    {
+      "id": "visit-information-office",
+      "title": "Visit Information Office",
+      "halfDay": true,
+      "days": [
+        [
+          "information-office"
+        ]
+      ]
+    },
+    {
+      "id": "visit-fall-river-visitor-center",
+      "title": "Visit Fall River Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "fall-river-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-beaver-meadows-visitor-center",
+      "title": "Visit Beaver Meadows Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "beaver-meadows-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-bear-lake",
+      "title": "Visit Bear Lake and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "bear-lake",
+          "sprague-lake"
+        ]
+      ]
+    },
+    {
+      "id": "day-moraine-park",
+      "title": "Visit Moraine Park and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "moraine-park",
+          "bear-lake"
+        ]
+      ]
+    },
+    {
+      "id": "day-sheep-lakes",
+      "title": "Visit Sheep Lakes and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "sheep-lakes",
+          "moraine-park"
+        ]
+      ]
+    },
+    {
+      "id": "day-alluvial-fan",
+      "title": "Visit Alluvial Fan and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "alluvial-fan",
+          "moraine-park"
+        ]
+      ]
+    },
+    {
+      "id": "day-forest-canyon-overlook",
+      "title": "Visit Forest Canyon Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "forest-canyon-overlook",
+          "alluvial-fan"
+        ]
+      ]
+    },
+    {
+      "id": "day-many-parks-curve",
+      "title": "Visit Many Parks Curve and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "many-parks-curve",
+          "sprague-lake"
+        ]
+      ]
+    },
+    {
+      "id": "day-information-office",
+      "title": "Visit Information Office and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "information-office",
+          "sprague-lake"
+        ]
+      ]
+    },
+    {
+      "id": "day-fall-river-visitor-center",
+      "title": "Visit Fall River Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "fall-river-visitor-center",
+          "moraine-park"
+        ]
+      ]
+    },
+    {
+      "id": "day-beaver-meadows-visitor-center",
+      "title": "Visit Beaver Meadows Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "beaver-meadows-visitor-center",
+          "sprague-lake"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "bear-lake"
+        ],
+        [
+          "sprague-lake"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

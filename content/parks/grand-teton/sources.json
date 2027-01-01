@@ -1,0 +1,50 @@
+{
+  "park": "https://www.nps.gov/grte/index.htm",
+  "locations": [
+    {
+      "id": "cathedral-group-turnout",
+      "url": "https://www.nps.gov/places/000/cathedral-group-turnout.htm"
+    },
+    {
+      "id": "cascade-canyon-turnout",
+      "url": "https://www.nps.gov/places/000/cascade-canyon-turnout.htm"
+    },
+    {
+      "id": "chapel-of-the-transfiguration",
+      "url": "https://www.nps.gov/places/000/chapel-of-the-transfiguration.htm"
+    },
+    {
+      "id": "colter-bay-lakeshore-trail",
+      "url": "https://www.nps.gov/places/000/colter-bay-lakeshore-trail.htm"
+    },
+    {
+      "id": "colter-bay-marina-boat-launch",
+      "url": "https://www.nps.gov/places/000/colter-bay-marina-boat-launch.htm"
+    },
+    {
+      "id": "cunningham-cabin",
+      "url": "https://www.nps.gov/places/000/cunningham-cabin.htm"
+    },
+    {
+      "id": "blacktail-ponds-overlook",
+      "url": "https://www.nps.gov/places/000/blacktail-ponds-overlook.htm"
+    },
+    {
+      "id": "craig-thomas-discovery-visitor-center",
+      "url": "https://www.nps.gov/grte/planyourvisit/ctdvc.htm"
+    },
+    {
+      "id": "laurance-s-rockefeller-preserve-center",
+      "url": "https://www.nps.gov/grte/planyourvisit/lsrpvc.htm"
+    },
+    {
+      "id": "jenny-lake-visitor-center",
+      "url": "https://www.nps.gov/grte/planyourvisit/jlvc.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=grte",
+  "artwork": "Original generated illustration"
+}

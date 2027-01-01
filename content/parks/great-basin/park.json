@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "slug": "great-basin",
+  "code": "grba",
+  "name": "Great Basin",
+  "officialName": "Great Basin National Park",
+  "region": "Nevada · USA",
+  "timeZone": "America/Los_Angeles",
+  "locator": [
+    32,
+    -114.2579782,
+    38.94617378
+  ],
+  "heroAlt": "Illustrated ancient twisted bristlecone pine and Wheeler Peak",
+  "locatorAlt": "Map showing Nevada and the park location",
+  "overview": "High peaks, ancient bristlecone pines and limestone caves rise above Nevada's desert basins. Explore the Lehman Caves area and, when the seasonal road is open, travel toward Wheeler Peak for alpine scenery.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Lehman Caves Tour and another visiting Lehman Caves. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/grba/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "lehman-caves-tour",
+      "name": "Lehman Caves Tour",
+      "note": "Lehman Caves Tours",
+      "lat": 39.0056911269,
+      "lng": -114.219904098,
+      "side": "above",
+      "icon": "lehman-caves-tour"
+    },
+    {
+      "id": "lehman-caves",
+      "name": "Lehman Caves",
+      "note": "Lehman Caves, well known for its numerous shield formations, offers amazing views of fantastic speleothems and Nevada's longest cave.",
+      "lat": 39.00572039784082,
+      "lng": -114.22018110752106,
+      "side": "right",
+      "icon": "lehman-caves"
+    },
+    {
+      "id": "mather-overlook",
+      "name": "Mather Overlook",
+      "note": "Most every National Park site has a Mather Overlook.",
+      "lat": 39.0203592104,
+      "lng": -114.274753685,
+      "side": "below",
+      "icon": "mather-overlook"
+    },
+    {
+      "id": "wheeler-peak-overlook",
+      "name": "Wheeler Peak Overlook",
+      "note": "About nine miles up the Wheeler Peak Scenic Drive.",
+      "lat": 39.026298,
+      "lng": -114.286209,
+      "side": "left",
+      "icon": "wheeler-peak-overlook"
+    },
+    {
+      "id": "bristlecone-grove",
+      "name": "Bristlecone Grove",
+      "note": "Walk among the ancients here. 2.8 miles roundtrip. 600 feet elevation gain.Begin at the trailhead at the end of the Wheeler Peak Scenic Drive.…",
+      "lat": 38.99962,
+      "lng": -114.303871,
+      "side": "above",
+      "icon": "bristlecone-grove"
+    },
+    {
+      "id": "stella-lake",
+      "name": "Stella Lake",
+      "note": "Stella Lake is located along the Alpine Lakes Loop trail.",
+      "lat": 39.005881,
+      "lng": -114.318676,
+      "side": "right",
+      "icon": "stella-lake"
+    },
+    {
+      "id": "hike-the-baker-creek-loop",
+      "name": "Hike the Baker Creek Loop",
+      "note": "An upper easy/low moderate hike, Baker Creek is often accessible or semi-accessible year round, making a viable alternative when roads close or parking lots…",
+      "lat": 38.9767414619,
+      "lng": -114.245641946,
+      "side": "below",
+      "icon": "hike-the-baker-creek-loop"
+    },
+    {
+      "id": "lehman-caves-visitor-center",
+      "name": "Lehman Caves Visitor Center",
+      "note": "Phone: (775) 234-7510 Lehman Caves Visitor Center is located 5.5 miles up from the town of Baker, NV.",
+      "lat": 39.0056911269,
+      "lng": -114.219904098,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "great-basin-visitor-center",
+      "name": "Great Basin Visitor Center",
+      "note": "Phone: (775) 234-7520 Located just north of the town of Baker on the west side of NV Highway 487.",
+      "lat": 39.0152052818,
+      "lng": -114.126570101,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Baker Creek Trailhead Parking Lot",
+      "lat": 38.97683,
+      "lng": -114.24517,
+      "capacity": null,
+      "accessible": 0
+    },
+    {
+      "name": "Bristlecone Parking lot",
+      "lat": 39.0101,
+      "lng": -114.3078,
+      "capacity": null,
+      "accessible": 0
+    },
+    {
+      "name": "Great Basin Visitor Center",
+      "lat": 39.02039,
+      "lng": -114.13101,
+      "capacity": null,
+      "accessible": 0
+    },
+    {
+      "name": "Lehman Caves Visitor Center",
+      "lat": 39.00595,
+      "lng": -114.21903,
+      "capacity": 75,
+      "accessible": 4,
+      "center": "Lehman Caves Visitor Center"
+    },
+    {
+      "name": "Snake Creek Parking Lot",
+      "lat": 38.92509,
+      "lng": -114.25122,
+      "capacity": null,
+      "accessible": 0
+    },
+    {
+      "name": "Strawberry Creek Parking Lot",
+      "lat": 39.05568,
+      "lng": -114.30055,
+      "capacity": null,
+      "accessible": 0
+    },
+    {
+      "name": "Summit Parking Lot",
+      "lat": 39.01709,
+      "lng": -114.30369,
+      "capacity": null,
+      "accessible": 0
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/grba/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "lehman-caves-tour",
+      "title": "Lehman Caves Tour",
+      "place": "lehman-caves-tour",
+      "area": "main",
+      "lot": "Lehman Caves Visitor Center",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Lehman Caves Tours",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/lehman-caves-tour.htm"
+      }
+    },
+    {
+      "id": "lehman-caves",
+      "title": "Visit Lehman Caves",
+      "place": "lehman-caves",
+      "area": "main",
+      "lot": "Lehman Caves Visitor Center",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Lehman Caves, well known for its numerous shield formations, offers amazing views of fantastic speleothems and Nevada's longest cave. Year round two different tours are offered by reservation to access the cave. Cave tours are offered daily, year-round, except for Thanksgiving Day, Christmas Day, and New Year's Day. Park rangers lead all tours and explain the history, ecology, and geology of the caves. Cave tours regularly sell out. Reservations through Recreation.gov are strongly recommended.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/lehman-caves.htm"
+      }
+    },
+    {
+      "id": "mather-overlook",
+      "title": "Visit Mather Overlook",
+      "place": "mather-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Most every National Park site has a Mather Overlook. This is named after the first director of the National Park Service, Stephen Mather. The plaques are popular and are placed at some of the best views in the park. Here at Great Basin, the Mather Overlook is located on the Wheeler Peak Scenic Drive. There is plenty of parking and a large standing area to check out the views of the famous Wheeler Cirque!",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/mather-overlook.htm"
+      }
+    },
+    {
+      "id": "wheeler-peak-overlook",
+      "title": "Visit Wheeler Peak Overlook",
+      "place": "wheeler-peak-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "About nine miles up the Wheeler Peak Scenic Drive, the Wheeler Peak Overlook offers accessible views of the impressive high mountain peaks of Wheeler and Doso Doyabi. This overlook also has viewing scopes to help visitors spot wildlife and other distant objects. Parking is limited, please follow all parking and driving regulations.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/wheeler-overlook.htm"
+      }
+    },
+    {
+      "id": "bristlecone-grove",
+      "title": "Visit Bristlecone Grove",
+      "place": "bristlecone-grove",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Walk among the ancients here. 2.8 miles roundtrip. 600 feet elevation gain.Begin at the trailhead at the end of the Wheeler Peak Scenic Drive. The beginning of the trail will start in a forested area and will eventually make its way up a talus slope. Watch your footing. Once you reach the Bristlecone Grove, there are interpretive signs to educate you and inspire you. The trees watching you are around 4,000 years old.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/bristlecone-grove.htm"
+      }
+    },
+    {
+      "id": "stella-lake",
+      "title": "Visit Stella Lake",
+      "place": "stella-lake",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Stella Lake is located along the Alpine Lakes Loop trail. Stella Lake is one of the easier mountain lakes to hike to. Offering grand views of Wheeler Peak and Doso Doyabi, Stella Lake is a popular trail for visitors that have only a short time to hike. This lake can be accessed from two different trailheads; Bristlecone, Alpine Lake, Sky Island Forest Trailhead and Summit Trailhead.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/stella-lake.htm"
+      }
+    },
+    {
+      "id": "hike-the-baker-creek-loop",
+      "title": "Hike the Baker Creek Loop",
+      "place": "hike-the-baker-creek-loop",
+      "area": "main",
+      "lot": "Baker Creek Trailhead Parking Lot",
+      "minutes": 90,
+      "difficulty": "Medium",
+      "terrain": "An upper easy/low moderate hike, Baker Creek is often accessible or semi-accessible year round, making a viable alternative when roads close or parking lots are crowded. 3.3 miles makes for acceptable easy distance for most visitors, though challenging in the winter when deep snow is present.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/hike-baker-creek-loop.htm"
+      }
+    },
+    {
+      "id": "lehman-caves-visitor-center",
+      "title": "Visit Lehman Caves Visitor Center",
+      "place": "lehman-caves-visitor-center",
+      "area": "main",
+      "lot": "Lehman Caves Visitor Center",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Phone: (775) 234-7510 Lehman Caves Visitor Center is located 5.5 miles up from the town of Baker, NV. At this visitor center visitors can plan their visit, purchase cave tour tickets, watch the park movie, and explore exhibits about the caves and the darkness of Great Basin National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://nps.gov/grba/planyourvisit/visitor-centers.htm"
+      }
+    },
+    {
+      "id": "great-basin-visitor-center",
+      "title": "Visit Great Basin Visitor Center",
+      "place": "great-basin-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Phone: (775) 234-7520 Located just north of the town of Baker on the west side of NV Highway 487. The Visitor Center contains an information desk staffed by park rangers, exhibits about the ecology and history of the park, a theater with the park film, and brochures.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://nps.gov/grba/planyourvisit/visitor-centers.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-lehman-caves-tour",
+      "title": "Lehman Caves Tour",
+      "halfDay": true,
+      "days": [
+        [
+          "lehman-caves-tour"
+        ]
+      ]
+    },
+    {
+      "id": "visit-lehman-caves",
+      "title": "Visit Lehman Caves",
+      "halfDay": true,
+      "days": [
+        [
+          "lehman-caves"
+        ]
+      ]
+    },
+    {
+      "id": "visit-mather-overlook",
+      "title": "Visit Mather Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "mather-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-wheeler-peak-overlook",
+      "title": "Visit Wheeler Peak Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "wheeler-peak-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-bristlecone-grove",
+      "title": "Visit Bristlecone Grove",
+      "halfDay": true,
+      "days": [
+        [
+          "bristlecone-grove"
+        ]
+      ]
+    },
+    {
+      "id": "visit-stella-lake",
+      "title": "Visit Stella Lake",
+      "halfDay": true,
+      "days": [
+        [
+          "stella-lake"
+        ]
+      ]
+    },
+    {
+      "id": "visit-hike-the-baker-creek-loop",
+      "title": "Hike the Baker Creek Loop",
+      "halfDay": true,
+      "days": [
+        [
+          "hike-the-baker-creek-loop"
+        ]
+      ]
+    },
+    {
+      "id": "visit-lehman-caves-visitor-center",
+      "title": "Visit Lehman Caves Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "lehman-caves-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-great-basin-visitor-center",
+      "title": "Visit Great Basin Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "great-basin-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-lehman-caves-tour",
+      "title": "Lehman Caves Tour and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "lehman-caves-tour",
+          "lehman-caves"
+        ]
+      ]
+    },
+    {
+      "id": "day-mather-overlook",
+      "title": "Visit Mather Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "mather-overlook",
+          "lehman-caves-tour"
+        ]
+      ]
+    },
+    {
+      "id": "day-wheeler-peak-overlook",
+      "title": "Visit Wheeler Peak Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "wheeler-peak-overlook",
+          "lehman-caves-tour"
+        ]
+      ]
+    },
+    {
+      "id": "day-bristlecone-grove",
+      "title": "Visit Bristlecone Grove and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "bristlecone-grove",
+          "lehman-caves-tour"
+        ]
+      ]
+    },
+    {
+      "id": "day-stella-lake",
+      "title": "Visit Stella Lake and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "stella-lake",
+          "mather-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-lehman-caves-visitor-center",
+      "title": "Visit Lehman Caves Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "lehman-caves-visitor-center",
+          "lehman-caves-tour"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "lehman-caves-tour"
+        ],
+        [
+          "lehman-caves"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

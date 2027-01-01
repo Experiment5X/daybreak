@@ -121,7 +121,7 @@ export function init(
   const credit = document.createElement('div')
   credit.className = 'credit map-control'
   credit.textContent =
-    'Tiles © Esri, USGS, National Geographic, GIS community · Boundary © NPS · Roads and trails © OpenStreetMap contributors'
+    'Tiles © Esri, USGS, National Geographic, GIS community · Boundary © NPS · Roads and trails © NPS and OpenStreetMap contributors'
   node.append(pins, zoom, credit)
 
   function place() {
@@ -270,6 +270,8 @@ export function init(
   load<FeatureCollection<MultiLineString, { name: string }>>(
     'trails.geojson',
     (geo) => {
+      if (!geo.features.length)
+        credit.textContent += ' · No trail lines available'
       const shared = {
         data: geo.features.flatMap((f) =>
           f.geometry.coordinates.map((path) => ({ ...f.properties, path })),
@@ -303,6 +305,8 @@ export function init(
   load<FeatureCollection<MultiLineString, Omit<Road, 'path'>>>(
     'roads.geojson',
     (geo) => {
+      if (!geo.features.length)
+        credit.textContent += ' · No road lines available'
       const data = geo.features.flatMap((f) =>
         f.geometry.coordinates.map((path) => ({ ...f.properties, path })),
       )

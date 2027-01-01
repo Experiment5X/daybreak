@@ -1,0 +1,46 @@
+{
+  "park": "https://www.nps.gov/voya/index.htm",
+  "locations": [
+    {
+      "id": "rainy-lake",
+      "url": "https://www.nps.gov/places/rainy-lake.htm"
+    },
+    {
+      "id": "kabetogama-lake",
+      "url": "https://www.nps.gov/places/kabetogama-lake.htm"
+    },
+    {
+      "id": "kettle-falls-hotel",
+      "url": "https://www.nps.gov/places/kettle-falls-hotel.htm"
+    },
+    {
+      "id": "ellsworth-rock-gardens",
+      "url": "https://www.nps.gov/places/ellsworth-rock-gardens.htm"
+    },
+    {
+      "id": "grassy-bay-cliffs",
+      "url": "https://www.nps.gov/places/grassy-bay-cliffs.htm"
+    },
+    {
+      "id": "rainy-lake-ethnobotanical-garden",
+      "url": "https://www.nps.gov/places/rainy-lake-ethnobotanical-garden.htm"
+    },
+    {
+      "id": "ash-river-visitor-center",
+      "url": "http://www.nps.gov/voya/planyourvisit/visitorcenters.htm"
+    },
+    {
+      "id": "rainy-lake-visitor-center",
+      "url": ""
+    },
+    {
+      "id": "kabetogama-lake-visitor-center",
+      "url": "http://www.nps.gov/voya/planyourvisit/visitorcenters.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=voya",
+  "artwork": "Original generated illustration"
+}

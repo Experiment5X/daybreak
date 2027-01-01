@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "slug": "crater-lake",
+  "code": "crla",
+  "name": "Crater Lake",
+  "officialName": "Crater Lake National Park",
+  "region": "Oregon · USA",
+  "timeZone": "America/Los_Angeles",
+  "locator": [
+    41,
+    -122.1338414,
+    42.94065854
+  ],
+  "heroAlt": "Illustrated brilliant blue circular caldera lake with Wizard Island, rugged rim, pines",
+  "locatorAlt": "Map showing Oregon and the park location",
+  "overview": "A deep blue lake fills the caldera left by the collapse of Mount Mazama thousands of years ago. See Wizard Island from the rim, explore the seasonal Rim Drive and stop at viewpoints overlooking the lake and surrounding Cascade mountains.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Crater Lake and another visiting Phantom Ship Overlook. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/crla/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "crater-lake",
+      "name": "Crater Lake",
+      "note": "The final eruption and collapse of Mount Mazama over 7,700 years ago created a deep caldera (crater).",
+      "lat": 42.94330216519861,
+      "lng": -122.10305976867674,
+      "side": "above",
+      "icon": "crater-lake"
+    },
+    {
+      "id": "phantom-ship-overlook",
+      "name": "Phantom Ship Overlook",
+      "note": "Phantom Ship is one of two islands in Crater Lake.",
+      "lat": 42.914029182414346,
+      "lng": -122.07089905500747,
+      "side": "right",
+      "icon": "phantom-ship-overlook"
+    },
+    {
+      "id": "pinnacles",
+      "name": "Pinnacles",
+      "note": "The pinnacles developed when pyroclastic flows filled valleys and the gases escaped through vents which hardened and were later exposed through erosion.",
+      "lat": 42.8499378498,
+      "lng": -122.007009663,
+      "side": "below",
+      "icon": "pinnacles"
+    },
+    {
+      "id": "sinnott-memorial-overlook",
+      "name": "Sinnott Memorial Overlook",
+      "note": "Sinnott Memorial is the most popular viewpoint in the park.",
+      "lat": 42.9115457535,
+      "lng": -122.142962406,
+      "side": "left",
+      "icon": "sinnott-memorial-overlook"
+    },
+    {
+      "id": "pumice-desert",
+      "name": "Pumice Desert",
+      "note": "Pumice Desert formed 7,700 years ago as part of the eruption of Mount Mazama.",
+      "lat": 43.031462,
+      "lng": -122.117879,
+      "side": "above",
+      "icon": "pumice-desert"
+    },
+    {
+      "id": "castle-crest-wildflower-trail",
+      "name": "Castle Crest Wildflower Trail",
+      "note": "A wildflower meadow with an abundant array of flowers and pollinators is encircled by a .041 mile trail.",
+      "lat": 42.89206473785661,
+      "lng": -122.13253360986711,
+      "side": "right",
+      "icon": "castle-crest-wildflower-trail"
+    },
+    {
+      "id": "rim-visitor-center",
+      "name": "Rim Visitor Center",
+      "note": "Views of the lake are prominent and accessible from Rim Visitor Center.",
+      "lat": 42.9111713531,
+      "lng": -122.143525906,
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "steel-information-center",
+      "name": "Steel Information Center",
+      "note": "Steel Information Center has reopened after a major structural renovation to stabilize the building against seismic and excessive snow load forces.",
+      "lat": 42.896876352803986,
+      "lng": -122.13431590204084,
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/crla/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "crater-lake",
+      "title": "Visit Crater Lake",
+      "place": "crater-lake",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The final eruption and collapse of Mount Mazama over 7,700 years ago created a deep caldera (crater). No river or other turbulence disturbs the collection of rain and snow for six miles across the deepest lake in the United States. Its average clarity at 103 feet deep is unsurpassed and the penetrating light waves reflect a deep blue color that is seen nowhere else.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/crater-lake.htm"
+      }
+    },
+    {
+      "id": "phantom-ship-overlook",
+      "title": "Visit Phantom Ship Overlook",
+      "place": "phantom-ship-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Phantom Ship is one of two islands in Crater Lake.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/phantom-ship-overlook.htm"
+      }
+    },
+    {
+      "id": "pinnacles",
+      "title": "Visit Pinnacles",
+      "place": "pinnacles",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The pinnacles developed when pyroclastic flows filled valleys and the gases escaped through vents which hardened and were later exposed through erosion.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/pinnacles.htm"
+      }
+    },
+    {
+      "id": "sinnott-memorial-overlook",
+      "title": "Visit Sinnott Memorial Overlook",
+      "place": "sinnott-memorial-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Sinnott Memorial is the most popular viewpoint in the park. Designed as a “trailside\" museum with an expansive, unobstructed lake view and science-related exhibits, It is an opportunity to simultaneously learn about the geology of Mount Mazama and the creation of Crater Lake while experiencing the blue, its beauty, and the silence. Allow time to explore the exhibits, attend a daily ranger program, and contemplate.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/sinnott-memorial-overlook.htm"
+      }
+    },
+    {
+      "id": "pumice-desert",
+      "title": "Visit Pumice Desert",
+      "place": "pumice-desert",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Pumice Desert formed 7,700 years ago as part of the eruption of Mount Mazama.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/pumice-desert.htm"
+      }
+    },
+    {
+      "id": "castle-crest-wildflower-trail",
+      "title": "Visit Castle Crest Wildflower Trail",
+      "place": "castle-crest-wildflower-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "A wildflower meadow with an abundant array of flowers and pollinators is encircled by a .041 mile trail, multiple springs, a diverse forest, and a towering 2000 foot ridge.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/castle-crest-wildflower-trail.htm"
+      }
+    },
+    {
+      "id": "rim-visitor-center",
+      "title": "Visit Rim Visitor Center",
+      "place": "rim-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Views of the lake are prominent and accessible from Rim Visitor Center. It is located at the historic Kiser Studio in Rim Village. Outdoor exhibits at the near-by Sinnott Memorial Overlook are open when the ice melts from the walkway in June until mid-October. Get your passport stamp when the visitor center is open. Rim Visitor Center is usually open seven days a week in summer.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/crla/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "steel-information-center",
+      "title": "Visit Steel Information Center",
+      "place": "steel-information-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Steel Information Center has reopened after a major structural renovation to stabilize the building against seismic and excessive snow load forces. The historic integrity of this former ranger dormitory, now known as the Steel Information Center, remains while accessibility and safety have been increased for all visitors and staff. The building received get new electric wiring, IT cabling, plumbing, heating, and an updated interior building layout.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/crla/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-crater-lake",
+      "title": "Visit Crater Lake",
+      "halfDay": true,
+      "days": [
+        [
+          "crater-lake"
+        ]
+      ]
+    },
+    {
+      "id": "visit-phantom-ship-overlook",
+      "title": "Visit Phantom Ship Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "phantom-ship-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-pinnacles",
+      "title": "Visit Pinnacles",
+      "halfDay": true,
+      "days": [
+        [
+          "pinnacles"
+        ]
+      ]
+    },
+    {
+      "id": "visit-sinnott-memorial-overlook",
+      "title": "Visit Sinnott Memorial Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "sinnott-memorial-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-pumice-desert",
+      "title": "Visit Pumice Desert",
+      "halfDay": true,
+      "days": [
+        [
+          "pumice-desert"
+        ]
+      ]
+    },
+    {
+      "id": "visit-castle-crest-wildflower-trail",
+      "title": "Visit Castle Crest Wildflower Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "castle-crest-wildflower-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-rim-visitor-center",
+      "title": "Visit Rim Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "rim-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-steel-information-center",
+      "title": "Visit Steel Information Center",
+      "halfDay": true,
+      "days": [
+        [
+          "steel-information-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-crater-lake",
+      "title": "Visit Crater Lake and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "crater-lake",
+          "phantom-ship-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-sinnott-memorial-overlook",
+      "title": "Visit Sinnott Memorial Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "sinnott-memorial-overlook",
+          "crater-lake"
+        ]
+      ]
+    },
+    {
+      "id": "day-rim-visitor-center",
+      "title": "Visit Rim Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "rim-visitor-center",
+          "crater-lake"
+        ]
+      ]
+    },
+    {
+      "id": "day-steel-information-center",
+      "title": "Visit Steel Information Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "steel-information-center",
+          "crater-lake"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "crater-lake"
+        ],
+        [
+          "phantom-ship-overlook"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

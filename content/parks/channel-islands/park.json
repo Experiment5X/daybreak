@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "slug": "channel-islands",
+  "code": "chis",
+  "name": "Channel Islands",
+  "officialName": "Channel Islands National Park",
+  "region": "California · USA",
+  "timeZone": "America/Los_Angeles",
+  "locator": [
+    6,
+    -119.9112735,
+    33.98680093
+  ],
+  "heroAlt": "Illustrated Anacapa's Arch Rock sea arch, cliffs and coastal vegetation",
+  "locatorAlt": "Map showing California and the park location",
+  "overview": "Five rugged islands off the Southern California coast shelter rare wildlife and a rich marine environment. Walk coastal bluffs, look for island foxes and seabirds, and explore the islands' sea caves and historic ranches on a separate boat trip.",
+  "stay": "Allow extra travel time",
+  "reason": "The islands require boat or aircraft travel. Confirm landing access and book transport before visiting.",
+  "notices": [
+    {
+      "title": "Plan transportation",
+      "text": "The islands require boat or aircraft travel. Confirm landing access and book transport before visiting. The itinerary times begin at the destination and exclude the journey into the park.",
+      "source": "https://www.nps.gov/chis/index.htm"
+    },
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/chis/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "arch-point",
+      "name": "Arch Point",
+      "note": "This one-mile, round trip hike from the visitor center offers wildflowers in season and great coastal views of Arch Point.",
+      "lat": 33.487187,
+      "lng": -119.030149,
+      "side": "above",
+      "icon": "arch-point"
+    },
+    {
+      "id": "arch-rock-pasawaph-hoti-or-awastimoto",
+      "name": "Arch Rock — pasawapʰ hoti or ’aɬwaštimot̓o",
+      "note": "pasawapʰ hoti is the Chumash word for Arch Rock.",
+      "lat": 34.01714,
+      "lng": -119.356735,
+      "side": "right",
+      "icon": "arch-rock-pasawaph-hoti-or-awastimoto"
+    },
+    {
+      "id": "cavern-point",
+      "name": "Cavern Point",
+      "note": "This destination is not to be missed.",
+      "lat": 34.054748,
+      "lng": -119.564821,
+      "side": "below",
+      "icon": "cavern-point"
+    },
+    {
+      "id": "becher-s-bay",
+      "name": "Becher's Bay",
+      "note": "Becher's Bay is the main port of entry to Santa Rosa Island.",
+      "lat": 34.00568764576225,
+      "lng": -120.03945383068847,
+      "side": "left",
+      "icon": "becher-s-bay"
+    },
+    {
+      "id": "scorpion-ranch-visitor-center-on-santa-cruz-island",
+      "name": "Scorpion Ranch Visitor Center on Santa Cruz Island",
+      "note": "The small visitor center resides in the historic Scorpion Ranch house which was constructed in 1886-1887.",
+      "lat": 34.04887527,
+      "lng": -119.558456498,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "anacapa-island-landing-dock",
+      "name": "Anacapa Island Landing Dock",
+      "note": "Since Anacapa is a cliff island, access to top is only at the Landing Cove on East Anacapa.",
+      "lat": 34.016535,
+      "lng": -119.362184,
+      "side": "right",
+      "icon": "anacapa-island-landing-dock"
+    },
+    {
+      "id": "channel-islands-national-park-visitor-center",
+      "name": "Channel Islands National Park Visitor Center",
+      "note": "The Robert J. Lagomarsino Visitor Center at Channel Islands National Park features a bookstore, a display of marine aquatic life, and exhibits featuring the…",
+      "lat": 34.2484535,
+      "lng": -119.266582,
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "outdoors-santa-barbara-visitor-center",
+      "name": "Outdoors Santa Barbara Visitor Center",
+      "note": "The small Outdoors Santa Barbara Visitor Center not only has one of the best views of Santa Barbara.",
+      "lat": 34.4040948103,
+      "lng": -119.693621455,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "visitor-center-anacapa-island",
+      "name": "Visitor Center Anacapa Island",
+      "note": "Once the historic Coast Guard general services building (workshop and garage).",
+      "lat": 34.015499,
+      "lng": -119.36376,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/chis/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "arch-point",
+      "title": "Visit Arch Point",
+      "place": "arch-point",
+      "area": "arch-point",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This one-mile, round trip hike from the visitor center offers wildflowers in season and great coastal views of Arch Point. This arch on the northeast shore of the island is a 130 ft tall and was created by wave erosion of fault weakened rock.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/arch-point.htm"
+      }
+    },
+    {
+      "id": "arch-rock-pasawaph-hoti-or-awastimoto",
+      "title": "Visit Arch Rock — pasawapʰ hoti or ’aɬwaštimot̓o",
+      "place": "arch-rock-pasawaph-hoti-or-awastimoto",
+      "area": "arch-rock-pasawaph-hoti-or-awastimoto",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "pasawapʰ hoti is the Chumash word for Arch Rock. It means 'house of the cormorant.' Arch Rock was also known as ’aɬwaštimot̓o. Waves have eroded the volcanic island, creating towering sea cliffs, sea caves, and natural bridges, including forty-foot-high Arch Rock-a symbol of Anacapa and Channel Islands National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/arch-rock.htm"
+      }
+    },
+    {
+      "id": "cavern-point",
+      "title": "Visit Cavern Point",
+      "place": "cavern-point",
+      "area": "cavern-point",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This destination is not to be missed. Magnificent coastal vistas and seasonal whale viewing. To avoid a steep climb, hike clockwise, beginning from campground (near site #22) and looping back to Scorpion Anchorage. Visit the Cavern Point Tour to learn about the natural and cultural history on your way to Cavern Point. Restoration Cavern Point is one of the most visited locations in the park due to its incredible views. However, the area was severely impacted with poorly deli",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/cavern-point.htm"
+      }
+    },
+    {
+      "id": "becher-s-bay",
+      "title": "Visit Becher's Bay",
+      "place": "becher-s-bay",
+      "area": "becher-s-bay",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Becher's Bay is the main port of entry to Santa Rosa Island. The bay provides some protection from the strong northwest winds. The bay contains a pier and beautiful, wind-swept, white-sand beach.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/bechers-bay.htm"
+      }
+    },
+    {
+      "id": "scorpion-ranch-visitor-center-on-santa-cruz-island",
+      "title": "Visit Scorpion Ranch Visitor Center on Santa Cruz Island",
+      "place": "scorpion-ranch-visitor-center-on-santa-cruz-island",
+      "area": "scorpion-ranch-visitor-center-on-santa-cruz-island",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The small visitor center resides in the historic Scorpion Ranch house which was constructed in 1886-1887.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/chis/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "anacapa-island-landing-dock",
+      "title": "Visit Anacapa Island Landing Dock",
+      "place": "anacapa-island-landing-dock",
+      "area": "anacapa-island-landing-dock",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "Since Anacapa is a cliff island, access to top is only at the Landing Cove on East Anacapa. Visitors must climb from the boat up a steel-rung ladder to a dock. Once ashore, visitors must climb 157 stairs to the top of the island.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/anacapa-island-landing-dock.htm"
+      }
+    },
+    {
+      "id": "channel-islands-national-park-visitor-center",
+      "title": "Visit Channel Islands National Park Visitor Center",
+      "place": "channel-islands-national-park-visitor-center",
+      "area": "channel-islands-national-park-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Robert J. Lagomarsino Visitor Center at Channel Islands National Park features a bookstore, a display of marine aquatic life, and exhibits featuring the unique character of each park island. Visitors also will enjoy the 25-minute park movie, “A Treasure in the Sea,” shown throughout the day in the auditorium (closed-caption film available upon request). The fully accessible visitor center is open 8:30 am until 5 pm daily. The visitor center is closed on Thanksgiving and December 25th.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/chis/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "outdoors-santa-barbara-visitor-center",
+      "title": "Visit Outdoors Santa Barbara Visitor Center",
+      "place": "outdoors-santa-barbara-visitor-center",
+      "area": "outdoors-santa-barbara-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The small Outdoors Santa Barbara Visitor Center not only has one of the best views of Santa Barbara, but also offers visitors information about Channel Islands National Park, Channel Islands National Marine Sanctuary, Santa Barbara Maritime Museum, and the City of Santa Barbara. Open 10:30 am until 4:30 pm daily. The visitor center is closed on Thanksgiving Day, December 25, January 1, and the first Friday in August for Fiesta.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/chis/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "visitor-center-anacapa-island",
+      "title": "Visit Visitor Center Anacapa Island",
+      "place": "visitor-center-anacapa-island",
+      "area": "visitor-center-anacapa-island",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Once the historic Coast Guard general services building (workshop and garage), this Mission Revival style building now serves as a small visitor center that features include displays on the natural and cultural resources of the island and the original lead-crystal Fresnel lens from the Anacapa Lighthouse.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/chis/planyourvisit/visitorcenters.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-arch-point",
+      "title": "Visit Arch Point",
+      "halfDay": true,
+      "days": [
+        [
+          "arch-point"
+        ]
+      ]
+    },
+    {
+      "id": "visit-arch-rock-pasawaph-hoti-or-awastimoto",
+      "title": "Visit Arch Rock — pasawapʰ hoti or ’aɬwaštimot̓o",
+      "halfDay": true,
+      "days": [
+        [
+          "arch-rock-pasawaph-hoti-or-awastimoto"
+        ]
+      ]
+    },
+    {
+      "id": "visit-cavern-point",
+      "title": "Visit Cavern Point",
+      "halfDay": true,
+      "days": [
+        [
+          "cavern-point"
+        ]
+      ]
+    },
+    {
+      "id": "visit-becher-s-bay",
+      "title": "Visit Becher's Bay",
+      "halfDay": true,
+      "days": [
+        [
+          "becher-s-bay"
+        ]
+      ]
+    },
+    {
+      "id": "visit-scorpion-ranch-visitor-center-on-santa-cruz-island",
+      "title": "Visit Scorpion Ranch Visitor Center on Santa Cruz Island",
+      "halfDay": true,
+      "days": [
+        [
+          "scorpion-ranch-visitor-center-on-santa-cruz-island"
+        ]
+      ]
+    },
+    {
+      "id": "visit-anacapa-island-landing-dock",
+      "title": "Visit Anacapa Island Landing Dock",
+      "halfDay": true,
+      "days": [
+        [
+          "anacapa-island-landing-dock"
+        ]
+      ]
+    },
+    {
+      "id": "visit-channel-islands-national-park-visitor-center",
+      "title": "Visit Channel Islands National Park Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "channel-islands-national-park-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-outdoors-santa-barbara-visitor-center",
+      "title": "Visit Outdoors Santa Barbara Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "outdoors-santa-barbara-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-visitor-center-anacapa-island",
+      "title": "Visit Visitor Center Anacapa Island",
+      "halfDay": true,
+      "days": [
+        [
+          "visitor-center-anacapa-island"
+        ]
+      ]
+    },
+    {
+      "id": "full-day-arch-point",
+      "title": "A day at Arch Point",
+      "halfDay": false,
+      "days": [
+        [
+          "arch-point"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "arch-point"
+        ],
+        [
+          "arch-rock-pasawaph-hoti-or-awastimoto"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

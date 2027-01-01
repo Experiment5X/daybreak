@@ -40,6 +40,7 @@ export default function Guide({ park: p }: { park: Park }) {
   return (
     <>
       <Conditions park={p} alerts={alerts} />
+      <Explorer park={p} focus={focus} route={route} />
       <Planner
         park={p}
         alerts={alerts?.data ?? []}
@@ -47,7 +48,6 @@ export default function Guide({ park: p }: { park: Park }) {
         focus={(id, lot) => setFocus({ id, lot })}
         route={setRoute}
       />
-      <Explorer park={p} focus={focus} route={route} />
     </>
   )
 }

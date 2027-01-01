@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "slug": "arches",
+  "code": "arch",
+  "name": "Arches",
+  "officialName": "Arches National Park",
+  "region": "Utah · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    49,
+    -109.5863666,
+    38.72261844
+  ],
+  "heroAlt": "Illustrated Delicate Arch sandstone freestanding arch against distant La Sal Mountains and orange slickrock",
+  "locatorAlt": "Map showing Utah and the park location",
+  "overview": "More than 2,000 natural sandstone arches rise from the red desert of eastern Utah. See the Windows and Double Arch on short walks, or explore the viewpoints near Delicate Arch and the sandstone towers of Park Avenue.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Balanced Rock Viewpoint and Trail and another visiting Double Arch Viewpoint and Trail. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/arch/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "balanced-rock-viewpoint-and-trail",
+      "name": "Balanced Rock Viewpoint and Trail",
+      "note": "Balanced Rock is visible from the park road.",
+      "lat": 38.701754322,
+      "lng": -109.565953431,
+      "side": "above",
+      "icon": "balanced-rock-viewpoint-and-trail"
+    },
+    {
+      "id": "double-arch-viewpoint-and-trail",
+      "name": "Double Arch Viewpoint and Trail",
+      "note": "The tallest arch in the park at 122 ft (34 m), Double Arch is visible from The Windows parking loop.",
+      "lat": 38.688310294,
+      "lng": -109.538355887,
+      "side": "right",
+      "icon": "double-arch-viewpoint-and-trail"
+    },
+    {
+      "id": "the-windows-viewpoint-and-trail",
+      "name": "The Windows Viewpoint and Trail",
+      "note": "Massive North Window is visible from the parking lot.",
+      "lat": 38.68713724555766,
+      "lng": -109.53682512035941,
+      "side": "below",
+      "icon": "the-windows-viewpoint-and-trail"
+    },
+    {
+      "id": "delicate-arch-viewpoint-trails",
+      "name": "Delicate Arch Viewpoint Trails",
+      "note": "See the most famous arch in the park at a distance from one of these viewpoints.",
+      "lat": 38.7339466783,
+      "lng": -109.501475827,
+      "side": "left",
+      "icon": "delicate-arch-viewpoint-trails"
+    },
+    {
+      "id": "park-avenue-viewpoint-and-trail",
+      "name": "Park Avenue Viewpoint and Trail",
+      "note": "A paved sidewalk (wheelchair accessible) leads to a viewpoint down a corridor of towering rock walls and spires.",
+      "lat": 38.62482592152998,
+      "lng": -109.59971237867897,
+      "side": "above",
+      "icon": "park-avenue-viewpoint-and-trail"
+    },
+    {
+      "id": "courthouse-towers-viewpoint-and-trailhead",
+      "name": "Courthouse Towers Viewpoint and Trailhead",
+      "note": "This is the north end of the Park Avenue Trail.",
+      "lat": 38.6370442397834,
+      "lng": -109.599971307809,
+      "side": "right",
+      "icon": "courthouse-towers-viewpoint-and-trailhead"
+    },
+    {
+      "id": "panorama-point-viewing-area",
+      "name": "Panorama Point Viewing Area",
+      "note": "Panorama Point offers wide-open views of Arches and the surrounding area.",
+      "lat": 38.7184393063,
+      "lng": -109.553988162,
+      "side": "below",
+      "icon": "panorama-point-viewing-area"
+    },
+    {
+      "id": "arches-visitor-center",
+      "name": "Arches Visitor Center",
+      "note": "The visitor center is generally open every day except December 25.",
+      "lat": 38.61656773313003,
+      "lng": -109.62004230217951,
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Devils Garden Parking Lot",
+      "lat": 38.78281108613456,
+      "lng": -109.59502816200255,
+      "capacity": 160,
+      "accessible": 8
+    },
+    {
+      "name": "The Windows Section Parking Lot",
+      "lat": 38.68697114875784,
+      "lng": -109.53710317611694,
+      "capacity": 92,
+      "accessible": 4
+    },
+    {
+      "name": "Wolfe Ranch Parking Lot",
+      "lat": 38.73508398728558,
+      "lng": -109.52048420906067,
+      "capacity": 157,
+      "accessible": 5
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/arch/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "balanced-rock-viewpoint-and-trail",
+      "title": "Visit Balanced Rock Viewpoint and Trail",
+      "place": "balanced-rock-viewpoint-and-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Balanced Rock is visible from the park road. Although parking is limited, many visitors stop to complete the short hike around the feature's base for unusual and up-close perspectives. This loop trail is partly paved and may be accessible to wheelchairs. Climbing on Balanced Rock is prohibited. Roundtrip Distance: 0.3 mi (0.4 km) Time: 15-30 min Elevation Change: 35 ft (11 m)",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/balanced-rock-viewing-area.htm"
+      }
+    },
+    {
+      "id": "double-arch-viewpoint-and-trail",
+      "title": "Visit Double Arch Viewpoint and Trail",
+      "place": "double-arch-viewpoint-and-trail",
+      "area": "main",
+      "lot": "The Windows Section Parking Lot",
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "The tallest arch in the park at 122 ft (34 m), Double Arch is visible from The Windows parking loop. A relatively flat, gravel-surfaced path leads to the base of its two huge, arching spans. May be accessible to wheelchairs with some assistance. Roundtrip Distance: 0.6 mi (1 km) Time: 15-30 min Elevation Change: 30 ft (10 m)",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/double-arch.htm"
+      }
+    },
+    {
+      "id": "the-windows-viewpoint-and-trail",
+      "title": "Visit The Windows Viewpoint and Trail",
+      "place": "the-windows-viewpoint-and-trail",
+      "area": "main",
+      "lot": "The Windows Section Parking Lot",
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Massive North Window is visible from the parking lot. A gentle climb up a hard-packed trail and stone steps leads to North Window, South Window, and Turret Arch. Return to the parking lot via the same trail, or take the slightly longer primitive route around the back side. First 300 feet (91 m) of main trail may be accessible to wheelchairs with assistance. Roundtrip Distance: 1 mi (1.6 km) Time: 30-60 min Elevation Change: 99 ft (30 m)",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/the-windows-section-trailhead.htm"
+      }
+    },
+    {
+      "id": "delicate-arch-viewpoint-trails",
+      "title": "Visit Delicate Arch Viewpoint Trails",
+      "place": "delicate-arch-viewpoint-trails",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "See the most famous arch in the park at a distance from one of these viewpoints. Lower Viewpoint is level and wheelchair-accessible; with a roundtrip distance of 200 ft (61 m). Upper Viewpoint is moderately strenuous: Roundtrip Distance: 0.5 mi (0.8 km) Time: 30-45 min Elevation Change: 171 ft (52 m)",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/delicate-arch-viewpoints.htm"
+      }
+    },
+    {
+      "id": "park-avenue-viewpoint-and-trail",
+      "title": "Visit Park Avenue Viewpoint and Trail",
+      "place": "park-avenue-viewpoint-and-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "A paved sidewalk (wheelchair accessible) leads to a viewpoint down a corridor of towering rock walls and spires. Descend stairs to walk the trail among massive monoliths toward Courthouse Towers Viewpoint. For a roundtrip hike, return along the trail rather than walking along the road. Roundtrip Distance: 1.8 mi (3.2 km) Time: 1 hour Elevation Change: 322 ft (98 m)",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/park-avenue-viewpoint-and-trailhead.htm"
+      }
+    },
+    {
+      "id": "courthouse-towers-viewpoint-and-trailhead",
+      "title": "Visit Courthouse Towers Viewpoint and Trailhead",
+      "place": "courthouse-towers-viewpoint-and-trailhead",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This is the north end of the Park Avenue Trail, which traces a mostly smooth canyon bottom uphill, then ascends rock-cut stairs to Park Avenue Viewpoint. For an easier walk, turn around at the base of the stairs. Roundtrip hikers: please remain on the trail both directions rather than walking along the road. Roundtrip Distance: 1.8 mi (3.2 km) Time: 1 hour Elevation Change: 322 ft (98 m) -- or much less if you skip the stairs",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/courthouse-towers-viewpoint.htm"
+      }
+    },
+    {
+      "id": "panorama-point-viewing-area",
+      "title": "Visit Panorama Point Viewing Area",
+      "place": "panorama-point-viewing-area",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Panorama Point offers wide-open views of Arches and the surrounding area. Located at the top of a hill, you can enjoy views of the La Sal Mountains, the Fiery Furnace, and even Devils Garden from your vehicle or at viewpoints along the parking area. Panorama Point is also an excellent place to stargaze and take in the night sky.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/panorama-point-viewing-area.htm"
+      }
+    },
+    {
+      "id": "arches-visitor-center",
+      "title": "Visit Arches Visitor Center",
+      "place": "arches-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The visitor center is generally open every day except December 25. Hours vary by season. You can learn about the park from exhibits and a bookstore. Rangers are on duty to answer your questions. Restrooms and drinking water are available.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/arch/planyourvisit/visitorcenters.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-balanced-rock-viewpoint-and-trail",
+      "title": "Visit Balanced Rock Viewpoint and Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "balanced-rock-viewpoint-and-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-double-arch-viewpoint-and-trail",
+      "title": "Visit Double Arch Viewpoint and Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "double-arch-viewpoint-and-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-the-windows-viewpoint-and-trail",
+      "title": "Visit The Windows Viewpoint and Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "the-windows-viewpoint-and-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-delicate-arch-viewpoint-trails",
+      "title": "Visit Delicate Arch Viewpoint Trails",
+      "halfDay": true,
+      "days": [
+        [
+          "delicate-arch-viewpoint-trails"
+        ]
+      ]
+    },
+    {
+      "id": "visit-park-avenue-viewpoint-and-trail",
+      "title": "Visit Park Avenue Viewpoint and Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "park-avenue-viewpoint-and-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-courthouse-towers-viewpoint-and-trailhead",
+      "title": "Visit Courthouse Towers Viewpoint and Trailhead",
+      "halfDay": true,
+      "days": [
+        [
+          "courthouse-towers-viewpoint-and-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "visit-panorama-point-viewing-area",
+      "title": "Visit Panorama Point Viewing Area",
+      "halfDay": true,
+      "days": [
+        [
+          "panorama-point-viewing-area"
+        ]
+      ]
+    },
+    {
+      "id": "visit-arches-visitor-center",
+      "title": "Visit Arches Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "arches-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-delicate-arch-viewpoint-trails",
+      "title": "Visit Delicate Arch Viewpoint Trails and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "delicate-arch-viewpoint-trails",
+          "panorama-point-viewing-area"
+        ]
+      ]
+    },
+    {
+      "id": "day-courthouse-towers-viewpoint-and-trailhead",
+      "title": "Visit Courthouse Towers Viewpoint and Trailhead and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "courthouse-towers-viewpoint-and-trailhead",
+          "arches-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "balanced-rock-viewpoint-and-trail"
+        ],
+        [
+          "double-arch-viewpoint-and-trail"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

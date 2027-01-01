@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "slug": "hot-springs",
+  "code": "hosp",
+  "name": "Hot Springs",
+  "officialName": "Hot Springs National Park",
+  "region": "Arkansas · USA",
+  "timeZone": "America/Chicago",
+  "locator": [
+    5,
+    -93.06332936,
+    34.52414366
+  ],
+  "heroAlt": "Illustrated historic Bathhouse Row classical buildings and Ouachita Mountain forest",
+  "locatorAlt": "Map showing Arkansas and the park location",
+  "overview": "Thermal springs feed historic bathhouses along the base of the green Ouachita Mountains. Explore Bathhouse Row and the Grand Promenade, then climb or drive into the surrounding hills for forest and town views.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Grand Promenade and another visiting Hot Springs Mountain Tower. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/hosp/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "grand-promenade",
+      "name": "Grand Promenade",
+      "note": "The Grand Promenade is a National Recreation Trail that runs parrallell to bathhouse row, behind the bathhouses.",
+      "lat": 34.511801401794095,
+      "lng": -93.05311889817088,
+      "side": "above",
+      "icon": "grand-promenade"
+    },
+    {
+      "id": "hot-springs-mountain-tower",
+      "name": "Hot Springs Mountain Tower",
+      "note": "The Hot Springs Mountain Tower is operated as a concession for the park.",
+      "lat": 34.51717538691973,
+      "lng": -93.04619583963768,
+      "side": "right",
+      "icon": "hot-springs-mountain-tower"
+    },
+    {
+      "id": "hot-water-cascade",
+      "name": "Hot Water Cascade",
+      "note": "Located at Arlington Lawn, this is the largest visible spring in the Park.",
+      "lat": 34.51612204759144,
+      "lng": -93.05275957054252,
+      "side": "below",
+      "icon": "hot-water-cascade"
+    },
+    {
+      "id": "buckstaff-bathhouse",
+      "name": "Buckstaff Bathhouse",
+      "note": "Orginally opened in 1912, the Buckstaff is the only facility on the Row that has never fully closed since it first started offering baths.",
+      "lat": 34.5124940693691,
+      "lng": -93.05369321610264,
+      "side": "left",
+      "icon": "buckstaff-bathhouse"
+    },
+    {
+      "id": "quapaw-bathhouse",
+      "name": "Quapaw Bathhouse",
+      "note": "The Quapaw Bathhouse offers modern day spa services with amenities like thermal pools, private baths, and a steam cave.",
+      "lat": 34.51329488355417,
+      "lng": -93.05377152967893,
+      "side": "above",
+      "icon": "quapaw-bathhouse"
+    },
+    {
+      "id": "goat-rock-view-point",
+      "name": "Goat Rock View Point",
+      "note": "The Goat Rock viewpoint on the Goat Rock trail offers great views overlooking Indian Mountain.",
+      "lat": 34.526646402063605,
+      "lng": -93.0396160473543,
+      "side": "right",
+      "icon": "goat-rock-view-point"
+    },
+    {
+      "id": "arlington-lawn",
+      "name": "Arlington Lawn",
+      "note": "Arlington Lawn in a nice little area to enjoy nature and the town.",
+      "lat": 34.51612417325656,
+      "lng": -93.05284512028183,
+      "side": "below",
+      "icon": "arlington-lawn"
+    },
+    {
+      "id": "fordyce-bathhouse-visitor-center-and-museum",
+      "name": "Fordyce Bathhouse Visitor Center and Museum",
+      "note": "The Fordyce Bathhouse Visitor Center and Museum is a restored historic bathhouse with exhibits and interpretive films.",
+      "lat": 34.5137634186,
+      "lng": -93.0534056622,
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/hosp/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "grand-promenade",
+      "title": "Visit Grand Promenade",
+      "place": "grand-promenade",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Grand Promenade is a National Recreation Trail that runs parrallell to bathhouse row, behind the bathhouses. It's about a half mile long and made entierly out of brick. The inspiration for its design came from the Prado, a pedestrain walkway in Havana, Cuba. Along with it being a great place to walk, it also ofers many benches, tables, and even a table for playing chess.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/grand-promenade.htm"
+      }
+    },
+    {
+      "id": "hot-springs-mountain-tower",
+      "title": "Visit Hot Springs Mountain Tower",
+      "place": "hot-springs-mountain-tower",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Hot Springs Mountain Tower is operated as a concession for the park. The tower's upper observation deck is open-air and at an elevation of 1,256 feet above sea level. From there, visitors may overlook 140 square miles of surrounding countryside, including the entire park and a portion of the Ouachita Mountains.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/hot-springs-mountain-tower.htm"
+      }
+    },
+    {
+      "id": "hot-water-cascade",
+      "title": "Visit Hot Water Cascade",
+      "place": "hot-water-cascade",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Located at Arlington Lawn, this is the largest visible spring in the Park. Hot water emanates from the hill side near the Grand Promenade and flows under the path, down a steep cliff into two pools.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/hot-water-cascade.htm"
+      }
+    },
+    {
+      "id": "buckstaff-bathhouse",
+      "title": "Visit Buckstaff Bathhouse",
+      "place": "buckstaff-bathhouse",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Orginally opened in 1912, the Buckstaff is the only facility on the Row that has never fully closed since it first started offering baths. For information about services, rates, and reservations, please visit their website (www.buckstaffbaths.com) or call them directly at (501) 623-2308.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/buckstaff-bathhouse.htm"
+      }
+    },
+    {
+      "id": "quapaw-bathhouse",
+      "title": "Visit Quapaw Bathhouse",
+      "place": "quapaw-bathhouse",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Quapaw Bathhouse offers modern day spa services with amenities like thermal pools, private baths, and a steam cave. For information about services, rates, and reservations, please visit their website (www.quapawbaths.com) or call them directly at (501) 609-9822.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/quapaw-bathhouse.htm"
+      }
+    },
+    {
+      "id": "goat-rock-view-point",
+      "title": "Visit Goat Rock View Point",
+      "place": "goat-rock-view-point",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Goat Rock viewpoint on the Goat Rock trail offers great views overlooking Indian Mountain.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/goat-rock-view-point.htm"
+      }
+    },
+    {
+      "id": "arlington-lawn",
+      "title": "Visit Arlington Lawn",
+      "place": "arlington-lawn",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Arlington Lawn in a nice little area to enjoy nature and the town. It's right across the street from the shops and right next to the hot water cascade and hot spring mountain trials. It offers many benches and a pavilion to cool off in the shade.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/arlington-lawn.htm"
+      }
+    },
+    {
+      "id": "fordyce-bathhouse-visitor-center-and-museum",
+      "title": "Visit Fordyce Bathhouse Visitor Center and Museum",
+      "place": "fordyce-bathhouse-visitor-center-and-museum",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Fordyce Bathhouse Visitor Center and Museum is a restored historic bathhouse with exhibits and interpretive films. Park staff is on-site to offer visitor information and public programming.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/hosp/learn/historyculture/fordyce-bathhouse.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-grand-promenade",
+      "title": "Visit Grand Promenade",
+      "halfDay": true,
+      "days": [
+        [
+          "grand-promenade"
+        ]
+      ]
+    },
+    {
+      "id": "visit-hot-springs-mountain-tower",
+      "title": "Visit Hot Springs Mountain Tower",
+      "halfDay": true,
+      "days": [
+        [
+          "hot-springs-mountain-tower"
+        ]
+      ]
+    },
+    {
+      "id": "visit-hot-water-cascade",
+      "title": "Visit Hot Water Cascade",
+      "halfDay": true,
+      "days": [
+        [
+          "hot-water-cascade"
+        ]
+      ]
+    },
+    {
+      "id": "visit-buckstaff-bathhouse",
+      "title": "Visit Buckstaff Bathhouse",
+      "halfDay": true,
+      "days": [
+        [
+          "buckstaff-bathhouse"
+        ]
+      ]
+    },
+    {
+      "id": "visit-quapaw-bathhouse",
+      "title": "Visit Quapaw Bathhouse",
+      "halfDay": true,
+      "days": [
+        [
+          "quapaw-bathhouse"
+        ]
+      ]
+    },
+    {
+      "id": "visit-goat-rock-view-point",
+      "title": "Visit Goat Rock View Point",
+      "halfDay": true,
+      "days": [
+        [
+          "goat-rock-view-point"
+        ]
+      ]
+    },
+    {
+      "id": "visit-arlington-lawn",
+      "title": "Visit Arlington Lawn",
+      "halfDay": true,
+      "days": [
+        [
+          "arlington-lawn"
+        ]
+      ]
+    },
+    {
+      "id": "visit-fordyce-bathhouse-visitor-center-and-museum",
+      "title": "Visit Fordyce Bathhouse Visitor Center and Museum",
+      "halfDay": true,
+      "days": [
+        [
+          "fordyce-bathhouse-visitor-center-and-museum"
+        ]
+      ]
+    },
+    {
+      "id": "day-grand-promenade",
+      "title": "Visit Grand Promenade and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "grand-promenade",
+          "hot-springs-mountain-tower"
+        ]
+      ]
+    },
+    {
+      "id": "day-hot-water-cascade",
+      "title": "Visit Hot Water Cascade and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "hot-water-cascade",
+          "grand-promenade"
+        ]
+      ]
+    },
+    {
+      "id": "day-buckstaff-bathhouse",
+      "title": "Visit Buckstaff Bathhouse and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "buckstaff-bathhouse",
+          "grand-promenade"
+        ]
+      ]
+    },
+    {
+      "id": "day-quapaw-bathhouse",
+      "title": "Visit Quapaw Bathhouse and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "quapaw-bathhouse",
+          "grand-promenade"
+        ]
+      ]
+    },
+    {
+      "id": "day-goat-rock-view-point",
+      "title": "Visit Goat Rock View Point and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "goat-rock-view-point",
+          "grand-promenade"
+        ]
+      ]
+    },
+    {
+      "id": "day-arlington-lawn",
+      "title": "Visit Arlington Lawn and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "arlington-lawn",
+          "grand-promenade"
+        ]
+      ]
+    },
+    {
+      "id": "day-fordyce-bathhouse-visitor-center-and-museum",
+      "title": "Visit Fordyce Bathhouse Visitor Center and Museum and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "fordyce-bathhouse-visitor-center-and-museum",
+          "grand-promenade"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "grand-promenade"
+        ],
+        [
+          "hot-springs-mountain-tower"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "slug": "great-sand-dunes",
+  "code": "grsa",
+  "name": "Great Sand Dunes",
+  "officialName": "Great Sand Dunes National Park & Preserve",
+  "region": "Colorado · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    8,
+    -105.5919572,
+    37.79256812
+  ],
+  "heroAlt": "Illustrated enormous golden dunes at foot of snowy Sangre de Cristo mountains",
+  "locatorAlt": "Map showing Colorado and the park location",
+  "overview": "The tallest dunes in North America spread across the base of Colorado's Sangre de Cristo Mountains. Explore the dunefield at your own pace, visit seasonal Medano Creek and enjoy views from the surrounding grasslands and forests.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring The Dunefield and another visiting Medano Creek. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/grsa/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "the-dunefield",
+      "name": "The Dunefield",
+      "note": "The centerpiece of Great Sand Dunes National Park and Preserve is the 30-square-mile (78-square-km) dunefield, featuring the tallest dunes in North America.",
+      "lat": 37.74453640945418,
+      "lng": -105.52537094521378,
+      "side": "above",
+      "icon": "the-dunefield"
+    },
+    {
+      "id": "medano-creek",
+      "name": "Medano Creek",
+      "note": "Medano Creek is a popular seasonal stream enjoyed by all ages.",
+      "lat": 37.73987016951373,
+      "lng": -105.51816116709895,
+      "side": "right",
+      "icon": "medano-creek"
+    },
+    {
+      "id": "high-dune-on-first-ridge",
+      "name": "High Dune on First Ridge",
+      "note": "The most popular to climb of the tall dunes at Great Sand Dunes",
+      "lat": 37.74951411422352,
+      "lng": -105.53240906161913,
+      "side": "below",
+      "icon": "high-dune-on-first-ridge"
+    },
+    {
+      "id": "explore-the-dunes",
+      "name": "Explore the Dunes",
+      "note": "Explore the tallest dunes in North America!",
+      "lat": 37.746490538806164,
+      "lng": -105.52558178308107,
+      "side": "left",
+      "icon": "explore-the-dunes"
+    },
+    {
+      "id": "sandboarding-and-sand-sledding",
+      "name": "Sandboarding and Sand Sledding",
+      "note": "Sandboarding and sand sledding are the most popular activities on the dunes.",
+      "lat": 37.749218,
+      "lng": -105.532329,
+      "side": "above",
+      "icon": "sandboarding-and-sand-sledding"
+    },
+    {
+      "id": "hike-montville-nature-trail-or-mosca-pass-trail",
+      "name": "Hike Montville Nature Trail or Mosca Pass Trail",
+      "note": "Just above the dunefield are montane woodlands of pinon and ponderosa pine.",
+      "lat": 37.734199,
+      "lng": -105.508354,
+      "side": "right",
+      "icon": "hike-montville-nature-trail-or-mosca-pass-trail"
+    },
+    {
+      "id": "great-sand-dunes-visitor-center",
+      "name": "Great Sand Dunes Visitor Center",
+      "note": "The visitor center offers restrooms, a water fill station, interactive exhibits, and a 20-minute video about the park.",
+      "lat": 37.733207337419934,
+      "lng": -105.51212883205153,
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "entrance-station",
+      "name": "Entrance Station",
+      "note": "Purchase park passes at the Entrance Station, located on the main entrance road.",
+      "lat": 37.72511596720632,
+      "lng": -105.51924164307951,
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/grsa/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "the-dunefield",
+      "title": "Visit The Dunefield",
+      "place": "the-dunefield",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The centerpiece of Great Sand Dunes National Park and Preserve is the 30-square-mile (78-square-km) dunefield, featuring the tallest dunes in North America. Because there are no trails, you can venture out anywhere you'd like to discover unusual insects, plants, wildlife tracks, ripples, and sand grains of every color. In warmer months, watch for one of 7 species of endemic insects, found nowhere else in the world, that are specially adapted to the extreme environment here.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/the-dunefield.htm"
+      }
+    },
+    {
+      "id": "medano-creek",
+      "title": "Visit Medano Creek",
+      "place": "medano-creek",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Medano Creek is a popular seasonal stream enjoyed by all ages.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/medano-creek.htm"
+      }
+    },
+    {
+      "id": "high-dune-on-first-ridge",
+      "title": "Visit High Dune on First Ridge",
+      "place": "high-dune-on-first-ridge",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The most popular to climb of the tall dunes at Great Sand Dunes",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/high-dune-on-first-ridge.htm"
+      }
+    },
+    {
+      "id": "explore-the-dunes",
+      "title": "Explore the Dunes",
+      "place": "explore-the-dunes",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Explore the tallest dunes in North America! The centerpiece of Great Sand Dunes National Park and Preserve is the 30-square-mile (78-square-km) dunefield, featuring the tallest dunes in North America. Because there are no trails, you can venture out anywhere you'd like to discover unusual insects, plants, wildlife tracks, ripples, and sand grains of every color.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/explore-the-dunes.htm"
+      }
+    },
+    {
+      "id": "sandboarding-and-sand-sledding",
+      "title": "Sandboarding and Sand Sledding",
+      "place": "sandboarding-and-sand-sledding",
+      "area": "main",
+      "lot": null,
+      "minutes": 120,
+      "difficulty": "Casual",
+      "terrain": "Sandboarding and sand sledding are the most popular activities on the dunes. Read the information on this page to have a positive, fun, and safe experience.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/sandboarding-and-sand-sledding.htm"
+      }
+    },
+    {
+      "id": "hike-montville-nature-trail-or-mosca-pass-trail",
+      "title": "Hike Montville Nature Trail or Mosca Pass Trail",
+      "place": "hike-montville-nature-trail-or-mosca-pass-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "Just above the dunefield are montane woodlands of pinon and ponderosa pine, subalpine aspen and conifer forests, alpine lakes and rugged mountains over 13,000 feet (4,000 m) in elevation. The easiest access to forest in the national park is on the Montville Nature Trail and Mosca Pass Trail.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/hike-montville-and-mosca-pass-trails.htm"
+      }
+    },
+    {
+      "id": "great-sand-dunes-visitor-center",
+      "title": "Visit Great Sand Dunes Visitor Center",
+      "place": "great-sand-dunes-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The visitor center offers restrooms, a water fill station, interactive exhibits, and a 20-minute video about the park. Park rangers are available to answer questions and help you plan your time.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/grsa/planyourvisit/visitor-center.htm"
+      }
+    },
+    {
+      "id": "entrance-station",
+      "title": "Visit Entrance Station",
+      "place": "entrance-station",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Purchase park passes at the Entrance Station, located on the main entrance road.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/grsa/planyourvisit/fees.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-the-dunefield",
+      "title": "Visit The Dunefield",
+      "halfDay": true,
+      "days": [
+        [
+          "the-dunefield"
+        ]
+      ]
+    },
+    {
+      "id": "visit-medano-creek",
+      "title": "Visit Medano Creek",
+      "halfDay": true,
+      "days": [
+        [
+          "medano-creek"
+        ]
+      ]
+    },
+    {
+      "id": "visit-high-dune-on-first-ridge",
+      "title": "Visit High Dune on First Ridge",
+      "halfDay": true,
+      "days": [
+        [
+          "high-dune-on-first-ridge"
+        ]
+      ]
+    },
+    {
+      "id": "visit-explore-the-dunes",
+      "title": "Explore the Dunes",
+      "halfDay": true,
+      "days": [
+        [
+          "explore-the-dunes"
+        ]
+      ]
+    },
+    {
+      "id": "visit-sandboarding-and-sand-sledding",
+      "title": "Sandboarding and Sand Sledding",
+      "halfDay": true,
+      "days": [
+        [
+          "sandboarding-and-sand-sledding"
+        ]
+      ]
+    },
+    {
+      "id": "visit-hike-montville-nature-trail-or-mosca-pass-trail",
+      "title": "Hike Montville Nature Trail or Mosca Pass Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "hike-montville-nature-trail-or-mosca-pass-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-great-sand-dunes-visitor-center",
+      "title": "Visit Great Sand Dunes Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "great-sand-dunes-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-entrance-station",
+      "title": "Visit Entrance Station",
+      "halfDay": true,
+      "days": [
+        [
+          "entrance-station"
+        ]
+      ]
+    },
+    {
+      "id": "day-the-dunefield",
+      "title": "Visit The Dunefield and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "the-dunefield",
+          "medano-creek"
+        ]
+      ]
+    },
+    {
+      "id": "day-high-dune-on-first-ridge",
+      "title": "Visit High Dune on First Ridge and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "high-dune-on-first-ridge",
+          "the-dunefield"
+        ]
+      ]
+    },
+    {
+      "id": "day-explore-the-dunes",
+      "title": "Explore the Dunes and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "explore-the-dunes",
+          "the-dunefield"
+        ]
+      ]
+    },
+    {
+      "id": "day-sandboarding-and-sand-sledding",
+      "title": "Sandboarding and Sand Sledding and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "sandboarding-and-sand-sledding",
+          "the-dunefield"
+        ]
+      ]
+    },
+    {
+      "id": "day-great-sand-dunes-visitor-center",
+      "title": "Visit Great Sand Dunes Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "great-sand-dunes-visitor-center",
+          "the-dunefield"
+        ]
+      ]
+    },
+    {
+      "id": "day-entrance-station",
+      "title": "Visit Entrance Station and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "entrance-station",
+          "the-dunefield"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "the-dunefield"
+        ],
+        [
+          "medano-creek"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

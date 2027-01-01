@@ -1,4 +1,4 @@
-import { park, slugs } from '../../../server/parks'
+import { park, slugs, heroPath } from '../../../server/parks'
 import { notFound } from 'next/navigation'
 import Brand from '../../../components/Brand'
 import Guide from '../../../components/Guide'
@@ -18,8 +18,8 @@ export default async function ParkPage({
       <header>
         <Brand />
         <a href="#overview">Overview</a>
-        <a href="#stay">Trip ideas</a>
         <a href="#map">Map</a>
+        <a href="#stay">Trip ideas</a>
         <a
           href={
             'https://www.nps.gov/' + p.code + '/planyourvisit/conditions.htm'
@@ -29,7 +29,7 @@ export default async function ParkPage({
         </a>
       </header>
       <main id="overview">
-        <img src={base + 'hero.webp'} alt={p.heroAlt} />
+        <img src={heroPath(p.slug)} alt={p.heroAlt} />
         <article>
           <img
             className="locator"

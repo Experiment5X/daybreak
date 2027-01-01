@@ -1,0 +1,45 @@
+{
+  "park": "https://www.nps.gov/crla/index.htm",
+  "locations": [
+    {
+      "id": "crater-lake",
+      "url": "https://www.nps.gov/places/crater-lake.htm"
+    },
+    {
+      "id": "phantom-ship-overlook",
+      "url": "https://www.nps.gov/places/phantom-ship-overlook.htm"
+    },
+    {
+      "id": "pinnacles",
+      "url": "https://www.nps.gov/places/pinnacles.htm"
+    },
+    {
+      "id": "sinnott-memorial-overlook",
+      "url": "https://www.nps.gov/places/sinnott-memorial-overlook.htm"
+    },
+    {
+      "id": "pumice-desert",
+      "url": "https://www.nps.gov/places/pumice-desert.htm"
+    },
+    {
+      "id": "castle-crest-wildflower-trail",
+      "url": "https://www.nps.gov/places/castle-crest-wildflower-trail.htm"
+    },
+    {
+      "id": "rim-visitor-center",
+      "url": "http://www.nps.gov/crla/planyourvisit/visitorcenters.htm"
+    },
+    {
+      "id": "steel-information-center",
+      "url": "http://www.nps.gov/crla/planyourvisit/visitorcenters.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": {
+    "source": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+    "status": "No features returned"
+  },
+  "trails": "https://www.openstreetmap.org/copyright",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=crla",
+  "artwork": "Original generated illustration"
+}

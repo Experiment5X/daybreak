@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "slug": "petrified-forest",
+  "code": "pefo",
+  "name": "Petrified Forest",
+  "officialName": "Petrified Forest National Park",
+  "region": "Arizona · USA",
+  "timeZone": "America/Phoenix",
+  "locator": [
+    4,
+    -109.7877678,
+    34.98387664
+  ],
+  "heroAlt": "Illustrated colorful striped Painted Desert badlands and petrified logs",
+  "locatorAlt": "Map showing Arizona and the park location",
+  "overview": "Colorful badlands and ancient mineralized tree trunks tell the story of a vanished landscape in Arizona's high desert. Walk through the Blue Mesa and Crystal Forest areas, then visit Painted Desert viewpoints along the park road.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Blue Mesa Trail and another visiting Crystal Forest Trail. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/pefo/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "blue-mesa-trail",
+      "name": "Blue Mesa Trail",
+      "note": "Visitors walk along the spectacular Blue Mesa Trail.",
+      "lat": 34.94053460816699,
+      "lng": -109.75633790096441,
+      "side": "above",
+      "icon": "blue-mesa-trail"
+    },
+    {
+      "id": "crystal-forest-trail",
+      "name": "Crystal Forest Trail",
+      "note": "Multiple tan petrified logs gather along the Crystal Forest Trail under a blue sky with badlands in the background.",
+      "lat": 34.86387612893341,
+      "lng": -109.79190719359195,
+      "side": "right",
+      "icon": "crystal-forest-trail"
+    },
+    {
+      "id": "giant-logs-trail",
+      "name": "Giant Logs Trail",
+      "note": "Visitors walk along Giant Logs Trail through grassland and pieces of petrified wood.",
+      "lat": 34.815297,
+      "lng": -109.865919,
+      "side": "below",
+      "icon": "giant-logs-trail"
+    },
+    {
+      "id": "agate-bridge",
+      "name": "Agate Bridge",
+      "note": "A single large petrified log spans a gully in very pale sandstone at the edge of the mesa, with spectacular views.",
+      "lat": 34.892758222410954,
+      "lng": -109.79401191686084,
+      "side": "left",
+      "icon": "agate-bridge"
+    },
+    {
+      "id": "nizhoni-point",
+      "name": "Nizhoni Point",
+      "note": "Nizhoni Point overlooks the unconformity between the Chinle and Bidahochi Formations.",
+      "lat": 35.0690299562476,
+      "lng": -109.79458050212534,
+      "side": "above",
+      "icon": "nizhoni-point"
+    },
+    {
+      "id": "painted-desert-inn",
+      "name": "Painted Desert Inn",
+      "note": "In its almost 100 years overlooking the Painted Desert, the inn has undergone many changes.",
+      "lat": 35.08383266588456,
+      "lng": -109.78882312774658,
+      "side": "right",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "long-logs-trail",
+      "name": "Long Logs Trail",
+      "note": "Colorful petrified wood pieces in front of blue gray badlands along the Long Logs Trail.",
+      "lat": 34.810424,
+      "lng": -109.858603,
+      "side": "below",
+      "icon": "long-logs-trail"
+    },
+    {
+      "id": "painted-desert-visitor-center",
+      "name": "Painted Desert Visitor Center",
+      "note": "Painted Desert Visitor Center is located at exit #311 off of I-40 is closed for construction.",
+      "lat": 35.0655779315,
+      "lng": -109.781576685,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "rainbow-forest-museum",
+      "name": "Rainbow Forest Museum",
+      "note": "Rainbow Forest Museum provides exhibits of petrified wood, fossils, and displays of prehistoric animals as well as information, book sales, and restrooms.",
+      "lat": 34.8151527674,
+      "lng": -109.865823355,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/pefo/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "blue-mesa-trail",
+      "title": "Visit Blue Mesa Trail",
+      "place": "blue-mesa-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Visitors walk along the spectacular Blue Mesa Trail.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/blue-mesa-trail.htm"
+      }
+    },
+    {
+      "id": "crystal-forest-trail",
+      "title": "Visit Crystal Forest Trail",
+      "place": "crystal-forest-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Multiple tan petrified logs gather along the Crystal Forest Trail under a blue sky with badlands in the background.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/crystal-forest-trail.htm"
+      }
+    },
+    {
+      "id": "giant-logs-trail",
+      "title": "Visit Giant Logs Trail",
+      "place": "giant-logs-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Visitors walk along Giant Logs Trail through grassland and pieces of petrified wood.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/giant-logs-trail.htm"
+      }
+    },
+    {
+      "id": "agate-bridge",
+      "title": "Visit Agate Bridge",
+      "place": "agate-bridge",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "A single large petrified log spans a gully in very pale sandstone at the edge of the mesa, with spectacular views.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/agate-bridge.htm"
+      }
+    },
+    {
+      "id": "nizhoni-point",
+      "title": "Visit Nizhoni Point",
+      "place": "nizhoni-point",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Nizhoni Point overlooks the unconformity between the Chinle and Bidahochi Formations.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/nizhoni-point.htm"
+      }
+    },
+    {
+      "id": "painted-desert-inn",
+      "title": "Visit Painted Desert Inn",
+      "place": "painted-desert-inn",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "In its almost 100 years overlooking the Painted Desert, the inn has undergone many changes. The original building from the early 1920s was made of petrified wood. Today's stucco façade dates to the 1930s renovation of the Painted Desert Inn. The national historic landmark functions only as a museum now, with no overnight accommodation and food service. Displays inside highlight the building's history, Route 66, and the Civilian Conservation Corps. There are also restored murals by Hopi artist Fred Kabotie.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/pefo/learn/historyculture/pdi.htm"
+      }
+    },
+    {
+      "id": "long-logs-trail",
+      "title": "Visit Long Logs Trail",
+      "place": "long-logs-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Colorful petrified wood pieces in front of blue gray badlands along the Long Logs Trail.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/long-logs-trail.htm"
+      }
+    },
+    {
+      "id": "painted-desert-visitor-center",
+      "title": "Visit Painted Desert Visitor Center",
+      "place": "painted-desert-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Painted Desert Visitor Center is located at exit #311 off of I-40 is closed for construction. Follow signs to the Painted Desert Inn. This facility is serving as the north visitor center. The center provides information, brochures, book sales, exhibits, and restrooms.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/pefo/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "rainbow-forest-museum",
+      "title": "Visit Rainbow Forest Museum",
+      "place": "rainbow-forest-museum",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Rainbow Forest Museum provides exhibits of petrified wood, fossils, and displays of prehistoric animals as well as information, book sales, and restrooms.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/pefo/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-blue-mesa-trail",
+      "title": "Visit Blue Mesa Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "blue-mesa-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-crystal-forest-trail",
+      "title": "Visit Crystal Forest Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "crystal-forest-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-giant-logs-trail",
+      "title": "Visit Giant Logs Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "giant-logs-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-agate-bridge",
+      "title": "Visit Agate Bridge",
+      "halfDay": true,
+      "days": [
+        [
+          "agate-bridge"
+        ]
+      ]
+    },
+    {
+      "id": "visit-nizhoni-point",
+      "title": "Visit Nizhoni Point",
+      "halfDay": true,
+      "days": [
+        [
+          "nizhoni-point"
+        ]
+      ]
+    },
+    {
+      "id": "visit-painted-desert-inn",
+      "title": "Visit Painted Desert Inn",
+      "halfDay": true,
+      "days": [
+        [
+          "painted-desert-inn"
+        ]
+      ]
+    },
+    {
+      "id": "visit-long-logs-trail",
+      "title": "Visit Long Logs Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "long-logs-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-painted-desert-visitor-center",
+      "title": "Visit Painted Desert Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "painted-desert-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-rainbow-forest-museum",
+      "title": "Visit Rainbow Forest Museum",
+      "halfDay": true,
+      "days": [
+        [
+          "rainbow-forest-museum"
+        ]
+      ]
+    },
+    {
+      "id": "day-nizhoni-point",
+      "title": "Visit Nizhoni Point and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "nizhoni-point",
+          "painted-desert-inn"
+        ]
+      ]
+    },
+    {
+      "id": "day-painted-desert-visitor-center",
+      "title": "Visit Painted Desert Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "painted-desert-visitor-center",
+          "nizhoni-point"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "blue-mesa-trail"
+        ],
+        [
+          "crystal-forest-trail"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

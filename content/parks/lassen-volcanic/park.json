@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "slug": "lassen-volcanic",
+  "code": "lavo",
+  "name": "Lassen Volcanic",
+  "officialName": "Lassen Volcanic National Park",
+  "region": "California · USA",
+  "timeZone": "America/Los_Angeles",
+  "locator": [
+    6,
+    -121.4075993,
+    40.49354575
+  ],
+  "heroAlt": "Illustrated snow-streaked Lassen Peak above Manzanita Lake and evergreens",
+  "locatorAlt": "Map showing California and the park location",
+  "overview": "Volcanoes and steaming geothermal features dot this mountainous landscape in northern California. Explore Sulphur Works, the Manzanita Lake area and scenic stops along the park highway when it is open.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Manzanita Lake Area and another visiting Sulphur Works. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/lavo/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "manzanita-lake-area",
+      "name": "Manzanita Lake Area",
+      "note": "Manzanita Lake Area is a popular destination located at the north end of Lassen Volcanic National Park Highway.",
+      "lat": 40.5365790357,
+      "lng": -121.562120459,
+      "side": "above",
+      "icon": "manzanita-lake-area"
+    },
+    {
+      "id": "sulphur-works",
+      "name": "Sulphur Works",
+      "note": "Sulphur Works is the most accessible hydrothermal area in the park.",
+      "lat": 40.448586418,
+      "lng": -121.535705235,
+      "side": "right",
+      "icon": "sulphur-works"
+    },
+    {
+      "id": "devastated-area",
+      "name": "Devastated Area",
+      "note": "Discover the \"devastating\" story behind the 1915-1916 Lassen Peak eruption.",
+      "lat": 40.5156258514,
+      "lng": -121.465159895,
+      "side": "below",
+      "icon": "devastated-area"
+    },
+    {
+      "id": "lake-helen",
+      "name": "Lake Helen",
+      "note": "Nestled at the base of Lassen Peak, this sapphire lake offers some of the most dramatic scenic views in the park.",
+      "lat": 40.466661379,
+      "lng": -121.508425926,
+      "side": "left",
+      "icon": "lake-helen"
+    },
+    {
+      "id": "emerald-lake",
+      "name": "Emerald Lake",
+      "note": "This roadside alpine lake gets its name from vegetation in its shallow waters.",
+      "lat": 40.467502201433334,
+      "lng": -121.51809486605286,
+      "side": "above",
+      "icon": "emerald-lake"
+    },
+    {
+      "id": "loomis-museum",
+      "name": "Loomis Museum",
+      "note": "This historic Loomis Museum offers a glimpse into park history and current visitor information in the Manzanita Lake Area of Lassen Volcanic National Park.",
+      "lat": 40.5361249158,
+      "lng": -121.563149108,
+      "side": "right",
+      "icon": "loomis-museum"
+    },
+    {
+      "id": "lassen-peak-scenic-vista",
+      "name": "Lassen Peak Scenic Vista",
+      "note": "Experience the majesty of Lassen Peak from the highest point on the park road at 8,512 feet. The Lassen Peak Trail begins here.",
+      "lat": 40.4742493477,
+      "lng": -121.505567551,
+      "side": "below",
+      "icon": "lassen-peak-scenic-vista"
+    },
+    {
+      "id": "kohm-yah-mah-nee-visitor-center",
+      "name": "Kohm Yah-mah-nee Visitor Center",
+      "note": "This year-round visitor center is located one mile from the Southwest Entrance.",
+      "lat": 40.4377782526,
+      "lng": -121.533838401,
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/lavo/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "manzanita-lake-area",
+      "title": "Visit Manzanita Lake Area",
+      "place": "manzanita-lake-area",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Manzanita Lake Area is a popular destination located at the north end of Lassen Volcanic National Park Highway.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/manzanita-lake-area.htm"
+      }
+    },
+    {
+      "id": "sulphur-works",
+      "title": "Visit Sulphur Works",
+      "place": "sulphur-works",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Sulphur Works is the most accessible hydrothermal area in the park. A parking area provides access to a short, paved walk to bubbling mudpots and steaming ground.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/sulphurworks.htm"
+      }
+    },
+    {
+      "id": "devastated-area",
+      "title": "Visit Devastated Area",
+      "place": "devastated-area",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Discover the \"devastating\" story behind the 1915-1916 Lassen Peak eruption.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/devastated-area.htm"
+      }
+    },
+    {
+      "id": "lake-helen",
+      "title": "Visit Lake Helen",
+      "place": "lake-helen",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Nestled at the base of Lassen Peak, this sapphire lake offers some of the most dramatic scenic views in the park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/lake_helen.htm"
+      }
+    },
+    {
+      "id": "emerald-lake",
+      "title": "Visit Emerald Lake",
+      "place": "emerald-lake",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This roadside alpine lake gets its name from vegetation in its shallow waters.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/emerald-lake.htm"
+      }
+    },
+    {
+      "id": "loomis-museum",
+      "title": "Visit Loomis Museum",
+      "place": "loomis-museum",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This historic Loomis Museum offers a glimpse into park history and current visitor information in the Manzanita Lake Area of Lassen Volcanic National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/loomis-museum.htm"
+      }
+    },
+    {
+      "id": "lassen-peak-scenic-vista",
+      "title": "Visit Lassen Peak Scenic Vista",
+      "place": "lassen-peak-scenic-vista",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Experience the majesty of Lassen Peak from the highest point on the park road at 8,512 feet. The Lassen Peak Trail begins here.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/lassen-peak-scenic-vista.htm"
+      }
+    },
+    {
+      "id": "kohm-yah-mah-nee-visitor-center",
+      "title": "Visit Kohm Yah-mah-nee Visitor Center",
+      "place": "kohm-yah-mah-nee-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "This year-round visitor center is located one mile from the Southwest Entrance. The visitor center offers an information desk, exhibit hall, auditorium, amphitheater (summer), park store, dining area, patio (summer), and a gift shop and cafe (summer). Free Wi-Fi is available inside.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/lavo/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-manzanita-lake-area",
+      "title": "Visit Manzanita Lake Area",
+      "halfDay": true,
+      "days": [
+        [
+          "manzanita-lake-area"
+        ]
+      ]
+    },
+    {
+      "id": "visit-sulphur-works",
+      "title": "Visit Sulphur Works",
+      "halfDay": true,
+      "days": [
+        [
+          "sulphur-works"
+        ]
+      ]
+    },
+    {
+      "id": "visit-devastated-area",
+      "title": "Visit Devastated Area",
+      "halfDay": true,
+      "days": [
+        [
+          "devastated-area"
+        ]
+      ]
+    },
+    {
+      "id": "visit-lake-helen",
+      "title": "Visit Lake Helen",
+      "halfDay": true,
+      "days": [
+        [
+          "lake-helen"
+        ]
+      ]
+    },
+    {
+      "id": "visit-emerald-lake",
+      "title": "Visit Emerald Lake",
+      "halfDay": true,
+      "days": [
+        [
+          "emerald-lake"
+        ]
+      ]
+    },
+    {
+      "id": "visit-loomis-museum",
+      "title": "Visit Loomis Museum",
+      "halfDay": true,
+      "days": [
+        [
+          "loomis-museum"
+        ]
+      ]
+    },
+    {
+      "id": "visit-lassen-peak-scenic-vista",
+      "title": "Visit Lassen Peak Scenic Vista",
+      "halfDay": true,
+      "days": [
+        [
+          "lassen-peak-scenic-vista"
+        ]
+      ]
+    },
+    {
+      "id": "visit-kohm-yah-mah-nee-visitor-center",
+      "title": "Visit Kohm Yah-mah-nee Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "kohm-yah-mah-nee-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-manzanita-lake-area",
+      "title": "Visit Manzanita Lake Area and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "manzanita-lake-area",
+          "loomis-museum"
+        ]
+      ]
+    },
+    {
+      "id": "day-sulphur-works",
+      "title": "Visit Sulphur Works and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "sulphur-works",
+          "lake-helen"
+        ]
+      ]
+    },
+    {
+      "id": "day-devastated-area",
+      "title": "Visit Devastated Area and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "devastated-area",
+          "lake-helen"
+        ]
+      ]
+    },
+    {
+      "id": "day-emerald-lake",
+      "title": "Visit Emerald Lake and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "emerald-lake",
+          "sulphur-works"
+        ]
+      ]
+    },
+    {
+      "id": "day-lassen-peak-scenic-vista",
+      "title": "Visit Lassen Peak Scenic Vista and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "lassen-peak-scenic-vista",
+          "sulphur-works"
+        ]
+      ]
+    },
+    {
+      "id": "day-kohm-yah-mah-nee-visitor-center",
+      "title": "Visit Kohm Yah-mah-nee Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "kohm-yah-mah-nee-visitor-center",
+          "sulphur-works"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "manzanita-lake-area"
+        ],
+        [
+          "sulphur-works"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

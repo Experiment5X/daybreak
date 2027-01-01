@@ -1,0 +1,46 @@
+{
+  "park": "https://www.nps.gov/grba/index.htm",
+  "locations": [
+    {
+      "id": "lehman-caves-tour",
+      "url": "https://www.nps.gov/thingstodo/lehman-caves-tour.htm"
+    },
+    {
+      "id": "lehman-caves",
+      "url": "https://www.nps.gov/places/lehman-caves.htm"
+    },
+    {
+      "id": "mather-overlook",
+      "url": "https://www.nps.gov/places/mather-overlook.htm"
+    },
+    {
+      "id": "wheeler-peak-overlook",
+      "url": "https://www.nps.gov/places/wheeler-overlook.htm"
+    },
+    {
+      "id": "bristlecone-grove",
+      "url": "https://www.nps.gov/places/bristlecone-grove.htm"
+    },
+    {
+      "id": "stella-lake",
+      "url": "https://www.nps.gov/places/stella-lake.htm"
+    },
+    {
+      "id": "hike-the-baker-creek-loop",
+      "url": "https://www.nps.gov/thingstodo/hike-baker-creek-loop.htm"
+    },
+    {
+      "id": "lehman-caves-visitor-center",
+      "url": "https://nps.gov/grba/planyourvisit/visitor-centers.htm"
+    },
+    {
+      "id": "great-basin-visitor-center",
+      "url": "https://nps.gov/grba/planyourvisit/visitor-centers.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=grba",
+  "artwork": "Original generated illustration"
+}

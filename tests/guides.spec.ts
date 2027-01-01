@@ -373,3 +373,89 @@ test('entry rules show above the alerts, only where a park has them', async ({
   await expect(alerts).toBeVisible()
   await expect(notice).toHaveCount(0)
 })
+
+// The new guides use the same shared page with a smaller set of NPS-sourced stops.
+for (const slug of [
+  'american-samoa',
+  'arches',
+  'badlands',
+  'big-bend',
+  'biscayne',
+  'black-canyon-of-the-gunnison',
+  'bryce-canyon',
+  'canyonlands',
+  'capitol-reef',
+  'channel-islands',
+  'chiricahua',
+  'congaree',
+  'crater-lake',
+  'cuyahoga-valley',
+  'denali',
+  'dry-tortugas',
+  'everglades',
+  'gates-of-the-arctic',
+  'gateway-arch',
+  'glacier',
+  'glacier-bay',
+  'grand-canyon',
+  'grand-teton',
+  'great-basin',
+  'great-sand-dunes',
+  'great-smoky-mountains',
+  'hot-springs',
+  'isle-royale',
+  'katmai',
+  'kenai-fjords',
+  'kobuk-valley',
+  'lake-clark',
+  'lassen-volcanic',
+  'mammoth-cave',
+  'mesa-verde',
+  'mount-rainier',
+  'new-river-gorge',
+  'north-cascades',
+  'ocmulgee-mounds',
+  'olympic',
+  'petrified-forest',
+  'rocky-mountain',
+  'shenandoah',
+  'theodore-roosevelt',
+  'virgin-islands',
+  'voyageurs',
+  'wind-cave',
+  'wrangell-st-elias',
+  'yellowstone',
+  'zion',
+]) {
+  test('catalog guide: ' + slug, async ({ page }) => {
+    const park: Park = JSON.parse(
+      readFileSync('content/parks/' + slug + '/park.json', 'utf8'),
+    )
+    await page.route('**/api/parks/**', (route) =>
+      route.fulfill({
+        json: { status: 'unavailable', checkedAt: null, data: null },
+      }),
+    )
+    await page.route('https://server.arcgisonline.com/**', (route) =>
+      route.abort(),
+    )
+    await page.goto('/parks/' + slug)
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(park.name)
+    await expect(page.locator('#landmarks button')).toHaveCount(
+      park.places.length,
+    )
+    await expect
+      .poll(() =>
+        page
+          .locator('main > img')
+          .first()
+          .evaluate((image: HTMLImageElement) => image.naturalWidth),
+      )
+      .toBeGreaterThan(0)
+    await page.getByLabel('Max difficulty').press('End')
+    await page.getByLabel('Length of stay').selectOption({ label: '2 days' })
+    await page.locator('.options button').first().click()
+    await expect(page.locator('.day')).toHaveCount(2)
+    await expect(page.locator('.stop')).toHaveCount(2)
+  })
+}

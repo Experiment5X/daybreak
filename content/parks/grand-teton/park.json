@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 1,
+  "slug": "grand-teton",
+  "code": "grte",
+  "name": "Grand Teton",
+  "officialName": "Grand Teton National Park",
+  "region": "Wyoming · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    56,
+    -110.7054666,
+    43.81853565
+  ],
+  "heroAlt": "Illustrated Cathedral Group of Teton mountains mirrored in the Snake River",
+  "locatorAlt": "Map showing Wyoming and the park location",
+  "overview": "The sharp Teton Range rises abruptly above the lakes and sagebrush flats of Jackson Hole. Visit scenic turnouts, walk along the lakes and look for wildlife near the Snake River, with longer hikes available in the mountain valleys.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Cathedral Group Turnout and another visiting Cascade Canyon Turnout. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/grte/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "cathedral-group-turnout",
+      "name": "Cathedral Group Turnout",
+      "note": "The Cathedral Group refers to three peaks: Teewinot Mountain, the Grand Teton and Mount Owen.",
+      "lat": 43.7897337639,
+      "lng": -110.714051363,
+      "side": "above",
+      "icon": "cathedral-group-turnout"
+    },
+    {
+      "id": "cascade-canyon-turnout",
+      "name": "Cascade Canyon Turnout",
+      "note": "Most visitors find it challenging to reach the alpine community in the park, but the view from Cascade Canyon turnout provides a glimpse.",
+      "lat": 43.77315465208321,
+      "lng": -110.7121048973629,
+      "side": "right",
+      "icon": "cascade-canyon-turnout"
+    },
+    {
+      "id": "chapel-of-the-transfiguration",
+      "name": "Chapel of the Transfiguration",
+      "note": "The Chapel of the Transfiguration is next to the Menors Ferry Historic District.",
+      "lat": 43.6601703,
+      "lng": -110.715391599,
+      "side": "below",
+      "icon": "chapel-of-the-transfiguration"
+    },
+    {
+      "id": "colter-bay-lakeshore-trail",
+      "name": "Colter Bay Lakeshore Trail",
+      "note": "Access the paved Colter Bay Lakeshore trail northwest of the visitor center.",
+      "lat": 43.903062,
+      "lng": -110.644301,
+      "side": "left",
+      "icon": "colter-bay-lakeshore-trail"
+    },
+    {
+      "id": "colter-bay-marina-boat-launch",
+      "name": "Colter Bay Marina & Boat Launch",
+      "note": "Location: Colter Bay Village is located west of US 89/191/287 about 10 miles north of Moran Junction.",
+      "lat": 43.901468,
+      "lng": -110.643042,
+      "side": "above",
+      "icon": "colter-bay-marina-boat-launch"
+    },
+    {
+      "id": "cunningham-cabin",
+      "name": "Cunningham Cabin",
+      "note": "J. Pierce Cunningham established the Bar Flying U Ranch in the 1880s. Today, his \"dogtrot\" style cabin is one of the few remaining homestead…",
+      "lat": 43.778549,
+      "lng": -110.5582627,
+      "side": "right",
+      "icon": "cunningham-cabin"
+    },
+    {
+      "id": "blacktail-ponds-overlook",
+      "name": "Blacktail Ponds Overlook",
+      "note": "From this vantage point, the park's natural communities stretch out before you.",
+      "lat": 43.6670490495,
+      "lng": -110.696943983,
+      "side": "below",
+      "icon": "blacktail-ponds-overlook"
+    },
+    {
+      "id": "craig-thomas-discovery-visitor-center",
+      "name": "Craig Thomas Discovery & Visitor Center",
+      "note": "The grand expanse of the Teton Range rises above the visitor center.",
+      "lat": 43.65338065019318,
+      "lng": -110.71860628331888,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "laurance-s-rockefeller-preserve-center",
+      "name": "Laurance S. Rockefeller Preserve Center",
+      "note": "The Laurance S. Rockefeller Preserve Center allows visitors to learn about Mr. Rockefeller's vision and his legacy of conservation stewardship. Exhibits engage visual, tactile…",
+      "lat": 43.6264160495,
+      "lng": -110.775228384,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "jenny-lake-visitor-center",
+      "name": "Jenny Lake Visitor Center",
+      "note": "Harrison Crandall built this cabin in 1921 near the Cathedral Group Turnout as his studio.",
+      "lat": 43.75152336933463,
+      "lng": -110.72237044008159,
+      "side": "right",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Colter Bay Main Parking Lot",
+      "lat": 43.905559,
+      "lng": -110.640113,
+      "capacity": 378,
+      "accessible": 18
+    },
+    {
+      "name": "Craig Thomas Discovery and Visitor Center Parking Lot",
+      "lat": 43.654319,
+      "lng": -110.717253,
+      "capacity": 180,
+      "accessible": 12,
+      "center": "Craig Thomas Discovery & Visitor Center"
+    },
+    {
+      "name": "Jenny Lake Parking Lot",
+      "lat": 43.751387,
+      "lng": -110.7214,
+      "capacity": 414,
+      "accessible": 17,
+      "center": "Jenny Lake Visitor Center"
+    },
+    {
+      "name": "Laurance S. Rockefeller Preserve Center Parking Lot",
+      "lat": 43.626777,
+      "lng": -110.773122,
+      "capacity": 50,
+      "accessible": 2,
+      "center": "Laurance S. Rockefeller Preserve Center"
+    },
+    {
+      "name": "Lupine Meadows Parking Lot",
+      "lat": 43.734657,
+      "lng": -110.741532,
+      "capacity": 106,
+      "accessible": 0
+    },
+    {
+      "name": "Mormon Row Parking Lot",
+      "lat": 43.665187,
+      "lng": -110.664373,
+      "capacity": 29,
+      "accessible": 1
+    },
+    {
+      "name": "Signal Mountain Boat Launch Parking",
+      "lat": 43.838569,
+      "lng": -110.615919,
+      "capacity": 76,
+      "accessible": 1
+    },
+    {
+      "name": "String Lake Parking Lot",
+      "lat": 43.784981,
+      "lng": -110.726148,
+      "capacity": 226,
+      "accessible": 8
+    },
+    {
+      "name": "Taggart Lake Trailhead Parking Lot",
+      "lat": 43.692522,
+      "lng": -110.732287,
+      "capacity": 59,
+      "accessible": 3
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/grte/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "cathedral-group-turnout",
+      "title": "Visit Cathedral Group Turnout",
+      "place": "cathedral-group-turnout",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Cathedral Group refers to three peaks: Teewinot Mountain, the Grand Teton and Mount Owen. These spires tower above Cascade Canyon casting long shadows during a summer sunset. Looking west, the Teton fault breaks the lower slope on Rockchuck Peak recording the last several large earthquakes on the fault. This turnout captures both the beauty of the Teton Range and the power of earthquakes to change the landscape.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/cathedral-group-turnout.htm"
+      }
+    },
+    {
+      "id": "cascade-canyon-turnout",
+      "title": "Visit Cascade Canyon Turnout",
+      "place": "cascade-canyon-turnout",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Most visitors find it challenging to reach the alpine community in the park, but the view from Cascade Canyon turnout provides a glimpse. The canyon climbs through the forest community where many conifers thrive-lodgepole pine, Engelmann spruce, Douglas fir and subalpine fir. Cascade Creek flows near the trail providing islands of wetland community. In the upper part of the canyon, the alpine community thrives-a harsh environment buried in snow most of the year.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/cascade-canyon-turnout.htm"
+      }
+    },
+    {
+      "id": "chapel-of-the-transfiguration",
+      "title": "Visit Chapel of the Transfiguration",
+      "place": "chapel-of-the-transfiguration",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Chapel of the Transfiguration is next to the Menors Ferry Historic District. Maud Noble donated the land to St. John's Episcopal Church in 1925. The chapel served employees and guests from the nearby dude ranches. Today, one of the park's classic views is through the altar window framing the Grand Teton beyond. The chapel usually offers Sunday services during the summer. Visit \"http://stjohnsjackson.diowy.org/Worship/chapel-of-the-transfiguration.html\" to learn more.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/chapel-of-the-transfiguration.htm"
+      }
+    },
+    {
+      "id": "colter-bay-lakeshore-trail",
+      "title": "Visit Colter Bay Lakeshore Trail",
+      "place": "colter-bay-lakeshore-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Access the paved Colter Bay Lakeshore trail northwest of the visitor center. Visitor services include a visitor center, restrooms, water, stores, restaurants, laundromat, showers, cabins, corrals, campground and an RV park. Bears may be active any place and at any time-travel in groups, make noise and carry bear spray. Backcountry camping requires a permit-pick one up at a backcountry permits office.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/colter-bay-lakeshore-trail.htm"
+      }
+    },
+    {
+      "id": "colter-bay-marina-boat-launch",
+      "title": "Visit Colter Bay Marina & Boat Launch",
+      "place": "colter-bay-marina-boat-launch",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Location: Colter Bay Village is located west of US 89/191/287 about 10 miles north of Moran Junction. The Village offers a complete complement of visitor services including a visitor center, lodging, restaurants, camping, RV park, groceries, laundry, showers, and more. The marina is full service with boat launch, store, fuel and boat rentals. Notes: The ramp is paved and accesses a sheltered bay. During low water summers, the boat ramp may become inoperable since Colter Bay is an artificial body of water. Visit the Grand Teton Lodge Co. website for more information.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/colter-bay-marina-boat-launch.htm"
+      }
+    },
+    {
+      "id": "cunningham-cabin",
+      "title": "Visit Cunningham Cabin",
+      "place": "cunningham-cabin",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "J. Pierce Cunningham established the Bar Flying U Ranch in the 1880s. Today, his \"dogtrot\" style cabin is one of the few remaining homestead cabins in Jackson Hole. This style cabin was common in eastern states, consisting of two small cabins joined with an open, covered breezeway. Cunningham chose this land because silt sediments deposited from an ancient glacial formed soil that retained moisture and provided better nutrients for raising lush grasses and forbs.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/cunningham-cabin.htm"
+      }
+    },
+    {
+      "id": "blacktail-ponds-overlook",
+      "title": "Visit Blacktail Ponds Overlook",
+      "place": "blacktail-ponds-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "From this vantage point, the park's natural communities stretch out before you. The ponds and wet meadows along the Snake River are home to the wetland community. Terraces step up from the Snake River to the sagebrush community covering much of the valley floor. Islands of lodgepole pines take root on glacial moraines that ring glacial lakes. The lower slopes of the mountains support aspen and conifer forest communities.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/blacktail-ponds-overlook.htm"
+      }
+    },
+    {
+      "id": "craig-thomas-discovery-visitor-center",
+      "title": "Visit Craig Thomas Discovery & Visitor Center",
+      "place": "craig-thomas-discovery-visitor-center",
+      "area": "main",
+      "lot": "Craig Thomas Discovery and Visitor Center Parking Lot",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The grand expanse of the Teton Range rises above the visitor center. Inside, interwoven themes of place, people, preservation, mountaineering, and Indigenous tribes encourage visitors to contemplate the past, present, and future of this place. Visit this facility for trip planning information and backcountry or boating permits. Shop at the Grand Teton Association Park Store, enjoy a variety of exhibits and artwork, attend a ranger program or watch a movie about the park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/grte/planyourvisit/ctdvc.htm"
+      }
+    },
+    {
+      "id": "laurance-s-rockefeller-preserve-center",
+      "title": "Visit Laurance S. Rockefeller Preserve Center",
+      "place": "laurance-s-rockefeller-preserve-center",
+      "area": "main",
+      "lot": "Laurance S. Rockefeller Preserve Center Parking Lot",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Laurance S. Rockefeller Preserve Center allows visitors to learn about Mr. Rockefeller's vision and his legacy of conservation stewardship. Exhibits engage visual, tactile, and auditory senses through a poem by Terry Tempest Williams, audio recordings of Mr. Rockefeller, videos, photography, and a soundscape room. Visitors may relax in the resource room, attend a ranger program, or strike out on a hike to Phelps Lake. The center does not have a sales area or offer permits.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/grte/planyourvisit/lsrpvc.htm"
+      }
+    },
+    {
+      "id": "jenny-lake-visitor-center",
+      "title": "Visit Jenny Lake Visitor Center",
+      "place": "jenny-lake-visitor-center",
+      "area": "main",
+      "lot": "Jenny Lake Parking Lot",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Harrison Crandall built this cabin in 1921 near the Cathedral Group Turnout as his studio. Today, the visitor center highlights the relationship between art, inspiration, and action in Grand Teton. Rangers are available at the front desk, in the plaza, and on trails for trip planning, park information, and education. Attend one of the many ranger programs offered here or shop at the Grand Teton Association bookstore. The nearby Jenny Lake Ranger Station offers backcountry and boat permits.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/grte/planyourvisit/jlvc.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-cathedral-group-turnout",
+      "title": "Visit Cathedral Group Turnout",
+      "halfDay": true,
+      "days": [
+        [
+          "cathedral-group-turnout"
+        ]
+      ]
+    },
+    {
+      "id": "visit-cascade-canyon-turnout",
+      "title": "Visit Cascade Canyon Turnout",
+      "halfDay": true,
+      "days": [
+        [
+          "cascade-canyon-turnout"
+        ]
+      ]
+    },
+    {
+      "id": "visit-chapel-of-the-transfiguration",
+      "title": "Visit Chapel of the Transfiguration",
+      "halfDay": true,
+      "days": [
+        [
+          "chapel-of-the-transfiguration"
+        ]
+      ]
+    },
+    {
+      "id": "visit-colter-bay-lakeshore-trail",
+      "title": "Visit Colter Bay Lakeshore Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "colter-bay-lakeshore-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-colter-bay-marina-boat-launch",
+      "title": "Visit Colter Bay Marina & Boat Launch",
+      "halfDay": true,
+      "days": [
+        [
+          "colter-bay-marina-boat-launch"
+        ]
+      ]
+    },
+    {
+      "id": "visit-cunningham-cabin",
+      "title": "Visit Cunningham Cabin",
+      "halfDay": true,
+      "days": [
+        [
+          "cunningham-cabin"
+        ]
+      ]
+    },
+    {
+      "id": "visit-blacktail-ponds-overlook",
+      "title": "Visit Blacktail Ponds Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "blacktail-ponds-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-craig-thomas-discovery-visitor-center",
+      "title": "Visit Craig Thomas Discovery & Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "craig-thomas-discovery-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-laurance-s-rockefeller-preserve-center",
+      "title": "Visit Laurance S. Rockefeller Preserve Center",
+      "halfDay": true,
+      "days": [
+        [
+          "laurance-s-rockefeller-preserve-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-jenny-lake-visitor-center",
+      "title": "Visit Jenny Lake Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "jenny-lake-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-cathedral-group-turnout",
+      "title": "Visit Cathedral Group Turnout and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "cathedral-group-turnout",
+          "cascade-canyon-turnout"
+        ]
+      ]
+    },
+    {
+      "id": "day-chapel-of-the-transfiguration",
+      "title": "Visit Chapel of the Transfiguration and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "chapel-of-the-transfiguration",
+          "blacktail-ponds-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-craig-thomas-discovery-visitor-center",
+      "title": "Visit Craig Thomas Discovery & Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "craig-thomas-discovery-visitor-center",
+          "chapel-of-the-transfiguration"
+        ]
+      ]
+    },
+    {
+      "id": "day-laurance-s-rockefeller-preserve-center",
+      "title": "Visit Laurance S. Rockefeller Preserve Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "laurance-s-rockefeller-preserve-center",
+          "chapel-of-the-transfiguration"
+        ]
+      ]
+    },
+    {
+      "id": "day-jenny-lake-visitor-center",
+      "title": "Visit Jenny Lake Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "jenny-lake-visitor-center",
+          "cathedral-group-turnout"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "cathedral-group-turnout"
+        ],
+        [
+          "cascade-canyon-turnout"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

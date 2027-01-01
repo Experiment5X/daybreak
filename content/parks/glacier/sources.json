@@ -1,0 +1,46 @@
+{
+  "park": "https://www.nps.gov/glac/index.htm",
+  "locations": [
+    {
+      "id": "lake-mcdonald-lodge",
+      "url": "https://www.nps.gov/places/lakemcdonaldlodge.htm"
+    },
+    {
+      "id": "trail-of-the-cedars",
+      "url": "https://www.nps.gov/places/trail-of-the-cedars.htm"
+    },
+    {
+      "id": "logan-pass-visitor-center",
+      "url": "https://www.nps.gov/glac/planyourvisit/visitor-centers.htm"
+    },
+    {
+      "id": "wild-goose-island-ice-age-glaciers",
+      "url": "https://www.nps.gov/places/wild-goose-island-overlook-geology-tour.htm"
+    },
+    {
+      "id": "many-glacier-hotel",
+      "url": "https://www.nps.gov/places/manyglacierhotel.htm"
+    },
+    {
+      "id": "running-eagle-falls-trailhead",
+      "url": "https://www.nps.gov/places/running-eagle-falls-trailhead.htm"
+    },
+    {
+      "id": "jackson-glacier-overlook-recent-mountain-glaciers",
+      "url": "https://www.nps.gov/places/jackson-glacier-overlook-geology-tour.htm"
+    },
+    {
+      "id": "apgar-visitor-center",
+      "url": "https://www.nps.gov/glac/planyourvisit/visitor-centers.htm"
+    },
+    {
+      "id": "st-mary-visitor-center",
+      "url": "https://www.nps.gov/glac/planyourvisit/visitor-centers.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://www.openstreetmap.org/copyright",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=glac",
+  "artwork": "Original generated illustration"
+}

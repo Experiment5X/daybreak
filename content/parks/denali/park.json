@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "slug": "denali",
+  "code": "dena",
+  "name": "Denali",
+  "officialName": "Denali National Park & Preserve",
+  "region": "Alaska · USA",
+  "timeZone": "America/Anchorage",
+  "locator": [
+    2,
+    -151.0526568,
+    63.29777484
+  ],
+  "heroAlt": "Illustrated snowy Denali summit above immense Alaska Range, tundra valleys",
+  "locatorAlt": "Map showing Alaska and the park location",
+  "overview": "North America's highest mountain dominates a vast wilderness of tundra, spruce forest and glacier-fed rivers. Begin near the park entrance, explore nearby trails and viewpoints, and check current road and bus access before venturing deeper into the park.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Denali's Mountain Vista and another visiting Sled Dog Kennels. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/dena/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "denali-s-mountain-vista",
+      "name": "Denali's Mountain Vista",
+      "note": "13 miles inside Denali National Park, along the park's sole road, is Mountain Vista.",
+      "lat": 63.7145671448,
+      "lng": -149.254268446,
+      "side": "above",
+      "icon": "denali-s-mountain-vista"
+    },
+    {
+      "id": "sled-dog-kennels",
+      "name": "Sled Dog Kennels",
+      "note": "Explore the only working sled dog kennels in the National Park System.",
+      "lat": 63.7194542639,
+      "lng": -148.968421755,
+      "side": "right",
+      "icon": "sled-dog-kennels"
+    },
+    {
+      "id": "savage-river",
+      "name": "Savage River",
+      "note": "Savage River is a beautiful spot along the Denali Park Road.",
+      "lat": 63.738933,
+      "lng": -149.2946,
+      "side": "below",
+      "icon": "savage-river"
+    },
+    {
+      "id": "riley-creek-picnic-area",
+      "name": "Riley Creek Picnic Area",
+      "note": "Sitting near the entrance to Denali, this is one of the only picnic areas in the park.",
+      "lat": 63.728337064160925,
+      "lng": -148.89267641333566,
+      "side": "left",
+      "icon": "riley-creek-picnic-area"
+    },
+    {
+      "id": "teklanika-river-rest-area",
+      "name": "Teklanika River Rest Area",
+      "note": "Teklanika is the first significant glacially-fed river visitors encounter on a journey into Denali.",
+      "lat": 63.654427752,
+      "lng": -149.567510121,
+      "side": "above",
+      "icon": "teklanika-river-rest-area"
+    },
+    {
+      "id": "polychrome-overlook",
+      "name": "Polychrome Overlook",
+      "note": "Polychrome Overlook is a popular scenic view from the Denali Park Road.",
+      "lat": 63.53569248,
+      "lng": -149.8291398,
+      "side": "right",
+      "icon": "polychrome-overlook"
+    },
+    {
+      "id": "denali-visitor-center",
+      "name": "Denali Visitor Center",
+      "note": "Open in summer only, this is the main visitor center near the park entrance.",
+      "lat": 63.730911668111766,
+      "lng": -148.91712815669547,
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "murie-science-and-learning-center",
+      "name": "Murie Science and Learning Center",
+      "note": "The Murie Science and Learning Center (MSLC) is located at Mile 1.3 of the Denali Park Road at the entrance of Denali National Park…",
+      "lat": 63.7335528488,
+      "lng": -148.917718027,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "walter-harper-talkeetna-ranger-station",
+      "name": "Walter Harper Talkeetna Ranger Station",
+      "note": "Located in the town of Talkeetna, about 100 miles south of the entrance to Denali National Park and Preserve, this ranger station serves as…",
+      "lat": 62.32249371228558,
+      "lng": -150.11714372223622,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Denali Bus Depot Parking",
+      "lat": 63.736573,
+      "lng": -148.897455,
+      "capacity": 300,
+      "accessible": 12
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/dena/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "denali-s-mountain-vista",
+      "title": "Visit Denali's Mountain Vista",
+      "place": "denali-s-mountain-vista",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "13 miles inside Denali National Park, along the park's sole road, is Mountain Vista. It is accessible from late winter through fall for private vehicles, and by a free bus from the visitor center in summer. The area offers picnic tables, trail access, and—when skies are clear—a great view of Denali, even though the mountain is over 80 miles away. In summer, it's often far less crowded than nearby Savage River (Mile 15).",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/dena-mountain-vista.htm"
+      }
+    },
+    {
+      "id": "sled-dog-kennels",
+      "title": "Visit Sled Dog Kennels",
+      "place": "sled-dog-kennels",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Explore the only working sled dog kennels in the National Park System.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/sled-dog-kennels.htm"
+      }
+    },
+    {
+      "id": "savage-river",
+      "title": "Visit Savage River",
+      "place": "savage-river",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Savage River is a beautiful spot along the Denali Park Road, and marks the farthest point into Denali that a visitor may drive their own vehicle in summer.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/savage-river.htm"
+      }
+    },
+    {
+      "id": "riley-creek-picnic-area",
+      "title": "Visit Riley Creek Picnic Area",
+      "place": "riley-creek-picnic-area",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Sitting near the entrance to Denali, this is one of the only picnic areas in the park. It rests amid a spruce forest, and features several covered tables, as well as restrooms. Accessible year-round, two trails lead away from the picnic area; one cuts through the forest to the nearby park entrance sign. The other leads upstream along Riley Creek, eventually connecting hikers either to the Triple Lakes Trail or to trails that lead to the Denali Visitor Center.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/dena-riley-picnic-area.htm"
+      }
+    },
+    {
+      "id": "teklanika-river-rest-area",
+      "title": "Visit Teklanika River Rest Area",
+      "place": "teklanika-river-rest-area",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Teklanika is the first significant glacially-fed river visitors encounter on a journey into Denali. The river is cloudy and gray, and is filled with pulverized rock—a product of the glacier feeding it from the nearby Alaska Range. At Mile 30 of the Denali Park Road is the Teklanika Rest Area, affording a great view of the river below.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/dena-tek-river-rest-area.htm"
+      }
+    },
+    {
+      "id": "polychrome-overlook",
+      "title": "Visit Polychrome Overlook",
+      "place": "polychrome-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Polychrome Overlook is a popular scenic view from the Denali Park Road. Far below the overlook is the Plains of Murie, which is crossed by numerous braided river channels and dotted with kettle ponds and glacial erratics. In the distance, the Polychrome Glaciers and numerous peaks of the Alaska Range add to the scenery.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/dena-polychrome-overlook.htm"
+      }
+    },
+    {
+      "id": "denali-visitor-center",
+      "title": "Visit Denali Visitor Center",
+      "place": "denali-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Open in summer only, this is the main visitor center near the park entrance. During the summer, you can explore exhibits, watch the park film, pay the park entrance fee, and talk with a ranger. In fall, winter, and spring, the Murie Science and Learning Center (MSLC) acts as the park's Winter Visitor Center.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/dena/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "murie-science-and-learning-center",
+      "title": "Visit Murie Science and Learning Center",
+      "place": "murie-science-and-learning-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Murie Science and Learning Center (MSLC) is located at Mile 1.3 of the Denali Park Road at the entrance of Denali National Park and Preserve. In winter, the MSLC is Denali’s Winter Visitor Center. The MSLC is closed to the public in summer, when it serves as an operations base for registration-based educational programs. A 24-hour Automated Fee Machine is located outside the building. You can purchase the park entrance fee and Denali Annual Pass here by credit card only.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/dena/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "walter-harper-talkeetna-ranger-station",
+      "title": "Visit Walter Harper Talkeetna Ranger Station",
+      "place": "walter-harper-talkeetna-ranger-station",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Located in the town of Talkeetna, about 100 miles south of the entrance to Denali National Park and Preserve, this ranger station serves as the center of mountaineering operations. Climbers wishing to attempt Mount McKinley or other peaks in the Alaska Range stop here first, for an orientation to the mountain and to acquire their climbing permit. This ranger station also offers some visitor services, particularly in summer. It is open year-round.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/dena/planyourvisit/walter-haper-trs.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-denali-s-mountain-vista",
+      "title": "Visit Denali's Mountain Vista",
+      "halfDay": true,
+      "days": [
+        [
+          "denali-s-mountain-vista"
+        ]
+      ]
+    },
+    {
+      "id": "visit-sled-dog-kennels",
+      "title": "Visit Sled Dog Kennels",
+      "halfDay": true,
+      "days": [
+        [
+          "sled-dog-kennels"
+        ]
+      ]
+    },
+    {
+      "id": "visit-savage-river",
+      "title": "Visit Savage River",
+      "halfDay": true,
+      "days": [
+        [
+          "savage-river"
+        ]
+      ]
+    },
+    {
+      "id": "visit-riley-creek-picnic-area",
+      "title": "Visit Riley Creek Picnic Area",
+      "halfDay": true,
+      "days": [
+        [
+          "riley-creek-picnic-area"
+        ]
+      ]
+    },
+    {
+      "id": "visit-teklanika-river-rest-area",
+      "title": "Visit Teklanika River Rest Area",
+      "halfDay": true,
+      "days": [
+        [
+          "teklanika-river-rest-area"
+        ]
+      ]
+    },
+    {
+      "id": "visit-polychrome-overlook",
+      "title": "Visit Polychrome Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "polychrome-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-denali-visitor-center",
+      "title": "Visit Denali Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "denali-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-murie-science-and-learning-center",
+      "title": "Visit Murie Science and Learning Center",
+      "halfDay": true,
+      "days": [
+        [
+          "murie-science-and-learning-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-walter-harper-talkeetna-ranger-station",
+      "title": "Visit Walter Harper Talkeetna Ranger Station",
+      "halfDay": true,
+      "days": [
+        [
+          "walter-harper-talkeetna-ranger-station"
+        ]
+      ]
+    },
+    {
+      "id": "day-denali-s-mountain-vista",
+      "title": "Visit Denali's Mountain Vista and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "denali-s-mountain-vista",
+          "savage-river"
+        ]
+      ]
+    },
+    {
+      "id": "day-sled-dog-kennels",
+      "title": "Visit Sled Dog Kennels and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "sled-dog-kennels",
+          "riley-creek-picnic-area"
+        ]
+      ]
+    },
+    {
+      "id": "day-denali-visitor-center",
+      "title": "Visit Denali Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "denali-visitor-center",
+          "sled-dog-kennels"
+        ]
+      ]
+    },
+    {
+      "id": "day-murie-science-and-learning-center",
+      "title": "Visit Murie Science and Learning Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "murie-science-and-learning-center",
+          "sled-dog-kennels"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "denali-s-mountain-vista"
+        ],
+        [
+          "sled-dog-kennels"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

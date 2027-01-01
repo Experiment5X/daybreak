@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "slug": "lake-clark",
+  "code": "lacl",
+  "name": "Lake Clark",
+  "officialName": "Lake Clark National Park & Preserve",
+  "region": "Alaska · USA",
+  "timeZone": "America/Anchorage",
+  "locator": [
+    2,
+    -153.55535,
+    60.57405857
+  ],
+  "heroAlt": "Illustrated still Lake Clark reflecting snowy mountains and fall tundra",
+  "locatorAlt": "Map showing Alaska and the park location",
+  "overview": "Volcanoes, turquoise lakes and wild rivers meet along the coast and mountains of southwest Alaska. Most visitors arrive by small aircraft to explore the Port Alsworth area or arrange guided outings for wildlife viewing and remote landscapes.",
+  "stay": "Allow extra travel time",
+  "reason": "The park is primarily accessed by aircraft or boat. Arrange transportation and confirm access before traveling.",
+  "notices": [
+    {
+      "title": "Plan transportation",
+      "text": "The park is primarily accessed by aircraft or boat. Arrange transportation and confirm access before traveling. The itinerary times begin at the destination and exclude the journey into the park.",
+      "source": "https://www.nps.gov/lacl/index.htm"
+    },
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/lacl/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "iliamna-volcano",
+      "name": "Iliamna Volcano",
+      "note": "10,016 feet tall and covered in glaciers, active Iliamna Volcano is a landmark that displays both fire and ice.",
+      "lat": 60.05075765337766,
+      "lng": -153.06536102294922,
+      "side": "above",
+      "icon": "iliamna-volcano"
+    },
+    {
+      "id": "redoubt-volcano",
+      "name": "Redoubt Volcano",
+      "note": "An active stratovolcano that rises 10,197 feet from nearby sea level.",
+      "lat": 60.4851989746094,
+      "lng": -152.743804931641,
+      "side": "right",
+      "icon": "redoubt-volcano"
+    },
+    {
+      "id": "go-fishing-on-lake-clark",
+      "name": "Go Fishing on Lake Clark",
+      "note": "Lake Clark provides excellent fishing opportunities for adventurous anglers.",
+      "lat": 60.227195739746094,
+      "lng": -154.29257202148438,
+      "side": "below",
+      "icon": "go-fishing-on-lake-clark"
+    },
+    {
+      "id": "kayak-from-port-alsworth-to-tommy-island",
+      "name": "Kayak from Port Alsworth to Tommy Island",
+      "note": "Get acquainted with the beauty and vastness of Lake Clark firsthand.",
+      "lat": 60.1998710632324,
+      "lng": -154.312683105469,
+      "side": "left",
+      "icon": "kayak-from-port-alsworth-to-tommy-island"
+    },
+    {
+      "id": "hike-up-tanalian-mountain",
+      "name": "Hike up Tanalian Mountain",
+      "note": "Epic elevation, heart-pumping exercise and stellar views. Discover the wild from Port Alsworth as you hike the trail to the top of Tanalian Mountain.",
+      "lat": 60.1998710632324,
+      "lng": -154.312683105469,
+      "side": "above",
+      "icon": "hike-up-tanalian-mountain"
+    },
+    {
+      "id": "port-alsworth-visitor-center",
+      "name": "Port Alsworth Visitor Center",
+      "note": "Come and enjoy the visitor center and exhibits and get information from our rangers.",
+      "lat": 60.1973725818,
+      "lng": -154.322665453,
+      "side": "right",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/lacl/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "iliamna-volcano",
+      "title": "Visit Iliamna Volcano",
+      "place": "iliamna-volcano",
+      "area": "iliamna-volcano",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "10,016 feet tall and covered in glaciers, active Iliamna Volcano is a landmark that displays both fire and ice.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/iliamna-volcano.htm"
+      }
+    },
+    {
+      "id": "redoubt-volcano",
+      "title": "Visit Redoubt Volcano",
+      "place": "redoubt-volcano",
+      "area": "redoubt-volcano",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "An active stratovolcano that rises 10,197 feet from nearby sea level. Ash fall during recent eruptions have disrupted air traffic and have fallen in southcentral Alaska communities including the state's largest city, Anchorage.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/redoubt-volcano.htm"
+      }
+    },
+    {
+      "id": "go-fishing-on-lake-clark",
+      "title": "Go Fishing on Lake Clark",
+      "place": "go-fishing-on-lake-clark",
+      "area": "go-fishing-on-lake-clark",
+      "lot": null,
+      "minutes": 120,
+      "difficulty": "Medium",
+      "terrain": "Lake Clark provides excellent fishing opportunities for adventurous anglers. The park and preserve includes some of the most pristine fishery habitats in the National Park system. Fly or boat out from Port Alsworth onto Lake Clark, where incredible fishing awaits.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/lakeclarkfishing.htm"
+      }
+    },
+    {
+      "id": "kayak-from-port-alsworth-to-tommy-island",
+      "title": "Kayak from Port Alsworth to Tommy Island",
+      "place": "kayak-from-port-alsworth-to-tommy-island",
+      "area": "kayak-from-port-alsworth-to-tommy-island",
+      "lot": null,
+      "minutes": 120,
+      "difficulty": "Medium",
+      "terrain": "Get acquainted with the beauty and vastness of Lake Clark firsthand. Spend a day on the water watching birds and jumping fish while paddling out to Tommy Island",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/kayak-out-to-tommy-island.htm"
+      }
+    },
+    {
+      "id": "hike-up-tanalian-mountain",
+      "title": "Hike up Tanalian Mountain",
+      "place": "hike-up-tanalian-mountain",
+      "area": "hike-up-tanalian-mountain",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Epic elevation, heart-pumping exercise and stellar views. Discover the wild from Port Alsworth as you hike the trail to the top of Tanalian Mountain.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/take-a-day-hike-up-tanalian-mountain.htm"
+      }
+    },
+    {
+      "id": "port-alsworth-visitor-center",
+      "title": "Visit Port Alsworth Visitor Center",
+      "place": "port-alsworth-visitor-center",
+      "area": "port-alsworth-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Come and enjoy the visitor center and exhibits and get information from our rangers. Visitors can find a wealth of park information including local hiking trail details and check out a bear resistant container at the Port Alsworth Visitor Center. The Bristol Bay Double-Ender “boat barn” will be open daily. Visitors are free to explore the other outdoor exhibits including the Wassilie Trefon Dena’ina Fish Cache and Denison Sawmill Exhibit anytime.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/lacl/planyourvisit/port-alsworth.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-iliamna-volcano",
+      "title": "Visit Iliamna Volcano",
+      "halfDay": true,
+      "days": [
+        [
+          "iliamna-volcano"
+        ]
+      ]
+    },
+    {
+      "id": "visit-redoubt-volcano",
+      "title": "Visit Redoubt Volcano",
+      "halfDay": true,
+      "days": [
+        [
+          "redoubt-volcano"
+        ]
+      ]
+    },
+    {
+      "id": "visit-go-fishing-on-lake-clark",
+      "title": "Go Fishing on Lake Clark",
+      "halfDay": true,
+      "days": [
+        [
+          "go-fishing-on-lake-clark"
+        ]
+      ]
+    },
+    {
+      "id": "visit-kayak-from-port-alsworth-to-tommy-island",
+      "title": "Kayak from Port Alsworth to Tommy Island",
+      "halfDay": true,
+      "days": [
+        [
+          "kayak-from-port-alsworth-to-tommy-island"
+        ]
+      ]
+    },
+    {
+      "id": "visit-hike-up-tanalian-mountain",
+      "title": "Hike up Tanalian Mountain",
+      "halfDay": true,
+      "days": [
+        [
+          "hike-up-tanalian-mountain"
+        ]
+      ]
+    },
+    {
+      "id": "visit-port-alsworth-visitor-center",
+      "title": "Visit Port Alsworth Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "port-alsworth-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "full-day-iliamna-volcano",
+      "title": "A day at Iliamna Volcano",
+      "halfDay": false,
+      "days": [
+        [
+          "iliamna-volcano"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "iliamna-volcano"
+        ],
+        [
+          "redoubt-volcano"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

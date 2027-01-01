@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "slug": "big-bend",
+  "code": "bibe",
+  "name": "Big Bend",
+  "officialName": "Big Bend National Park",
+  "region": "Texas · USA",
+  "timeZone": "America/Chicago",
+  "locator": [
+    48,
+    -103.2297897,
+    29.29817767
+  ],
+  "heroAlt": "Illustrated Santa Elena Canyon walls framing Rio Grande and prickly pear cacti",
+  "locatorAlt": "Map showing Texas and the park location",
+  "overview": "The Chisos Mountains rise above a vast stretch of the Chihuahuan Desert along the Rio Grande. Explore mountain viewpoints, the river canyons, the Fossil Discovery Exhibit and the park's historic settlements.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Chisos Basin Trailhead and another visiting Boquillas Overlook. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/bibe/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "chisos-basin-trailhead",
+      "name": "Chisos Basin Trailhead",
+      "note": "Trails to Boot Canyon, Emory Peak, and the South Rim offer good views of the park and take you into a world far removed…",
+      "lat": 29.27024,
+      "lng": -103.30113,
+      "side": "above",
+      "icon": "chisos-basin-trailhead"
+    },
+    {
+      "id": "boquillas-overlook",
+      "name": "Boquillas Overlook",
+      "note": "The Boquillas Overlook provides a view of the village of Boquillas, Mexico just across the Rio Grande.",
+      "lat": 29.19427,
+      "lng": -102.92425,
+      "side": "right",
+      "icon": "boquillas-overlook"
+    },
+    {
+      "id": "fossil-discovery-exhibit",
+      "name": "Fossil Discovery Exhibit",
+      "note": "At the Fossil Discovery Exhibit visitors can experience the changes to Big Bend's plants and animals.",
+      "lat": 29.4189,
+      "lng": -103.13712,
+      "side": "below",
+      "icon": "fossil-discovery-exhibit"
+    },
+    {
+      "id": "castolon-historic-district",
+      "name": "Castolon Historic District",
+      "note": "The collection of buildings at Castolon is a remnant of Big Bend’s pioneer and military history.",
+      "lat": 29.13406,
+      "lng": -103.5145,
+      "side": "left",
+      "icon": "castolon-historic-district"
+    },
+    {
+      "id": "homer-wilson-ranch-overlook",
+      "name": "Homer Wilson Ranch Overlook",
+      "note": "Visit the remains of a historic ranch built on the banks of Blue Creek.",
+      "lat": 29.21641,
+      "lng": -103.36906,
+      "side": "above",
+      "icon": "homer-wilson-ranch-overlook"
+    },
+    {
+      "id": "dugout-wells",
+      "name": "Dugout Wells",
+      "note": "Dugout Wells was once known by homesteaders as the \"Cultural Center of the Big Bend\".",
+      "lat": 29.27212,
+      "lng": -103.13632,
+      "side": "right",
+      "icon": "dugout-wells"
+    },
+    {
+      "id": "hot-springs-historic-trail",
+      "name": "Hot Springs Historic Trail",
+      "note": "This 1 mile roundtrip walk passes the remains of a resort, homestead, and pictographs, eventually ending at the hot springs.",
+      "lat": 29.17743,
+      "lng": -102.99942,
+      "side": "below",
+      "icon": "hot-springs-historic-trail"
+    },
+    {
+      "id": "panther-junction-visitor-center",
+      "name": "Panther Junction Visitor Center",
+      "note": "Panther Junction Visitor Center is the best place to begin your visit.",
+      "lat": 29.3278272156,
+      "lng": -103.20588915,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "persimmon-gap-visitor-center",
+      "name": "Persimmon Gap Visitor Center",
+      "note": "Persimmon Gap Visitor Center is located in a low pass between the Santiago Mountains at the northern entrance of the park.",
+      "lat": 29.6600395847,
+      "lng": -103.173613475,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "castolon-visitor-center",
+      "name": "Castolon Visitor Center",
+      "note": "Located in the Castolon Historic District, the Castolon Visitor Center is open daily during the winter months.",
+      "lat": 29.134282140186286,
+      "lng": -103.51492166519165,
+      "side": "right",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/bibe/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "chisos-basin-trailhead",
+      "title": "Visit Chisos Basin Trailhead",
+      "place": "chisos-basin-trailhead",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Trails to Boot Canyon, Emory Peak, and the South Rim offer good views of the park and take you into a world far removed from the desert below.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/chisos-basin-trailhead.htm"
+      }
+    },
+    {
+      "id": "boquillas-overlook",
+      "title": "Visit Boquillas Overlook",
+      "place": "boquillas-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Boquillas Overlook provides a view of the village of Boquillas, Mexico just across the Rio Grande. It is also a great place for photographs of the Sierra del Carmen and Boquillas Canyon.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/boquillas-overlook.htm"
+      }
+    },
+    {
+      "id": "fossil-discovery-exhibit",
+      "title": "Visit Fossil Discovery Exhibit",
+      "place": "fossil-discovery-exhibit",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "At the Fossil Discovery Exhibit visitors can experience the changes to Big Bend's plants and animals, and the world they lived in, through 130 million years of geologic time. Specimens from Big Bend's remarkable fossil record and vivid artwork illustrate the fascinating story of Big Bend's ancient life.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/fossil-discovery-exhibit.htm"
+      }
+    },
+    {
+      "id": "castolon-historic-district",
+      "title": "Visit Castolon Historic District",
+      "place": "castolon-historic-district",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The collection of buildings at Castolon is a remnant of Big Bend’s pioneer and military history, where the cultures of Mexico and the United States met. Explore Castolon’s past through the historical buildings and exhibits.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/castolon-historic-district.htm"
+      }
+    },
+    {
+      "id": "homer-wilson-ranch-overlook",
+      "title": "Visit Homer Wilson Ranch Overlook",
+      "place": "homer-wilson-ranch-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Visit the remains of a historic ranch built on the banks of Blue Creek.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/homer-wilson-ranch-overlook.htm"
+      }
+    },
+    {
+      "id": "dugout-wells",
+      "title": "Visit Dugout Wells",
+      "place": "dugout-wells",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Dugout Wells was once known by homesteaders as the \"Cultural Center of the Big Bend\". A visit today reveals an oasis of trees, a working windmill, picnic tables, and a short 0.5 mile (0.8 km) walk along the Chihuahuan Desert Nature Trail.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/dugout-wells.htm"
+      }
+    },
+    {
+      "id": "hot-springs-historic-trail",
+      "title": "Visit Hot Springs Historic Trail",
+      "place": "hot-springs-historic-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "This 1 mile roundtrip walk passes the remains of a resort, homestead, and pictographs, eventually ending at the hot springs. One can continue hiking above the river to Daniels Ranch, a roundtrip distance of 6 miles.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/hot-springs-canyon-trailhead-hot-springs.htm"
+      }
+    },
+    {
+      "id": "panther-junction-visitor-center",
+      "title": "Visit Panther Junction Visitor Center",
+      "place": "panther-junction-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Panther Junction Visitor Center is the best place to begin your visit. Backcountry & river use permits are issued here. Entrance fees can be paid here. Exhibits provide an overview of geology & natural and cultural histories of the park. The visitor center also has a theater with a park orientation movie shown upon request.The visitor center complex includes a Big Bend Natural History Association bookstore, U.S. Post Office, and restrooms. A water faucet is available for filling personal water containers",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/bibe/planyourvisit/big-bend-visitor-centers.htm"
+      }
+    },
+    {
+      "id": "persimmon-gap-visitor-center",
+      "title": "Visit Persimmon Gap Visitor Center",
+      "place": "persimmon-gap-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Persimmon Gap Visitor Center is located in a low pass between the Santiago Mountains at the northern entrance of the park. This pass has been a travel corridor for centuries for people entering and exiting the lower Big Bend country. The visitor center offers park orientation and information. The visitor center has exhibits, bookstore, and restrooms. Entrance fees can be paid at the Persimmon Gap Visitor Center.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/bibe/planyourvisit/big-bend-visitor-centers.htm"
+      }
+    },
+    {
+      "id": "castolon-visitor-center",
+      "title": "Visit Castolon Visitor Center",
+      "place": "castolon-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Located in the Castolon Historic District, the Castolon Visitor Center is open daily during the winter months. River use permits are issued during normal business hours, and entrance fees can be paid at the Castolon Visitor Center. The Castolon Visitor Center has a Big Bend Natural History Association bookstore and nearby restrooms. The visitor center is located in the historic Garlick House, immediately behind the Magdalena House Exhibits. Stop by to meet a ranger and plan your adventure.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/bibe/planyourvisit/big-bend-visitor-centers.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-chisos-basin-trailhead",
+      "title": "Visit Chisos Basin Trailhead",
+      "halfDay": true,
+      "days": [
+        [
+          "chisos-basin-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "visit-boquillas-overlook",
+      "title": "Visit Boquillas Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "boquillas-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-fossil-discovery-exhibit",
+      "title": "Visit Fossil Discovery Exhibit",
+      "halfDay": true,
+      "days": [
+        [
+          "fossil-discovery-exhibit"
+        ]
+      ]
+    },
+    {
+      "id": "visit-castolon-historic-district",
+      "title": "Visit Castolon Historic District",
+      "halfDay": true,
+      "days": [
+        [
+          "castolon-historic-district"
+        ]
+      ]
+    },
+    {
+      "id": "visit-homer-wilson-ranch-overlook",
+      "title": "Visit Homer Wilson Ranch Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "homer-wilson-ranch-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-dugout-wells",
+      "title": "Visit Dugout Wells",
+      "halfDay": true,
+      "days": [
+        [
+          "dugout-wells"
+        ]
+      ]
+    },
+    {
+      "id": "visit-hot-springs-historic-trail",
+      "title": "Visit Hot Springs Historic Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "hot-springs-historic-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-panther-junction-visitor-center",
+      "title": "Visit Panther Junction Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "panther-junction-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-persimmon-gap-visitor-center",
+      "title": "Visit Persimmon Gap Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "persimmon-gap-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-castolon-visitor-center",
+      "title": "Visit Castolon Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "castolon-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-castolon-historic-district",
+      "title": "Visit Castolon Historic District and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "castolon-historic-district",
+          "castolon-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "chisos-basin-trailhead"
+        ],
+        [
+          "boquillas-overlook"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

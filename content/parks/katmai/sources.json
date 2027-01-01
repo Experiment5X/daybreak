@@ -1,0 +1,46 @@
+{
+  "park": "https://www.nps.gov/katm/index.htm",
+  "locations": [
+    {
+      "id": "brooks-camp",
+      "url": "https://www.nps.gov/places/brooks-camp.htm"
+    },
+    {
+      "id": "brooks-falls-platform",
+      "url": "https://www.nps.gov/places/brooks-falls-platform.htm"
+    },
+    {
+      "id": "brooks-camp-cultural-site",
+      "url": "https://www.nps.gov/places/brooks-camp-cultural-site.htm"
+    },
+    {
+      "id": "brooks-lodge",
+      "url": "https://www.nps.gov/places/brooks-lodge.htm"
+    },
+    {
+      "id": "the-riffles-platform",
+      "url": "https://www.nps.gov/places/the-riffles-platform.htm"
+    },
+    {
+      "id": "take-a-guided-tour-to-the-valley-of-ten-thousand-smokes",
+      "url": "https://www.nps.gov/thingstodo/valley-of-ten-thousand-smokes-guided-tour.htm"
+    },
+    {
+      "id": "king-salmon-visitor-center",
+      "url": "https://www.nps.gov/katm/planyourvisit/visitorcenters.htm"
+    },
+    {
+      "id": "brooks-camp-visitor-center",
+      "url": "https://www.nps.gov/katm/planyourvisit/visitorcenters.htm"
+    },
+    {
+      "id": "robert-f-griggs-visitor-center",
+      "url": "https://www.nps.gov/katm/planyourvisit/visitorcenters.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=katm",
+  "artwork": "Original generated illustration"
+}

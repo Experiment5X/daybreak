@@ -1,0 +1,50 @@
+{
+  "park": "https://www.nps.gov/thro/index.htm",
+  "locations": [
+    {
+      "id": "painted-canyon-overlook",
+      "url": "https://www.nps.gov/places/painted-canyon-overlook.htm"
+    },
+    {
+      "id": "boicourt-overlook",
+      "url": "https://www.nps.gov/places/boicourt-overlook.htm"
+    },
+    {
+      "id": "buck-hill",
+      "url": "https://www.nps.gov/places/buck-hill.htm"
+    },
+    {
+      "id": "prairie-dog-colony-pulloff",
+      "url": "https://www.nps.gov/places/prairie-dog-colony-pulloff.htm"
+    },
+    {
+      "id": "wind-canyon",
+      "url": "https://www.nps.gov/places/wind-canyon.htm"
+    },
+    {
+      "id": "river-bend-overlook",
+      "url": "https://www.nps.gov/places/river-bend-overlook.htm"
+    },
+    {
+      "id": "oxbow-overlook",
+      "url": "https://www.nps.gov/places/oxbow-overlook.htm"
+    },
+    {
+      "id": "north-unit-visitor-center",
+      "url": "http://www.nps.gov/thro/planyourvisit/visitorcenters.htm"
+    },
+    {
+      "id": "south-unit-visitor-center",
+      "url": "http://www.nps.gov/thro/planyourvisit/visitorcenters.htm"
+    },
+    {
+      "id": "painted-canyon-visitor-center",
+      "url": "http://www.nps.gov/thro/planyourvisit/visitorcenters.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=thro",
+  "artwork": "Original generated illustration"
+}

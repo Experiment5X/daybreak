@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "slug": "everglades",
+  "code": "ever",
+  "name": "Everglades",
+  "officialName": "Everglades National Park",
+  "region": "Florida · USA",
+  "timeZone": "America/New_York",
+  "locator": [
+    12,
+    -80.88200301,
+    25.37294225
+  ],
+  "heroAlt": "Illustrated sawgrass marsh with mangrove hammocks, wading birds and reflective water",
+  "locatorAlt": "Map showing Florida and the park location",
+  "overview": "Florida's Everglades protects an immense subtropical wetland of sawgrass, freshwater sloughs and mangrove forests. Search for alligators and wading birds on the Anhinga Trail, explore the waterways near Flamingo, or visit Shark Valley on a separate outing.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Anhinga Trail and another visiting Gumbo Limbo Trail. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/ever/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "anhinga-trail",
+      "name": "Anhinga Trail",
+      "note": "The famous Anhinga Trail is a self-guiding pavement and boardwalk trail winding through and over sawgrass marsh and freshwater slough.",
+      "lat": 25.382046968,
+      "lng": -80.6093541891,
+      "side": "above",
+      "icon": "anhinga-trail"
+    },
+    {
+      "id": "gumbo-limbo-trail",
+      "name": "Gumbo Limbo Trail",
+      "note": "The Gumbo-Limbo trail is a self-guided, paved trail meandering through a shaded, jungle-like hardwood hammock.",
+      "lat": 25.382164847,
+      "lng": -80.6100237963,
+      "side": "right",
+      "icon": "gumbo-limbo-trail"
+    },
+    {
+      "id": "mahogany-hammock",
+      "name": "Mahogany Hammock",
+      "note": "This self-guiding boardwalk trail meanders through a dense.",
+      "lat": 25.323568204148643,
+      "lng": -80.83195913676174,
+      "side": "below",
+      "icon": "mahogany-hammock"
+    },
+    {
+      "id": "pa-hay-okee",
+      "name": "Pa-hay-Okee",
+      "note": "This elevated wooden boardwalk leads to an overlook that offers sweeping vistas of the \"river of grass\".",
+      "lat": 25.440862619898652,
+      "lng": -80.78369398973788,
+      "side": "left",
+      "icon": "pa-hay-okee"
+    },
+    {
+      "id": "flamingo-marina",
+      "name": "Flamingo Marina",
+      "note": "The Flamingo Marina, open year-round, can accommodate boats with electric and water hookups.",
+      "lat": 25.1432742925,
+      "lng": -80.9227907315,
+      "side": "above",
+      "icon": "flamingo-marina"
+    },
+    {
+      "id": "shark-valley-observation-tower",
+      "name": "Shark Valley Observation Tower",
+      "note": "The highest elevation a visitor can reach by foot in the entire park, at 45 feet plus in elevation.",
+      "lat": 25.6560971653,
+      "lng": -80.7664166238,
+      "side": "right",
+      "icon": "shark-valley-observation-tower"
+    },
+    {
+      "id": "eco-pond",
+      "name": "Eco Pond",
+      "note": "Located on the road to the Flamingo Campground, Eco Pond has a ½ mile loop trail.",
+      "lat": 25.1387280352,
+      "lng": -80.9375882839,
+      "side": "below",
+      "icon": "eco-pond"
+    },
+    {
+      "id": "ernest-f-coe-visitor-center",
+      "name": "Ernest F. Coe Visitor Center",
+      "note": "The Ernest F. Coe Visitor Center is the visitor center closest to Homestead for Everglades National Park. It is open 365 days a year…",
+      "lat": 25.39531233008781,
+      "lng": -80.58310645939491,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "guy-bradley-visitor-center-at-flamingo",
+      "name": "Guy Bradley Visitor Center (at Flamingo)",
+      "note": "The Guy Bradley Visitor Center is open year-round and features educational displays, informational brochures, a bookstore and more.",
+      "lat": 25.140881158121363,
+      "lng": -80.92410195274584,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "shark-valley-visitor-center",
+      "name": "Shark Valley Visitor Center",
+      "note": "Shark Valley Visitor Center provides the gateway to a panoramic 15-mile loop trail and observation tower.",
+      "lat": 25.756961840891794,
+      "lng": -80.76535067809482,
+      "side": "right",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Shark Valley Parking Lot",
+      "lat": 25.7569618889,
+      "lng": -80.7653506531,
+      "capacity": null,
+      "accessible": 0,
+      "center": "Shark Valley Visitor Center"
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/ever/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "anhinga-trail",
+      "title": "Visit Anhinga Trail",
+      "place": "anhinga-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "The famous Anhinga Trail is a self-guiding pavement and boardwalk trail winding through and over sawgrass marsh and freshwater slough. A paved path leads you along the water and to a looping boardwalk, providing views into the prairie and the clear waters of the slough. You may see alligators, fish, turtles, anhingas, and many other birds, especially during the winter, when the generally lower waters of the dry season concentrate aquatic wildlife in the slough. This is one th",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/anhinga-trail.htm"
+      }
+    },
+    {
+      "id": "gumbo-limbo-trail",
+      "title": "Visit Gumbo Limbo Trail",
+      "place": "gumbo-limbo-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "The Gumbo-Limbo trail is a self-guided, paved trail meandering through a shaded, jungle-like hardwood hammock. In the hammock, hardwood trees such as oaks and gumbo limbos form a dense canopy overhead. Look for majestic royal palms, ferns, and air plants such as bromeliads. You may hear or see birds such as warblers, barred owls, or catbirds. Look closely and you may spot a liguus tree snail, the jewel of the hardwood hammock, on the bark of the trees. As the trail passes a p",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/gumbo-limbo-trail.htm"
+      }
+    },
+    {
+      "id": "mahogany-hammock",
+      "title": "Visit Mahogany Hammock",
+      "place": "mahogany-hammock",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This self-guiding boardwalk trail meanders through a dense, jungle-like hardwood \"hammock.\" Lush vegetation includes gumbo-limbo trees, air plants, and the largest living mahogany tree (Swietenia mahogani) in the United States. The trail is 0.5 miles (800 meters) roundtrip and is wheelchair accessible.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/mahogany-hammock.htm"
+      }
+    },
+    {
+      "id": "pa-hay-okee",
+      "title": "Visit Pa-hay-Okee",
+      "place": "pa-hay-okee",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This elevated wooden boardwalk leads to an overlook that offers sweeping vistas of the \"river of grass\". This raised observation platform provides close up views of dwarf cypress trees, magnolia, air plants and string lillies. The trail is 0.16 miles or 260 meters roundtrip, Wheelchair accessible.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/pa-hay-okee.htm"
+      }
+    },
+    {
+      "id": "flamingo-marina",
+      "title": "Visit Flamingo Marina",
+      "place": "flamingo-marina",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Flamingo Marina, open year-round, can accommodate boats with electric and water hookups. Marina is currently open with access to power, 30A water pedestals, pump out, showers (available for $3), fuel, and fully stocked marina store (beer, water, sunscreen, bug spray, to-go food etc.) The channel will accept a four-foot maximum draft at HIGH-TIDE. At SLACK TIDE (0 tide) the channel is approximately two feet deep.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/flamingo-marina.htm"
+      }
+    },
+    {
+      "id": "shark-valley-observation-tower",
+      "title": "Visit Shark Valley Observation Tower",
+      "place": "shark-valley-observation-tower",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The highest elevation a visitor can reach by foot in the entire park, at 45 feet plus in elevation. Panoramic views up to 20 miles of the Everglades. Open year round and 24-hours a day.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/shark-valley-observation-tower.htm"
+      }
+    },
+    {
+      "id": "eco-pond",
+      "title": "Visit Eco Pond",
+      "place": "eco-pond",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Located on the road to the Flamingo Campground, Eco Pond has a ½ mile loop trail. Wading birds, shorebirds and occasional crocodiles can often be seen at this location.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/eco-pond.htm"
+      }
+    },
+    {
+      "id": "ernest-f-coe-visitor-center",
+      "title": "Visit Ernest F. Coe Visitor Center",
+      "place": "ernest-f-coe-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Ernest F. Coe Visitor Center is the visitor center closest to Homestead for Everglades National Park. It is open 365 days a year and offers educational displays, orientation films, and informational brochures. Park Rangers are available to help plan your trip. There is a giftshop that sells souvenirs and snacks. In the summer time it is open 9AM - 5PM and in the winter it is open 8AM - 5PM.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/ever/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "guy-bradley-visitor-center-at-flamingo",
+      "title": "Visit Guy Bradley Visitor Center (at Flamingo)",
+      "place": "guy-bradley-visitor-center-at-flamingo",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Guy Bradley Visitor Center is open year-round and features educational displays, informational brochures, a bookstore and more. Campground facilities, a public boat ramp, marina store, a fish cleaning station, and hiking and canoeing trails are located near the visitor center.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/ever/planyourvisit/gbvc.htm"
+      }
+    },
+    {
+      "id": "shark-valley-visitor-center",
+      "title": "Visit Shark Valley Visitor Center",
+      "place": "shark-valley-visitor-center",
+      "area": "main",
+      "lot": "Shark Valley Parking Lot",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Shark Valley Visitor Center provides the gateway to a panoramic 15-mile loop trail and observation tower. Open year-round, 8:30 a.m. to 5:30 p.m. the visitor center also hosts exhibits, park film, and association bookstore, alongside the Shark Valley Tram Tour concessionaire. The GPS address for the visitor center is; 36000 SW 8th Street, Miami, FL 33194.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/ever/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-anhinga-trail",
+      "title": "Visit Anhinga Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "anhinga-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-gumbo-limbo-trail",
+      "title": "Visit Gumbo Limbo Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "gumbo-limbo-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-mahogany-hammock",
+      "title": "Visit Mahogany Hammock",
+      "halfDay": true,
+      "days": [
+        [
+          "mahogany-hammock"
+        ]
+      ]
+    },
+    {
+      "id": "visit-pa-hay-okee",
+      "title": "Visit Pa-hay-Okee",
+      "halfDay": true,
+      "days": [
+        [
+          "pa-hay-okee"
+        ]
+      ]
+    },
+    {
+      "id": "visit-flamingo-marina",
+      "title": "Visit Flamingo Marina",
+      "halfDay": true,
+      "days": [
+        [
+          "flamingo-marina"
+        ]
+      ]
+    },
+    {
+      "id": "visit-shark-valley-observation-tower",
+      "title": "Visit Shark Valley Observation Tower",
+      "halfDay": true,
+      "days": [
+        [
+          "shark-valley-observation-tower"
+        ]
+      ]
+    },
+    {
+      "id": "visit-eco-pond",
+      "title": "Visit Eco Pond",
+      "halfDay": true,
+      "days": [
+        [
+          "eco-pond"
+        ]
+      ]
+    },
+    {
+      "id": "visit-ernest-f-coe-visitor-center",
+      "title": "Visit Ernest F. Coe Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "ernest-f-coe-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-guy-bradley-visitor-center-at-flamingo",
+      "title": "Visit Guy Bradley Visitor Center (at Flamingo)",
+      "halfDay": true,
+      "days": [
+        [
+          "guy-bradley-visitor-center-at-flamingo"
+        ]
+      ]
+    },
+    {
+      "id": "visit-shark-valley-visitor-center",
+      "title": "Visit Shark Valley Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "shark-valley-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-flamingo-marina",
+      "title": "Visit Flamingo Marina and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "flamingo-marina",
+          "eco-pond"
+        ]
+      ]
+    },
+    {
+      "id": "day-guy-bradley-visitor-center-at-flamingo",
+      "title": "Visit Guy Bradley Visitor Center (at Flamingo) and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "guy-bradley-visitor-center-at-flamingo",
+          "flamingo-marina"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "anhinga-trail"
+        ],
+        [
+          "gumbo-limbo-trail"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

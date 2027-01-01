@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "slug": "gateway-arch",
+  "code": "jeff",
+  "name": "Gateway Arch",
+  "officialName": "Gateway Arch National Park",
+  "region": "Missouri · USA",
+  "timeZone": "America/Chicago",
+  "locator": [
+    29,
+    -90.1892508,
+    38.6258069
+  ],
+  "heroAlt": "Illustrated graceful stainless steel Gateway Arch over Mississippi riverfront",
+  "locatorAlt": "Map showing Missouri and the park location",
+  "overview": "The stainless-steel Gateway Arch rises above the Mississippi River on the St. Louis waterfront. Explore the park grounds, museum and historic Old Courthouse, or reserve a tram ride to the observation area at the top.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Gateway Arch Monument and another visiting Old Courthouse. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/jeff/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "gateway-arch-monument",
+      "name": "Gateway Arch Monument",
+      "note": "An architectural wonder, the Gateway Arch is 630 feet of gleaming stainless steel in a timeless curve against the sky.",
+      "lat": 38.624669,
+      "lng": -90.184934,
+      "side": "above",
+      "icon": "gateway-arch-monument"
+    },
+    {
+      "id": "old-courthouse",
+      "name": "Old Courthouse",
+      "note": "The Old Courthouse is the location of the first two trials the Dred Scott Case.",
+      "lat": 38.625770568847656,
+      "lng": -90.18925476074219,
+      "side": "right",
+      "icon": "old-courthouse"
+    },
+    {
+      "id": "a-view-from-the-top",
+      "name": "A View From the Top",
+      "note": "Tram Ride to the Top: Getting there is part of the adventure. Enjoy stunning views from the top of America's tallest monument.",
+      "lat": 38.6247,
+      "lng": -90.1848,
+      "side": "below",
+      "icon": "a-view-from-the-top"
+    },
+    {
+      "id": "the-riverfront",
+      "name": "The Riverfront",
+      "note": "Once the bustling heart of city, the riverfront is still a great place to observe the Mississippi River.",
+      "lat": 38.624575,
+      "lng": -90.184913,
+      "side": "left",
+      "icon": "the-riverfront"
+    },
+    {
+      "id": "north-pond",
+      "name": "North Pond",
+      "note": "A scenic and accessible spot to take in the lovely view of the north pond.",
+      "lat": 38.626167,
+      "lng": -90.186097,
+      "side": "above",
+      "icon": "north-pond"
+    },
+    {
+      "id": "eads-bridge",
+      "name": "Eads Bridge",
+      "note": "The Eads Bridge is an architectural wonder with a fascinating history.",
+      "lat": 38.6292068,
+      "lng": -90.1825743,
+      "side": "right",
+      "icon": "eads-bridge"
+    },
+    {
+      "id": "gateway-arch-visitor-center",
+      "name": "Gateway Arch Visitor Center",
+      "note": "The Gateway Arch Visitor Center, located directly under the Gateway Arch, is the central location for the journey to the top, the Arch Museum…",
+      "lat": 38.625254,
+      "lng": -90.18732,
+      "side": "below",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/jeff/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "gateway-arch-monument",
+      "title": "Visit Gateway Arch Monument",
+      "place": "gateway-arch-monument",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "An architectural wonder, the Gateway Arch is 630 feet of gleaming stainless steel in a timeless curve against the sky. Eero Saarinen won the 1947-1948 competition for a monument to memorialize Thomas Jefferson and the pioneers who went west with his Gateway Arch, a classic shape in a revolutionary material. Today, visitors can journey to the top in the unique tram system, learn about the history of St. Louis' role in westward expansion, see a film, shop and eat inside.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/gateway-arch-monument.htm"
+      }
+    },
+    {
+      "id": "old-courthouse",
+      "title": "Visit Old Courthouse",
+      "place": "old-courthouse",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Old Courthouse is the location of the first two trials the Dred Scott Case. Dred and Harriet Scott and over 300 enslaved persons sought their freedom here through the legal system.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/old-courthouse.htm"
+      }
+    },
+    {
+      "id": "a-view-from-the-top",
+      "title": "A View From the Top",
+      "place": "a-view-from-the-top",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Tram Ride to the Top: Getting there is part of the adventure. Enjoy stunning views from the top of America's tallest monument.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/a-view-from-the-top.htm"
+      }
+    },
+    {
+      "id": "the-riverfront",
+      "title": "Visit The Riverfront",
+      "place": "the-riverfront",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Once the bustling heart of city, the riverfront is still a great place to observe the Mississippi River.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/the-riverfront.htm"
+      }
+    },
+    {
+      "id": "north-pond",
+      "title": "Visit North Pond",
+      "place": "north-pond",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "A scenic and accessible spot to take in the lovely view of the north pond. Please respect the ducks and geese nesting with their young and keep your distance.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/north-pond.htm"
+      }
+    },
+    {
+      "id": "eads-bridge",
+      "title": "Visit Eads Bridge",
+      "place": "eads-bridge",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Eads Bridge is an architectural wonder with a fascinating history. Still in use serving vehicular, pedestrian and light rail traffic, it was constructed in 1874 as the first bridge across the Mississippi River below the confluence with the Missouri River and is the oldest standing bridge on the river.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/eads-bridge.htm"
+      }
+    },
+    {
+      "id": "gateway-arch-visitor-center",
+      "title": "Visit Gateway Arch Visitor Center",
+      "place": "gateway-arch-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Gateway Arch Visitor Center, located directly under the Gateway Arch, is the central location for the journey to the top, the Arch Museum, the film Monument to the Dream, the Arch Store and the Arch cafe. Enter the Visitor Center from Smith Square to the west of the Arch directly across from the Old Courthouse. The North and South legs of the Gateway Arch are exit only from the visitor center and museum.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/jeff/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-gateway-arch-monument",
+      "title": "Visit Gateway Arch Monument",
+      "halfDay": true,
+      "days": [
+        [
+          "gateway-arch-monument"
+        ]
+      ]
+    },
+    {
+      "id": "visit-old-courthouse",
+      "title": "Visit Old Courthouse",
+      "halfDay": true,
+      "days": [
+        [
+          "old-courthouse"
+        ]
+      ]
+    },
+    {
+      "id": "visit-a-view-from-the-top",
+      "title": "A View From the Top",
+      "halfDay": true,
+      "days": [
+        [
+          "a-view-from-the-top"
+        ]
+      ]
+    },
+    {
+      "id": "visit-the-riverfront",
+      "title": "Visit The Riverfront",
+      "halfDay": true,
+      "days": [
+        [
+          "the-riverfront"
+        ]
+      ]
+    },
+    {
+      "id": "visit-north-pond",
+      "title": "Visit North Pond",
+      "halfDay": true,
+      "days": [
+        [
+          "north-pond"
+        ]
+      ]
+    },
+    {
+      "id": "visit-eads-bridge",
+      "title": "Visit Eads Bridge",
+      "halfDay": true,
+      "days": [
+        [
+          "eads-bridge"
+        ]
+      ]
+    },
+    {
+      "id": "visit-gateway-arch-visitor-center",
+      "title": "Visit Gateway Arch Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "gateway-arch-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-gateway-arch-monument",
+      "title": "Visit Gateway Arch Monument and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "gateway-arch-monument",
+          "old-courthouse"
+        ]
+      ]
+    },
+    {
+      "id": "day-a-view-from-the-top",
+      "title": "A View From the Top and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "a-view-from-the-top",
+          "gateway-arch-monument"
+        ]
+      ]
+    },
+    {
+      "id": "day-the-riverfront",
+      "title": "Visit The Riverfront and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "the-riverfront",
+          "gateway-arch-monument"
+        ]
+      ]
+    },
+    {
+      "id": "day-north-pond",
+      "title": "Visit North Pond and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "north-pond",
+          "gateway-arch-monument"
+        ]
+      ]
+    },
+    {
+      "id": "day-eads-bridge",
+      "title": "Visit Eads Bridge and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "eads-bridge",
+          "gateway-arch-monument"
+        ]
+      ]
+    },
+    {
+      "id": "day-gateway-arch-visitor-center",
+      "title": "Visit Gateway Arch Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "gateway-arch-visitor-center",
+          "gateway-arch-monument"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "gateway-arch-monument"
+        ],
+        [
+          "old-courthouse"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

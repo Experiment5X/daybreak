@@ -1,0 +1,53 @@
+{
+  "park": "https://www.nps.gov/isro/index.htm",
+  "locations": [
+    {
+      "id": "rock-harbor-marina",
+      "url": "https://www.nps.gov/places/rock-harbor-marina.htm"
+    },
+    {
+      "id": "suzy-s-cave",
+      "url": "https://www.nps.gov/places/suzy-s-cave.htm"
+    },
+    {
+      "id": "rock-harbor-lighthouse",
+      "url": "https://www.nps.gov/places/rock-harbor-lighthouse.htm"
+    },
+    {
+      "id": "lookout-louise",
+      "url": "https://www.nps.gov/places/lookout-louise.htm"
+    },
+    {
+      "id": "windigo-marina",
+      "url": "https://www.nps.gov/places/windigo-marina.htm"
+    },
+    {
+      "id": "grace-creek-overlook",
+      "url": "https://www.nps.gov/places/grace-creek-overlook.htm"
+    },
+    {
+      "id": "mount-franklin",
+      "url": "https://www.nps.gov/places/mount-franklin.htm"
+    },
+    {
+      "id": "houghton-visitor-center",
+      "url": "https://www.nps.gov/isro/planyourvisit/houghton.htm"
+    },
+    {
+      "id": "rock-harbor-visitor-center",
+      "url": "https://www.nps.gov/isro/planyourvisit/rock-harbor.htm"
+    },
+    {
+      "id": "windigo-visitor-center",
+      "url": "https://www.nps.gov/isro/planyourvisit/windigo.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": {
+    "source": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+    "status": "No features returned"
+  },
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=isro",
+  "artwork": "Original generated illustration"
+}

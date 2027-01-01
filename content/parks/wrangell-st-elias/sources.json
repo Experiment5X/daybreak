@@ -1,0 +1,50 @@
+{
+  "park": "https://www.nps.gov/wrst/index.htm",
+  "locations": [
+    {
+      "id": "kennecott-mines-national-historic-landmark",
+      "url": "https://www.nps.gov/places/kennecott-mines.htm"
+    },
+    {
+      "id": "root-glacier",
+      "url": "https://www.nps.gov/places/root-glacier.htm"
+    },
+    {
+      "id": "gilahina-trestle",
+      "url": "https://www.nps.gov/places/000/gilahina-trestle.htm"
+    },
+    {
+      "id": "boreal-forest-trail",
+      "url": "https://www.nps.gov/places/boreal-forest-trail.htm"
+    },
+    {
+      "id": "kuskulana-bridge",
+      "url": "https://www.nps.gov/places/000/kuskulana-bridge.htm"
+    },
+    {
+      "id": "nabesna-road",
+      "url": "https://www.nps.gov/places/nabesna-road.htm"
+    },
+    {
+      "id": "crystalline-hills-trail",
+      "url": "https://www.nps.gov/places/crystalline-hills-trail.htm"
+    },
+    {
+      "id": "chitina-ranger-station",
+      "url": "http://www.nps.gov/wrst/planyourvisit/chitina-ranger-station.htm"
+    },
+    {
+      "id": "wrangell-st-elias-visitor-center-in-copper-center",
+      "url": "https://www.nps.gov/wrst/planyourvisit/wrangell-st-elias-visitor-center.htm"
+    },
+    {
+      "id": "slana-ranger-station",
+      "url": "http://www.nps.gov/wrst/planyourvisit/slana-ranger-station.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=wrst",
+  "artwork": "Original generated illustration"
+}

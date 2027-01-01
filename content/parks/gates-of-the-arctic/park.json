@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "slug": "gates-of-the-arctic",
+  "code": "gaar",
+  "name": "Gates of the Arctic",
+  "officialName": "Gates Of The Arctic National Park & Preserve",
+  "region": "Alaska · USA",
+  "timeZone": "America/Anchorage",
+  "locator": [
+    2,
+    -153.2917758,
+    67.75961636
+  ],
+  "heroAlt": "Illustrated Alatna River winding through broad tundra beneath Brooks Range",
+  "locatorAlt": "Map showing Alaska and the park location",
+  "overview": "The Brooks Range shelters sweeping tundra, glacial valleys and wild rivers above the Arctic Circle. There are no roads or developed trails into the park, so wilderness trips require careful preparation and arranged air access or experienced guiding.",
+  "stay": "Allow extra travel time",
+  "reason": "There are no roads into the park. Arrange permitted air or guided wilderness access with the park before attempting a visit.",
+  "notices": [
+    {
+      "title": "Plan transportation",
+      "text": "There are no roads into the park. Arrange permitted air or guided wilderness access with the park before attempting a visit. The itinerary times begin at the destination and exclude the journey into the park.",
+      "source": "https://www.nps.gov/gaar/index.htm"
+    },
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/gaar/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "anaktuvuk-pass",
+      "name": "Anaktuvuk Pass",
+      "note": "Situated inside the park’s boundaries, at the top of a 2,000 foot mountain pass, the village of Anaktuvuk Pass is a great place to…",
+      "lat": 68.1430568382,
+      "lng": -151.733640641,
+      "side": "above",
+      "icon": "anaktuvuk-pass"
+    },
+    {
+      "id": "arrigetch-peaks",
+      "name": "Arrigetch Peaks",
+      "note": "Located within Gates of the Arctic National Park.",
+      "lat": 67.3868103027344,
+      "lng": -154.194091796875,
+      "side": "right",
+      "icon": "arrigetch-peaks"
+    },
+    {
+      "id": "the-gates-of-the-arctic",
+      "name": "The Gates of the Arctic",
+      "note": "Frigid Crags and Boreal Mountain form the Gates of the Arctic.",
+      "lat": 67.84362257012322,
+      "lng": -150.88596942309928,
+      "side": "below",
+      "icon": "the-gates-of-the-arctic"
+    },
+    {
+      "id": "walker-lake",
+      "name": "Walker Lake",
+      "note": "A striking example of the geographical and biological relationship of a mountain lake at the northern limit of forest growth.",
+      "lat": 67.12138501245082,
+      "lng": -154.35682678222656,
+      "side": "left",
+      "icon": "walker-lake"
+    },
+    {
+      "id": "fairbanks-alaska-public-lands-information-center",
+      "name": "Fairbanks Alaska Public Lands Information Center",
+      "note": "Explore world-class exhibits, watch a free informative movie, and receive assistance on your trip planning needs while at the Alaska Public Lands Information Center…",
+      "lat": 64.846092,
+      "lng": -147.712711,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "bettles-ranger-station-and-visitor-center",
+      "name": "Bettles Ranger Station and Visitor Center",
+      "note": "Bettles Ranger Station is situated outside of the boundaries of Gates of the Arctic National Park & Preserve, in Bettles, Alaska.",
+      "lat": 66.91921,
+      "lng": -151.514073,
+      "side": "right",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "arctic-interagency-visitor-center",
+      "name": "Arctic Interagency Visitor Center",
+      "note": "Multi-agency visitor center located on the Dalton Highway in Coldfoot, Alaska",
+      "lat": 67.252732,
+      "lng": -150.186946,
+      "side": "below",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/gaar/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "anaktuvuk-pass",
+      "title": "Visit Anaktuvuk Pass",
+      "place": "anaktuvuk-pass",
+      "area": "anaktuvuk-pass",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "Situated inside the park’s boundaries, at the top of a 2,000 foot mountain pass, the village of Anaktuvuk Pass is a great place to start your exploration of the north central areas of Gates of the Arctic National Park and Preserve.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/anaktuvuk-pass.htm"
+      }
+    },
+    {
+      "id": "arrigetch-peaks",
+      "title": "Visit Arrigetch Peaks",
+      "place": "arrigetch-peaks",
+      "area": "arrigetch-peaks",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "Located within Gates of the Arctic National Park, the Arrigetch Peaks, meaning 'fingers of the hand extended,' have long been a landmark to the Nunamiut people of northwest Alaska.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/arrigetch-peaks.htm"
+      }
+    },
+    {
+      "id": "the-gates-of-the-arctic",
+      "title": "Visit The Gates of the Arctic",
+      "place": "the-gates-of-the-arctic",
+      "area": "the-gates-of-the-arctic",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "Frigid Crags and Boreal Mountain form the Gates of the Arctic, the iconic passage to the Gates of the Arctic National Park, as described by Robert Marshall.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/gates-of-the-arctic.htm"
+      }
+    },
+    {
+      "id": "walker-lake",
+      "title": "Visit Walker Lake",
+      "place": "walker-lake",
+      "area": "walker-lake",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "A striking example of the geographical and biological relationship of a mountain lake at the northern limit of forest growth.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/walker-lake.htm"
+      }
+    },
+    {
+      "id": "fairbanks-alaska-public-lands-information-center",
+      "title": "Visit Fairbanks Alaska Public Lands Information Center",
+      "place": "fairbanks-alaska-public-lands-information-center",
+      "area": "fairbanks-alaska-public-lands-information-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Explore world-class exhibits, watch a free informative movie, and receive assistance on your trip planning needs while at the Alaska Public Lands Information Center, located inside of the Morris Thompson Cultural & Visitors Center in Fairbanks, Alaska.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.alaskacenters.gov/visitors-centers/fairbanks"
+      }
+    },
+    {
+      "id": "bettles-ranger-station-and-visitor-center",
+      "title": "Visit Bettles Ranger Station and Visitor Center",
+      "place": "bettles-ranger-station-and-visitor-center",
+      "area": "bettles-ranger-station-and-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Bettles Ranger Station is situated outside of the boundaries of Gates of the Arctic National Park & Preserve, in Bettles, Alaska. This small ranger station and visitor center has exhibits, park-related films, interpretive programs, and trip-planning tools.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/gaar/planyourvisit/bettles.htm"
+      }
+    },
+    {
+      "id": "arctic-interagency-visitor-center",
+      "title": "Visit Arctic Interagency Visitor Center",
+      "place": "arctic-interagency-visitor-center",
+      "area": "arctic-interagency-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Multi-agency visitor center located on the Dalton Highway in Coldfoot, Alaska",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/gaar/planyourvisit/coldfoot.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-anaktuvuk-pass",
+      "title": "Visit Anaktuvuk Pass",
+      "halfDay": true,
+      "days": [
+        [
+          "anaktuvuk-pass"
+        ]
+      ]
+    },
+    {
+      "id": "visit-arrigetch-peaks",
+      "title": "Visit Arrigetch Peaks",
+      "halfDay": true,
+      "days": [
+        [
+          "arrigetch-peaks"
+        ]
+      ]
+    },
+    {
+      "id": "visit-the-gates-of-the-arctic",
+      "title": "Visit The Gates of the Arctic",
+      "halfDay": true,
+      "days": [
+        [
+          "the-gates-of-the-arctic"
+        ]
+      ]
+    },
+    {
+      "id": "visit-walker-lake",
+      "title": "Visit Walker Lake",
+      "halfDay": true,
+      "days": [
+        [
+          "walker-lake"
+        ]
+      ]
+    },
+    {
+      "id": "visit-fairbanks-alaska-public-lands-information-center",
+      "title": "Visit Fairbanks Alaska Public Lands Information Center",
+      "halfDay": true,
+      "days": [
+        [
+          "fairbanks-alaska-public-lands-information-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-bettles-ranger-station-and-visitor-center",
+      "title": "Visit Bettles Ranger Station and Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "bettles-ranger-station-and-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-arctic-interagency-visitor-center",
+      "title": "Visit Arctic Interagency Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "arctic-interagency-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "full-day-anaktuvuk-pass",
+      "title": "A day at Anaktuvuk Pass",
+      "halfDay": false,
+      "days": [
+        [
+          "anaktuvuk-pass"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "anaktuvuk-pass"
+        ],
+        [
+          "arrigetch-peaks"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

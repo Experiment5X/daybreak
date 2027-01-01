@@ -25,26 +25,28 @@ for (const slug of slugs) {
   z.object({ features: z.array(z.object({ geometry })).min(1) }).parse(
     JSON.parse(readFileSync(dir + 'boundary.geojson', 'utf8')),
   )
-  z.object({
-    features: z
-      .array(
+  const roads = z
+    .object({
+      features: z.array(
         z.object({
           properties: z.object({ minor: z.boolean(), unpaved: z.boolean() }),
           geometry: lines,
         }),
-      )
-      .min(1),
-  }).parse(JSON.parse(readFileSync(dir + 'roads.geojson', 'utf8')))
-  z.object({
-    features: z
-      .array(
+      ),
+    })
+    .parse(JSON.parse(readFileSync(dir + 'roads.geojson', 'utf8')))
+  const trails = z
+    .object({
+      features: z.array(
         z.object({
           properties: z.object({ name: z.string().min(1) }),
           geometry: lines,
         }),
-      )
-      .min(1),
-  }).parse(JSON.parse(readFileSync(dir + 'trails.geojson', 'utf8')))
+      ),
+    })
+    .parse(JSON.parse(readFileSync(dir + 'trails.geojson', 'utf8')))
+  if (!p.mapSource && (!roads.features.length || !trails.features.length))
+    throw Error(slug + ': missing road or trail features')
   writeFileSync(dir + 'locator.svg', locator(...p.locator))
   console.log(slug, p.places.length, 'places,', p.trips.length, 'trips')
 }

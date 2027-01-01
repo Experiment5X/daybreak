@@ -1,0 +1,42 @@
+{
+  "park": "https://www.nps.gov/grsa/index.htm",
+  "locations": [
+    {
+      "id": "the-dunefield",
+      "url": "https://www.nps.gov/places/the-dunefield.htm"
+    },
+    {
+      "id": "medano-creek",
+      "url": "https://www.nps.gov/places/medano-creek.htm"
+    },
+    {
+      "id": "high-dune-on-first-ridge",
+      "url": "https://www.nps.gov/places/high-dune-on-first-ridge.htm"
+    },
+    {
+      "id": "explore-the-dunes",
+      "url": "https://www.nps.gov/thingstodo/explore-the-dunes.htm"
+    },
+    {
+      "id": "sandboarding-and-sand-sledding",
+      "url": "https://www.nps.gov/thingstodo/sandboarding-and-sand-sledding.htm"
+    },
+    {
+      "id": "hike-montville-nature-trail-or-mosca-pass-trail",
+      "url": "https://www.nps.gov/thingstodo/hike-montville-and-mosca-pass-trails.htm"
+    },
+    {
+      "id": "great-sand-dunes-visitor-center",
+      "url": "https://www.nps.gov/grsa/planyourvisit/visitor-center.htm"
+    },
+    {
+      "id": "entrance-station",
+      "url": "https://www.nps.gov/grsa/planyourvisit/fees.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=grsa",
+  "artwork": "Original generated illustration"
+}

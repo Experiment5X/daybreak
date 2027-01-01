@@ -1,0 +1,42 @@
+{
+  "park": "https://www.nps.gov/shen/index.htm",
+  "locations": [
+    {
+      "id": "big-meadows-picnic-grounds",
+      "url": "https://www.nps.gov/places/000/big-meadows-picnic-grounds.htm"
+    },
+    {
+      "id": "dark-hollow-falls-trailhead",
+      "url": "https://www.nps.gov/places/000/dark-hollow-falls.htm"
+    },
+    {
+      "id": "crescent-rock-overlook",
+      "url": "https://www.nps.gov/places/000/crescent-rock-overlook.htm"
+    },
+    {
+      "id": "blackrock-summit-trailhead",
+      "url": "https://www.nps.gov/places/000/blackrock-summit.htm"
+    },
+    {
+      "id": "dickey-ridge-visitor-center",
+      "url": ""
+    },
+    {
+      "id": "bearfence-viewpoint-trailhead",
+      "url": "https://www.nps.gov/places/bearfence-viewpoint.htm"
+    },
+    {
+      "id": "fishers-gap-overlook",
+      "url": "https://www.nps.gov/places/000/fishers-gap-overlook.htm"
+    },
+    {
+      "id": "harry-f-byrd-sr-visitor-center",
+      "url": ""
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://www.openstreetmap.org/copyright",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=shen",
+  "artwork": "Original generated illustration"
+}

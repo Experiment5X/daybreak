@@ -1,4 +1,4 @@
-import { readFileSync, readdirSync } from 'node:fs'
+import { readFileSync, readdirSync, statSync } from 'node:fs'
 import { parkSchema } from '../schema.ts'
 const root = process.cwd() + '/content/parks'
 export const slugs = readdirSync(root, { withFileTypes: true })
@@ -13,6 +13,12 @@ export function park(slug: string) {
   if (!data.success) throw Error(slug + ': ' + data.error.message)
   if (data.data.slug !== slug) throw Error('Slug mismatch: ' + slug)
   return data.data
+}
+export function heroPath(slug: string) {
+  const path = '/parks/' + slug + '/hero.webp'
+  const { mtimeMs, size } = statSync(process.cwd() + '/public' + path)
+  // Request a new optimized image when the underlying illustration changes.
+  return `${path}?v=${Math.floor(mtimeMs)}-${size}`
 }
 export function catalog() {
   return slugs.map((slug) => {

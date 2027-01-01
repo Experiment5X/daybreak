@@ -1,0 +1,504 @@
+{
+  "schemaVersion": 1,
+  "slug": "cuyahoga-valley",
+  "code": "cuva",
+  "name": "Cuyahoga Valley",
+  "officialName": "Cuyahoga Valley National Park",
+  "region": "Ohio · USA",
+  "timeZone": "America/New_York",
+  "locator": [
+    39,
+    -81.57116722,
+    41.26093905
+  ],
+  "heroAlt": "Illustrated Brandywine Falls cascading down layered rocks in autumn woodland",
+  "locatorAlt": "Map showing Ohio and the park location",
+  "overview": "The Cuyahoga River winds through forests, wetlands and historic canal towns between Cleveland and Akron. Walk beside the historic Ohio & Erie Canal, view Brandywine Falls and explore the sandstone ledges and covered bridges.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Beaver Marsh Viewing Platform and another visiting Brandywine Falls Trailhead Information. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/cuva/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "beaver-marsh-viewing-platform",
+      "name": "Beaver Marsh Viewing Platform",
+      "note": "The Ohio & Erie Canal Towpath Trail becomes a boardwalk through the Beaver Marsh, immersing you in the wetlands.",
+      "lat": 41.187706,
+      "lng": -81.579677,
+      "side": "above",
+      "icon": "beaver-marsh-viewing-platform"
+    },
+    {
+      "id": "brandywine-falls-trailhead-information",
+      "name": "Brandywine Falls Trailhead Information",
+      "note": "Explore the power and beauty of the 60-foot Brandywine Falls from this location.",
+      "lat": 41.2764486903709,
+      "lng": -81.540223583655,
+      "side": "right",
+      "icon": "brandywine-falls-trailhead-information"
+    },
+    {
+      "id": "everett-covered-bridge",
+      "name": "Everett Covered Bridge",
+      "note": "An exhibit here tells the story of once common covered bridges.",
+      "lat": 41.204108,
+      "lng": -81.583488,
+      "side": "below",
+      "icon": "everett-covered-bridge"
+    },
+    {
+      "id": "ledges-overlook",
+      "name": "Ledges Overlook",
+      "note": "The Ledges Overlook provides an expansive view of the Cuyahoga Valley.",
+      "lat": 41.2204560000001,
+      "lng": -81.511829,
+      "side": "left",
+      "icon": "ledges-overlook"
+    },
+    {
+      "id": "kendall-lake-pier-and-shelter",
+      "name": "Kendall Lake Pier and Shelter",
+      "note": "The Kendall Lake Pier was built by the Civilian Conservation Corps and originally served as a swimming pier.",
+      "lat": 41.21746221138195,
+      "lng": -81.52640382692358,
+      "side": "above",
+      "icon": "kendall-lake-pier-and-shelter"
+    },
+    {
+      "id": "canal-exploration-center",
+      "name": "Canal Exploration Center",
+      "note": "Discover the Ohio & Erie Canal in the storied Canal Exploration Center that was once used as a tavern.",
+      "lat": 41.37258205,
+      "lng": -81.61302897999997,
+      "side": "right",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "boston-mill-station",
+      "name": "Boston Mill Station",
+      "note": "Boston Mill Station is a Cuyahoga Valley Scenic Railroad flag stop.",
+      "lat": 41.26166972800007,
+      "lng": -81.55979469799996,
+      "side": "below",
+      "icon": "boston-mill-station"
+    },
+    {
+      "id": "hunt-house",
+      "name": "Hunt House",
+      "note": "Hunt House offers child-friendly nature exhibits, a rest area along the Towpath Trail, and information about nearby attractions.",
+      "lat": 41.200817,
+      "lng": -81.57199000000003,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "boston-mill-visitor-center",
+      "name": "Boston Mill Visitor Center",
+      "note": "Start your visit to Cuyahoga Valley National Park at Boston Mill Visitor Center.",
+      "lat": 41.26258795,
+      "lng": -81.56030814000002,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Boston Mill Visitor Center Main Lot",
+      "lat": 41.26258795,
+      "lng": -81.56030814000002,
+      "capacity": 106,
+      "accessible": 6,
+      "center": "Boston Mill Visitor Center"
+    },
+    {
+      "name": "Brandywine Falls",
+      "lat": 41.276347,
+      "lng": -81.53929,
+      "capacity": 90,
+      "accessible": 4
+    },
+    {
+      "name": "Canal Exploration Center Lot",
+      "lat": 41.3725323,
+      "lng": -81.61413206,
+      "capacity": 92,
+      "accessible": 3,
+      "center": "Canal Exploration Center"
+    },
+    {
+      "name": "Hunt Farm Lot",
+      "lat": 41.20004635,
+      "lng": -81.5719882,
+      "capacity": 40,
+      "accessible": 2,
+      "center": "Hunt House"
+    },
+    {
+      "name": "Indigo Lake Lot",
+      "lat": 41.1940348,
+      "lng": -81.5782189,
+      "capacity": 12,
+      "accessible": 0
+    },
+    {
+      "name": "Ira Trailhead Lot",
+      "lat": 41.18425931,
+      "lng": -81.58293701,
+      "capacity": 47,
+      "accessible": 2
+    },
+    {
+      "name": "Kendall Lake Lot",
+      "lat": 41.21793419,
+      "lng": -81.52486642,
+      "capacity": 190,
+      "accessible": 5
+    },
+    {
+      "name": "Ledges Trailhead Parking",
+      "lat": 41.223414,
+      "lng": -81.51027,
+      "capacity": 233,
+      "accessible": 8
+    },
+    {
+      "name": "Lock 29 Trailhead Main Lot",
+      "lat": 41.24341,
+      "lng": -81.549593,
+      "capacity": 43,
+      "accessible": 2
+    },
+    {
+      "name": "Octagon Lot",
+      "lat": 41.22627896,
+      "lng": -81.51429853,
+      "capacity": 104,
+      "accessible": 6
+    },
+    {
+      "name": "Station Road Bridge Lot",
+      "lat": 41.317942,
+      "lng": -81.587465,
+      "capacity": 134,
+      "accessible": 6
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/cuva/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "beaver-marsh-viewing-platform",
+      "title": "Visit Beaver Marsh Viewing Platform",
+      "place": "beaver-marsh-viewing-platform",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Ohio & Erie Canal Towpath Trail becomes a boardwalk through the Beaver Marsh, immersing you in the wetlands. A viewing platform oriented towards the west has two exhibits that invite you to explore the marsh. A Superior Wetland describes the different types of wetland communities within the marsh. Reptiles and Amphibians introduces the turtles, snakes, and frogs that make the marsh their home.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/beaver-marsh-viewing-platform.htm"
+      }
+    },
+    {
+      "id": "brandywine-falls-trailhead-information",
+      "title": "Visit Brandywine Falls Trailhead Information",
+      "place": "brandywine-falls-trailhead-information",
+      "area": "main",
+      "lot": "Brandywine Falls",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Explore the power and beauty of the 60-foot Brandywine Falls from this location. Extend your visit by walking the 1.4-mile Brandywine Gorge Loop or 1.5-mile Stanford Trail. The trailhead also provides access to Summit Metro Parks’ Bike & Hike Trail.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/brandywine-falls-trailhead.htm"
+      }
+    },
+    {
+      "id": "everett-covered-bridge",
+      "title": "Visit Everett Covered Bridge",
+      "place": "everett-covered-bridge",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "An exhibit here tells the story of once common covered bridges. The Everett Covered Bridge is the last covered bridge remaining in Summit County. Through the years, covered bridges were replaced by iron bridges, much like horses were replaced by iron machines.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/everett-covered-bridge-and-wayside.htm"
+      }
+    },
+    {
+      "id": "ledges-overlook",
+      "title": "Visit Ledges Overlook",
+      "place": "ledges-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Ledges Overlook provides an expansive view of the Cuyahoga Valley. From here, visitors can appreciate how the park protects a large tract of natural open space between the cities of Akron and Cleveland. The scenery is stunning in any season.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/ledges-overlook.htm"
+      }
+    },
+    {
+      "id": "kendall-lake-pier-and-shelter",
+      "title": "Visit Kendall Lake Pier and Shelter",
+      "place": "kendall-lake-pier-and-shelter",
+      "area": "main",
+      "lot": "Kendall Lake Lot",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Kendall Lake Pier was built by the Civilian Conservation Corps and originally served as a swimming pier. Today it serves as a fishing pier, a photography point, and a place to relax and enjoy nature.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/kendall-lake-pier-and-shelter.htm"
+      }
+    },
+    {
+      "id": "canal-exploration-center",
+      "title": "Visit Canal Exploration Center",
+      "place": "canal-exploration-center",
+      "area": "main",
+      "lot": "Canal Exploration Center Lot",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Discover the Ohio & Erie Canal in the storied Canal Exploration Center that was once used as a tavern, a general store, a residence, and a park visitor center. Find out how the canal shaped the nation through in-depth, interactive Canal Era exhibits for children and adults. Restrooms at the trailhead stay open even when Canal Exploration Center is closed.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/cuva/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "boston-mill-station",
+      "title": "Visit Boston Mill Station",
+      "place": "boston-mill-station",
+      "area": "main",
+      "lot": "Boston Mill Visitor Center Main Lot",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Boston Mill Station is a Cuyahoga Valley Scenic Railroad flag stop. Passengers can get off the train to visit Boston Mill Visitor Center, the pedestrian friendly village of Boston, and nearby trails. Bicyclists, runners, hikers, and paddlers can access the train’s one-way shuttle service to create a trail-train adventure.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/boston-mill-station.htm"
+      }
+    },
+    {
+      "id": "hunt-house",
+      "title": "Visit Hunt House",
+      "place": "hunt-house",
+      "area": "main",
+      "lot": "Hunt Farm Lot",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Hunt House offers child-friendly nature exhibits, a rest area along the Towpath Trail, and information about nearby attractions.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/cuva/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "boston-mill-visitor-center",
+      "title": "Visit Boston Mill Visitor Center",
+      "place": "boston-mill-visitor-center",
+      "area": "main",
+      "lot": "Boston Mill Visitor Center Main Lot",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Start your visit to Cuyahoga Valley National Park at Boston Mill Visitor Center. Meet park staff, get questions answered, and learn about the park and places to visit. The visitor center is open daily from 9:30 am to 5 pm, March through December. January and February, hours are shortened. For the summer season, hours are extended and additional staff are available outside the visitor center to assist with trip planning, weather permitting. Restrooms stay open even when the visitor center is closed.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/cuva/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-beaver-marsh-viewing-platform",
+      "title": "Visit Beaver Marsh Viewing Platform",
+      "halfDay": true,
+      "days": [
+        [
+          "beaver-marsh-viewing-platform"
+        ]
+      ]
+    },
+    {
+      "id": "visit-brandywine-falls-trailhead-information",
+      "title": "Visit Brandywine Falls Trailhead Information",
+      "halfDay": true,
+      "days": [
+        [
+          "brandywine-falls-trailhead-information"
+        ]
+      ]
+    },
+    {
+      "id": "visit-everett-covered-bridge",
+      "title": "Visit Everett Covered Bridge",
+      "halfDay": true,
+      "days": [
+        [
+          "everett-covered-bridge"
+        ]
+      ]
+    },
+    {
+      "id": "visit-ledges-overlook",
+      "title": "Visit Ledges Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "ledges-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-kendall-lake-pier-and-shelter",
+      "title": "Visit Kendall Lake Pier and Shelter",
+      "halfDay": true,
+      "days": [
+        [
+          "kendall-lake-pier-and-shelter"
+        ]
+      ]
+    },
+    {
+      "id": "visit-canal-exploration-center",
+      "title": "Visit Canal Exploration Center",
+      "halfDay": true,
+      "days": [
+        [
+          "canal-exploration-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-boston-mill-station",
+      "title": "Visit Boston Mill Station",
+      "halfDay": true,
+      "days": [
+        [
+          "boston-mill-station"
+        ]
+      ]
+    },
+    {
+      "id": "visit-hunt-house",
+      "title": "Visit Hunt House",
+      "halfDay": true,
+      "days": [
+        [
+          "hunt-house"
+        ]
+      ]
+    },
+    {
+      "id": "visit-boston-mill-visitor-center",
+      "title": "Visit Boston Mill Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "boston-mill-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-beaver-marsh-viewing-platform",
+      "title": "Visit Beaver Marsh Viewing Platform and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "beaver-marsh-viewing-platform",
+          "everett-covered-bridge"
+        ]
+      ]
+    },
+    {
+      "id": "day-brandywine-falls-trailhead-information",
+      "title": "Visit Brandywine Falls Trailhead Information and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "brandywine-falls-trailhead-information",
+          "ledges-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-ledges-overlook",
+      "title": "Visit Ledges Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "ledges-overlook",
+          "beaver-marsh-viewing-platform"
+        ]
+      ]
+    },
+    {
+      "id": "day-kendall-lake-pier-and-shelter",
+      "title": "Visit Kendall Lake Pier and Shelter and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "kendall-lake-pier-and-shelter",
+          "beaver-marsh-viewing-platform"
+        ]
+      ]
+    },
+    {
+      "id": "day-boston-mill-station",
+      "title": "Visit Boston Mill Station and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "boston-mill-station",
+          "brandywine-falls-trailhead-information"
+        ]
+      ]
+    },
+    {
+      "id": "day-hunt-house",
+      "title": "Visit Hunt House and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "hunt-house",
+          "beaver-marsh-viewing-platform"
+        ]
+      ]
+    },
+    {
+      "id": "day-boston-mill-visitor-center",
+      "title": "Visit Boston Mill Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "boston-mill-visitor-center",
+          "brandywine-falls-trailhead-information"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "beaver-marsh-viewing-platform"
+        ],
+        [
+          "brandywine-falls-trailhead-information"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

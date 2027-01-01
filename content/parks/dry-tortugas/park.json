@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "slug": "dry-tortugas",
+  "code": "drto",
+  "name": "Dry Tortugas",
+  "officialName": "Dry Tortugas National Park",
+  "region": "Florida · USA",
+  "timeZone": "America/New_York",
+  "locator": [
+    12,
+    -82.87319,
+    24.628741
+  ],
+  "heroAlt": "Illustrated red brick Fort Jefferson on Garden Key surrounded by sea",
+  "locatorAlt": "Map showing Florida and the park location",
+  "overview": "Fort Jefferson stands on a tiny island surrounded by the clear blue waters of the Gulf of Mexico. Explore the historic brick fort and Garden Key's shoreline, and reserve boat or seaplane transportation in advance.",
+  "stay": "Allow extra travel time",
+  "reason": "Access is by ferry, seaplane or private boat. Arrange transport beforehand.",
+  "notices": [
+    {
+      "title": "Plan transportation",
+      "text": "Access is by ferry, seaplane or private boat. Arrange transport beforehand. The itinerary times begin at the destination and exclude the journey into the park.",
+      "source": "https://www.nps.gov/drto/index.htm"
+    },
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/drto/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "fort-jefferson",
+      "name": "Fort Jefferson",
+      "note": "Fort Jefferson, the largest all-masonry fort in the United States, was built between 1846 and 1875 to protect the nation's gateway to the Gulf…",
+      "lat": 24.628642662788835,
+      "lng": -82.87320618318905,
+      "side": "above",
+      "icon": "fort-jefferson"
+    },
+    {
+      "id": "garden-key",
+      "name": "Garden Key",
+      "note": "Garden Key",
+      "lat": 24.628307247596183,
+      "lng": -82.87305074492451,
+      "side": "right",
+      "icon": "garden-key"
+    },
+    {
+      "id": "garden-key-visitor-center",
+      "name": "Garden Key Visitor Center",
+      "note": "Garden Key Visitor Center is located inside Fort Jefferson. At the visitor center you will find artifacts, an informational movie, the bookstore, and souvenirs.",
+      "lat": 24.6278963565,
+      "lng": -82.8726460834,
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "w-garden-key-dinghy-beach",
+      "name": "W. Garden Key Dinghy Beach",
+      "note": "Western Dinghy Beach on Garden Key",
+      "lat": 24.6269,
+      "lng": -82.87288,
+      "side": "left",
+      "icon": "w-garden-key-dinghy-beach"
+    },
+    {
+      "id": "loggerhead-key",
+      "name": "Loggerhead Key",
+      "note": "Loggerhead Key, the largest island in the Dry Tortugas",
+      "lat": 24.630952264727966,
+      "lng": -82.92281556381094,
+      "side": "above",
+      "icon": "loggerhead-key"
+    },
+    {
+      "id": "little-africa-patch-reef",
+      "name": "Little Africa Patch Reef",
+      "note": "Little Africa Patch Reef located off the North side of Loggerhead key in the designated swim area.",
+      "lat": 24.634377003859342,
+      "lng": -82.9220246950037,
+      "side": "right",
+      "icon": "little-africa-patch-reef"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/drto/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "fort-jefferson",
+      "title": "Visit Fort Jefferson",
+      "place": "fort-jefferson",
+      "area": "fort-jefferson",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Fort Jefferson, the largest all-masonry fort in the United States, was built between 1846 and 1875 to protect the nation's gateway to the Gulf of Mexico. During the Civil War, it was used as a Federal prison primarily for Union deserters, though in 1865 three of the Lincoln conspirators were imprisoned within its walls.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/fort-jefferson.htm"
+      }
+    },
+    {
+      "id": "garden-key",
+      "title": "Visit Garden Key",
+      "place": "garden-key",
+      "area": "garden-key",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Garden Key",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/garden-key.htm"
+      }
+    },
+    {
+      "id": "garden-key-visitor-center",
+      "title": "Visit Garden Key Visitor Center",
+      "place": "garden-key-visitor-center",
+      "area": "garden-key-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Garden Key Visitor Center is located inside Fort Jefferson. At the visitor center you will find artifacts, an informational movie, the bookstore, and souvenirs.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/drto/planyourvisit/garden-key.htm"
+      }
+    },
+    {
+      "id": "w-garden-key-dinghy-beach",
+      "title": "Visit W. Garden Key Dinghy Beach",
+      "place": "w-garden-key-dinghy-beach",
+      "area": "w-garden-key-dinghy-beach",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Western Dinghy Beach on Garden Key",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/w-garden-key-dinghy-beach.htm"
+      }
+    },
+    {
+      "id": "loggerhead-key",
+      "title": "Visit Loggerhead Key",
+      "place": "loggerhead-key",
+      "area": "loggerhead-key",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Loggerhead Key, the largest island in the Dry Tortugas",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/loggerhead-key.htm"
+      }
+    },
+    {
+      "id": "little-africa-patch-reef",
+      "title": "Visit Little Africa Patch Reef",
+      "place": "little-africa-patch-reef",
+      "area": "little-africa-patch-reef",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "Little Africa Patch Reef located off the North side of Loggerhead key in the designated swim area.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/little-africa-patch-reef.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-fort-jefferson",
+      "title": "Visit Fort Jefferson",
+      "halfDay": true,
+      "days": [
+        [
+          "fort-jefferson"
+        ]
+      ]
+    },
+    {
+      "id": "visit-garden-key",
+      "title": "Visit Garden Key",
+      "halfDay": true,
+      "days": [
+        [
+          "garden-key"
+        ]
+      ]
+    },
+    {
+      "id": "visit-garden-key-visitor-center",
+      "title": "Visit Garden Key Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "garden-key-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-w-garden-key-dinghy-beach",
+      "title": "Visit W. Garden Key Dinghy Beach",
+      "halfDay": true,
+      "days": [
+        [
+          "w-garden-key-dinghy-beach"
+        ]
+      ]
+    },
+    {
+      "id": "visit-loggerhead-key",
+      "title": "Visit Loggerhead Key",
+      "halfDay": true,
+      "days": [
+        [
+          "loggerhead-key"
+        ]
+      ]
+    },
+    {
+      "id": "visit-little-africa-patch-reef",
+      "title": "Visit Little Africa Patch Reef",
+      "halfDay": true,
+      "days": [
+        [
+          "little-africa-patch-reef"
+        ]
+      ]
+    },
+    {
+      "id": "full-day-fort-jefferson",
+      "title": "A day at Fort Jefferson",
+      "halfDay": false,
+      "days": [
+        [
+          "fort-jefferson"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "fort-jefferson"
+        ],
+        [
+          "garden-key"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

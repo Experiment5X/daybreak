@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "slug": "olympic",
+  "code": "olym",
+  "name": "Olympic",
+  "officialName": "Olympic National Park",
+  "region": "Washington · USA",
+  "timeZone": "America/Los_Angeles",
+  "locator": [
+    53,
+    -123.6663848,
+    47.80392754
+  ],
+  "heroAlt": "Illustrated moss-draped old growth Hoh Rain Forest and ferns",
+  "locatorAlt": "Map showing Washington and the park location",
+  "overview": "Snowy mountains, old-growth temperate rainforest and rugged Pacific coastline share the Olympic Peninsula. Explore Hurricane Ridge, walk among moss-draped trees in the Hoh Rain Forest, or spend a separate day discovering the wild beaches.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Hall of Mosses and another visiting Hoh Rain Forest Visitor Center. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/olym/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "hall-of-mosses",
+      "name": "Hall of Mosses",
+      "note": "A particularly magical section of the trail.",
+      "lat": 47.863569,
+      "lng": -123.933065,
+      "side": "above",
+      "icon": "hall-of-mosses"
+    },
+    {
+      "id": "hoh-rain-forest-visitor-center",
+      "name": "Hoh Rain Forest Visitor Center",
+      "note": "Located in the Hoh Rain Forest.",
+      "lat": 47.86086245157094,
+      "lng": -123.93479170615859,
+      "side": "right",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "cirque-rim-overlook",
+      "name": "Cirque Rim Overlook",
+      "note": "This half-mile (0.8 km), easy, paved trail has views of Port Angeles and the Strait of Juan de Fuca.",
+      "lat": 47.970947,
+      "lng": -123.498131,
+      "side": "below",
+      "icon": "cirque-rim-overlook"
+    },
+    {
+      "id": "hurricane-ridge-visitor-contact-station",
+      "name": "Hurricane Ridge Visitor Contact Station",
+      "note": "While the historic Hurricane Ridge Day Lodge was destroyed in a fire, the small but mighty Visitor Contact Station is here to help!",
+      "lat": 47.96969053085606,
+      "lng": -123.49659562110901,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "beach-4",
+      "name": "Beach 4",
+      "note": "Scenic beach in the Kalaloch area of the Olympic Coast",
+      "lat": 47.650075,
+      "lng": -124.388751,
+      "side": "above",
+      "icon": "beach-4"
+    },
+    {
+      "id": "big-cedar-tree",
+      "name": "Big Cedar Tree",
+      "note": "Even half-fallen, the height and mass of this forest giant are incredible.",
+      "lat": 47.675041,
+      "lng": -124.392349,
+      "side": "right",
+      "icon": "big-cedar-tree"
+    },
+    {
+      "id": "ancient-groves-main-trailhead",
+      "name": "Ancient Groves Main Trailhead",
+      "note": "At just 0.6 miles (1 km), this lovely loop trail is a bit of peace just off the Sol Duc Hot Springs Road.",
+      "lat": 48.003931,
+      "lng": -123.905491,
+      "side": "below",
+      "icon": "ancient-groves-main-trailhead"
+    },
+    {
+      "id": "kalaloch-ranger-station",
+      "name": "Kalaloch Ranger Station",
+      "note": "CLOSED for the year. See you in 2027! Kalaloch Ranger Station is open daily during the summer and closed the rest of the year.…",
+      "lat": 47.602878078471015,
+      "lng": -124.36967655606401,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "quinault-rain-forest-ranger-station",
+      "name": "Quinault Rain Forest Ranger Station",
+      "note": "CLOSED for the year. See you in 2027! Quinault Rain Forest Ranger Station is open Thursdays-Mondays during the summer and closed during the rest…",
+      "lat": 47.504958647694224,
+      "lng": -123.82085380179683,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Olympic National Park Visitor Center",
+      "lat": 47.802109,
+      "lng": -123.604355,
+      "capacity": null,
+      "accessible": 0
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/olym/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "hall-of-mosses",
+      "title": "Visit Hall of Mosses",
+      "place": "hall-of-mosses",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "A particularly magical section of the trail.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/hall-of-mosses.htm"
+      }
+    },
+    {
+      "id": "hoh-rain-forest-visitor-center",
+      "title": "Visit Hoh Rain Forest Visitor Center",
+      "place": "hoh-rain-forest-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Located in the Hoh Rain Forest. The visitor center is open daily during the summer and intermittently during the winter. Educational exhibits and informational brochures available.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/olym/planyourvisit/visitorcenters.htm"
+      }
+    },
+    {
+      "id": "cirque-rim-overlook",
+      "title": "Visit Cirque Rim Overlook",
+      "place": "cirque-rim-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This half-mile (0.8 km), easy, paved trail has views of Port Angeles and the Strait of Juan de Fuca. While exploring the ridge please keep your distance from wildlife and stay on paved paths or snow to avoid damaging fragile meadows.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/cirque-rim-overlook.htm"
+      }
+    },
+    {
+      "id": "hurricane-ridge-visitor-contact-station",
+      "title": "Visit Hurricane Ridge Visitor Contact Station",
+      "place": "hurricane-ridge-visitor-contact-station",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "While the historic Hurricane Ridge Day Lodge was destroyed in a fire, the small but mighty Visitor Contact Station is here to help! While rangers are present to answer questions during open hours in summer, please be aware there is no indoor space for visitors or running water available.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/olym/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "beach-4",
+      "title": "Visit Beach 4",
+      "place": "beach-4",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Scenic beach in the Kalaloch area of the Olympic Coast",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/beach-4.htm"
+      }
+    },
+    {
+      "id": "big-cedar-tree",
+      "title": "Visit Big Cedar Tree",
+      "place": "big-cedar-tree",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Even half-fallen, the height and mass of this forest giant are incredible.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/big-cedar-tree.htm"
+      }
+    },
+    {
+      "id": "ancient-groves-main-trailhead",
+      "title": "Visit Ancient Groves Main Trailhead",
+      "place": "ancient-groves-main-trailhead",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "At just 0.6 miles (1 km), this lovely loop trail is a bit of peace just off the Sol Duc Hot Springs Road. Within moments, you are immersed in the deep green of classic Olympic Old Growth. The Olympic Peninsula lowlands, with their mild climate, deep soils and generous rainfall, grow giant trees. These old survivors record centuries of history in their massive trunks. When scientists use the term old growth, they are usually referring to Douglas-fir/western hemlock forests wi",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/ancient-groves-main-trailhead.htm"
+      }
+    },
+    {
+      "id": "kalaloch-ranger-station",
+      "title": "Visit Kalaloch Ranger Station",
+      "place": "kalaloch-ranger-station",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "CLOSED for the year. See you in 2027! Kalaloch Ranger Station is open daily during the summer and closed the rest of the year. Educational exhibits, informational brochures, a small sales area, and restrooms are available.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/olym/planyourvisit/visitorcenters.htm"
+      }
+    },
+    {
+      "id": "quinault-rain-forest-ranger-station",
+      "title": "Visit Quinault Rain Forest Ranger Station",
+      "place": "quinault-rain-forest-ranger-station",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "CLOSED for the year. See you in 2027! Quinault Rain Forest Ranger Station is open Thursdays-Mondays during the summer and closed during the rest of the year. Educational exhibits and informational brochures available.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/olym/planyourvisit/visitorcenters.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-hall-of-mosses",
+      "title": "Visit Hall of Mosses",
+      "halfDay": true,
+      "days": [
+        [
+          "hall-of-mosses"
+        ]
+      ]
+    },
+    {
+      "id": "visit-hoh-rain-forest-visitor-center",
+      "title": "Visit Hoh Rain Forest Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "hoh-rain-forest-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-cirque-rim-overlook",
+      "title": "Visit Cirque Rim Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "cirque-rim-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-hurricane-ridge-visitor-contact-station",
+      "title": "Visit Hurricane Ridge Visitor Contact Station",
+      "halfDay": true,
+      "days": [
+        [
+          "hurricane-ridge-visitor-contact-station"
+        ]
+      ]
+    },
+    {
+      "id": "visit-beach-4",
+      "title": "Visit Beach 4",
+      "halfDay": true,
+      "days": [
+        [
+          "beach-4"
+        ]
+      ]
+    },
+    {
+      "id": "visit-big-cedar-tree",
+      "title": "Visit Big Cedar Tree",
+      "halfDay": true,
+      "days": [
+        [
+          "big-cedar-tree"
+        ]
+      ]
+    },
+    {
+      "id": "visit-ancient-groves-main-trailhead",
+      "title": "Visit Ancient Groves Main Trailhead",
+      "halfDay": true,
+      "days": [
+        [
+          "ancient-groves-main-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "visit-kalaloch-ranger-station",
+      "title": "Visit Kalaloch Ranger Station",
+      "halfDay": true,
+      "days": [
+        [
+          "kalaloch-ranger-station"
+        ]
+      ]
+    },
+    {
+      "id": "visit-quinault-rain-forest-ranger-station",
+      "title": "Visit Quinault Rain Forest Ranger Station",
+      "halfDay": true,
+      "days": [
+        [
+          "quinault-rain-forest-ranger-station"
+        ]
+      ]
+    },
+    {
+      "id": "day-hall-of-mosses",
+      "title": "Visit Hall of Mosses and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "hall-of-mosses",
+          "hoh-rain-forest-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-cirque-rim-overlook",
+      "title": "Visit Cirque Rim Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "cirque-rim-overlook",
+          "hurricane-ridge-visitor-contact-station"
+        ]
+      ]
+    },
+    {
+      "id": "day-beach-4",
+      "title": "Visit Beach 4 and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "beach-4",
+          "big-cedar-tree"
+        ]
+      ]
+    },
+    {
+      "id": "day-kalaloch-ranger-station",
+      "title": "Visit Kalaloch Ranger Station and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "kalaloch-ranger-station",
+          "beach-4"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "hall-of-mosses"
+        ],
+        [
+          "hoh-rain-forest-visitor-center"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

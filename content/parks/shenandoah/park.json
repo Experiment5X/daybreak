@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "slug": "shenandoah",
+  "code": "shen",
+  "name": "Shenandoah",
+  "officialName": "Shenandoah National Park",
+  "region": "Virginia · USA",
+  "timeZone": "America/New_York",
+  "locator": [
+    51,
+    -78.46907715,
+    38.49236644
+  ],
+  "heroAlt": "Illustrated rolling Blue Ridge ridges and gold autumn trees",
+  "locatorAlt": "Map showing Virginia and the park location",
+  "overview": "The forested Blue Ridge Mountains unfold in layers of blue and green above the Virginia countryside. Follow Skyline Drive to mountain overlooks, walk through Big Meadows and explore waterfall trails and rocky viewpoints.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Big Meadows Picnic Grounds and another visiting Dark Hollow Falls Trailhead. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/shen/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "big-meadows-picnic-grounds",
+      "name": "Big Meadows Picnic Grounds",
+      "note": "Located next to the Big Meadows Campground, Big Meadows Picnic Grounds provides an open space to relax, complete with picnic tables and grills.",
+      "lat": 38.529338,
+      "lng": -78.43914,
+      "side": "above",
+      "icon": "big-meadows-picnic-grounds"
+    },
+    {
+      "id": "dark-hollow-falls-trailhead",
+      "name": "Dark Hollow Falls Trailhead",
+      "note": "Dark Hollow Falls Parking Area (mile 50.7) | Pets are not allowed on this hike.",
+      "lat": 38.519666,
+      "lng": -78.430781,
+      "side": "right",
+      "icon": "dark-hollow-falls-trailhead"
+    },
+    {
+      "id": "crescent-rock-overlook",
+      "name": "Crescent Rock Overlook",
+      "note": "Facing west, with an elevation of 3,550 ft (1,082 m), Crescent Rock Overlook has some of the best views of Hawksbill Peak, the highest…",
+      "lat": 38.562217,
+      "lng": -78.383092,
+      "side": "below",
+      "icon": "crescent-rock-overlook"
+    },
+    {
+      "id": "blackrock-summit-trailhead",
+      "name": "Blackrock Summit Trailhead",
+      "note": "Blackrock Parking Area (mile 84.4) | A short hike to a viewpoint on top of a rocky talus slope with incredible views of the…",
+      "lat": 38.223057,
+      "lng": -78.733349,
+      "side": "left",
+      "icon": "blackrock-summit-trailhead"
+    },
+    {
+      "id": "dickey-ridge-visitor-center",
+      "name": "Dickey Ridge Visitor Center",
+      "note": "Dickey Ridge Visitor Center* (mile 4.6) is located near Front Royal, Virginia, in the northern part of the Park.",
+      "lat": 38.87172417347,
+      "lng": -78.20465862785,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "bearfence-viewpoint-trailhead",
+      "name": "Bearfence Viewpoint Trailhead",
+      "note": "Bearfence Parking Area (mile 56.4) | Pets are not allowed on this hike.",
+      "lat": 38.452361,
+      "lng": -78.467018,
+      "side": "right",
+      "icon": "bearfence-viewpoint-trailhead"
+    },
+    {
+      "id": "fishers-gap-overlook",
+      "name": "Fishers Gap Overlook",
+      "note": "Facing northwest from an elevation of 3,070 ft (935 m), Fishers Gap Overlook provides a narrow window to view the Shenandoah Valley.",
+      "lat": 38.53390373853,
+      "lng": -78.42271989145,
+      "side": "below",
+      "icon": "fishers-gap-overlook"
+    },
+    {
+      "id": "harry-f-byrd-sr-visitor-center",
+      "name": "Harry F. Byrd Sr. Visitor Center",
+      "note": "Byrd Visitor Center (mile 51) is located across from Big Meadows in the center of Shenandoah National Park.",
+      "lat": 38.5178703,
+      "lng": -78.4368108,
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/shen/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "big-meadows-picnic-grounds",
+      "title": "Visit Big Meadows Picnic Grounds",
+      "place": "big-meadows-picnic-grounds",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Located next to the Big Meadows Campground, Big Meadows Picnic Grounds provides an open space to relax, complete with picnic tables and grills.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/big-meadows-picnic-grounds.htm"
+      }
+    },
+    {
+      "id": "dark-hollow-falls-trailhead",
+      "title": "Visit Dark Hollow Falls Trailhead",
+      "place": "dark-hollow-falls-trailhead",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Dark Hollow Falls Parking Area (mile 50.7) | Pets are not allowed on this hike. This hike follows a stream to a beautiful waterfall, and is one of the Park’s most traveled trails. The trail is short, but very steep and rocky and the return hike is challenging!",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/dark-hollow-falls.htm"
+      }
+    },
+    {
+      "id": "crescent-rock-overlook",
+      "title": "Visit Crescent Rock Overlook",
+      "place": "crescent-rock-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Facing west, with an elevation of 3,550 ft (1,082 m), Crescent Rock Overlook has some of the best views of Hawksbill Peak, the highest peak in Shenandoah, at 4,050 ft (1,234 m). An informational sign located at the overlook shares information about the establishment of Shenandoah National Park and the resettlement of former residents of the land.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/crescent-rock-overlook.htm"
+      }
+    },
+    {
+      "id": "blackrock-summit-trailhead",
+      "title": "Visit Blackrock Summit Trailhead",
+      "place": "blackrock-summit-trailhead",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Blackrock Parking Area (mile 84.4) | A short hike to a viewpoint on top of a rocky talus slope with incredible views of the Shenandoah Valley, Massanutten Mountain, and beyond. This hike is also a designated TRACK Trail, featuring a self-guided brochure designed for kids.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/blackrock-summit.htm"
+      }
+    },
+    {
+      "id": "dickey-ridge-visitor-center",
+      "title": "Visit Dickey Ridge Visitor Center",
+      "place": "dickey-ridge-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Dickey Ridge Visitor Center* (mile 4.6) is located near Front Royal, Virginia, in the northern part of the Park. It's the ideal place for visitors entering through the Front Royal Entrance Station to find restrooms, information, a bookstore, publications, and maps. *Closed when Skyline Drive is closed for severe weather. Right across Skyline Drive from the visitor center you will find the popular Fox Hollow Trail trailhead.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/shen/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "bearfence-viewpoint-trailhead",
+      "title": "Visit Bearfence Viewpoint Trailhead",
+      "place": "bearfence-viewpoint-trailhead",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Bearfence Parking Area (mile 56.4) | Pets are not allowed on this hike. This route takes you to a 180-degree view of the Shenandoah Valley without a rock scramble.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/bearfence-viewpoint.htm"
+      }
+    },
+    {
+      "id": "fishers-gap-overlook",
+      "title": "Visit Fishers Gap Overlook",
+      "place": "fishers-gap-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Facing northwest from an elevation of 3,070 ft (935 m), Fishers Gap Overlook provides a narrow window to view the Shenandoah Valley.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/fishers-gap-overlook.htm"
+      }
+    },
+    {
+      "id": "harry-f-byrd-sr-visitor-center",
+      "title": "Visit Harry F. Byrd Sr. Visitor Center",
+      "place": "harry-f-byrd-sr-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Byrd Visitor Center (mile 51) is located across from Big Meadows in the center of Shenandoah National Park. Available facilities include: restrooms, information desk, ranger programs, bookstore, publications, maps, and first aid. Within close proximity to countless activities and hikes, it's a great place to start your next trip!",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/shen/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-big-meadows-picnic-grounds",
+      "title": "Visit Big Meadows Picnic Grounds",
+      "halfDay": true,
+      "days": [
+        [
+          "big-meadows-picnic-grounds"
+        ]
+      ]
+    },
+    {
+      "id": "visit-dark-hollow-falls-trailhead",
+      "title": "Visit Dark Hollow Falls Trailhead",
+      "halfDay": true,
+      "days": [
+        [
+          "dark-hollow-falls-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "visit-crescent-rock-overlook",
+      "title": "Visit Crescent Rock Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "crescent-rock-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-blackrock-summit-trailhead",
+      "title": "Visit Blackrock Summit Trailhead",
+      "halfDay": true,
+      "days": [
+        [
+          "blackrock-summit-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "visit-dickey-ridge-visitor-center",
+      "title": "Visit Dickey Ridge Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "dickey-ridge-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-bearfence-viewpoint-trailhead",
+      "title": "Visit Bearfence Viewpoint Trailhead",
+      "halfDay": true,
+      "days": [
+        [
+          "bearfence-viewpoint-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "visit-fishers-gap-overlook",
+      "title": "Visit Fishers Gap Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "fishers-gap-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-harry-f-byrd-sr-visitor-center",
+      "title": "Visit Harry F. Byrd Sr. Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "harry-f-byrd-sr-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-big-meadows-picnic-grounds",
+      "title": "Visit Big Meadows Picnic Grounds and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "big-meadows-picnic-grounds",
+          "dark-hollow-falls-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "day-crescent-rock-overlook",
+      "title": "Visit Crescent Rock Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "crescent-rock-overlook",
+          "big-meadows-picnic-grounds"
+        ]
+      ]
+    },
+    {
+      "id": "day-bearfence-viewpoint-trailhead",
+      "title": "Visit Bearfence Viewpoint Trailhead and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "bearfence-viewpoint-trailhead",
+          "harry-f-byrd-sr-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-fishers-gap-overlook",
+      "title": "Visit Fishers Gap Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "fishers-gap-overlook",
+          "big-meadows-picnic-grounds"
+        ]
+      ]
+    },
+    {
+      "id": "day-harry-f-byrd-sr-visitor-center",
+      "title": "Visit Harry F. Byrd Sr. Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "harry-f-byrd-sr-visitor-center",
+          "big-meadows-picnic-grounds"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "big-meadows-picnic-grounds"
+        ],
+        [
+          "dark-hollow-falls-trailhead"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

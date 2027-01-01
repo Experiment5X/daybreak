@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "slug": "wind-cave",
+  "code": "wica",
+  "name": "Wind Cave",
+  "officialName": "Wind Cave National Park",
+  "region": "South Dakota · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    46,
+    -103.4394709,
+    43.58012365
+  ],
+  "heroAlt": "Illustrated intricate honeycomb calcite boxwork patterned cave ceiling",
+  "locatorAlt": "Map showing South Dakota and the park location",
+  "overview": "Beneath the South Dakota prairie lies a maze of caves known for their rare calcite boxwork formations. Explore the grassland and pine forests above ground, and reserve a ranger-led cave tour to see the underground passages.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Prairie Vista Nature Trail and another visiting Rankin Ridge Nature Trail. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/wica/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "prairie-vista-nature-trail",
+      "name": "Prairie Vista Nature Trail",
+      "note": "The Prairie Vista Nature Trail is an easy 1 mi (1.6 km) stroll that begins behind the visitor center.",
+      "lat": 43.55780593000003,
+      "lng": -103.47925215699996,
+      "side": "above",
+      "icon": "prairie-vista-nature-trail"
+    },
+    {
+      "id": "rankin-ridge-nature-trail",
+      "name": "Rankin Ridge Nature Trail",
+      "note": "This short but beautiful, 1 mile (1.6 km) hike, meanders through ponderosa trees and up to the highest point in the park.",
+      "lat": 43.62285999900007,
+      "lng": -103.48586156299996,
+      "side": "right",
+      "icon": "rankin-ridge-nature-trail"
+    },
+    {
+      "id": "wind-cave-canyon-trail",
+      "name": "Wind Cave Canyon Trail",
+      "note": "Wind Cave Canyon trail is an easy.",
+      "lat": 43.55461988300004,
+      "lng": -103.46675422799996,
+      "side": "below",
+      "icon": "wind-cave-canyon-trail"
+    },
+    {
+      "id": "elk-mountain-nature-trail",
+      "name": "Elk Mountain Nature Trail",
+      "note": "The grassland and forest meet on this peaceful, 1 mile (1.6 km), pet friendly, trail around the campground.",
+      "lat": 43.56563001100005,
+      "lng": -103.49493660899998,
+      "side": "left",
+      "icon": "elk-mountain-nature-trail"
+    },
+    {
+      "id": "wind-cave-visitor-center",
+      "name": "Wind Cave Visitor Center",
+      "note": "The visitor center is open daily except for Thanksgiving, Christmas, and New Year's Days. All cave tours are ranger-led and leave from the visitor center.",
+      "lat": 43.55656453579452,
+      "lng": -103.47830608593824,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "lookout-point-trail",
+      "name": "Lookout Point Trail",
+      "note": "Lookout Point trail is a popular, moderately difficult trail that follows the rolling hills of the prairie across Lookout Point to Beaver Creek.",
+      "lat": 43.581423623,
+      "lng": -103.483766847,
+      "side": "right",
+      "icon": "lookout-point-trail"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/wica/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "prairie-vista-nature-trail",
+      "title": "Visit Prairie Vista Nature Trail",
+      "place": "prairie-vista-nature-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "The Prairie Vista Nature Trail is an easy 1 mi (1.6 km) stroll that begins behind the visitor center. The trail passes the cave's natural entrance, and then meanders through the prairie grassland where there are waysides to read and learn. This trail can also be accessed from the picnic area about 0.15 of a mile from the visitor center. Leashed pets are permitted on this trail. Pets on Trail Pets must be leashed. Please clean up after your pet. Do not leave your pet in the car for any length of time. Trail Safety Hiking off trail is permitted. Watch out for wildlife. Bison and other wildlife…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/prairie-vista-nature-trail.htm"
+      }
+    },
+    {
+      "id": "rankin-ridge-nature-trail",
+      "title": "Visit Rankin Ridge Nature Trail",
+      "place": "rankin-ridge-nature-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "This short but beautiful, 1 mile (1.6 km) hike, meanders through ponderosa trees and up to the highest point in the park. On clear days, you can see Badlands National Park and Buffalo Gap in the distance. While hiking, follow along with a self-guided tour, which can be found in the NPS app. Climbing up the historic fire tower is not permitted. No pets are permitted on this trail. Trail Safety Hiking off trail is permitted. Watch out for wildlife. Bison and other wildlife are dangerous and unpredictable. Do not approach. Carry and drink plenty of water. There is no drinking water available on…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/rankin-ridge-nature-trail.htm"
+      }
+    },
+    {
+      "id": "wind-cave-canyon-trail",
+      "title": "Visit Wind Cave Canyon Trail",
+      "place": "wind-cave-canyon-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Wind Cave Canyon trail is an easy, 3.6 mi (5.7 km) round-trip, hike.This trail follows an old road down Wind Cave Canyon to the park boundary. Limestone cliffs provide nesting areas for cliff swallows, canyon wrens, and great horned owls. Look for Red-headed and Lewis's woodpeckers among the snap trees of forested hillsides. Trail Safety Hiking off trail is permitted. Watch out for wildlife. Bison and other wildlife are dangerous and unpredictable. Do not approach. Carry and drink plenty of water. There is no drinking water on this trail. Check the weather forecast before you hike. Bring…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/wind-cave-canyon-trail.htm"
+      }
+    },
+    {
+      "id": "elk-mountain-nature-trail",
+      "title": "Visit Elk Mountain Nature Trail",
+      "place": "elk-mountain-nature-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "The grassland and forest meet on this peaceful, 1 mile (1.6 km), pet friendly, trail around the campground. While hiking, follow along with the self-guided tour for this trail in the app. Pets on Trail Pets must be leashed at all times. Please clean up after your pet. Do not leave your pet in the car for any length of time. Trail Safety Hiking off trail is permitted. Watch out for wildlife. Bison and other wildlife are dangerous and unpredictable. Do not approach. Carry and drink plenty of water. There is no drinking water on this trail. Check the weather forecast before you hike. Bring extra…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/elk-mountain-nature-trail.htm"
+      }
+    },
+    {
+      "id": "wind-cave-visitor-center",
+      "title": "Visit Wind Cave Visitor Center",
+      "place": "wind-cave-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The visitor center is open daily except for Thanksgiving, Christmas, and New Year's Days. All cave tours are ranger-led and leave from the visitor center.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/wica/planyourvisit/placestogo.htm"
+      }
+    },
+    {
+      "id": "lookout-point-trail",
+      "title": "Visit Lookout Point Trail",
+      "place": "lookout-point-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Lookout Point trail is a popular, moderately difficult trail that follows the rolling hills of the prairie across Lookout Point to Beaver Creek. A side trip up Lookout Point offers views of the American Elk Prescribed Fire from 2010. This trail can be combined with a section of the Highland Creek and Centennial trails to create a 4.5 mi (7.2 km) loop. Hiking Safety Hiking off trail is permitted. Watch out for wildlife. Bison and other wildlife are dangerous and unpredictable. Do not approach. Carry and drink plenty of water. There is no drinking water on this trail. Check the weather forecast…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/lookout-point-trail.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-prairie-vista-nature-trail",
+      "title": "Visit Prairie Vista Nature Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "prairie-vista-nature-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-rankin-ridge-nature-trail",
+      "title": "Visit Rankin Ridge Nature Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "rankin-ridge-nature-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-wind-cave-canyon-trail",
+      "title": "Visit Wind Cave Canyon Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "wind-cave-canyon-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-elk-mountain-nature-trail",
+      "title": "Visit Elk Mountain Nature Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "elk-mountain-nature-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-wind-cave-visitor-center",
+      "title": "Visit Wind Cave Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "wind-cave-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-lookout-point-trail",
+      "title": "Visit Lookout Point Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "lookout-point-trail"
+        ]
+      ]
+    },
+    {
+      "id": "full-day-prairie-vista-nature-trail",
+      "title": "A day at Prairie Vista Nature Trail",
+      "halfDay": false,
+      "days": [
+        [
+          "prairie-vista-nature-trail"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "prairie-vista-nature-trail"
+        ],
+        [
+          "rankin-ridge-nature-trail"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

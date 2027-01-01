@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "slug": "black-canyon-of-the-gunnison",
+  "code": "blca",
+  "name": "Black Canyon of the Gunnison",
+  "officialName": "Black Canyon Of The Gunnison National Park",
+  "region": "Colorado · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    8,
+    -107.7242756,
+    38.57779869
+  ],
+  "heroAlt": "Illustrated deep steep black metamorphic canyon and striped Painted Wall with Gunnison River",
+  "locatorAlt": "Map showing Colorado and the park location",
+  "overview": "The Gunnison River cut this narrow, exceptionally deep canyon through ancient dark rock. Visit South Rim overlooks for dramatic views of the Painted Wall and the river far below, or explore the quieter North Rim on a separate outing.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Gunnison Point Overlook and another visiting Chasm View Overlook. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/blca/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "gunnison-point-overlook",
+      "name": "Gunnison Point Overlook",
+      "note": "The South Rim Visitor Center is at Gunnison Point.",
+      "lat": 38.5553698629405,
+      "lng": -107.688203710802,
+      "side": "above",
+      "icon": "gunnison-point-overlook"
+    },
+    {
+      "id": "chasm-view-overlook",
+      "name": "Chasm View Overlook",
+      "note": "The short walk to the overlook is on an unpaved trail.",
+      "lat": 38.5814551679,
+      "lng": -107.714327987,
+      "side": "right",
+      "icon": "chasm-view-overlook"
+    },
+    {
+      "id": "painted-wall-overlook",
+      "name": "Painted Wall Overlook",
+      "note": "This overlook features the tallest cliff in Colorado, the Painted Wall.",
+      "lat": 38.5809035036,
+      "lng": -107.718208252,
+      "side": "below",
+      "icon": "painted-wall-overlook"
+    },
+    {
+      "id": "pulpit-rock-overlook",
+      "name": "Pulpit Rock Overlook",
+      "note": "The walk to the overlook is 134 yards on an unpaved trail.",
+      "lat": 38.5650304237,
+      "lng": -107.699476452,
+      "side": "left",
+      "icon": "pulpit-rock-overlook"
+    },
+    {
+      "id": "sunset-view-overlook-at-black-canyon",
+      "name": "Sunset View Overlook at Black Canyon",
+      "note": "This overlook is wheelchair accessible.",
+      "lat": 38.56861114501953,
+      "lng": -107.7330551147461,
+      "side": "above",
+      "icon": "sunset-view-overlook-at-black-canyon"
+    },
+    {
+      "id": "tomichi-overlook",
+      "name": "Tomichi Overlook",
+      "note": "Tomichi Overlook is the first overlook on the South Rim Drive.",
+      "lat": 38.5505606773,
+      "lng": -107.686705419,
+      "side": "right",
+      "icon": "tomichi-overlook"
+    },
+    {
+      "id": "south-rim-visitor-center",
+      "name": "South Rim Visitor Center",
+      "note": "This visitor center has exhibits, information, book and map sales, water (available seasonally), vault toilets, and hiking trailheads.",
+      "lat": 38.55499145224056,
+      "lng": -107.68658383354136,
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "north-rim-ranger-station",
+      "name": "North Rim Ranger Station",
+      "note": "The North Rim Ranger Station is open intermittently in summer and closed in winter.",
+      "lat": 38.5870302793,
+      "lng": -107.704837085,
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/blca/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "gunnison-point-overlook",
+      "title": "Visit Gunnison Point Overlook",
+      "place": "gunnison-point-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The South Rim Visitor Center is at Gunnison Point. A short walk will take you to the overlooks. From here the Rim Rock Trail heads to the South Rim Campground, and the Oak Flat Trail takes you on a loop below the canyon rim. The short walk to the overlook is on an unpaved trail.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/overlook_gunnisonpoint.htm"
+      }
+    },
+    {
+      "id": "chasm-view-overlook",
+      "title": "Visit Chasm View Overlook",
+      "place": "chasm-view-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The short walk to the overlook is on an unpaved trail.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/overlook_chasmviewsouth.htm"
+      }
+    },
+    {
+      "id": "painted-wall-overlook",
+      "title": "Visit Painted Wall Overlook",
+      "place": "painted-wall-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This overlook features the tallest cliff in Colorado, the Painted Wall. From river to rim, the Painted Wall is 2,250 feet tall. The walk to the overlook is 200 yards on an unpaved trail.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/overlook_paintedwall.htm"
+      }
+    },
+    {
+      "id": "pulpit-rock-overlook",
+      "title": "Visit Pulpit Rock Overlook",
+      "place": "pulpit-rock-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The walk to the overlook is 134 yards on an unpaved trail.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/overlook_pulpitrock.htm"
+      }
+    },
+    {
+      "id": "sunset-view-overlook-at-black-canyon",
+      "title": "Visit Sunset View Overlook at Black Canyon",
+      "place": "sunset-view-overlook-at-black-canyon",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This overlook is wheelchair accessible.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/overlook_sunsetview.htm"
+      }
+    },
+    {
+      "id": "tomichi-overlook",
+      "title": "Visit Tomichi Overlook",
+      "place": "tomichi-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Tomichi Overlook is the first overlook on the South Rim Drive. The Rim Rock Trail passes under the overlook, connecting the South Rim Campground to the Visitor Center. This overlook is wheelchair accessible.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/overlook_tomichi.htm"
+      }
+    },
+    {
+      "id": "south-rim-visitor-center",
+      "title": "Visit South Rim Visitor Center",
+      "place": "south-rim-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "This visitor center has exhibits, information, book and map sales, water (available seasonally), vault toilets, and hiking trailheads. It is open year-round with the exception of Thanksgiving Day, Christmas holiday, and New Year's Day.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/blca/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "north-rim-ranger-station",
+      "title": "Visit North Rim Ranger Station",
+      "place": "north-rim-ranger-station",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The North Rim Ranger Station is open intermittently in summer and closed in winter. In the summer, maps and information are available on the ranger station porch. A self-registration kiosk for wilderness permits is located outside.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/blca/planyourvisit/northrim.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-gunnison-point-overlook",
+      "title": "Visit Gunnison Point Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "gunnison-point-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-chasm-view-overlook",
+      "title": "Visit Chasm View Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "chasm-view-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-painted-wall-overlook",
+      "title": "Visit Painted Wall Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "painted-wall-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-pulpit-rock-overlook",
+      "title": "Visit Pulpit Rock Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "pulpit-rock-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-sunset-view-overlook-at-black-canyon",
+      "title": "Visit Sunset View Overlook at Black Canyon",
+      "halfDay": true,
+      "days": [
+        [
+          "sunset-view-overlook-at-black-canyon"
+        ]
+      ]
+    },
+    {
+      "id": "visit-tomichi-overlook",
+      "title": "Visit Tomichi Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "tomichi-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-south-rim-visitor-center",
+      "title": "Visit South Rim Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "south-rim-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-north-rim-ranger-station",
+      "title": "Visit North Rim Ranger Station",
+      "halfDay": true,
+      "days": [
+        [
+          "north-rim-ranger-station"
+        ]
+      ]
+    },
+    {
+      "id": "day-gunnison-point-overlook",
+      "title": "Visit Gunnison Point Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "gunnison-point-overlook",
+          "chasm-view-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-painted-wall-overlook",
+      "title": "Visit Painted Wall Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "painted-wall-overlook",
+          "gunnison-point-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-pulpit-rock-overlook",
+      "title": "Visit Pulpit Rock Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "pulpit-rock-overlook",
+          "gunnison-point-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-sunset-view-overlook-at-black-canyon",
+      "title": "Visit Sunset View Overlook at Black Canyon and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "sunset-view-overlook-at-black-canyon",
+          "gunnison-point-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-tomichi-overlook",
+      "title": "Visit Tomichi Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "tomichi-overlook",
+          "gunnison-point-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-south-rim-visitor-center",
+      "title": "Visit South Rim Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "south-rim-visitor-center",
+          "gunnison-point-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-north-rim-ranger-station",
+      "title": "Visit North Rim Ranger Station and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "north-rim-ranger-station",
+          "gunnison-point-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "gunnison-point-overlook"
+        ],
+        [
+          "chasm-view-overlook"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

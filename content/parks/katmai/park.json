@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "slug": "katmai",
+  "code": "katm",
+  "name": "Katmai",
+  "officialName": "Katmai National Park & Preserve",
+  "region": "Alaska · USA",
+  "timeZone": "America/Anchorage",
+  "locator": [
+    2,
+    -155.0126574,
+    58.62235668
+  ],
+  "heroAlt": "Illustrated Alaskan brown bears fishing at Brooks Falls, conifers and volcanic peaks",
+  "locatorAlt": "Map showing Alaska and the park location",
+  "overview": "Volcanoes, wild rivers and salmon runs sustain one of Alaska's remarkable brown bear populations. At Brooks Camp, visit the designated bear-viewing platforms, or arrange a guided outing into the volcanic Valley of Ten Thousand Smokes.",
+  "stay": "Allow extra travel time",
+  "reason": "Most destinations require air or boat transportation. Check bear viewing requirements and reserve transportation.",
+  "notices": [
+    {
+      "title": "Plan transportation",
+      "text": "Most destinations require air or boat transportation. Check bear viewing requirements and reserve transportation. The itinerary times begin at the destination and exclude the journey into the park.",
+      "source": "https://www.nps.gov/katm/index.htm"
+    },
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/katm/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "brooks-camp",
+      "name": "Brooks Camp",
+      "note": "Brooks Camp is the most developed and most visited area of Katmai National Park.",
+      "lat": 58.561494320147325,
+      "lng": -155.7866290175766,
+      "side": "above",
+      "icon": "brooks-camp"
+    },
+    {
+      "id": "brooks-falls-platform",
+      "name": "Brooks Falls Platform",
+      "note": "The Brooks Falls Platform is a prime location for bear viewing.",
+      "lat": 58.554856,
+      "lng": -155.791763,
+      "side": "right",
+      "icon": "brooks-falls-platform"
+    },
+    {
+      "id": "brooks-camp-cultural-site",
+      "name": "Brooks Camp Cultural Site",
+      "note": "Katmai’s landscape has been home to people for thousands of years.",
+      "lat": 58.556069261,
+      "lng": -155.783741057,
+      "side": "below",
+      "icon": "brooks-camp-cultural-site"
+    },
+    {
+      "id": "brooks-lodge",
+      "name": "Brooks Lodge",
+      "note": "Brooks Lodge is the only lodge within the Brooks Camp area. It is run by Katmailand and offers a variety of services and amenities.",
+      "lat": 58.5554538742,
+      "lng": -155.778210983,
+      "side": "left",
+      "icon": "brooks-lodge"
+    },
+    {
+      "id": "the-riffles-platform",
+      "name": "The Riffles Platform",
+      "note": "The Riffles Platform is one of several elevated platforms in the Brooks Camp area for bear viewing. It is located just downstream from Brooks Falls.",
+      "lat": 58.554055,
+      "lng": -155.790787,
+      "side": "above",
+      "icon": "the-riffles-platform"
+    },
+    {
+      "id": "take-a-guided-tour-to-the-valley-of-ten-thousand-smokes",
+      "name": "Take a Guided Tour to the Valley of Ten Thousand Smokes",
+      "note": "Join a ranger-guided tour to the Valley of Ten Thousand Smokes.",
+      "lat": 58.3874999779595,
+      "lng": -155.44988532719896,
+      "side": "right",
+      "icon": "take-a-guided-tour-to-the-valley-of-ten-thousand-smokes"
+    },
+    {
+      "id": "king-salmon-visitor-center",
+      "name": "King Salmon Visitor Center",
+      "note": "Located next door to the King Salmon Airport.",
+      "lat": 58.682832130142586,
+      "lng": -156.66850733522955,
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "brooks-camp-visitor-center",
+      "name": "Brooks Camp Visitor Center",
+      "note": "The Brooks Camp Visitor Center, open June 1 – September 29, is the point of entry for all visitors to Brooks Camp.",
+      "lat": 58.5561368671,
+      "lng": -155.778221157,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "robert-f-griggs-visitor-center",
+      "name": "Robert F. Griggs Visitor Center",
+      "note": "The Robert F. Griggs Visitor Center overlooks the famous Valley of Ten Thousand Smokes and is the starting point of the Ukak Falls Trail.…",
+      "lat": 58.36864,
+      "lng": -155.382878,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Lake Camp Boat Access",
+      "lat": 58.672983,
+      "lng": -156.45898,
+      "capacity": null,
+      "accessible": 0
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/katm/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "brooks-camp",
+      "title": "Visit Brooks Camp",
+      "place": "brooks-camp",
+      "area": "brooks-camp",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Brooks Camp is the most developed and most visited area of Katmai National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/brooks-camp.htm"
+      }
+    },
+    {
+      "id": "brooks-falls-platform",
+      "title": "Visit Brooks Falls Platform",
+      "place": "brooks-falls-platform",
+      "area": "brooks-falls-platform",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Brooks Falls Platform is a prime location for bear viewing. Brooks Falls creates an obstacle for salmon swimming up stream, resulting in a prime fishing location for bears.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/brooks-falls-platform.htm"
+      }
+    },
+    {
+      "id": "brooks-camp-cultural-site",
+      "title": "Visit Brooks Camp Cultural Site",
+      "place": "brooks-camp-cultural-site",
+      "area": "brooks-camp-cultural-site",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Katmai’s landscape has been home to people for thousands of years. The Brooks River area is both a National Historic Landmark and a National Register of Historic Places Archeological District. This walk follows an easy 1/4 mile trail from the visitor center to a reconstructed traditional Alutiiq/Sugpiaq home and explores the human history hidden along the river and in the forest.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/brooks-camp-cultural-site.htm"
+      }
+    },
+    {
+      "id": "brooks-lodge",
+      "title": "Visit Brooks Lodge",
+      "place": "brooks-lodge",
+      "area": "brooks-lodge",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Brooks Lodge is the only lodge within the Brooks Camp area. It is run by Katmailand and offers a variety of services and amenities.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/brooks-lodge.htm"
+      }
+    },
+    {
+      "id": "the-riffles-platform",
+      "title": "Visit The Riffles Platform",
+      "place": "the-riffles-platform",
+      "area": "the-riffles-platform",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Riffles Platform is one of several elevated platforms in the Brooks Camp area for bear viewing. It is located just downstream from Brooks Falls.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/the-riffles-platform.htm"
+      }
+    },
+    {
+      "id": "take-a-guided-tour-to-the-valley-of-ten-thousand-smokes",
+      "title": "Take a Guided Tour to the Valley of Ten Thousand Smokes",
+      "place": "take-a-guided-tour-to-the-valley-of-ten-thousand-smokes",
+      "area": "take-a-guided-tour-to-the-valley-of-ten-thousand-smokes",
+      "lot": null,
+      "minutes": 420,
+      "difficulty": "Medium",
+      "terrain": "Join a ranger-guided tour to the Valley of Ten Thousand Smokes. Experience the raw power of nature and learn about the largest volcanic eruption of the 20th century.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/valley-of-ten-thousand-smokes-guided-tour.htm"
+      }
+    },
+    {
+      "id": "king-salmon-visitor-center",
+      "title": "Visit King Salmon Visitor Center",
+      "place": "king-salmon-visitor-center",
+      "area": "king-salmon-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Located next door to the King Salmon Airport, the King Salmon Visitor Center provides information on the many federal public lands of Southwest Alaska, particularly those in the Bristol Bay area. A large collection of films is available for viewing and an Alaska Geographic bookstore sells maps, charts, videos, posters, clothing and more.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/katm/planyourvisit/visitorcenters.htm"
+      }
+    },
+    {
+      "id": "brooks-camp-visitor-center",
+      "title": "Visit Brooks Camp Visitor Center",
+      "place": "brooks-camp-visitor-center",
+      "area": "brooks-camp-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Brooks Camp Visitor Center, open June 1 – September 29, is the point of entry for all visitors to Brooks Camp. A park ranger is on duty to provide information, campground check-in, mandatory bear etiquette and safety talks, and backcountry planning. An Alaska Geographic Association (AGA) bookstore offers books, maps, and other Katmai-related items.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/katm/planyourvisit/visitorcenters.htm"
+      }
+    },
+    {
+      "id": "robert-f-griggs-visitor-center",
+      "title": "Visit Robert F. Griggs Visitor Center",
+      "place": "robert-f-griggs-visitor-center",
+      "area": "robert-f-griggs-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Robert F. Griggs Visitor Center overlooks the famous Valley of Ten Thousand Smokes and is the starting point of the Ukak Falls Trail. The posted hours are estimated because the visitor center is only open during ranger-led Valley of Ten Thousand Smokes tours.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/katm/planyourvisit/visitorcenters.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-brooks-camp",
+      "title": "Visit Brooks Camp",
+      "halfDay": true,
+      "days": [
+        [
+          "brooks-camp"
+        ]
+      ]
+    },
+    {
+      "id": "visit-brooks-falls-platform",
+      "title": "Visit Brooks Falls Platform",
+      "halfDay": true,
+      "days": [
+        [
+          "brooks-falls-platform"
+        ]
+      ]
+    },
+    {
+      "id": "visit-brooks-camp-cultural-site",
+      "title": "Visit Brooks Camp Cultural Site",
+      "halfDay": true,
+      "days": [
+        [
+          "brooks-camp-cultural-site"
+        ]
+      ]
+    },
+    {
+      "id": "visit-brooks-lodge",
+      "title": "Visit Brooks Lodge",
+      "halfDay": true,
+      "days": [
+        [
+          "brooks-lodge"
+        ]
+      ]
+    },
+    {
+      "id": "visit-the-riffles-platform",
+      "title": "Visit The Riffles Platform",
+      "halfDay": true,
+      "days": [
+        [
+          "the-riffles-platform"
+        ]
+      ]
+    },
+    {
+      "id": "visit-king-salmon-visitor-center",
+      "title": "Visit King Salmon Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "king-salmon-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-brooks-camp-visitor-center",
+      "title": "Visit Brooks Camp Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "brooks-camp-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-robert-f-griggs-visitor-center",
+      "title": "Visit Robert F. Griggs Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "robert-f-griggs-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-take-a-guided-tour-to-the-valley-of-ten-thousand-smokes",
+      "title": "Take a Guided Tour to the Valley of Ten Thousand Smokes",
+      "halfDay": false,
+      "days": [
+        [
+          "take-a-guided-tour-to-the-valley-of-ten-thousand-smokes"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "brooks-camp"
+        ],
+        [
+          "brooks-falls-platform"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

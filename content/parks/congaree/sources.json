@@ -1,0 +1,38 @@
+{
+  "park": "https://www.nps.gov/cong/index.htm",
+  "locations": [
+    {
+      "id": "start-of-the-boardwalk",
+      "url": "https://www.nps.gov/places/start-of-the-boardwalk.htm"
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-1",
+      "url": "https://www.nps.gov/places/self-guided-boardwalk-tour-congaree-stop-1.htm"
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-5",
+      "url": "https://www.nps.gov/places/congaree-self-guided-boardwalk-tour-stop-5.htm"
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-10",
+      "url": "https://www.nps.gov/places/congaree-boardwalk-tour-stop-10.htm"
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-15",
+      "url": "https://www.nps.gov/places/congaree-self-guided-boardwalk-tour-stop-15.htm"
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-20",
+      "url": "https://www.nps.gov/places/congaree-self-guided-boardwalk-tour-stop-20.htm"
+    },
+    {
+      "id": "harry-hampton-visitor-center",
+      "url": "https://www.nps.gov/cong/planyourvisit/hours.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=cong",
+  "artwork": "Original generated illustration"
+}

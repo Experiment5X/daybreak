@@ -1,0 +1,25 @@
+{
+  "park": "https://www.nps.gov/kova/index.htm",
+  "locations": [
+    {
+      "id": "great-kobuk-sand-dunes",
+      "url": "https://www.nps.gov/places/great-kobuk-sand-dunes.htm"
+    },
+    {
+      "id": "jade-mountains",
+      "url": "https://www.nps.gov/places/jade-mountains.htm"
+    },
+    {
+      "id": "northwest-arctic-heritage-center",
+      "url": "http://www.nps.gov/kova/planyourvisit/northwest-arctic-heritage-center.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": {
+    "source": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+    "status": "No features returned"
+  },
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=kova",
+  "artwork": "Original generated illustration"
+}

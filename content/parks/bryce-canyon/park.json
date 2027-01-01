@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "slug": "bryce-canyon",
+  "code": "brca",
+  "name": "Bryce Canyon",
+  "officialName": "Bryce Canyon National Park",
+  "region": "Utah · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    49,
+    -112.1826689,
+    37.58399144
+  ],
+  "heroAlt": "Illustrated orange and cream hoodoos of Bryce Amphitheater",
+  "locatorAlt": "Map showing Utah and the park location",
+  "overview": "Thousands of tall, slender orange rock spires called hoodoos fill Bryce Canyon's natural amphitheaters. Take in the views from the rim, explore the quieter Fairyland Point and follow forested trails along the plateau.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Bryce Point and another visiting Inspiration Point.. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/brca/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "bryce-point",
+      "name": "Bryce Point",
+      "note": "Perhaps the most iconic of all the Bryce Amphitheater's four major viewpoints, Bryce Point provides a soaring view of the park's most popular area.",
+      "lat": 37.6056607862,
+      "lng": -112.157509704,
+      "side": "above",
+      "icon": "bryce-point"
+    },
+    {
+      "id": "inspiration-point",
+      "name": "Inspiration Point.",
+      "note": "Along with Bryce Point, Inspiration Point provides a birds-eye view of the world's largest collection of rock spires called \"hoodoos\" found within the Bryce Amphitheater.",
+      "lat": 37.616026,
+      "lng": -112.170266,
+      "side": "right",
+      "icon": "inspiration-point"
+    },
+    {
+      "id": "fairyland-point",
+      "name": "Fairyland Point",
+      "note": "The shuttle does not provide service to Fairyland Point.",
+      "lat": 37.6492152994,
+      "lng": -112.147297589,
+      "side": "below",
+      "icon": "fairyland-point"
+    },
+    {
+      "id": "natural-bridge",
+      "name": "Natural Bridge",
+      "note": "Like some other features in the park, Natural Bridge is not what its name would suggest.",
+      "lat": 37.526549154,
+      "lng": -112.241644135,
+      "side": "left",
+      "icon": "natural-bridge"
+    },
+    {
+      "id": "mossy-cave",
+      "name": "Mossy Cave",
+      "note": "Mossy Cave trail is one of the lowest elevation hikes in the park as well as one of the only hikes that begins with…",
+      "lat": 37.6656539821,
+      "lng": -112.11015756,
+      "side": "above",
+      "icon": "mossy-cave"
+    },
+    {
+      "id": "bristlecone-loop-trailhead",
+      "name": "Bristlecone Loop Trailhead",
+      "note": "A short path through fir and pine leads to the easy 1.0 mi/1.6 km Bristlecone Loop.",
+      "lat": 37.4752770246,
+      "lng": -112.239712189,
+      "side": "right",
+      "icon": "bristlecone-loop-trailhead"
+    },
+    {
+      "id": "bryce-canyon-visitor-center",
+      "name": "Bryce Canyon Visitor Center",
+      "note": "The Bryce Canyon Visitor Center might be one of your first stops when visiting Bryce Canyon National Park.",
+      "lat": 37.6403873677938,
+      "lng": -112.169642330719,
+      "side": "below",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Agua Canyon",
+      "lat": 37.5164546582,
+      "lng": -112.26499961,
+      "capacity": 7,
+      "accessible": 0
+    },
+    {
+      "name": "Black Birch Canyon",
+      "lat": 37.5244100164,
+      "lng": -112.260448515,
+      "capacity": 11,
+      "accessible": 1
+    },
+    {
+      "name": "Bryce Point",
+      "lat": 37.6039902155,
+      "lng": -112.156660557,
+      "capacity": 49,
+      "accessible": 2
+    },
+    {
+      "name": "Fairyland Point",
+      "lat": 37.6495630581,
+      "lng": -112.147832322,
+      "capacity": 20,
+      "accessible": 2
+    },
+    {
+      "name": "Inspiration Point",
+      "lat": 37.615112083,
+      "lng": -112.170667914,
+      "capacity": 36,
+      "accessible": 2
+    },
+    {
+      "name": "Mossy Cave",
+      "lat": 37.6656539821,
+      "lng": -112.11015756,
+      "capacity": 15,
+      "accessible": 2
+    },
+    {
+      "name": "Natural Bridge",
+      "lat": 37.532111825,
+      "lng": -112.260041394,
+      "capacity": 30,
+      "accessible": 0
+    },
+    {
+      "name": "Paria Point",
+      "lat": 37.5969417385,
+      "lng": -112.169485147,
+      "capacity": 21,
+      "accessible": 2
+    },
+    {
+      "name": "Rainbow Point",
+      "lat": 37.474828492,
+      "lng": -112.240650291,
+      "capacity": 56,
+      "accessible": 4
+    },
+    {
+      "name": "Sunrise Point",
+      "lat": 37.6312658742,
+      "lng": -112.164479698,
+      "capacity": 113,
+      "accessible": 0
+    },
+    {
+      "name": "Sunset Point",
+      "lat": 37.6237410929,
+      "lng": -112.167067335,
+      "capacity": 115,
+      "accessible": 0
+    },
+    {
+      "name": "Swamp Canyon",
+      "lat": 37.5876134663,
+      "lng": -112.213369661,
+      "capacity": 11,
+      "accessible": 0
+    },
+    {
+      "name": "Visitor Center",
+      "lat": 37.6400890327,
+      "lng": -112.170354633,
+      "capacity": null,
+      "accessible": 0,
+      "center": "Bryce Canyon Visitor Center"
+    },
+    {
+      "name": "Visitor Center - Additional Parking Lot",
+      "lat": 37.6381523626,
+      "lng": -112.169468531,
+      "capacity": null,
+      "accessible": 0
+    },
+    {
+      "name": "Whiteman Trailhead",
+      "lat": 37.5649783966,
+      "lng": -112.238016528,
+      "capacity": null,
+      "accessible": 0
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/brca/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "bryce-point",
+      "title": "Visit Bryce Point",
+      "place": "bryce-point",
+      "area": "main",
+      "lot": "Bryce Point",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Perhaps the most iconic of all the Bryce Amphitheater's four major viewpoints, Bryce Point provides a soaring view of the park's most popular area. The view and the park share the same namesake, Ebenezer Bryce, who settled in the Paria Valley in 1870. Bryce was a shipbuilder who journeyed west with Brigham Young and the Mormon pioneers to assist in the construction of buildings essential to community life throughout the new land. Bryce lived here for only five years, but in t",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/bryce-point.htm"
+      }
+    },
+    {
+      "id": "inspiration-point",
+      "title": "Visit Inspiration Point.",
+      "place": "inspiration-point",
+      "area": "main",
+      "lot": "Inspiration Point",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Along with Bryce Point, Inspiration Point provides a birds-eye view of the world's largest collection of rock spires called \"hoodoos\" found within the Bryce Amphitheater.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/inspiration-point-viewpoint.htm"
+      }
+    },
+    {
+      "id": "fairyland-point",
+      "title": "Visit Fairyland Point",
+      "place": "fairyland-point",
+      "area": "main",
+      "lot": "Fairyland Point",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The shuttle does not provide service to Fairyland Point. Fairyland Point is the northernmost viewpoint along the rim of the Paunsagunt Plateau within the park. The hoodoos (irregularly eroded rock spires) that fill Fairyland Canyon are younger than those further to the south in the main Bryce Amphitheater.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/fairyland-point.htm"
+      }
+    },
+    {
+      "id": "natural-bridge",
+      "title": "Visit Natural Bridge",
+      "place": "natural-bridge",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Like some other features in the park, Natural Bridge is not what its name would suggest. Natural bridges are formed by the movement of a stream or river cutting through rock. The impressive feature seen here is instead a natural arch, or window, formed primarily by the expansion of ice in cracks deep within.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/natural-bridge.htm"
+      }
+    },
+    {
+      "id": "mossy-cave",
+      "title": "Visit Mossy Cave",
+      "place": "mossy-cave",
+      "area": "main",
+      "lot": "Mossy Cave",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Mossy Cave trail is one of the lowest elevation hikes in the park as well as one of the only hikes that begins with a climb and ends with a descent (most day hikes in the park begin with a descent and end with a climb). It is also the northernmost hike in the park, located just off of SR 12 as it winds its way through the park boundary.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/mossy-cave.htm"
+      }
+    },
+    {
+      "id": "bristlecone-loop-trailhead",
+      "title": "Visit Bristlecone Loop Trailhead",
+      "place": "bristlecone-loop-trailhead",
+      "area": "main",
+      "lot": "Rainbow Point",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "A short path through fir and pine leads to the easy 1.0 mi/1.6 km Bristlecone Loop, as well as the 8.8 mile (14.2 km) backcountry Riggs Spring Loop and 23 mile (37 km) Under-the-Rim Trail. Though the Bristlecone Loop trail only climbs 200 feet (61 m) and is rated as Easy, be sure to carry water, wear ankle-supporting footwear, and postpone your hike if lightning is expected.The Bristlecone Loop reaches elevations over 9,100 feet (2778 m). Here you will pass by bristlecone pin",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/bristlecone-loop-trailhead.htm"
+      }
+    },
+    {
+      "id": "bryce-canyon-visitor-center",
+      "title": "Visit Bryce Canyon Visitor Center",
+      "place": "bryce-canyon-visitor-center",
+      "area": "main",
+      "lot": "Visitor Center",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Bryce Canyon Visitor Center might be one of your first stops when visiting Bryce Canyon National Park. Here you can obtain driving and hiking directions beyond those available on this website, weather forecasts, a current schedule of Park Ranger guided programs, Junior Ranger booklets, and information on area services including lodging, dining and other attractions. Entrance passes cannot be purchased at the visitor center.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://shop.brycecanyon.org/"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-bryce-point",
+      "title": "Visit Bryce Point",
+      "halfDay": true,
+      "days": [
+        [
+          "bryce-point"
+        ]
+      ]
+    },
+    {
+      "id": "visit-inspiration-point",
+      "title": "Visit Inspiration Point.",
+      "halfDay": true,
+      "days": [
+        [
+          "inspiration-point"
+        ]
+      ]
+    },
+    {
+      "id": "visit-fairyland-point",
+      "title": "Visit Fairyland Point",
+      "halfDay": true,
+      "days": [
+        [
+          "fairyland-point"
+        ]
+      ]
+    },
+    {
+      "id": "visit-natural-bridge",
+      "title": "Visit Natural Bridge",
+      "halfDay": true,
+      "days": [
+        [
+          "natural-bridge"
+        ]
+      ]
+    },
+    {
+      "id": "visit-mossy-cave",
+      "title": "Visit Mossy Cave",
+      "halfDay": true,
+      "days": [
+        [
+          "mossy-cave"
+        ]
+      ]
+    },
+    {
+      "id": "visit-bristlecone-loop-trailhead",
+      "title": "Visit Bristlecone Loop Trailhead",
+      "halfDay": true,
+      "days": [
+        [
+          "bristlecone-loop-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "visit-bryce-canyon-visitor-center",
+      "title": "Visit Bryce Canyon Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "bryce-canyon-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-bryce-point",
+      "title": "Visit Bryce Point and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "bryce-point",
+          "inspiration-point"
+        ]
+      ]
+    },
+    {
+      "id": "day-fairyland-point",
+      "title": "Visit Fairyland Point and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "fairyland-point",
+          "bryce-point"
+        ]
+      ]
+    },
+    {
+      "id": "day-natural-bridge",
+      "title": "Visit Natural Bridge and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "natural-bridge",
+          "bristlecone-loop-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "day-mossy-cave",
+      "title": "Visit Mossy Cave and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "mossy-cave",
+          "bryce-point"
+        ]
+      ]
+    },
+    {
+      "id": "day-bryce-canyon-visitor-center",
+      "title": "Visit Bryce Canyon Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "bryce-canyon-visitor-center",
+          "bryce-point"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "bryce-point"
+        ],
+        [
+          "inspiration-point"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

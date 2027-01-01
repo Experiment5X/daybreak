@@ -11,7 +11,7 @@ test('home lists every park and fits its art', async ({ page }) => {
     'Plan a national park trip',
   )
   const cards = page.locator('.catalog > li:not(.next)')
-  await expect(cards).toHaveCount(14)
+  await expect(cards).toHaveCount(64)
   for (const card of await cards.all()) {
     await card.scrollIntoViewIfNeeded()
     for (const img of await card.locator('img').all())
@@ -20,7 +20,7 @@ test('home lists every park and fits its art', async ({ page }) => {
         .toBeGreaterThan(0)
   }
   expect(bytes).toBeGreaterThan(0)
-  expect(bytes).toBeLessThan(1_500_000)
+  expect(bytes).toBeLessThan(7_000_000)
   for (const width of [320, 390, 768, 1440]) {
     await page.setViewportSize({ width, height: 900 })
     expect(

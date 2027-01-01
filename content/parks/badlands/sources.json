@@ -1,0 +1,46 @@
+{
+  "park": "https://www.nps.gov/badl/index.htm",
+  "locations": [
+    {
+      "id": "big-badlands-overlook",
+      "url": "https://www.nps.gov/places/big-badlands-overlook.htm"
+    },
+    {
+      "id": "door-trailhead",
+      "url": "https://www.nps.gov/places/door-trail.htm"
+    },
+    {
+      "id": "window-trailhead",
+      "url": "https://www.nps.gov/places/window-trail.htm"
+    },
+    {
+      "id": "fossil-exhibit-trailhead",
+      "url": "https://www.nps.gov/places/fossil-exhibit-trailhead.htm"
+    },
+    {
+      "id": "panorama-point-overlook",
+      "url": "https://www.nps.gov/places/panorama-point.htm"
+    },
+    {
+      "id": "yellow-mounds-overlook",
+      "url": "https://www.nps.gov/places/yellow-mounds-overlook.htm"
+    },
+    {
+      "id": "pinnacles-overlook",
+      "url": "https://www.nps.gov/places/pinnacles-overlook.htm"
+    },
+    {
+      "id": "ben-reifel-visitor-center",
+      "url": "https://www.nps.gov/thingstodo/visit-ben-reifel.htm"
+    },
+    {
+      "id": "white-river-visitor-center",
+      "url": "https://www.nps.gov/thingstodo/white-river-vc.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=badl",
+  "artwork": "Original generated illustration"
+}

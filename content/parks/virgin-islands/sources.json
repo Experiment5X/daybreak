@@ -1,0 +1,42 @@
+{
+  "park": "https://www.nps.gov/viis/index.htm",
+  "locations": [
+    {
+      "id": "trunk-bay",
+      "url": "https://www.nps.gov/places/trunk-bay.htm"
+    },
+    {
+      "id": "cinnamon-bay-beach",
+      "url": "https://www.nps.gov/places/cinnamon-bay-beach.htm"
+    },
+    {
+      "id": "maho-beach",
+      "url": "https://www.nps.gov/places/maho-beach.htm"
+    },
+    {
+      "id": "hawksnest-beach",
+      "url": "https://www.nps.gov/places/hawksnest-beach.htm"
+    },
+    {
+      "id": "annaburg-sugar-plantation",
+      "url": "https://www.nps.gov/places/annaburg-sugar-plantation.htm"
+    },
+    {
+      "id": "francis-bay",
+      "url": "https://www.nps.gov/places/francis-bay.htm"
+    },
+    {
+      "id": "salt-pond-bay",
+      "url": "https://www.nps.gov/places/salt-pond-bay.htm"
+    },
+    {
+      "id": "cruz-bay-visitor-center",
+      "url": ""
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=viis",
+  "artwork": "Original generated illustration"
+}

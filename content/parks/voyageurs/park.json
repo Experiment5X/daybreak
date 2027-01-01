@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "slug": "voyageurs",
+  "code": "voya",
+  "name": "Voyageurs",
+  "officialName": "Voyageurs National Park",
+  "region": "Minnesota · USA",
+  "timeZone": "America/Chicago",
+  "locator": [
+    27,
+    -92.8382913,
+    48.48370609
+  ],
+  "heroAlt": "Illustrated pine-covered islands in Rainy Lake",
+  "locatorAlt": "Map showing Minnesota and the park location",
+  "overview": "A network of large interconnected lakes and forested islands forms a water-based national park in northern Minnesota. Visit lakeside areas from the mainland, or arrange a boat outing to reach places such as Kettle Falls and Ellsworth Rock Gardens.",
+  "stay": "Allow extra travel time",
+  "reason": "Many sites require boat access. Arrange the appropriate transportation and confirm water and weather conditions.",
+  "notices": [
+    {
+      "title": "Plan transportation",
+      "text": "Many sites require boat access. Arrange the appropriate transportation and confirm water and weather conditions. The itinerary times begin at the destination and exclude the journey into the park.",
+      "source": "https://www.nps.gov/voya/index.htm"
+    },
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/voya/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "rainy-lake",
+      "name": "Rainy Lake",
+      "note": "Rainy Lake is a freshwater lake that straddles the Minnesota and Canada border. Around 1/3 of Rainy Lake is located within Voyageurs National Park.",
+      "lat": 48.58913746489022,
+      "lng": -93.15710744403486,
+      "side": "above",
+      "icon": "rainy-lake"
+    },
+    {
+      "id": "kabetogama-lake",
+      "name": "Kabetogama Lake",
+      "note": "Kabetogama Lake is in northern Minnesota and is completely within the boundaries of Voyageurs National Park.",
+      "lat": 48.456044397965826,
+      "lng": -93.01067950643181,
+      "side": "right",
+      "icon": "kabetogama-lake"
+    },
+    {
+      "id": "kettle-falls-hotel",
+      "name": "Kettle Falls Hotel",
+      "note": "Kettle Falls Hotel is a historic hotel and is the only lodging within Voyageurs. Kettle Falls is only accessible by water.",
+      "lat": 48.5015194217208,
+      "lng": -92.6384900210241,
+      "side": "below",
+      "icon": "kettle-falls-hotel"
+    },
+    {
+      "id": "ellsworth-rock-gardens",
+      "name": "Ellsworth Rock Gardens",
+      "note": "Only accessible by water, Ellsworth Rock Gardens is a unique surprise to visit in Voyageurs National Park.",
+      "lat": 48.4976949985906,
+      "lng": -92.9802698650361,
+      "side": "left",
+      "icon": "ellsworth-rock-gardens"
+    },
+    {
+      "id": "grassy-bay-cliffs",
+      "name": "Grassy Bay Cliffs",
+      "note": "The sheer granite cliffs of Grassy Bay rise 125 feet above the surface of Sand Point Lake and reach one of the highest points…",
+      "lat": 48.394741353603,
+      "lng": -92.5379762845586,
+      "side": "above",
+      "icon": "grassy-bay-cliffs"
+    },
+    {
+      "id": "rainy-lake-ethnobotanical-garden",
+      "name": "Rainy Lake Ethnobotanical Garden",
+      "note": "This one-acre garden of native plants restores a site that had been overtaken by invasive plants near the Rainy Lake Visitor Center.",
+      "lat": 48.584366641120646,
+      "lng": -93.16104706376449,
+      "side": "right",
+      "icon": "rainy-lake-ethnobotanical-garden"
+    },
+    {
+      "id": "ash-river-visitor-center",
+      "name": "Ash River Visitor Center",
+      "note": "The Ash River Visitor Center is open during our summer season from late May to late September.",
+      "lat": 48.435601853333,
+      "lng": -92.85043063039052,
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "rainy-lake-visitor-center",
+      "name": "Rainy Lake Visitor Center",
+      "note": "The closest visitor center to International Falls, the Rainy Lake Visitor Center hours of operation vary with the season.",
+      "lat": 48.58470942839927,
+      "lng": -93.16114640169695,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "kabetogama-lake-visitor-center",
+      "name": "Kabetogama Lake Visitor Center",
+      "note": "Nestled along the southwest shoreline of Kabetogama Lake, the visitor center is in the small community of Kabetogama.",
+      "lat": 48.44499867851171,
+      "lng": -93.02999338665637,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/voya/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "rainy-lake",
+      "title": "Visit Rainy Lake",
+      "place": "rainy-lake",
+      "area": "rainy-lake",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "Rainy Lake is a freshwater lake that straddles the Minnesota and Canada border. Around 1/3 of Rainy Lake is located within Voyageurs National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/rainy-lake.htm"
+      }
+    },
+    {
+      "id": "kabetogama-lake",
+      "title": "Visit Kabetogama Lake",
+      "place": "kabetogama-lake",
+      "area": "kabetogama-lake",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "Kabetogama Lake is in northern Minnesota and is completely within the boundaries of Voyageurs National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/kabetogama-lake.htm"
+      }
+    },
+    {
+      "id": "kettle-falls-hotel",
+      "title": "Visit Kettle Falls Hotel",
+      "place": "kettle-falls-hotel",
+      "area": "kettle-falls-hotel",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Kettle Falls Hotel is a historic hotel and is the only lodging within Voyageurs. Kettle Falls is only accessible by water.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/kettle-falls-hotel.htm"
+      }
+    },
+    {
+      "id": "ellsworth-rock-gardens",
+      "title": "Visit Ellsworth Rock Gardens",
+      "place": "ellsworth-rock-gardens",
+      "area": "ellsworth-rock-gardens",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Only accessible by water, Ellsworth Rock Gardens is a unique surprise to visit in Voyageurs National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/ellsworth-rock-gardens.htm"
+      }
+    },
+    {
+      "id": "grassy-bay-cliffs",
+      "title": "Visit Grassy Bay Cliffs",
+      "place": "grassy-bay-cliffs",
+      "area": "grassy-bay-cliffs",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The sheer granite cliffs of Grassy Bay rise 125 feet above the surface of Sand Point Lake and reach one of the highest points within Voyageurs.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/grassy-bay-cliffs.htm"
+      }
+    },
+    {
+      "id": "rainy-lake-ethnobotanical-garden",
+      "title": "Visit Rainy Lake Ethnobotanical Garden",
+      "place": "rainy-lake-ethnobotanical-garden",
+      "area": "rainy-lake-ethnobotanical-garden",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "This one-acre garden of native plants restores a site that had been overtaken by invasive plants near the Rainy Lake Visitor Center.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/rainy-lake-ethnobotanical-garden.htm"
+      }
+    },
+    {
+      "id": "ash-river-visitor-center",
+      "title": "Visit Ash River Visitor Center",
+      "place": "ash-river-visitor-center",
+      "area": "ash-river-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Ash River Visitor Center is open during our summer season from late May to late September. Ash River Visitor Center is closed over the winter season. The Ash River Visitor Center is located in the historic Meadwood Lodge. Take a moment to explore this historic, rustic building. Watch your head, as some interior doorways were constructed for shorter individuals.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/voya/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "rainy-lake-visitor-center",
+      "title": "Visit Rainy Lake Visitor Center",
+      "place": "rainy-lake-visitor-center",
+      "area": "rainy-lake-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The closest visitor center to International Falls, the Rainy Lake Visitor Center hours of operation vary with the season. The visitor center offers an exhibit area, displays, a bookstore, a staffed information desk, a children's activity table, and a theater for viewing the park film. A free public boat launch provides access to Rainy Lake during the warm season, and access for cars on the Rainy Lake Ice Road during the winter.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/voya/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "kabetogama-lake-visitor-center",
+      "title": "Visit Kabetogama Lake Visitor Center",
+      "place": "kabetogama-lake-visitor-center",
+      "area": "kabetogama-lake-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Nestled along the southwest shoreline of Kabetogama Lake, the visitor center is in the small community of Kabetogama. The Kabetogama Lake Visitor Center is open during our summer season from late May to late September and is closed through the winter.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/voya/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-rainy-lake",
+      "title": "Visit Rainy Lake",
+      "halfDay": true,
+      "days": [
+        [
+          "rainy-lake"
+        ]
+      ]
+    },
+    {
+      "id": "visit-kabetogama-lake",
+      "title": "Visit Kabetogama Lake",
+      "halfDay": true,
+      "days": [
+        [
+          "kabetogama-lake"
+        ]
+      ]
+    },
+    {
+      "id": "visit-kettle-falls-hotel",
+      "title": "Visit Kettle Falls Hotel",
+      "halfDay": true,
+      "days": [
+        [
+          "kettle-falls-hotel"
+        ]
+      ]
+    },
+    {
+      "id": "visit-ellsworth-rock-gardens",
+      "title": "Visit Ellsworth Rock Gardens",
+      "halfDay": true,
+      "days": [
+        [
+          "ellsworth-rock-gardens"
+        ]
+      ]
+    },
+    {
+      "id": "visit-grassy-bay-cliffs",
+      "title": "Visit Grassy Bay Cliffs",
+      "halfDay": true,
+      "days": [
+        [
+          "grassy-bay-cliffs"
+        ]
+      ]
+    },
+    {
+      "id": "visit-rainy-lake-ethnobotanical-garden",
+      "title": "Visit Rainy Lake Ethnobotanical Garden",
+      "halfDay": true,
+      "days": [
+        [
+          "rainy-lake-ethnobotanical-garden"
+        ]
+      ]
+    },
+    {
+      "id": "visit-ash-river-visitor-center",
+      "title": "Visit Ash River Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "ash-river-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-rainy-lake-visitor-center",
+      "title": "Visit Rainy Lake Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "rainy-lake-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-kabetogama-lake-visitor-center",
+      "title": "Visit Kabetogama Lake Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "kabetogama-lake-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "full-day-rainy-lake",
+      "title": "A day at Rainy Lake",
+      "halfDay": false,
+      "days": [
+        [
+          "rainy-lake"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "rainy-lake"
+        ],
+        [
+          "kabetogama-lake"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

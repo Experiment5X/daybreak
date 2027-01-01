@@ -1,0 +1,42 @@
+{
+  "park": "https://www.nps.gov/blca/index.htm",
+  "locations": [
+    {
+      "id": "gunnison-point-overlook",
+      "url": "https://www.nps.gov/places/overlook_gunnisonpoint.htm"
+    },
+    {
+      "id": "chasm-view-overlook",
+      "url": "https://www.nps.gov/places/overlook_chasmviewsouth.htm"
+    },
+    {
+      "id": "painted-wall-overlook",
+      "url": "https://www.nps.gov/places/overlook_paintedwall.htm"
+    },
+    {
+      "id": "pulpit-rock-overlook",
+      "url": "https://www.nps.gov/places/overlook_pulpitrock.htm"
+    },
+    {
+      "id": "sunset-view-overlook-at-black-canyon",
+      "url": "https://www.nps.gov/places/overlook_sunsetview.htm"
+    },
+    {
+      "id": "tomichi-overlook",
+      "url": "https://www.nps.gov/places/overlook_tomichi.htm"
+    },
+    {
+      "id": "south-rim-visitor-center",
+      "url": "http://www.nps.gov/blca"
+    },
+    {
+      "id": "north-rim-ranger-station",
+      "url": "https://www.nps.gov/blca/planyourvisit/northrim.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=blca",
+  "artwork": "Original generated illustration"
+}

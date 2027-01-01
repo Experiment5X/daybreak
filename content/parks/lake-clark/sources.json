@@ -1,0 +1,34 @@
+{
+  "park": "https://www.nps.gov/lacl/index.htm",
+  "locations": [
+    {
+      "id": "iliamna-volcano",
+      "url": "https://www.nps.gov/places/iliamna-volcano.htm"
+    },
+    {
+      "id": "redoubt-volcano",
+      "url": "https://www.nps.gov/places/redoubt-volcano.htm"
+    },
+    {
+      "id": "go-fishing-on-lake-clark",
+      "url": "https://www.nps.gov/thingstodo/lakeclarkfishing.htm"
+    },
+    {
+      "id": "kayak-from-port-alsworth-to-tommy-island",
+      "url": "https://www.nps.gov/thingstodo/kayak-out-to-tommy-island.htm"
+    },
+    {
+      "id": "hike-up-tanalian-mountain",
+      "url": "https://www.nps.gov/thingstodo/take-a-day-hike-up-tanalian-mountain.htm"
+    },
+    {
+      "id": "port-alsworth-visitor-center",
+      "url": "https://www.nps.gov/lacl/planyourvisit/port-alsworth.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=lacl",
+  "artwork": "Original generated illustration"
+}

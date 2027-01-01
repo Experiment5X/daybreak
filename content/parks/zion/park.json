@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "slug": "zion",
+  "code": "zion",
+  "name": "Zion",
+  "officialName": "Zion National Park",
+  "region": "Utah · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    49,
+    -113.0265138,
+    37.29839254
+  ],
+  "heroAlt": "Illustrated red and ivory Zion Canyon sandstone walls and golden cottonwoods over Virgin River",
+  "locatorAlt": "Map showing Utah and the park location",
+  "overview": "Towering red and cream sandstone cliffs rise above the Virgin River in Zion Canyon. Explore the canyon's scenic stops and riverside trails, using the shuttle when required and checking permits or river conditions for more demanding hikes.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Court of the Patriarchs and another visiting Temple of Sinawava. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/zion/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "court-of-the-patriarchs",
+      "name": "Court of the Patriarchs",
+      "note": "Court of the Patriarchs Enjoy spectacular views of the three patriarchs: Abraham, Isaac, and Jacob.",
+      "lat": 37.237028394,
+      "lng": -112.960583105,
+      "side": "above",
+      "icon": "court-of-the-patriarchs"
+    },
+    {
+      "id": "temple-of-sinawava",
+      "name": "Temple of Sinawava",
+      "note": "Temple of Sinawava The Temple of Sinawava is a natural amphitheater carved by the Virgin River’s incredible power and persistence.",
+      "lat": 37.2851874507,
+      "lng": -112.947408632,
+      "side": "right",
+      "icon": "temple-of-sinawava"
+    },
+    {
+      "id": "the-zion-grotto",
+      "name": "The Zion Grotto",
+      "note": "The Grotto In the early 1920s this area marked the end of the road into Zion Canyon.",
+      "lat": 37.2590355064,
+      "lng": -112.950962016,
+      "side": "below",
+      "icon": "the-zion-grotto"
+    },
+    {
+      "id": "big-bend",
+      "name": "Big Bend",
+      "note": "Big Bend This is a large, sweeping bend in the Virgin River.",
+      "lat": 37.27299663,
+      "lng": -112.946344205,
+      "side": "left",
+      "icon": "big-bend"
+    },
+    {
+      "id": "the-zion-lodge",
+      "name": "The Zion Lodge",
+      "note": "The Zion Lodge is located in the heart of Zion Canyon and offers unparalleled views of the towering sandstone cliffs.",
+      "lat": 37.251474,
+      "lng": -112.955772,
+      "side": "above",
+      "icon": "the-zion-lodge"
+    },
+    {
+      "id": "zion-human-history-museum",
+      "name": "Zion Human History Museum",
+      "note": "Immerse yourself in the human history of Zion National Park!",
+      "lat": 37.20954316006341,
+      "lng": -112.98031972636329,
+      "side": "right",
+      "icon": "zion-human-history-museum"
+    },
+    {
+      "id": "lava-point-overlook",
+      "name": "Lava Point Overlook",
+      "note": "Lava Point Overlook Lava Point is typically accessible May through September, as weather allows.",
+      "lat": 37.3836883879,
+      "lng": -113.028410441,
+      "side": "below",
+      "icon": "lava-point-overlook"
+    },
+    {
+      "id": "zion-canyon-visitor-center",
+      "name": "Zion Canyon Visitor Center",
+      "note": "Located near the South Entrance of the park, the Zion Canyon Visitor Center is an excellent place to begin your exploration of Zion Canyon.",
+      "lat": 37.20007883740497,
+      "lng": -112.98688895601737,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "zion-nature-center",
+      "name": "Zion Nature Center",
+      "note": "During the summer, come visit the Zion Nature Center!",
+      "lat": 37.20534626106819,
+      "lng": -112.98241674900055,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "human-history-museum",
+      "name": "Human History Museum",
+      "note": "Immerse yourself in the human history of Zion National Park!",
+      "lat": 37.209446,
+      "lng": -112.980442,
+      "side": "right",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Zion Canyon Scenic Drive Parking",
+      "lat": 37.21775719005274,
+      "lng": -112.9740153269916,
+      "capacity": null,
+      "accessible": 0
+    },
+    {
+      "name": "Zion Canyon Visitor Center Main Parking Lot",
+      "lat": 37.1987744022,
+      "lng": -112.987200498,
+      "capacity": null,
+      "accessible": 0,
+      "center": "Zion Canyon Visitor Center"
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/zion/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "court-of-the-patriarchs",
+      "title": "Visit Court of the Patriarchs",
+      "place": "court-of-the-patriarchs",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Court of the Patriarchs Enjoy spectacular views of the three patriarchs: Abraham, Isaac, and Jacob. The three peaks were named in 1916 by a Methodist Minister, Dr. Frederick Vining Fischer, and two local boys from Southern Utah. They were so inspired and struck by the stunning scenery of Zion Canyon they gave religious names to many of the peaks they observed. The three peaks are best seen from an overlook on the east side of the Zion Canyon Scenic Drive. The trail to the overlook is very short but steep. Also at this location you can enjoy excellent views of The Sentinel and Mount Moroni.…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/court-of-the-patriarchs.htm"
+      }
+    },
+    {
+      "id": "temple-of-sinawava",
+      "title": "Visit Temple of Sinawava",
+      "place": "temple-of-sinawava",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Temple of Sinawava The Temple of Sinawava is a natural amphitheater carved by the Virgin River’s incredible power and persistence. Access the river using designated points along the Riverside Walk. The end of the paved Riverside Walk marks the beginning of The Narrows: Zion’s famous hike in the Virgin River. Conditions are always changing, so before you begin your hike in The Narrows make sure you are aware of the day’s weather forecast and flash flood potential . Hiking in the river is very dangerous when flash floods threaten. Practicing safety and being adequately prepared are the best…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/temple-of-sinawava.htm"
+      }
+    },
+    {
+      "id": "the-zion-grotto",
+      "title": "Visit The Zion Grotto",
+      "place": "the-zion-grotto",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Grotto In the early 1920s this area marked the end of the road into Zion Canyon. At that time there was a campground, named Grotto, built by the young men of the Civilian Conservation Corps (CCC) in this location. The CCC was developed by President Franklin D. Roosevelt during the Great Depression as part of his New Deal to employ millions of young men and improve our public lands. Take in beautiful views of the Virgin River and Angels Landing. Enjoy a picnic in the shade of large cottonwood trees. Access the Virgin River using designated points found along the West Rim Trail. Trails…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/the-grotto-zion.htm"
+      }
+    },
+    {
+      "id": "big-bend",
+      "title": "Visit Big Bend",
+      "place": "big-bend",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Big Bend This is a large, sweeping bend in the Virgin River. In the cooler months of the year, look for adventurous rock climbers attempting to scale Zion Canyon’s big walls. In the summer, look for nesting raptors up above such as the once-endangered Peregrine Falcon and the currently endangered California Condor. You will not find services or facilities here, however you can take in stunning views of the Great White Throne, Angels Landing, Cable Mountain, and the Virgin River. You can access the Virgin River along a designated trail at this point as well. Shuttle Service When the Zion…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/big-bend.htm"
+      }
+    },
+    {
+      "id": "the-zion-lodge",
+      "title": "Visit The Zion Lodge",
+      "place": "the-zion-lodge",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Zion Lodge is located in the heart of Zion Canyon and offers unparalleled views of the towering sandstone cliffs. The Zion Lodge provides the only lodging with a variety of accommodations and is also the only place inside Zion to eat with an onsite restaurant.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/zion-lodge.htm"
+      }
+    },
+    {
+      "id": "zion-human-history-museum",
+      "title": "Visit Zion Human History Museum",
+      "place": "zion-human-history-museum",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Immerse yourself in the human history of Zion National Park! Rangers staff an information desk during operating hours. Indoor exhibits explore the people, places, and stories of Zion. Rotating exhibits feature regional artists, local discoveries, and more. A 22-minute orientation film examines the history of the canyon and highlights the dramatic landscapes of the park. Visit the bookstore for books, gifts, and souvenirs.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/zion-human-history-museum.htm"
+      }
+    },
+    {
+      "id": "lava-point-overlook",
+      "title": "Visit Lava Point Overlook",
+      "place": "lava-point-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Lava Point Overlook Lava Point is typically accessible May through September, as weather allows. Situated at 7890ft (2.4km) above sea level, it is off the Kolob Terrace Road, 25mi (40km) north of the town of Virgin. It takes approximately 1 hour 20 minutes to drive to the area from the South Entrance of Zion Canyon.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/lava-point-overlook.htm"
+      }
+    },
+    {
+      "id": "zion-canyon-visitor-center",
+      "title": "Visit Zion Canyon Visitor Center",
+      "place": "zion-canyon-visitor-center",
+      "area": "main",
+      "lot": "Zion Canyon Visitor Center Main Parking Lot",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Located near the South Entrance of the park, the Zion Canyon Visitor Center is an excellent place to begin your exploration of Zion Canyon. Park rangers and outdoor exhibits will help you plan your visit and make the most of your time. Inquire at the Zion Canyon Wilderness Desk about permits for backpacking, canyoneering, and other trips into the wilderness. Visit the bookstore for maps, books, and gifts.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/zion/learn/nature/zion-canyon-visitor-center.htm"
+      }
+    },
+    {
+      "id": "zion-nature-center",
+      "title": "Visit Zion Nature Center",
+      "place": "zion-nature-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "During the summer, come visit the Zion Nature Center! This is a perfect place to learn about geology, animals, and the history of Zion. Take a break from the sun to explore different habitats, enjoy bird songs, listen to canyon tree frog calls, and participate in Junior Ranger programs. The inside of the Nature Center has a variety of interactive exhibits, animal models, changing activities, and crafts. Park rangers host educational programs throughout the day.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/zion-nature-center.htm"
+      }
+    },
+    {
+      "id": "human-history-museum",
+      "title": "Visit Human History Museum",
+      "place": "human-history-museum",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Immerse yourself in the human history of Zion National Park! Rangers staff an information desk during operating hours. Indoor exhibits explore the people, places, and stories of Zion. Rotating exhibits feature regional artists, local discoveries, and more. A 22-minute orientation film examines the history of the canyon and highlights the dramatic landscapes of the park. Visit the bookstore for books, gifts, and souvenirs. There are also dramatic views of the Towers of the Virgin and Bridge Mountain outside.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/zion/learn/historyculture/zion-human-history-museum.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-court-of-the-patriarchs",
+      "title": "Visit Court of the Patriarchs",
+      "halfDay": true,
+      "days": [
+        [
+          "court-of-the-patriarchs"
+        ]
+      ]
+    },
+    {
+      "id": "visit-temple-of-sinawava",
+      "title": "Visit Temple of Sinawava",
+      "halfDay": true,
+      "days": [
+        [
+          "temple-of-sinawava"
+        ]
+      ]
+    },
+    {
+      "id": "visit-the-zion-grotto",
+      "title": "Visit The Zion Grotto",
+      "halfDay": true,
+      "days": [
+        [
+          "the-zion-grotto"
+        ]
+      ]
+    },
+    {
+      "id": "visit-big-bend",
+      "title": "Visit Big Bend",
+      "halfDay": true,
+      "days": [
+        [
+          "big-bend"
+        ]
+      ]
+    },
+    {
+      "id": "visit-the-zion-lodge",
+      "title": "Visit The Zion Lodge",
+      "halfDay": true,
+      "days": [
+        [
+          "the-zion-lodge"
+        ]
+      ]
+    },
+    {
+      "id": "visit-zion-human-history-museum",
+      "title": "Visit Zion Human History Museum",
+      "halfDay": true,
+      "days": [
+        [
+          "zion-human-history-museum"
+        ]
+      ]
+    },
+    {
+      "id": "visit-lava-point-overlook",
+      "title": "Visit Lava Point Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "lava-point-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-zion-canyon-visitor-center",
+      "title": "Visit Zion Canyon Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "zion-canyon-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-zion-nature-center",
+      "title": "Visit Zion Nature Center",
+      "halfDay": true,
+      "days": [
+        [
+          "zion-nature-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-human-history-museum",
+      "title": "Visit Human History Museum",
+      "halfDay": true,
+      "days": [
+        [
+          "human-history-museum"
+        ]
+      ]
+    },
+    {
+      "id": "day-court-of-the-patriarchs",
+      "title": "Visit Court of the Patriarchs and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "court-of-the-patriarchs",
+          "temple-of-sinawava"
+        ]
+      ]
+    },
+    {
+      "id": "day-the-zion-grotto",
+      "title": "Visit The Zion Grotto and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "the-zion-grotto",
+          "court-of-the-patriarchs"
+        ]
+      ]
+    },
+    {
+      "id": "day-big-bend",
+      "title": "Visit Big Bend and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "big-bend",
+          "court-of-the-patriarchs"
+        ]
+      ]
+    },
+    {
+      "id": "day-the-zion-lodge",
+      "title": "Visit The Zion Lodge and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "the-zion-lodge",
+          "court-of-the-patriarchs"
+        ]
+      ]
+    },
+    {
+      "id": "day-zion-human-history-museum",
+      "title": "Visit Zion Human History Museum and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "zion-human-history-museum",
+          "court-of-the-patriarchs"
+        ]
+      ]
+    },
+    {
+      "id": "day-zion-canyon-visitor-center",
+      "title": "Visit Zion Canyon Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "zion-canyon-visitor-center",
+          "court-of-the-patriarchs"
+        ]
+      ]
+    },
+    {
+      "id": "day-zion-nature-center",
+      "title": "Visit Zion Nature Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "zion-nature-center",
+          "court-of-the-patriarchs"
+        ]
+      ]
+    },
+    {
+      "id": "day-human-history-museum",
+      "title": "Visit Human History Museum and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "human-history-museum",
+          "court-of-the-patriarchs"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "court-of-the-patriarchs"
+        ],
+        [
+          "temple-of-sinawava"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

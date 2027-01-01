@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "slug": "mammoth-cave",
+  "code": "maca",
+  "name": "Mammoth Cave",
+  "officialName": "Mammoth Cave National Park",
+  "region": "Kentucky · USA",
+  "timeZone": "America/Chicago",
+  "locator": [
+    21,
+    -86.13090198,
+    37.19760458
+  ],
+  "heroAlt": "Illustrated historic limestone cave entrance, layered ledges and stone staircase",
+  "locatorAlt": "Map showing Kentucky and the park location",
+  "overview": "The world's longest known cave system stretches beneath the forested hills of Kentucky. Book a cave tour to explore underground passages, then walk the nearby trails and discover the park's Green River and woodland scenery.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Historic Entrance of Mammoth Cave and another visiting Cave Tours. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/maca/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "historic-entrance-of-mammoth-cave",
+      "name": "Historic Entrance of Mammoth Cave",
+      "note": "The Historic Entrance to Mammoth Cave has welcomed thousands of visitors to the cave for over two hundred years.",
+      "lat": 37.1872,
+      "lng": -86.1033,
+      "side": "above",
+      "icon": "historic-entrance-of-mammoth-cave"
+    },
+    {
+      "id": "cave-tours",
+      "name": "Cave Tours",
+      "note": "Join a ranger as you discover the complex history and intricate geology of the worlds longest cave system.",
+      "lat": 37.18724955210998,
+      "lng": -86.1012530861735,
+      "side": "right",
+      "icon": "cave-tours"
+    },
+    {
+      "id": "green-river-bluffs-overlook",
+      "name": "Green River Bluffs Overlook",
+      "note": "Accessed along the 1.3 mile (2.1 km) Green River Bluffs Trail, the overlook provides views looking northeast along the Green River Valley.",
+      "lat": 37.1932742,
+      "lng": -86.1033436,
+      "side": "below",
+      "icon": "green-river-bluffs-overlook"
+    },
+    {
+      "id": "mammoth-cave-historic-train",
+      "name": "Mammoth Cave Historic Train",
+      "note": "On November 8, 1886 the first 8.7-mile excursion by train was made from Glasgow Junction (Park City) to the Mammoth Caves.",
+      "lat": 37.18452281820704,
+      "lng": -86.09880693617629,
+      "side": "left",
+      "icon": "mammoth-cave-historic-train"
+    },
+    {
+      "id": "take-a-ridge-top-walk-to-sunset-point",
+      "name": "Take a Ridge-top Walk to Sunset Point",
+      "note": "Visitors to Mammoth Cave National Park Marvel over the Green River Valley while visiting the popular overlook, Sunset Point.",
+      "lat": 37.186589959411585,
+      "lng": -86.10460364746984,
+      "side": "above",
+      "icon": "take-a-ridge-top-walk-to-sunset-point"
+    },
+    {
+      "id": "old-guide-s-cemetery",
+      "name": "Old Guide's Cemetery",
+      "note": "The Old Guide’s Cemetery is a small, but significant, cemetery located within Mammoth Cave National Park.",
+      "lat": 37.18663471159992,
+      "lng": -86.10495989684239,
+      "side": "right",
+      "icon": "old-guide-s-cemetery"
+    },
+    {
+      "id": "mammoth-cave-visitor-center",
+      "name": "Mammoth Cave Visitor Center",
+      "note": "The park visitor center is the central point for visitors to orient themselves to what lies both above and below the surface at Mammoth Cave.",
+      "lat": 37.18702160097143,
+      "lng": -86.10107059957153,
+      "side": "below",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/maca/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "historic-entrance-of-mammoth-cave",
+      "title": "Visit Historic Entrance of Mammoth Cave",
+      "place": "historic-entrance-of-mammoth-cave",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Historic Entrance to Mammoth Cave has welcomed thousands of visitors to the cave for over two hundred years.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/historic-entrance-of-mammoth-cave.htm"
+      }
+    },
+    {
+      "id": "cave-tours",
+      "title": "Cave Tours",
+      "place": "cave-tours",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Casual",
+      "terrain": "Join a ranger as you discover the complex history and intricate geology of the worlds longest cave system.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/cave-tours.htm"
+      }
+    },
+    {
+      "id": "green-river-bluffs-overlook",
+      "title": "Visit Green River Bluffs Overlook",
+      "place": "green-river-bluffs-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Accessed along the 1.3 mile (2.1 km) Green River Bluffs Trail, the overlook provides views looking northeast along the Green River Valley. The site is also home to a long term air quality monitoring webcam.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/green-river-bluffs-overlook.htm"
+      }
+    },
+    {
+      "id": "mammoth-cave-historic-train",
+      "title": "Visit Mammoth Cave Historic Train",
+      "place": "mammoth-cave-historic-train",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "On November 8, 1886 the first 8.7-mile excursion by train was made from Glasgow Junction (Park City) to the Mammoth Caves. For 45 years, the colorful rail cars made their way through rough terrain bringing thousands of visitors to the Mammoth Cave. Imagine the anticipation of the visitors as they took their first train ride through the dense woods to reach their destination.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/maca-historic-train.htm"
+      }
+    },
+    {
+      "id": "take-a-ridge-top-walk-to-sunset-point",
+      "title": "Take a Ridge-top Walk to Sunset Point",
+      "place": "take-a-ridge-top-walk-to-sunset-point",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Visitors to Mammoth Cave National Park Marvel over the Green River Valley while visiting the popular overlook, Sunset Point.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/heritage-trail.htm"
+      }
+    },
+    {
+      "id": "old-guide-s-cemetery",
+      "title": "Visit Old Guide's Cemetery",
+      "place": "old-guide-s-cemetery",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Old Guide’s Cemetery is a small, but significant, cemetery located within Mammoth Cave National Park. Buried here is Stephen Bishop, a famous 19th Century African-American cave guide. The Old Guide’s Cemetery also contains the burials of three tuberculosis patients who died during the Mammoth Cave Tuberculosis cave treatment experiment of 1842. It is located off of the beautiful Heritage Trail, a half mile long accessible trail through the woods.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/old-guide-s-cemetery.htm"
+      }
+    },
+    {
+      "id": "mammoth-cave-visitor-center",
+      "title": "Visit Mammoth Cave Visitor Center",
+      "place": "mammoth-cave-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The park visitor center is the central point for visitors to orient themselves to what lies both above and below the surface at Mammoth Cave. Situated just up the hill from the cave's Historic Entrance, the visitor center is the departure point for all cave tours, and offers exhibits to prepare you for discovery. You can also meet a ranger for a talk or a hike. Gifts, restrooms, permits and information are available and visitor amenities are offered by the nearby Lodge at Mammoth Cave across the footbridge.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/maca/planyourvisit/mammoth-cave-visitor-center.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-historic-entrance-of-mammoth-cave",
+      "title": "Visit Historic Entrance of Mammoth Cave",
+      "halfDay": true,
+      "days": [
+        [
+          "historic-entrance-of-mammoth-cave"
+        ]
+      ]
+    },
+    {
+      "id": "visit-cave-tours",
+      "title": "Cave Tours",
+      "halfDay": true,
+      "days": [
+        [
+          "cave-tours"
+        ]
+      ]
+    },
+    {
+      "id": "visit-green-river-bluffs-overlook",
+      "title": "Visit Green River Bluffs Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "green-river-bluffs-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-mammoth-cave-historic-train",
+      "title": "Visit Mammoth Cave Historic Train",
+      "halfDay": true,
+      "days": [
+        [
+          "mammoth-cave-historic-train"
+        ]
+      ]
+    },
+    {
+      "id": "visit-take-a-ridge-top-walk-to-sunset-point",
+      "title": "Take a Ridge-top Walk to Sunset Point",
+      "halfDay": true,
+      "days": [
+        [
+          "take-a-ridge-top-walk-to-sunset-point"
+        ]
+      ]
+    },
+    {
+      "id": "visit-old-guide-s-cemetery",
+      "title": "Visit Old Guide's Cemetery",
+      "halfDay": true,
+      "days": [
+        [
+          "old-guide-s-cemetery"
+        ]
+      ]
+    },
+    {
+      "id": "visit-mammoth-cave-visitor-center",
+      "title": "Visit Mammoth Cave Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "mammoth-cave-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-historic-entrance-of-mammoth-cave",
+      "title": "Visit Historic Entrance of Mammoth Cave and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "historic-entrance-of-mammoth-cave",
+          "cave-tours"
+        ]
+      ]
+    },
+    {
+      "id": "day-green-river-bluffs-overlook",
+      "title": "Visit Green River Bluffs Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "green-river-bluffs-overlook",
+          "historic-entrance-of-mammoth-cave"
+        ]
+      ]
+    },
+    {
+      "id": "day-mammoth-cave-historic-train",
+      "title": "Visit Mammoth Cave Historic Train and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "mammoth-cave-historic-train",
+          "historic-entrance-of-mammoth-cave"
+        ]
+      ]
+    },
+    {
+      "id": "day-take-a-ridge-top-walk-to-sunset-point",
+      "title": "Take a Ridge-top Walk to Sunset Point and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "take-a-ridge-top-walk-to-sunset-point",
+          "historic-entrance-of-mammoth-cave"
+        ]
+      ]
+    },
+    {
+      "id": "day-old-guide-s-cemetery",
+      "title": "Visit Old Guide's Cemetery and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "old-guide-s-cemetery",
+          "historic-entrance-of-mammoth-cave"
+        ]
+      ]
+    },
+    {
+      "id": "day-mammoth-cave-visitor-center",
+      "title": "Visit Mammoth Cave Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "mammoth-cave-visitor-center",
+          "historic-entrance-of-mammoth-cave"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "historic-entrance-of-mammoth-cave"
+        ],
+        [
+          "cave-tours"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

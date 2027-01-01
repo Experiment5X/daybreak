@@ -1,0 +1,46 @@
+{
+  "park": "https://www.nps.gov/dena/index.htm",
+  "locations": [
+    {
+      "id": "denali-s-mountain-vista",
+      "url": "https://www.nps.gov/places/dena-mountain-vista.htm"
+    },
+    {
+      "id": "sled-dog-kennels",
+      "url": "https://www.nps.gov/places/sled-dog-kennels.htm"
+    },
+    {
+      "id": "savage-river",
+      "url": "https://www.nps.gov/places/savage-river.htm"
+    },
+    {
+      "id": "riley-creek-picnic-area",
+      "url": "https://www.nps.gov/places/dena-riley-picnic-area.htm"
+    },
+    {
+      "id": "teklanika-river-rest-area",
+      "url": "https://www.nps.gov/places/dena-tek-river-rest-area.htm"
+    },
+    {
+      "id": "polychrome-overlook",
+      "url": "https://www.nps.gov/places/dena-polychrome-overlook.htm"
+    },
+    {
+      "id": "denali-visitor-center",
+      "url": "http://www.nps.gov/dena/planyourvisit/the-denali-visitor-center.htm"
+    },
+    {
+      "id": "murie-science-and-learning-center",
+      "url": "http://www.nps.gov/rlc/murie/index.htm"
+    },
+    {
+      "id": "walter-harper-talkeetna-ranger-station",
+      "url": "https://www.nps.gov/dena/planyourvisit/walter-haper-trs.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=dena",
+  "artwork": "Original generated illustration"
+}

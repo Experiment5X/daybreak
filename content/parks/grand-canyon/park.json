@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "slug": "grand-canyon",
+  "code": "grca",
+  "name": "Grand Canyon",
+  "officialName": "Grand Canyon National Park",
+  "region": "Arizona · USA",
+  "timeZone": "America/Phoenix",
+  "locator": [
+    4,
+    -112.121516363,
+    36.0001165336
+  ],
+  "heroAlt": "Illustrated vast layered red and cream mesas and distant Colorado River from South Rim",
+  "locatorAlt": "Map showing Arizona and the park location",
+  "overview": "The Colorado River has carved a vast canyon through layers of colorful rock in northern Arizona. Walk the South Rim for panoramic viewpoints or explore the park's historic village; canyon hikes and the North Rim require additional planning.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Mather Point and another visiting Desert View Amphitheater. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/grca/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "mather-point",
+      "name": "Mather Point",
+      "note": "For many visitors coming to the South Rim, Mather Point offers the first glimpse of a world wonder.",
+      "lat": 36.06171634676179,
+      "lng": -112.10770165554948,
+      "side": "above",
+      "icon": "mather-point"
+    },
+    {
+      "id": "desert-view-amphitheater",
+      "name": "Desert View Amphitheater",
+      "note": "Desert View Amphitheater has several rows of stone benches; all have an excellent view of Grand Canyon.",
+      "lat": 36.04331291934319,
+      "lng": -111.82716250419617,
+      "side": "right",
+      "icon": "desert-view-amphitheater"
+    },
+    {
+      "id": "grand-canyon-visitor-center-shuttle-bus-terminal",
+      "name": "Grand Canyon Visitor Center Shuttle Bus Terminal",
+      "note": "This terminal is the main hub for the park's free shuttle buses.",
+      "lat": 36.058293,
+      "lng": -112.108494,
+      "side": "below",
+      "icon": "grand-canyon-visitor-center-shuttle-bus-terminal"
+    },
+    {
+      "id": "bright-angel-trailhead",
+      "name": "Bright Angel Trailhead",
+      "note": "Bright Angel Trailhead is located just west of Bright Angel Lodge, Lookout Studio, and Kolb Studio.",
+      "lat": 36.057287,
+      "lng": -112.143446,
+      "side": "left",
+      "icon": "bright-angel-trailhead"
+    },
+    {
+      "id": "hopi-point",
+      "name": "Hopi Point",
+      "note": "This viewpoint offers panoramic and breathtaking views of the canyon along the scenic Hermit Road.",
+      "lat": 36.074408672,
+      "lng": -112.15494183,
+      "side": "above",
+      "icon": "hopi-point"
+    },
+    {
+      "id": "grand-canyon-visitor-center-south-rim",
+      "name": "Grand Canyon Visitor Center (South Rim)",
+      "note": "Trip planning and hiking information is available through exhibit kiosks and sidewalk signs outside of the building.",
+      "lat": 36.05921,
+      "lng": -112.10928295932486,
+      "side": "right",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "verkamp-s-visitor-center-south-rim",
+      "name": "Verkamp's Visitor Center (South Rim)",
+      "note": "In the Village Historic District, near Hopi House and El Tovar Hotel, Verkamp's Visitor Center features exhibits that focus on the Grand Canyon Community…",
+      "lat": 36.057664089376054,
+      "lng": -112.13567272715773,
+      "side": "below",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Desert View Parking Lot",
+      "lat": 36.04083333,
+      "lng": -111.82777778,
+      "capacity": 279,
+      "accessible": 9
+    },
+    {
+      "name": "Duck on a Rock Parking Lot",
+      "lat": 36.01416667,
+      "lng": -112.06555556,
+      "capacity": 15,
+      "accessible": 0
+    },
+    {
+      "name": "Grandview Point Parking Lot",
+      "lat": 35.99722222,
+      "lng": -111.98805556,
+      "capacity": 29,
+      "accessible": 2
+    },
+    {
+      "name": "Hermit's Rest Parking Lot",
+      "lat": 36.06138889,
+      "lng": -112.21111111,
+      "capacity": 11,
+      "accessible": 2
+    },
+    {
+      "name": "Lipan Point Parking Lot",
+      "lat": 36.0325,
+      "lng": -111.85305556,
+      "capacity": 22,
+      "accessible": 0
+    },
+    {
+      "name": "Mohave Point Parking Lot",
+      "lat": 36.07133333,
+      "lng": -112.16583333,
+      "capacity": 5,
+      "accessible": 0
+    },
+    {
+      "name": "Moran Point Parking Lot",
+      "lat": 36.00472222,
+      "lng": -111.92416667,
+      "capacity": 22,
+      "accessible": 2
+    },
+    {
+      "name": "Navajo Point Parking Lot",
+      "lat": 36.055,
+      "lng": -111.8375,
+      "capacity": 33,
+      "accessible": 0
+    },
+    {
+      "name": "No Name Parking Lot",
+      "lat": 36.02416667,
+      "lng": -111.85527778,
+      "capacity": 19,
+      "accessible": 0
+    },
+    {
+      "name": "North Rim Campground Parking Lot",
+      "lat": 36.21055556,
+      "lng": -112.06,
+      "capacity": 30,
+      "accessible": 2
+    },
+    {
+      "name": "Parking Lot 1 - South Rim Visitor Center",
+      "lat": 36.05861111,
+      "lng": -112.10638889,
+      "capacity": 161,
+      "accessible": 9
+    },
+    {
+      "name": "Parking Lot 2 - South Rim Visitor Center",
+      "lat": 36.05833333,
+      "lng": -112.10722222,
+      "capacity": 205,
+      "accessible": 11
+    },
+    {
+      "name": "Parking Lot 3 - South Rim Visitor Center",
+      "lat": 36.05694444,
+      "lng": -112.10777778,
+      "capacity": 199,
+      "accessible": 0
+    },
+    {
+      "name": "Parking Lot 4 - South Rim Visitor Center",
+      "lat": 36.05855556,
+      "lng": -112.11055556,
+      "capacity": 248,
+      "accessible": 9,
+      "center": "Grand Canyon Visitor Center (South Rim)"
+    },
+    {
+      "name": "Parking Lot A - Grand Canyon Village",
+      "lat": 36.05416667,
+      "lng": -112.12277778,
+      "capacity": 131,
+      "accessible": 7
+    },
+    {
+      "name": "Parking Lot B - Grand Canyon Village",
+      "lat": 36.05333333,
+      "lng": -112.12027778,
+      "capacity": 239,
+      "accessible": 0
+    },
+    {
+      "name": "Parking Lot C - Grand Canyon Village",
+      "lat": 36.055,
+      "lng": -112.13861111,
+      "capacity": 38,
+      "accessible": 2
+    },
+    {
+      "name": "Parking Lot D - Grand Canyon Village",
+      "lat": 36.05333333,
+      "lng": -112.14305556,
+      "capacity": 150,
+      "accessible": 6
+    },
+    {
+      "name": "Pima Point Parking Lot",
+      "lat": 36.07138889,
+      "lng": -112.2,
+      "capacity": 2,
+      "accessible": 0
+    },
+    {
+      "name": "Pipe Creek Vista Parking Lot",
+      "lat": 36.0475,
+      "lng": -112.0925,
+      "capacity": 35,
+      "accessible": 0
+    },
+    {
+      "name": "Thor's Hammer Parking Lot",
+      "lat": 35.99444444,
+      "lng": -112.02722222,
+      "capacity": 8,
+      "accessible": 0
+    },
+    {
+      "name": "Tusayan Ruin and Museum",
+      "lat": 36.01305556,
+      "lng": -111.86638889,
+      "capacity": 17,
+      "accessible": 3
+    },
+    {
+      "name": "Twin Overlooks Parking Lot",
+      "lat": 36.00888889,
+      "lng": -112.05305556,
+      "capacity": 14,
+      "accessible": 0
+    },
+    {
+      "name": "Yavapai Geology Museum Parking Lot",
+      "lat": 36.065,
+      "lng": -112.11805556,
+      "capacity": 66,
+      "accessible": 3
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/grca/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "mather-point",
+      "title": "Visit Mather Point",
+      "place": "mather-point",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "For many visitors coming to the South Rim, Mather Point offers the first glimpse of a world wonder. A short walk from the Grand Canyon Visitor Center and parking lots 1-4, Mather Point offers an expansive view of the canyon. On a clear day you can see 30+ miles (48 km) to the east and 60+ miles (96 km) to the west. Looking down into the canyon you can see a few small samples of the Colorado River, Phantom Ranch at the bottom of the canyon, and numerous trails.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/mather-point.htm"
+      }
+    },
+    {
+      "id": "desert-view-amphitheater",
+      "title": "Visit Desert View Amphitheater",
+      "place": "desert-view-amphitheater",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Desert View Amphitheater has several rows of stone benches; all have an excellent view of Grand Canyon. Ranger talks, cultural presentation and special events are held here during the summer months.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/desert-view-amphitheater.htm"
+      }
+    },
+    {
+      "id": "grand-canyon-visitor-center-shuttle-bus-terminal",
+      "title": "Visit Grand Canyon Visitor Center Shuttle Bus Terminal",
+      "place": "grand-canyon-visitor-center-shuttle-bus-terminal",
+      "area": "main",
+      "lot": "Parking Lot 2 - South Rim Visitor Center",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This terminal is the main hub for the park's free shuttle buses. From here, the Village (Blue) Route shuttle connects the Visitor Center with lodges, campgrounds, the Backcountry Information Center, and Market Plaza (general store, deli, and U.S. Post Office). The Kaibab Rim (Orange) Route travels eastbound to South Kaibab Trailhead, or westbound to Yavapai Geology Museum. During summer only, the Tusayan (Purple) Route transports visitors to the gateway community of Tusayan.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/grand-canyon-visitor-center-shuttle-bus-terminal.htm"
+      }
+    },
+    {
+      "id": "bright-angel-trailhead",
+      "title": "Visit Bright Angel Trailhead",
+      "place": "bright-angel-trailhead",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Bright Angel Trailhead is located just west of Bright Angel Lodge, Lookout Studio, and Kolb Studio. At 6,840 feet (2,085 m), it provides access for hikers and mules to many inner canyon destinations. From the Hermit Road Interchange shuttle bus stops, it is a short walk to the east, and up a hill, on a paved path to the trailhead.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/bright-angel-trailhead.htm"
+      }
+    },
+    {
+      "id": "hopi-point",
+      "title": "Visit Hopi Point",
+      "place": "hopi-point",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This viewpoint offers panoramic and breathtaking views of the canyon along the scenic Hermit Road. An ideal location for sunrise or sunset, Hopi Point also offers five views of the Colorado River. Vault toilets available. Shuttle bus only for most of the year. Catch the Hermits Rest (Red) Route Shuttle for access March–November.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/hopi-point.htm"
+      }
+    },
+    {
+      "id": "grand-canyon-visitor-center-south-rim",
+      "title": "Visit Grand Canyon Visitor Center (South Rim)",
+      "place": "grand-canyon-visitor-center-south-rim",
+      "area": "main",
+      "lot": "Parking Lot 4 - South Rim Visitor Center",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Trip planning and hiking information is available through exhibit kiosks and sidewalk signs outside of the building. Park in one of four large parking lots and get your first look at Grand Canyon by walking to nearby Mather Point. With your vehicle parked at the Visitor Center, you can also board free shuttle buses and be transported around the village and out to scenic overlooks.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/grca/planyourvisit/grand-canyon-visitor-center.htm"
+      }
+    },
+    {
+      "id": "verkamp-s-visitor-center-south-rim",
+      "title": "Visit Verkamp's Visitor Center (South Rim)",
+      "place": "verkamp-s-visitor-center-south-rim",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "In the Village Historic District, near Hopi House and El Tovar Hotel, Verkamp's Visitor Center features exhibits that focus on the Grand Canyon Community; what it was like to live and work here on the brink of one of the seven natural wonders. A staffed information desk and a Grand Canyon Conservancy Museum Store are also located here. Public restrooms are available in a separate building behind the Visitor Center.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/grca/planyourvisit/verkamps.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-mather-point",
+      "title": "Visit Mather Point",
+      "halfDay": true,
+      "days": [
+        [
+          "mather-point"
+        ]
+      ]
+    },
+    {
+      "id": "visit-desert-view-amphitheater",
+      "title": "Visit Desert View Amphitheater",
+      "halfDay": true,
+      "days": [
+        [
+          "desert-view-amphitheater"
+        ]
+      ]
+    },
+    {
+      "id": "visit-grand-canyon-visitor-center-shuttle-bus-terminal",
+      "title": "Visit Grand Canyon Visitor Center Shuttle Bus Terminal",
+      "halfDay": true,
+      "days": [
+        [
+          "grand-canyon-visitor-center-shuttle-bus-terminal"
+        ]
+      ]
+    },
+    {
+      "id": "visit-bright-angel-trailhead",
+      "title": "Visit Bright Angel Trailhead",
+      "halfDay": true,
+      "days": [
+        [
+          "bright-angel-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "visit-hopi-point",
+      "title": "Visit Hopi Point",
+      "halfDay": true,
+      "days": [
+        [
+          "hopi-point"
+        ]
+      ]
+    },
+    {
+      "id": "visit-grand-canyon-visitor-center-south-rim",
+      "title": "Visit Grand Canyon Visitor Center (South Rim)",
+      "halfDay": true,
+      "days": [
+        [
+          "grand-canyon-visitor-center-south-rim"
+        ]
+      ]
+    },
+    {
+      "id": "visit-verkamp-s-visitor-center-south-rim",
+      "title": "Visit Verkamp's Visitor Center (South Rim)",
+      "halfDay": true,
+      "days": [
+        [
+          "verkamp-s-visitor-center-south-rim"
+        ]
+      ]
+    },
+    {
+      "id": "day-mather-point",
+      "title": "Visit Mather Point and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "mather-point",
+          "grand-canyon-visitor-center-shuttle-bus-terminal"
+        ]
+      ]
+    },
+    {
+      "id": "day-bright-angel-trailhead",
+      "title": "Visit Bright Angel Trailhead and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "bright-angel-trailhead",
+          "mather-point"
+        ]
+      ]
+    },
+    {
+      "id": "day-hopi-point",
+      "title": "Visit Hopi Point and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "hopi-point",
+          "mather-point"
+        ]
+      ]
+    },
+    {
+      "id": "day-grand-canyon-visitor-center-south-rim",
+      "title": "Visit Grand Canyon Visitor Center (South Rim) and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "grand-canyon-visitor-center-south-rim",
+          "mather-point"
+        ]
+      ]
+    },
+    {
+      "id": "day-verkamp-s-visitor-center-south-rim",
+      "title": "Visit Verkamp's Visitor Center (South Rim) and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "verkamp-s-visitor-center-south-rim",
+          "mather-point"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "mather-point"
+        ],
+        [
+          "desert-view-amphitheater"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

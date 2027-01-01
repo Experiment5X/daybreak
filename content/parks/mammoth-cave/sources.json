@@ -1,0 +1,38 @@
+{
+  "park": "https://www.nps.gov/maca/index.htm",
+  "locations": [
+    {
+      "id": "historic-entrance-of-mammoth-cave",
+      "url": "https://www.nps.gov/places/historic-entrance-of-mammoth-cave.htm"
+    },
+    {
+      "id": "cave-tours",
+      "url": "https://www.nps.gov/thingstodo/cave-tours.htm"
+    },
+    {
+      "id": "green-river-bluffs-overlook",
+      "url": "https://www.nps.gov/places/green-river-bluffs-overlook.htm"
+    },
+    {
+      "id": "mammoth-cave-historic-train",
+      "url": "https://www.nps.gov/places/maca-historic-train.htm"
+    },
+    {
+      "id": "take-a-ridge-top-walk-to-sunset-point",
+      "url": "https://www.nps.gov/thingstodo/heritage-trail.htm"
+    },
+    {
+      "id": "old-guide-s-cemetery",
+      "url": "https://www.nps.gov/places/old-guide-s-cemetery.htm"
+    },
+    {
+      "id": "mammoth-cave-visitor-center",
+      "url": "https://www.nps.gov/maca/planyourvisit/mammoth-cave-visitor-center.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=maca",
+  "artwork": "Original generated illustration"
+}

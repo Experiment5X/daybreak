@@ -1,0 +1,30 @@
+{
+  "park": "https://www.nps.gov/npsa/index.htm",
+  "locations": [
+    {
+      "id": "pola-island-trail",
+      "url": "https://www.nps.gov/thingstodo/pola-island-trail.htm"
+    },
+    {
+      "id": "mount-alava",
+      "url": "https://www.nps.gov/places/mount-alava.htm"
+    },
+    {
+      "id": "cape-taputapu",
+      "url": "https://www.nps.gov/places/cape-taputapu.htm"
+    },
+    {
+      "id": "saua-village",
+      "url": "https://www.nps.gov/places/saua.htm"
+    },
+    {
+      "id": "visitor-center-and-park-store",
+      "url": ""
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://www.openstreetmap.org/copyright",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=npsa",
+  "artwork": "Original generated illustration"
+}

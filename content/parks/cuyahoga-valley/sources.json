@@ -1,0 +1,49 @@
+{
+  "park": "https://www.nps.gov/cuva/index.htm",
+  "locations": [
+    {
+      "id": "beaver-marsh-viewing-platform",
+      "url": "https://www.nps.gov/places/000/beaver-marsh-viewing-platform.htm"
+    },
+    {
+      "id": "brandywine-falls-trailhead-information",
+      "url": "https://www.nps.gov/places/000/brandywine-falls-trailhead.htm"
+    },
+    {
+      "id": "everett-covered-bridge",
+      "url": "https://www.nps.gov/places/000/everett-covered-bridge-and-wayside.htm"
+    },
+    {
+      "id": "ledges-overlook",
+      "url": "https://www.nps.gov/places/000/ledges-overlook.htm"
+    },
+    {
+      "id": "kendall-lake-pier-and-shelter",
+      "url": "https://www.nps.gov/places/000/kendall-lake-pier-and-shelter.htm"
+    },
+    {
+      "id": "canal-exploration-center",
+      "url": ""
+    },
+    {
+      "id": "boston-mill-station",
+      "url": "https://www.nps.gov/places/000/boston-mill-station.htm"
+    },
+    {
+      "id": "hunt-house",
+      "url": ""
+    },
+    {
+      "id": "boston-mill-visitor-center",
+      "url": ""
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": {
+    "source": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+    "status": "No features returned"
+  },
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=cuva",
+  "artwork": "Original generated illustration"
+}

@@ -1,0 +1,53 @@
+{
+  "park": "https://www.nps.gov/romo/index.htm",
+  "locations": [
+    {
+      "id": "bear-lake",
+      "url": "https://www.nps.gov/places/bear-lake.htm"
+    },
+    {
+      "id": "sprague-lake",
+      "url": "https://www.nps.gov/places/sprague-lake.htm"
+    },
+    {
+      "id": "moraine-park",
+      "url": "https://www.nps.gov/places/romo_morainepark.htm"
+    },
+    {
+      "id": "sheep-lakes",
+      "url": "https://www.nps.gov/places/romo_sheeplakes.htm"
+    },
+    {
+      "id": "alluvial-fan",
+      "url": "https://www.nps.gov/places/romo_alluvialfan.htm"
+    },
+    {
+      "id": "forest-canyon-overlook",
+      "url": "https://www.nps.gov/places/romo_forestcanyon.htm"
+    },
+    {
+      "id": "many-parks-curve",
+      "url": "https://www.nps.gov/places/romo_manyparkscurve.htm"
+    },
+    {
+      "id": "information-office",
+      "url": "https://www.nps.gov/romo/contacts.htm"
+    },
+    {
+      "id": "fall-river-visitor-center",
+      "url": ""
+    },
+    {
+      "id": "beaver-meadows-visitor-center",
+      "url": ""
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": {
+    "source": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+    "status": "No features returned"
+  },
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=romo",
+  "artwork": "Original generated illustration"
+}

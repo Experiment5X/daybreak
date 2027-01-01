@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "slug": "glacier",
+  "code": "glac",
+  "name": "Glacier",
+  "officialName": "Glacier National Park",
+  "region": "Montana · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    30,
+    -113.8009306,
+    48.68414678
+  ],
+  "heroAlt": "Illustrated jagged glaciated mountain peaks above turquoise Saint Mary Lake and Wild Goose Island",
+  "locatorAlt": "Map showing Montana and the park location",
+  "overview": "Jagged mountains, alpine lakes and glacier-carved valleys define Glacier National Park along the Continental Divide. Explore Lake McDonald, viewpoints near Logan Pass and the Many Glacier area, checking road and seasonal access before choosing a route.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Lake McDonald Lodge and another visiting Trail of the Cedars. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/glac/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "lake-mcdonald-lodge",
+      "name": "Lake McDonald Lodge",
+      "note": "Lake McDonald Lodge sits on the shore of Lake McDonald and has been welcoming guests since 1914.",
+      "lat": 48.617419214692696,
+      "lng": -113.87909725985338,
+      "side": "above",
+      "icon": "lake-mcdonald-lodge"
+    },
+    {
+      "id": "trail-of-the-cedars",
+      "name": "Trail of the Cedars",
+      "note": "Trail of the Cedars is a peaceful boardwalk nature trail along Avalanche Creek.",
+      "lat": 48.680593166292276,
+      "lng": -113.81876170635223,
+      "side": "right",
+      "icon": "trail-of-the-cedars"
+    },
+    {
+      "id": "logan-pass-visitor-center",
+      "name": "Logan Pass Visitor Center",
+      "note": "The Logan Pass Visitor Center sits atop the Continental Divide at 6,646 feet.",
+      "lat": 48.695279798616156,
+      "lng": -113.71792615101242,
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "wild-goose-island-ice-age-glaciers",
+      "name": "Wild Goose Island: Ice Age Glaciers",
+      "note": "Wild Goose Island is one of the most photographed scenes in Glacier.",
+      "lat": 48.6911253091,
+      "lng": -113.530964164,
+      "side": "left",
+      "icon": "wild-goose-island-ice-age-glaciers"
+    },
+    {
+      "id": "many-glacier-hotel",
+      "name": "Many Glacier Hotel",
+      "note": "The Many Glacier Hotel was the showpiece of the many hotels and chalets that the Great Northern Railway built in Glacier National Park.",
+      "lat": 48.7964727357,
+      "lng": -113.657803526,
+      "side": "above",
+      "icon": "many-glacier-hotel"
+    },
+    {
+      "id": "running-eagle-falls-trailhead",
+      "name": "Running Eagle Falls Trailhead",
+      "note": "The Running Eagle Falls Trailhead is in the Two Medicine area of the park, past the entrance station.",
+      "lat": 48.49608480990102,
+      "lng": -113.34829568284755,
+      "side": "right",
+      "icon": "running-eagle-falls-trailhead"
+    },
+    {
+      "id": "jackson-glacier-overlook-recent-mountain-glaciers",
+      "name": "Jackson Glacier Overlook: Recent Mountain Glaciers",
+      "note": "Jackson Glacier Overlook gives an uninterrupted view (weather permitting) of one of the park’s namesakes.",
+      "lat": 48.678500896,
+      "lng": -113.65429033,
+      "side": "below",
+      "icon": "jackson-glacier-overlook-recent-mountain-glaciers"
+    },
+    {
+      "id": "apgar-visitor-center",
+      "name": "Apgar Visitor Center",
+      "note": "Apgar Visitor Center is located 2 miles east of the West Glacier entrance to the park.",
+      "lat": 48.523107,
+      "lng": -113.988484,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "st-mary-visitor-center",
+      "name": "St. Mary Visitor Center",
+      "note": "The St. Mary Visitor Center is located just inside the east entrance of the park near the community of St. Mary, Montana. Rangers are…",
+      "lat": 48.74748440705955,
+      "lng": -113.43909177010931,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Quarter Circle Parking Lot",
+      "lat": 48.509834657333826,
+      "lng": -113.9905571937561,
+      "capacity": null,
+      "accessible": 0
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/glac/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "lake-mcdonald-lodge",
+      "title": "Visit Lake McDonald Lodge",
+      "place": "lake-mcdonald-lodge",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Lake McDonald Lodge sits on the shore of Lake McDonald and has been welcoming guests since 1914. Built in a Swiss style of architecture it retains a \"hunting lodge\" feel as guests enter the lobby surrounded by animal mounts and rustic log banisters. It remains the primary lodging facility on the west side of the park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/lakemcdonaldlodge.htm"
+      }
+    },
+    {
+      "id": "trail-of-the-cedars",
+      "title": "Visit Trail of the Cedars",
+      "place": "trail-of-the-cedars",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Trail of the Cedars is a peaceful boardwalk nature trail along Avalanche Creek. Follow the boardwalk through old growth cedars, listen to the American dippers, see the powerful force of water carving the Avalanche Gorge.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/trail-of-the-cedars.htm"
+      }
+    },
+    {
+      "id": "logan-pass-visitor-center",
+      "title": "Visit Logan Pass Visitor Center",
+      "place": "logan-pass-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Logan Pass Visitor Center sits atop the Continental Divide at 6,646 feet. The visitor center houses exhibits on the plants and animals found in the sub-alpine region of the park. Numerous exhibits outside the visitor center tell the story of geology, climate change, and life in the harsh alpine world above treeline. Logan Pass is perhaps the most crowded location in the park with the parking lot filling to capacity early in the morning.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/glac/planyourvisit/visitor-centers.htm"
+      }
+    },
+    {
+      "id": "wild-goose-island-ice-age-glaciers",
+      "title": "Visit Wild Goose Island: Ice Age Glaciers",
+      "place": "wild-goose-island-ice-age-glaciers",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Wild Goose Island is one of the most photographed scenes in Glacier. The tiny island, rising only 14 feet (4 m) above the surface of St. Mary Lake, is surrounded by towering mountains. Views like this in the St. Mary Valley and many other areas in the park are evidence of ancient glaciation. Over the past two million years, the Ice Age, or Pleistocene Epoch, saw large ice sheets repeatedly advance and retreat throughout North America. During the ice advances, the lower-elevation valleys were filled with glaciers and only the very tops of the higher mountain peaks were visible. Rivers of ice…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/wild-goose-island-overlook-geology-tour.htm"
+      }
+    },
+    {
+      "id": "many-glacier-hotel",
+      "title": "Visit Many Glacier Hotel",
+      "place": "many-glacier-hotel",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Many Glacier Hotel was the showpiece of the many hotels and chalets that the Great Northern Railway built in Glacier National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/manyglacierhotel.htm"
+      }
+    },
+    {
+      "id": "running-eagle-falls-trailhead",
+      "title": "Visit Running Eagle Falls Trailhead",
+      "place": "running-eagle-falls-trailhead",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Running Eagle Falls Trailhead is in the Two Medicine area of the park, past the entrance station. This area offers restrooms and accesible hiking opportunities to both Running Eagle Falls and the Running Eagle Falls Nature Trail. Running Eagle Falls Distance: 0.3 mi (0.5 km), one way Elevation gained: 47 ft (14 m) Elevation lost: 8 ft (2 m) Trailhead: Running Eagle Falls Trailhead Note: This trail is wheelchair-accessible up to a viewing area of the falls, but not past the creek. Running Eagle Falls Nature Trail Distance: 0.7 mi (1.1 km), loop Trailhead: Running Eagle Falls Trailhead…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/running-eagle-falls-trailhead.htm"
+      }
+    },
+    {
+      "id": "jackson-glacier-overlook-recent-mountain-glaciers",
+      "title": "Visit Jackson Glacier Overlook: Recent Mountain Glaciers",
+      "place": "jackson-glacier-overlook-recent-mountain-glaciers",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Jackson Glacier Overlook gives an uninterrupted view (weather permitting) of one of the park’s namesakes. Nestled in the saddle between Mount Jackson and Blackfoot Mountain, Jackson Glacier is an example of a mountain glacier at work. Since a glacier is constantly moving, mountain glaciers sculpt mountains by eroding the landscape as they move downslope. By picking up and depositing pieces of rock as they move, glaciers can leave quite a mark on the land. Jackson Glacier is nestled high within a cirque left behind by larger glaciers that flowed down these valleys during the last Ice Age. A…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/jackson-glacier-overlook-geology-tour.htm"
+      }
+    },
+    {
+      "id": "apgar-visitor-center",
+      "title": "Visit Apgar Visitor Center",
+      "place": "apgar-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Apgar Visitor Center is located 2 miles east of the West Glacier entrance to the park. Rangers are on duty to assist with trip planning. The visitor center is the hub for the park's shuttle system on the west side of the park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/glac/planyourvisit/visitor-centers.htm"
+      }
+    },
+    {
+      "id": "st-mary-visitor-center",
+      "title": "Visit St. Mary Visitor Center",
+      "place": "st-mary-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The St. Mary Visitor Center is located just inside the east entrance of the park near the community of St. Mary, Montana. Rangers are on duty inside to assist with trip planning. A park film is shown throughout the day. Exhibits highlight the rich Native American history associated with Glacier National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/glac/planyourvisit/visitor-centers.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-lake-mcdonald-lodge",
+      "title": "Visit Lake McDonald Lodge",
+      "halfDay": true,
+      "days": [
+        [
+          "lake-mcdonald-lodge"
+        ]
+      ]
+    },
+    {
+      "id": "visit-trail-of-the-cedars",
+      "title": "Visit Trail of the Cedars",
+      "halfDay": true,
+      "days": [
+        [
+          "trail-of-the-cedars"
+        ]
+      ]
+    },
+    {
+      "id": "visit-logan-pass-visitor-center",
+      "title": "Visit Logan Pass Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "logan-pass-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-wild-goose-island-ice-age-glaciers",
+      "title": "Visit Wild Goose Island: Ice Age Glaciers",
+      "halfDay": true,
+      "days": [
+        [
+          "wild-goose-island-ice-age-glaciers"
+        ]
+      ]
+    },
+    {
+      "id": "visit-many-glacier-hotel",
+      "title": "Visit Many Glacier Hotel",
+      "halfDay": true,
+      "days": [
+        [
+          "many-glacier-hotel"
+        ]
+      ]
+    },
+    {
+      "id": "visit-running-eagle-falls-trailhead",
+      "title": "Visit Running Eagle Falls Trailhead",
+      "halfDay": true,
+      "days": [
+        [
+          "running-eagle-falls-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "visit-jackson-glacier-overlook-recent-mountain-glaciers",
+      "title": "Visit Jackson Glacier Overlook: Recent Mountain Glaciers",
+      "halfDay": true,
+      "days": [
+        [
+          "jackson-glacier-overlook-recent-mountain-glaciers"
+        ]
+      ]
+    },
+    {
+      "id": "visit-apgar-visitor-center",
+      "title": "Visit Apgar Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "apgar-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-st-mary-visitor-center",
+      "title": "Visit St. Mary Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "st-mary-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-logan-pass-visitor-center",
+      "title": "Visit Logan Pass Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "logan-pass-visitor-center",
+          "jackson-glacier-overlook-recent-mountain-glaciers"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "lake-mcdonald-lodge"
+        ],
+        [
+          "trail-of-the-cedars"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

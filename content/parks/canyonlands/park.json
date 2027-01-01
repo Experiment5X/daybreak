@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "slug": "canyonlands",
+  "code": "cany",
+  "name": "Canyonlands",
+  "officialName": "Canyonlands National Park",
+  "region": "Utah · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    49,
+    -109.8801624,
+    38.24555783
+  ],
+  "heroAlt": "Illustrated Island in the Sky mesa over layered sandstone canyons and Colorado River",
+  "locatorAlt": "Map showing Utah and the park location",
+  "overview": "The Colorado and Green rivers carved immense canyons through the red plateau of southeastern Utah. Island in the Sky offers sweeping overlooks and Mesa Arch, while the Needles district has colorful sandstone towers and a separate network of trails.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Grand View Point Overlook and Trail and another visiting Green River Overlook. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/cany/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "grand-view-point-overlook-and-trail",
+      "name": "Grand View Point Overlook and Trail",
+      "note": "Grand View Point offers a spectacular view of the Canyonlands area.",
+      "lat": 38.31075644,
+      "lng": -109.856615815,
+      "side": "above",
+      "icon": "grand-view-point-overlook-and-trail"
+    },
+    {
+      "id": "green-river-overlook",
+      "name": "Green River Overlook",
+      "note": "Best mesa-top view of the Green River far below. Can be lovely for sunset.",
+      "lat": 38.378388613,
+      "lng": -109.889506593,
+      "side": "right",
+      "icon": "green-river-overlook"
+    },
+    {
+      "id": "mesa-arch-trail",
+      "name": "Mesa Arch Trail",
+      "note": "Short hike to a natural stone arch perched at the mesa's edge, framing views of La Sal Mountains and the canyon below.",
+      "lat": 38.389180289,
+      "lng": -109.868160655,
+      "side": "below",
+      "icon": "mesa-arch-trail"
+    },
+    {
+      "id": "shafer-trail-viewpoint",
+      "name": "Shafer Trail Viewpoint",
+      "note": "The Shafer Trail Viewpoint at Island in the Sky provides an incredible view of this iconic road that descends 1,500 feet (457 m) down…",
+      "lat": 38.448264,
+      "lng": -109.821563,
+      "side": "left",
+      "icon": "shafer-trail-viewpoint"
+    },
+    {
+      "id": "buck-canyon-overlook",
+      "name": "Buck Canyon Overlook",
+      "note": "From a paved overlook at 6,240 feet (1,902 m) in elevation, enjoy sweeping vistas to the west and across the Colorado River canyon.",
+      "lat": 38.345747255,
+      "lng": -109.860939572,
+      "side": "above",
+      "icon": "buck-canyon-overlook"
+    },
+    {
+      "id": "big-spring-canyon-overlook-and-trailhead",
+      "name": "Big Spring Canyon Overlook and Trailhead",
+      "note": "Big Spring rests at the end of the Needles Park Road.",
+      "lat": 38.1782154,
+      "lng": -109.8169374,
+      "side": "right",
+      "icon": "big-spring-canyon-overlook-and-trailhead"
+    },
+    {
+      "id": "wooden-shoe-arch-overlook",
+      "name": "Wooden Shoe Arch Overlook",
+      "note": "Just like it says, this roadside overlook offers a great view of large sandstone arch shaped like a classic Dutch wooden shoe.",
+      "lat": 38.15052988922924,
+      "lng": -109.78144392296335,
+      "side": "below",
+      "icon": "wooden-shoe-arch-overlook"
+    },
+    {
+      "id": "island-in-the-sky-visitor-center",
+      "name": "Island in the Sky Visitor Center",
+      "note": "The Island in the Sky Visitor Center offers exhibits.",
+      "lat": 38.459905868,
+      "lng": -109.82099489699999,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "the-needles-visitor-center",
+      "name": "The Needles Visitor Center",
+      "note": "The Needles Visitor Center normally offers exhibits, book & map sales, backcountry permits, information, picnic area, and park rangers on duty.",
+      "lat": 38.168096753,
+      "lng": -109.75941037899997,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "hans-flat-ranger-station",
+      "name": "Hans Flat Ranger Station",
+      "note": "The remote Hans Flat (Maze) Ranger Station is normally open daily year-round.",
+      "lat": 38.2560062,
+      "lng": -110.1783739,
+      "side": "right",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/cany/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "grand-view-point-overlook-and-trail",
+      "title": "Visit Grand View Point Overlook and Trail",
+      "place": "grand-view-point-overlook-and-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Grand View Point offers a spectacular view of the Canyonlands area. From this panoramic viewpoint at 6,080 feet elevation, you can see distant mountains, canyons, basins, and the four-wheel-drive White Rim Road far below. A short trail leads to even more views.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/grand-view-point.htm"
+      }
+    },
+    {
+      "id": "green-river-overlook",
+      "title": "Visit Green River Overlook",
+      "place": "green-river-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Best mesa-top view of the Green River far below. Can be lovely for sunset.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/green-river-overlook.htm"
+      }
+    },
+    {
+      "id": "mesa-arch-trail",
+      "title": "Visit Mesa Arch Trail",
+      "place": "mesa-arch-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Short hike to a natural stone arch perched at the mesa's edge, framing views of La Sal Mountains and the canyon below.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/mesa-arch.htm"
+      }
+    },
+    {
+      "id": "shafer-trail-viewpoint",
+      "title": "Visit Shafer Trail Viewpoint",
+      "place": "shafer-trail-viewpoint",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "The Shafer Trail Viewpoint at Island in the Sky provides an incredible view of this iconic road that descends 1,500 feet (457 m) down colorful sandstone walls to the canyon basin.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/shafer-trail-viewpoint.htm"
+      }
+    },
+    {
+      "id": "buck-canyon-overlook",
+      "title": "Visit Buck Canyon Overlook",
+      "place": "buck-canyon-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "From a paved overlook at 6,240 feet (1,902 m) in elevation, enjoy sweeping vistas to the west and across the Colorado River canyon.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/buck-canyon-overlook.htm"
+      }
+    },
+    {
+      "id": "big-spring-canyon-overlook-and-trailhead",
+      "title": "Visit Big Spring Canyon Overlook and Trailhead",
+      "place": "big-spring-canyon-overlook-and-trailhead",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Big Spring rests at the end of the Needles Park Road. From the overlook, unique rock spires and multi-colored sandstone benches line the bend in the canyon. The presence of the spring allows trees and plants to flourish in the spring and summer months.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/big-spring-canyon-overlook-and-trailhead.htm"
+      }
+    },
+    {
+      "id": "wooden-shoe-arch-overlook",
+      "title": "Visit Wooden Shoe Arch Overlook",
+      "place": "wooden-shoe-arch-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Just like it says, this roadside overlook offers a great view of large sandstone arch shaped like a classic Dutch wooden shoe.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/wooden-shoe-arch-overlook.htm"
+      }
+    },
+    {
+      "id": "island-in-the-sky-visitor-center",
+      "title": "Visit Island in the Sky Visitor Center",
+      "place": "island-in-the-sky-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Island in the Sky Visitor Center offers exhibits, book & map sales, park orientation film, backcountry permits, general information, vault toilets, and park rangers on duty. You can get drinking water inside (during open hours) or outside (24 hours a day) during summer and fall. Water is only available inside (during open hours) in winter.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/cany/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "the-needles-visitor-center",
+      "title": "Visit The Needles Visitor Center",
+      "place": "the-needles-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Needles Visitor Center normally offers exhibits, book & map sales, backcountry permits, information, picnic area, and park rangers on duty. The park orientation movie (15 minutes) is available on demand. Water is available year-round. When the visitor center is closed in winter, you must self-register for backcountry permits outside the visitor center entrance.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/cany/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "hans-flat-ranger-station",
+      "title": "Visit Hans Flat Ranger Station",
+      "place": "hans-flat-ranger-station",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The remote Hans Flat (Maze) Ranger Station is normally open daily year-round. This ranger contact station has a picnic table and vault toilet, and a small selection of books and maps for sale. There are no services, food, gas, trash collection, electricity for visitor use, nor potable water in The Maze. The nearest communities with amenities are Hanksville (68 miles) and Green River (86 miles).",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/cany/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-grand-view-point-overlook-and-trail",
+      "title": "Visit Grand View Point Overlook and Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "grand-view-point-overlook-and-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-green-river-overlook",
+      "title": "Visit Green River Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "green-river-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-mesa-arch-trail",
+      "title": "Visit Mesa Arch Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "mesa-arch-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-shafer-trail-viewpoint",
+      "title": "Visit Shafer Trail Viewpoint",
+      "halfDay": true,
+      "days": [
+        [
+          "shafer-trail-viewpoint"
+        ]
+      ]
+    },
+    {
+      "id": "visit-buck-canyon-overlook",
+      "title": "Visit Buck Canyon Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "buck-canyon-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-big-spring-canyon-overlook-and-trailhead",
+      "title": "Visit Big Spring Canyon Overlook and Trailhead",
+      "halfDay": true,
+      "days": [
+        [
+          "big-spring-canyon-overlook-and-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "visit-wooden-shoe-arch-overlook",
+      "title": "Visit Wooden Shoe Arch Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "wooden-shoe-arch-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-island-in-the-sky-visitor-center",
+      "title": "Visit Island in the Sky Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "island-in-the-sky-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-the-needles-visitor-center",
+      "title": "Visit The Needles Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "the-needles-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-hans-flat-ranger-station",
+      "title": "Visit Hans Flat Ranger Station",
+      "halfDay": true,
+      "days": [
+        [
+          "hans-flat-ranger-station"
+        ]
+      ]
+    },
+    {
+      "id": "day-grand-view-point-overlook-and-trail",
+      "title": "Visit Grand View Point Overlook and Trail and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "grand-view-point-overlook-and-trail",
+          "buck-canyon-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-green-river-overlook",
+      "title": "Visit Green River Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "green-river-overlook",
+          "buck-canyon-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-big-spring-canyon-overlook-and-trailhead",
+      "title": "Visit Big Spring Canyon Overlook and Trailhead and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "big-spring-canyon-overlook-and-trailhead",
+          "wooden-shoe-arch-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-the-needles-visitor-center",
+      "title": "Visit The Needles Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "the-needles-visitor-center",
+          "big-spring-canyon-overlook-and-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "grand-view-point-overlook-and-trail"
+        ],
+        [
+          "green-river-overlook"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

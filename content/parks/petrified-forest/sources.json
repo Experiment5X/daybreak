@@ -1,0 +1,46 @@
+{
+  "park": "https://www.nps.gov/pefo/index.htm",
+  "locations": [
+    {
+      "id": "blue-mesa-trail",
+      "url": "https://www.nps.gov/places/blue-mesa-trail.htm"
+    },
+    {
+      "id": "crystal-forest-trail",
+      "url": "https://www.nps.gov/places/crystal-forest-trail.htm"
+    },
+    {
+      "id": "giant-logs-trail",
+      "url": "https://www.nps.gov/places/giant-logs-trail.htm"
+    },
+    {
+      "id": "agate-bridge",
+      "url": "https://www.nps.gov/places/agate-bridge.htm"
+    },
+    {
+      "id": "nizhoni-point",
+      "url": "https://www.nps.gov/places/nizhoni-point.htm"
+    },
+    {
+      "id": "painted-desert-inn",
+      "url": "https://www.nps.gov/pefo/learn/historyculture/pdi.htm"
+    },
+    {
+      "id": "long-logs-trail",
+      "url": "https://www.nps.gov/places/long-logs-trail.htm"
+    },
+    {
+      "id": "painted-desert-visitor-center",
+      "url": "http://www.nps.gov/pefo/planyourvisit/visitorcenters.htm"
+    },
+    {
+      "id": "rainbow-forest-museum",
+      "url": "http://www.nps.gov/pefo/planyourvisit/visitorcenters.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=pefo",
+  "artwork": "Original generated illustration"
+}

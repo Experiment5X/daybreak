@@ -83,6 +83,7 @@ export const parkSchema = z
     ),
     locator: z.tuple([count, lng, lat]),
     heroAlt: text,
+    mapSource: z.literal('nps').optional(),
     locatorAlt: text,
     overview: text,
     stay: text,

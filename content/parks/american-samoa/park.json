@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "slug": "american-samoa",
+  "code": "npsa",
+  "name": "American Samoa",
+  "officialName": "National Park of American Samoa",
+  "region": "American Samoa · USA",
+  "timeZone": "Pacific/Pago_Pago",
+  "locator": [
+    60,
+    -169.8503777,
+    -14.22865935
+  ],
+  "heroAlt": "Illustrated lush Tutuila volcanic ridgeline, coastal cliffs and Pacific water",
+  "locatorAlt": "Map showing American Samoa and the park location",
+  "overview": "Tropical rainforest spills down volcanic ridges toward coral reefs in this Pacific island park. Follow the Pola Island Trail for ocean views, climb Mount Alava for a sweeping look across Tutuila, or learn about Samoan culture at the visitor center.",
+  "stay": "Allow extra travel time",
+  "reason": "Park lands are distributed across several islands. Confirm local village access, transportation and weather before visiting.",
+  "notices": [
+    {
+      "title": "Plan transportation",
+      "text": "Park lands are distributed across several islands. Confirm local village access, transportation and weather before visiting. The itinerary times begin at the destination and exclude the journey into the park.",
+      "source": "https://www.nps.gov/npsa/index.htm"
+    },
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/npsa/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "pola-island-trail",
+      "name": "Pola Island Trail",
+      "note": "Easy = 0.1mi/0.16km total; 30ft/9m elevation gain; 15-30 minutes.",
+      "lat": -14.242078153766743,
+      "lng": -170.67114293575287,
+      "side": "above",
+      "icon": "pola-island-trail"
+    },
+    {
+      "id": "mount-alava",
+      "name": "Mount Alava",
+      "note": "From the Top of Mt. Alava, you can see the Island of Tutuila.",
+      "lat": -14.26454,
+      "lng": -170.6881,
+      "side": "right",
+      "icon": "mount-alava"
+    },
+    {
+      "id": "cape-taputapu",
+      "name": "Cape TapuTapu",
+      "note": "Cape Taputapu offers the best illustration in American Samoa of wave action on older massive volcanic activity which created Tutuila Island.",
+      "lat": -14.32639,
+      "lng": -170.8425,
+      "side": "below",
+      "icon": "cape-taputapu"
+    },
+    {
+      "id": "saua-village",
+      "name": "Saua Village",
+      "note": "Saua is one of the most sacred sites in the National Park of American Samoa, it holds some of the earliest secrets to Samoan prehistory.",
+      "lat": -14.237758352992469,
+      "lng": -169.42265216715322,
+      "side": "left",
+      "icon": "saua-village"
+    },
+    {
+      "id": "visitor-center-and-park-store",
+      "name": "Visitor Center and Park Store",
+      "note": "Open on weekdays from 8:00 am to 3:00 pm.",
+      "lat": -14.2744135115,
+      "lng": -170.696946766,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/npsa/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "pola-island-trail",
+      "title": "Pola Island Trail",
+      "place": "pola-island-trail",
+      "area": "pola-island-trail",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Easy = 0.1mi/0.16km total; 30ft/9m elevation gain; 15-30 minutes. This short, easy trail leads you to the untouched shores of the South Pacific; delivering big rewards with views of the rugged coastline and Pola Island, a sanctuary for nesting seabirds.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/pola-island-trail.htm"
+      }
+    },
+    {
+      "id": "mount-alava",
+      "title": "Visit Mount Alava",
+      "place": "mount-alava",
+      "area": "mount-alava",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "From the Top of Mt. Alava, you can see the Island of Tutuila.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/mount-alava.htm"
+      }
+    },
+    {
+      "id": "cape-taputapu",
+      "title": "Visit Cape TapuTapu",
+      "place": "cape-taputapu",
+      "area": "cape-taputapu",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Cape Taputapu offers the best illustration in American Samoa of wave action on older massive volcanic activity which created Tutuila Island.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/cape-taputapu.htm"
+      }
+    },
+    {
+      "id": "saua-village",
+      "title": "Visit Saua Village",
+      "place": "saua-village",
+      "area": "saua-village",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Saua is one of the most sacred sites in the National Park of American Samoa, it holds some of the earliest secrets to Samoan prehistory. The wells, mounds, and platforms of Saua showcase early architecture in Samoa. The locations of these archaeological features in Saua village also showcase settlement patterns in Samoa.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/saua.htm"
+      }
+    },
+    {
+      "id": "visitor-center-and-park-store",
+      "title": "Visit Visitor Center and Park Store",
+      "place": "visitor-center-and-park-store",
+      "area": "visitor-center-and-park-store",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Open on weekdays from 8:00 am to 3:00 pm. Closed on weekends and federal holidays. Located in Pago Pago village, across from the Pago Way Service Station.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/npsa/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-pola-island-trail",
+      "title": "Pola Island Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "pola-island-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-mount-alava",
+      "title": "Visit Mount Alava",
+      "halfDay": true,
+      "days": [
+        [
+          "mount-alava"
+        ]
+      ]
+    },
+    {
+      "id": "visit-cape-taputapu",
+      "title": "Visit Cape TapuTapu",
+      "halfDay": true,
+      "days": [
+        [
+          "cape-taputapu"
+        ]
+      ]
+    },
+    {
+      "id": "visit-saua-village",
+      "title": "Visit Saua Village",
+      "halfDay": true,
+      "days": [
+        [
+          "saua-village"
+        ]
+      ]
+    },
+    {
+      "id": "visit-visitor-center-and-park-store",
+      "title": "Visit Visitor Center and Park Store",
+      "halfDay": true,
+      "days": [
+        [
+          "visitor-center-and-park-store"
+        ]
+      ]
+    },
+    {
+      "id": "full-day-pola-island-trail",
+      "title": "A day at Pola Island Trail",
+      "halfDay": false,
+      "days": [
+        [
+          "pola-island-trail"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "pola-island-trail"
+        ],
+        [
+          "mount-alava"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

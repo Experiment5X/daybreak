@@ -1,0 +1,38 @@
+{
+  "park": "https://www.nps.gov/jeff/index.htm",
+  "locations": [
+    {
+      "id": "gateway-arch-monument",
+      "url": "https://www.nps.gov/places/gateway-arch-monument.htm"
+    },
+    {
+      "id": "old-courthouse",
+      "url": "https://www.nps.gov/places/old-courthouse.htm"
+    },
+    {
+      "id": "a-view-from-the-top",
+      "url": "https://www.nps.gov/thingstodo/a-view-from-the-top.htm"
+    },
+    {
+      "id": "the-riverfront",
+      "url": "https://www.nps.gov/places/the-riverfront.htm"
+    },
+    {
+      "id": "north-pond",
+      "url": "https://www.nps.gov/places/north-pond.htm"
+    },
+    {
+      "id": "eads-bridge",
+      "url": "https://www.nps.gov/places/eads-bridge.htm"
+    },
+    {
+      "id": "gateway-arch-visitor-center",
+      "url": "http://www.nps.gov/jeff/planyourvisit/index.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=jeff",
+  "artwork": "Original generated illustration"
+}

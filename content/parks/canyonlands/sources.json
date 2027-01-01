@@ -1,0 +1,56 @@
+{
+  "park": "https://www.nps.gov/cany/index.htm",
+  "locations": [
+    {
+      "id": "grand-view-point-overlook-and-trail",
+      "url": "https://www.nps.gov/places/grand-view-point.htm"
+    },
+    {
+      "id": "green-river-overlook",
+      "url": "https://www.nps.gov/places/green-river-overlook.htm"
+    },
+    {
+      "id": "mesa-arch-trail",
+      "url": "https://www.nps.gov/places/mesa-arch.htm"
+    },
+    {
+      "id": "shafer-trail-viewpoint",
+      "url": "https://www.nps.gov/places/shafer-trail-viewpoint.htm"
+    },
+    {
+      "id": "buck-canyon-overlook",
+      "url": "https://www.nps.gov/places/buck-canyon-overlook.htm"
+    },
+    {
+      "id": "big-spring-canyon-overlook-and-trailhead",
+      "url": "https://www.nps.gov/places/big-spring-canyon-overlook-and-trailhead.htm"
+    },
+    {
+      "id": "wooden-shoe-arch-overlook",
+      "url": "https://www.nps.gov/places/wooden-shoe-arch-overlook.htm"
+    },
+    {
+      "id": "island-in-the-sky-visitor-center",
+      "url": ""
+    },
+    {
+      "id": "the-needles-visitor-center",
+      "url": ""
+    },
+    {
+      "id": "hans-flat-ranger-station",
+      "url": ""
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": {
+    "source": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+    "status": "No features returned"
+  },
+  "trails": {
+    "source": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+    "status": "No features returned"
+  },
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=cany",
+  "artwork": "Original generated illustration"
+}

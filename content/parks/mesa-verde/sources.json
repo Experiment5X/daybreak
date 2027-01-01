@@ -1,0 +1,49 @@
+{
+  "park": "https://www.nps.gov/meve/index.htm",
+  "locations": [
+    {
+      "id": "cliff-palace-overlook",
+      "url": "https://www.nps.gov/places/cp_overlook.htm"
+    },
+    {
+      "id": "spruce-tree-house-overlook",
+      "url": "https://www.nps.gov/places/sth_overlook.htm"
+    },
+    {
+      "id": "far-view-community-sites",
+      "url": "https://www.nps.gov/places/farviewsites.htm"
+    },
+    {
+      "id": "park-point",
+      "url": "https://www.nps.gov/places/parkpoint_overlook.htm"
+    },
+    {
+      "id": "sun-temple",
+      "url": "https://www.nps.gov/places/sun-temple.htm"
+    },
+    {
+      "id": "sun-point-view",
+      "url": "https://www.nps.gov/places/sun-point-view.htm"
+    },
+    {
+      "id": "square-tower-house",
+      "url": "https://www.nps.gov/places/square-tower-house.htm"
+    },
+    {
+      "id": "mesa-verde-visitor-and-research-center",
+      "url": "https://www.nps.gov/meve/planyourvisit/meve_vc.htm"
+    },
+    {
+      "id": "mesa-verde-museum",
+      "url": "https://www.nps.gov/meve/planyourvisit/museum.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": {
+    "source": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+    "status": "No features returned"
+  },
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=meve",
+  "artwork": "Original generated illustration"
+}

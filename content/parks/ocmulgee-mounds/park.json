@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "slug": "ocmulgee-mounds",
+  "code": "ocmu",
+  "name": "Ocmulgee Mounds",
+  "officialName": "Ocmulgee Mounds National Park",
+  "region": "Georgia · USA",
+  "timeZone": "America/New_York",
+  "locator": [
+    13,
+    -83.60224853,
+    32.83816576
+  ],
+  "heroAlt": "Illustrated green grassy Great Temple Mound and wooded Georgian landscape",
+  "locatorAlt": "Map showing Georgia and the park location",
+  "overview": "Earthen mounds and archaeological sites preserve thousands of years of Indigenous history along Georgia's Ocmulgee River. Explore the Great Temple Mound, Earth Lodge and other historic features while learning about the Muscogee people and their ancestral homeland.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Earth Lodge and another visiting Great Temple Mound Complex. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/ocmu/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "earth-lodge",
+      "name": "Earth Lodge",
+      "note": "Visitors experience a view of the ancient past when they enter the Earth Lodge, a reconstructed council chamber of the Mississippian culture.",
+      "lat": 32.8410315527,
+      "lng": -83.6050878261,
+      "side": "above",
+      "icon": "earth-lodge"
+    },
+    {
+      "id": "great-temple-mound-complex",
+      "name": "Great Temple Mound Complex",
+      "note": "Consisting of the two tallest mounds in the park.",
+      "lat": 32.83678,
+      "lng": -83.608116,
+      "side": "right",
+      "icon": "great-temple-mound-complex"
+    },
+    {
+      "id": "cornfield-mound",
+      "name": "Cornfield Mound",
+      "note": "A ceremonial cornfield adjacent to the Earth Lodge.",
+      "lat": 32.841504,
+      "lng": -83.605283,
+      "side": "below",
+      "icon": "cornfield-mound"
+    },
+    {
+      "id": "funeral-mound",
+      "name": "Funeral Mound",
+      "note": "This mound was built in seven stages to be a burial ground for the elite members of the Mississippian society.",
+      "lat": 32.8396279004,
+      "lng": -83.6107700994,
+      "side": "left",
+      "icon": "funeral-mound"
+    },
+    {
+      "id": "british-trading-post",
+      "name": "British Trading Post",
+      "note": "The outline of a Trading Post that was established here in 1690 for trade between the British and the Muscogee (Creek).",
+      "lat": 32.838701,
+      "lng": -83.607178,
+      "side": "above",
+      "icon": "british-trading-post"
+    },
+    {
+      "id": "civil-war-earthworks",
+      "name": "Civil War Earthworks",
+      "note": "During “The War Between the States” the young city of Macon was threatened with destruction on two separate occasions when Union and Confederate forces…",
+      "lat": 32.844033,
+      "lng": -83.602319,
+      "side": "right",
+      "icon": "civil-war-earthworks"
+    },
+    {
+      "id": "ocmulgee-mounds-visitor-center",
+      "name": "Ocmulgee Mounds Visitor Center",
+      "note": "Ocmulgee Mounds National Historical Park Park grounds and walking trails from 8:00 to 5:00 pm daily.",
+      "lat": 32.8426167998,
+      "lng": -83.6038177994,
+      "side": "below",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/ocmu/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "earth-lodge",
+      "title": "Visit Earth Lodge",
+      "place": "earth-lodge",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Visitors experience a view of the ancient past when they enter the Earth Lodge, a reconstructed council chamber of the Mississippian culture. The clay floor inside is the original floor, making it over 1,000 years old.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/ocmulgee-mounds-earth-lodge.htm"
+      }
+    },
+    {
+      "id": "great-temple-mound-complex",
+      "title": "Visit Great Temple Mound Complex",
+      "place": "great-temple-mound-complex",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Consisting of the two tallest mounds in the park, the Great Temple Mound Complex is where the chief and second-chief would have lived during the Mississippian Period, and offers a beautiful view of the surrounding area from atop the mounds.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/great-temple-mound-complex.htm"
+      }
+    },
+    {
+      "id": "cornfield-mound",
+      "title": "Visit Cornfield Mound",
+      "place": "cornfield-mound",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "A ceremonial cornfield adjacent to the Earth Lodge.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/cornfield-mound.htm"
+      }
+    },
+    {
+      "id": "funeral-mound",
+      "title": "Visit Funeral Mound",
+      "place": "funeral-mound",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This mound was built in seven stages to be a burial ground for the elite members of the Mississippian society. Please do not walk on this mound.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/funeral-mound.htm"
+      }
+    },
+    {
+      "id": "british-trading-post",
+      "title": "Visit British Trading Post",
+      "place": "british-trading-post",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The outline of a Trading Post that was established here in 1690 for trade between the British and the Muscogee (Creek).",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/british-trading-post.htm"
+      }
+    },
+    {
+      "id": "civil-war-earthworks",
+      "title": "Visit Civil War Earthworks",
+      "place": "civil-war-earthworks",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "During “The War Between the States” the young city of Macon was threatened with destruction on two separate occasions when Union and Confederate forces met just across the river from the city. Both conflicts took place on the grounds of Ocmulgee Mounds National Historical Park. Today, one of the few surviving Civil War earthworks in Macon remains in the park; a reminder of another time in history adding to the heritage that is Ocmulgee.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/civil-war-earthworks.htm"
+      }
+    },
+    {
+      "id": "ocmulgee-mounds-visitor-center",
+      "title": "Visit Ocmulgee Mounds Visitor Center",
+      "place": "ocmulgee-mounds-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Ocmulgee Mounds National Historical Park Park grounds and walking trails from 8:00 to 5:00 pm daily. The Visitor Center and Earth Lodge are open from 9:00 am-5:00 pm daily.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/ocmu/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-earth-lodge",
+      "title": "Visit Earth Lodge",
+      "halfDay": true,
+      "days": [
+        [
+          "earth-lodge"
+        ]
+      ]
+    },
+    {
+      "id": "visit-great-temple-mound-complex",
+      "title": "Visit Great Temple Mound Complex",
+      "halfDay": true,
+      "days": [
+        [
+          "great-temple-mound-complex"
+        ]
+      ]
+    },
+    {
+      "id": "visit-cornfield-mound",
+      "title": "Visit Cornfield Mound",
+      "halfDay": true,
+      "days": [
+        [
+          "cornfield-mound"
+        ]
+      ]
+    },
+    {
+      "id": "visit-funeral-mound",
+      "title": "Visit Funeral Mound",
+      "halfDay": true,
+      "days": [
+        [
+          "funeral-mound"
+        ]
+      ]
+    },
+    {
+      "id": "visit-british-trading-post",
+      "title": "Visit British Trading Post",
+      "halfDay": true,
+      "days": [
+        [
+          "british-trading-post"
+        ]
+      ]
+    },
+    {
+      "id": "visit-civil-war-earthworks",
+      "title": "Visit Civil War Earthworks",
+      "halfDay": true,
+      "days": [
+        [
+          "civil-war-earthworks"
+        ]
+      ]
+    },
+    {
+      "id": "visit-ocmulgee-mounds-visitor-center",
+      "title": "Visit Ocmulgee Mounds Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "ocmulgee-mounds-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-earth-lodge",
+      "title": "Visit Earth Lodge and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "earth-lodge",
+          "great-temple-mound-complex"
+        ]
+      ]
+    },
+    {
+      "id": "day-cornfield-mound",
+      "title": "Visit Cornfield Mound and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "cornfield-mound",
+          "earth-lodge"
+        ]
+      ]
+    },
+    {
+      "id": "day-funeral-mound",
+      "title": "Visit Funeral Mound and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "funeral-mound",
+          "earth-lodge"
+        ]
+      ]
+    },
+    {
+      "id": "day-british-trading-post",
+      "title": "Visit British Trading Post and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "british-trading-post",
+          "earth-lodge"
+        ]
+      ]
+    },
+    {
+      "id": "day-civil-war-earthworks",
+      "title": "Visit Civil War Earthworks and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "civil-war-earthworks",
+          "earth-lodge"
+        ]
+      ]
+    },
+    {
+      "id": "day-ocmulgee-mounds-visitor-center",
+      "title": "Visit Ocmulgee Mounds Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "ocmulgee-mounds-visitor-center",
+          "earth-lodge"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "earth-lodge"
+        ],
+        [
+          "great-temple-mound-complex"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

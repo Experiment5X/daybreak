@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "slug": "great-smoky-mountains",
+  "code": "grsm",
+  "name": "Great Smoky Mountains",
+  "officialName": "Great Smoky Mountains National Park",
+  "region": "Tennessee & North Carolina · USA",
+  "timeZone": "America/New_York",
+  "locator": [
+    47,
+    -83.50818326,
+    35.60116374
+  ],
+  "heroAlt": "Illustrated layered misty Appalachian mountain ridges and foreground forest glowing gold",
+  "locatorAlt": "Map showing Tennessee & North Carolina and the park location",
+  "overview": "Layer after layer of forested Appalachian ridges gives the Smokies their famously misty appearance. Explore preserved mountain communities in Cades Cove, walk to waterfalls and take in high-country views from Kuwohi when the road is open.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Cades Cove Overlook and another visiting Kuwohi Observation Tower. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/grsm/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "cades-cove-overlook",
+      "name": "Cades Cove Overlook",
+      "note": "Human history in Cades Cove started long before the 1800s.",
+      "lat": 35.605733353,
+      "lng": -83.832874754,
+      "side": "above",
+      "icon": "cades-cove-overlook"
+    },
+    {
+      "id": "kuwohi-observation-tower",
+      "name": "Kuwohi Observation Tower",
+      "note": "Kuwohi Observation Tower provides a breathtaking view of the surrounding Smoky Mountains National Park.",
+      "lat": 35.56286184235593,
+      "lng": -83.49838435649872,
+      "side": "right",
+      "icon": "kuwohi-observation-tower"
+    },
+    {
+      "id": "cataract-falls",
+      "name": "Cataract Falls",
+      "note": "A narrow 40-foot (12.2 m) cascade where Cataract Branch meets Fighting Creek.",
+      "lat": 35.68978184602412,
+      "lng": -83.5391776734746,
+      "side": "below",
+      "icon": "cataract-falls"
+    },
+    {
+      "id": "cable-mill-historic-area",
+      "name": "Cable Mill Historic Area",
+      "note": "Located next to the Cades Cove Visitor Center, the Cable Mill area contains many of the buildings typical of remote Appalachian communities.",
+      "lat": 35.586042758,
+      "lng": -83.842377152,
+      "side": "left",
+      "icon": "cable-mill-historic-area"
+    },
+    {
+      "id": "john-oliver-place",
+      "name": "John Oliver Place",
+      "note": "The John Oliver cabin is the first historic structure visitors come across on the 11-mile Cades Cove driving loop.",
+      "lat": 35.6097919468,
+      "lng": -83.7951650733,
+      "side": "above",
+      "icon": "john-oliver-place"
+    },
+    {
+      "id": "alum-cave-bluffs",
+      "name": "Alum Cave Bluffs",
+      "note": "A dramatic rocky overhang along Alum Cave Trail.",
+      "lat": 35.63883071400219,
+      "lng": -83.44476699829102,
+      "side": "right",
+      "icon": "alum-cave-bluffs"
+    },
+    {
+      "id": "cades-cove-picnic-area",
+      "name": "Cades Cove Picnic Area",
+      "note": "A leafy 81-site daytime recreational area with tables, charcoal grills, restrooms, and a nearby camp store.",
+      "lat": 35.60542154700268,
+      "lng": -83.771504774459,
+      "side": "below",
+      "icon": "cades-cove-picnic-area"
+    },
+    {
+      "id": "kuwohi-visitor-center",
+      "name": "Kuwohi Visitor Center",
+      "note": "Kuwohi (formerly Clingmans Dome) is the tallest peak in the Smokies.",
+      "lat": 35.55744395735922,
+      "lng": -83.4960401058197,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "cades-cove-visitor-center",
+      "name": "Cades Cove Visitor Center",
+      "note": "Roughly half-way through the Cades Cove Loop Road, pause to speak with park staff and visit various exhibits.",
+      "lat": 35.5849678472,
+      "lng": -83.8430866741,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "oconaluftee-visitor-center",
+      "name": "Oconaluftee Visitor Center",
+      "note": "Near Cherokee, North Carolina, the Oconaluftee Visitor Center is an ideal starting point as you enter the park's South District.",
+      "lat": 35.51307495661485,
+      "lng": -83.30611892774084,
+      "side": "right",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Alum Cave Trailhead Parking Area",
+      "lat": 35.6289416794943,
+      "lng": -83.45118458102792,
+      "capacity": 69,
+      "accessible": 1
+    },
+    {
+      "name": "Chimney Tops Trailhead",
+      "lat": 35.635479441164975,
+      "lng": -83.4697779310377,
+      "capacity": 34,
+      "accessible": 0
+    },
+    {
+      "name": "Laurel Falls Trailhead Parking Area",
+      "lat": 35.67185491605099,
+      "lng": -83.58046082400836,
+      "capacity": 39,
+      "accessible": 0
+    },
+    {
+      "name": "Rainbow Falls Trailhead Parking Lot",
+      "lat": 35.676673419527575,
+      "lng": -83.48366788312012,
+      "capacity": null,
+      "accessible": 0
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/grsm/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "cades-cove-overlook",
+      "title": "Visit Cades Cove Overlook",
+      "place": "cades-cove-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Human history in Cades Cove started long before the 1800s. Humans have been using the land in this area for thousands of years. The earliest artifact collected in the park is a lithic dated to 7000 BCE. Though they may not have built structures in Cades Cove that are present today, the impact of the Cherokee is felt throughout the cove. Many trails created by the Cherokee are still traveled by visitors hiking or driving today. One of these trails is now Rich Mountain Road which connected the cove to the Tuckaleechee area. Many settlers followed in the Cherokees’ footsteps and used this route…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/cades-cove-overlook.htm"
+      }
+    },
+    {
+      "id": "kuwohi-observation-tower",
+      "title": "Visit Kuwohi Observation Tower",
+      "place": "kuwohi-observation-tower",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Kuwohi Observation Tower provides a breathtaking view of the surrounding Smoky Mountains National Park. The Tower also has a story to tell - it was architecturally significant within the history of the National Park Service and a model for other towers that were built across the NPS.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/kuwohi-observation-tower.htm"
+      }
+    },
+    {
+      "id": "cataract-falls",
+      "title": "Visit Cataract Falls",
+      "place": "cataract-falls",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "A narrow 40-foot (12.2 m) cascade where Cataract Branch meets Fighting Creek.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/cataract-falls.htm"
+      }
+    },
+    {
+      "id": "cable-mill-historic-area",
+      "title": "Visit Cable Mill Historic Area",
+      "place": "cable-mill-historic-area",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Located next to the Cades Cove Visitor Center, the Cable Mill area contains many of the buildings typical of remote Appalachian communities.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/cable-mill-historic-area.htm"
+      }
+    },
+    {
+      "id": "john-oliver-place",
+      "title": "Visit John Oliver Place",
+      "place": "john-oliver-place",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The John Oliver cabin is the first historic structure visitors come across on the 11-mile Cades Cove driving loop.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/john-oliver-place.htm"
+      }
+    },
+    {
+      "id": "alum-cave-bluffs",
+      "title": "Visit Alum Cave Bluffs",
+      "place": "alum-cave-bluffs",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "A dramatic rocky overhang along Alum Cave Trail.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/alumcave.htm"
+      }
+    },
+    {
+      "id": "cades-cove-picnic-area",
+      "title": "Visit Cades Cove Picnic Area",
+      "place": "cades-cove-picnic-area",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "A leafy 81-site daytime recreational area with tables, charcoal grills, restrooms, and a nearby camp store.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/cades-cove-picnic-area.htm"
+      }
+    },
+    {
+      "id": "kuwohi-visitor-center",
+      "title": "Visit Kuwohi Visitor Center",
+      "place": "kuwohi-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Kuwohi (formerly Clingmans Dome) is the tallest peak in the Smokies. Enjoy sweeping views of the Smokies—weather permitting—and get your park questions answered. Peruse a small bookstore and shop. Public restrooms are available.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/grsm/planyourvisit/visitorcenters.htm#CP_JUMP_899351"
+      }
+    },
+    {
+      "id": "cades-cove-visitor-center",
+      "title": "Visit Cades Cove Visitor Center",
+      "place": "cades-cove-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Roughly half-way through the Cades Cove Loop Road, pause to speak with park staff and visit various exhibits. Learn about Southern Mountain life and culture, and see a gristmill (operates spring through fall), the Becky Cable house, and other historic structures. Enjoy seasonal ranger-led activities and peruse the park bookstore and shop. Public restrooms available.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/grsm/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "oconaluftee-visitor-center",
+      "title": "Visit Oconaluftee Visitor Center",
+      "place": "oconaluftee-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Near Cherokee, North Carolina, the Oconaluftee Visitor Center is an ideal starting point as you enter the park's South District. Explore cultural history exhibits. Enjoy ranger-led programs conducted seasonally. Peruse the park bookstore and shop. Find public restrooms and drink vending machines. The adjacent Mountain Farm Museum contains a collection of log structures including a farmhouse, barn, smokehouse, applehouse, corn crib and others.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/grsm/planyourvisit/visitorcenters.htm#CP_JUMP_897119"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-cades-cove-overlook",
+      "title": "Visit Cades Cove Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "cades-cove-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-kuwohi-observation-tower",
+      "title": "Visit Kuwohi Observation Tower",
+      "halfDay": true,
+      "days": [
+        [
+          "kuwohi-observation-tower"
+        ]
+      ]
+    },
+    {
+      "id": "visit-cataract-falls",
+      "title": "Visit Cataract Falls",
+      "halfDay": true,
+      "days": [
+        [
+          "cataract-falls"
+        ]
+      ]
+    },
+    {
+      "id": "visit-cable-mill-historic-area",
+      "title": "Visit Cable Mill Historic Area",
+      "halfDay": true,
+      "days": [
+        [
+          "cable-mill-historic-area"
+        ]
+      ]
+    },
+    {
+      "id": "visit-john-oliver-place",
+      "title": "Visit John Oliver Place",
+      "halfDay": true,
+      "days": [
+        [
+          "john-oliver-place"
+        ]
+      ]
+    },
+    {
+      "id": "visit-alum-cave-bluffs",
+      "title": "Visit Alum Cave Bluffs",
+      "halfDay": true,
+      "days": [
+        [
+          "alum-cave-bluffs"
+        ]
+      ]
+    },
+    {
+      "id": "visit-cades-cove-picnic-area",
+      "title": "Visit Cades Cove Picnic Area",
+      "halfDay": true,
+      "days": [
+        [
+          "cades-cove-picnic-area"
+        ]
+      ]
+    },
+    {
+      "id": "visit-kuwohi-visitor-center",
+      "title": "Visit Kuwohi Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "kuwohi-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-cades-cove-visitor-center",
+      "title": "Visit Cades Cove Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "cades-cove-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-oconaluftee-visitor-center",
+      "title": "Visit Oconaluftee Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "oconaluftee-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-cades-cove-overlook",
+      "title": "Visit Cades Cove Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "cades-cove-overlook",
+          "cable-mill-historic-area"
+        ]
+      ]
+    },
+    {
+      "id": "day-kuwohi-observation-tower",
+      "title": "Visit Kuwohi Observation Tower and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "kuwohi-observation-tower",
+          "kuwohi-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-john-oliver-place",
+      "title": "Visit John Oliver Place and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "john-oliver-place",
+          "cades-cove-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-cades-cove-picnic-area",
+      "title": "Visit Cades Cove Picnic Area and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "cades-cove-picnic-area",
+          "cades-cove-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-cades-cove-visitor-center",
+      "title": "Visit Cades Cove Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "cades-cove-visitor-center",
+          "cades-cove-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "cades-cove-overlook"
+        ],
+        [
+          "kuwohi-observation-tower"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

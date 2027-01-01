@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "slug": "capitol-reef",
+  "code": "care",
+  "name": "Capitol Reef",
+  "officialName": "Capitol Reef National Park",
+  "region": "Utah · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    49,
+    -111.247048378,
+    38.2821653131
+  ],
+  "heroAlt": "Illustrated waterpocket fold sandstone cliff and Fruita orchard and Gifford farmhouse",
+  "locatorAlt": "Map showing Utah and the park location",
+  "overview": "A long fold in the earth's crust exposes layers of red, cream and gold sandstone across Capitol Reef. Explore Fruita's historic orchards, petroglyph panels and scenic drives beneath the cliffs of the Waterpocket Fold.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring The Castle Viewpoint and another visiting Capitol Reef Orchards. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/care/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "the-castle-viewpoint",
+      "name": "The Castle Viewpoint",
+      "note": "Erosion carved a U-shaped moat behind a chunk of the cliffs above the highway.",
+      "lat": 38.2983393615,
+      "lng": -111.27232073,
+      "side": "above",
+      "icon": "the-castle-viewpoint"
+    },
+    {
+      "id": "capitol-reef-orchards",
+      "name": "Capitol Reef Orchards",
+      "note": "The orchards that lie within a mile or two of the visitor center are evident remains of the pioneer community of Fruita, settled in 1880.",
+      "lat": 38.28938994554268,
+      "lng": -111.25792804978131,
+      "side": "right",
+      "icon": "capitol-reef-orchards"
+    },
+    {
+      "id": "fruita-schoolhouse",
+      "name": "Fruita Schoolhouse",
+      "note": "Visit the Fruita Schoolhouse, and imagine what life was like for a pioneer child in this rural corner of Utah.",
+      "lat": 38.2881155449,
+      "lng": -111.248146474,
+      "side": "below",
+      "icon": "fruita-schoolhouse"
+    },
+    {
+      "id": "gifford-house",
+      "name": "Gifford House",
+      "note": "The Gifford House lies in the heart of the Fruita valley and depicts the typical spartan nature of rural Utah farm homes of the…",
+      "lat": 38.28381,
+      "lng": -111.24733,
+      "side": "left",
+      "icon": "gifford-house"
+    },
+    {
+      "id": "petroglyph-panel",
+      "name": "Petroglyph Panel",
+      "note": "View ancient rock markings carved by the Fremont Culture people who inhabited this area from 300-1300 Common Era (CE).",
+      "lat": 38.2887283554,
+      "lng": -111.24224771,
+      "side": "above",
+      "icon": "petroglyph-panel"
+    },
+    {
+      "id": "panorama-point",
+      "name": "Panorama Point",
+      "note": "Visit Panorama Point to see sweeping vistas of red rock cliffs.",
+      "lat": 38.30735,
+      "lng": -111.29549,
+      "side": "right",
+      "icon": "panorama-point"
+    },
+    {
+      "id": "capitol-reef-national-park-s-scenic-drive",
+      "name": "Capitol Reef National Park's Scenic Drive",
+      "note": "The nearly 8 mile winding Scenic Drive is a great way to see and experience Capitol Reef National Park.",
+      "lat": 38.291703,
+      "lng": -111.262026,
+      "side": "below",
+      "icon": "capitol-reef-national-park-s-scenic-drive"
+    },
+    {
+      "id": "capitol-reef-national-park-visitor-center",
+      "name": "Capitol Reef National Park Visitor Center",
+      "note": "Capitol Reef National Park visitor center sits at the intersection of UT-24 and the Scenic Drive.",
+      "lat": 38.2914727474,
+      "lng": -111.262039763,
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/care/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "the-castle-viewpoint",
+      "title": "Visit The Castle Viewpoint",
+      "place": "the-castle-viewpoint",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Erosion carved a U-shaped moat behind a chunk of the cliffs above the highway. This created an isolated bluff of Wingate Sandstone we call The Castle. Currently, at eye level are the reddish-brown sheets of the Moenkopi Formation. Above that are the gentle, gray-green and maroon mounds of the Chinle Formation. The Chinle is strewn with large slabs eroded from the massive, vertical cliffs of the Wingate Sandstone. Above the Wingate is the Kayenta Formation, which is often thinner and covered with piñon pines and juniper trees. Rising at the tops of the cliffs are the rolling, pale domes of the…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/the-castle.htm"
+      }
+    },
+    {
+      "id": "capitol-reef-orchards",
+      "title": "Visit Capitol Reef Orchards",
+      "place": "capitol-reef-orchards",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The orchards that lie within a mile or two of the visitor center are evident remains of the pioneer community of Fruita, settled in 1880. Many varieties of heirloom fruit are available for harvest by visitors in season.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/fruita-orchards.htm"
+      }
+    },
+    {
+      "id": "fruita-schoolhouse",
+      "title": "Visit Fruita Schoolhouse",
+      "place": "fruita-schoolhouse",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Visit the Fruita Schoolhouse, and imagine what life was like for a pioneer child in this rural corner of Utah.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/fruita-schoolhouse.htm"
+      }
+    },
+    {
+      "id": "gifford-house",
+      "title": "Visit Gifford House",
+      "place": "gifford-house",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Gifford House lies in the heart of the Fruita valley and depicts the typical spartan nature of rural Utah farm homes of the early 1900s. Today, the home is open seasonally, as a small sales outlet.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/gifford-house.htm"
+      }
+    },
+    {
+      "id": "petroglyph-panel",
+      "title": "Visit Petroglyph Panel",
+      "place": "petroglyph-panel",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "View ancient rock markings carved by the Fremont Culture people who inhabited this area from 300-1300 Common Era (CE).",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/petroglyph-panel.htm"
+      }
+    },
+    {
+      "id": "panorama-point",
+      "title": "Visit Panorama Point",
+      "place": "panorama-point",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Visit Panorama Point to see sweeping vistas of red rock cliffs.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/panorama-point-capitol-reef.htm"
+      }
+    },
+    {
+      "id": "capitol-reef-national-park-s-scenic-drive",
+      "title": "Visit Capitol Reef National Park's Scenic Drive",
+      "place": "capitol-reef-national-park-s-scenic-drive",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The nearly 8 mile winding Scenic Drive is a great way to see and experience Capitol Reef National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/capitol-reef-scenic-drive.htm"
+      }
+    },
+    {
+      "id": "capitol-reef-national-park-visitor-center",
+      "title": "Visit Capitol Reef National Park Visitor Center",
+      "place": "capitol-reef-national-park-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Capitol Reef National Park visitor center sits at the intersection of UT-24 and the Scenic Drive.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/care/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-the-castle-viewpoint",
+      "title": "Visit The Castle Viewpoint",
+      "halfDay": true,
+      "days": [
+        [
+          "the-castle-viewpoint"
+        ]
+      ]
+    },
+    {
+      "id": "visit-capitol-reef-orchards",
+      "title": "Visit Capitol Reef Orchards",
+      "halfDay": true,
+      "days": [
+        [
+          "capitol-reef-orchards"
+        ]
+      ]
+    },
+    {
+      "id": "visit-fruita-schoolhouse",
+      "title": "Visit Fruita Schoolhouse",
+      "halfDay": true,
+      "days": [
+        [
+          "fruita-schoolhouse"
+        ]
+      ]
+    },
+    {
+      "id": "visit-gifford-house",
+      "title": "Visit Gifford House",
+      "halfDay": true,
+      "days": [
+        [
+          "gifford-house"
+        ]
+      ]
+    },
+    {
+      "id": "visit-petroglyph-panel",
+      "title": "Visit Petroglyph Panel",
+      "halfDay": true,
+      "days": [
+        [
+          "petroglyph-panel"
+        ]
+      ]
+    },
+    {
+      "id": "visit-panorama-point",
+      "title": "Visit Panorama Point",
+      "halfDay": true,
+      "days": [
+        [
+          "panorama-point"
+        ]
+      ]
+    },
+    {
+      "id": "visit-capitol-reef-national-park-s-scenic-drive",
+      "title": "Visit Capitol Reef National Park's Scenic Drive",
+      "halfDay": true,
+      "days": [
+        [
+          "capitol-reef-national-park-s-scenic-drive"
+        ]
+      ]
+    },
+    {
+      "id": "visit-capitol-reef-national-park-visitor-center",
+      "title": "Visit Capitol Reef National Park Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "capitol-reef-national-park-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-the-castle-viewpoint",
+      "title": "Visit The Castle Viewpoint and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "the-castle-viewpoint",
+          "capitol-reef-orchards"
+        ]
+      ]
+    },
+    {
+      "id": "day-fruita-schoolhouse",
+      "title": "Visit Fruita Schoolhouse and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "fruita-schoolhouse",
+          "the-castle-viewpoint"
+        ]
+      ]
+    },
+    {
+      "id": "day-gifford-house",
+      "title": "Visit Gifford House and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "gifford-house",
+          "the-castle-viewpoint"
+        ]
+      ]
+    },
+    {
+      "id": "day-petroglyph-panel",
+      "title": "Visit Petroglyph Panel and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "petroglyph-panel",
+          "the-castle-viewpoint"
+        ]
+      ]
+    },
+    {
+      "id": "day-panorama-point",
+      "title": "Visit Panorama Point and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "panorama-point",
+          "the-castle-viewpoint"
+        ]
+      ]
+    },
+    {
+      "id": "day-capitol-reef-national-park-s-scenic-drive",
+      "title": "Visit Capitol Reef National Park's Scenic Drive and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "capitol-reef-national-park-s-scenic-drive",
+          "the-castle-viewpoint"
+        ]
+      ]
+    },
+    {
+      "id": "day-capitol-reef-national-park-visitor-center",
+      "title": "Visit Capitol Reef National Park Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "capitol-reef-national-park-visitor-center",
+          "the-castle-viewpoint"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "the-castle-viewpoint"
+        ],
+        [
+          "capitol-reef-orchards"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "slug": "mesa-verde",
+  "code": "meve",
+  "name": "Mesa Verde",
+  "officialName": "Mesa Verde National Park",
+  "region": "Colorado · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    8,
+    -108.4624032,
+    37.23908345
+  ],
+  "heroAlt": "Illustrated Cliff Palace ancestral Puebloan dwellings beneath immense sandstone alcove",
+  "locatorAlt": "Map showing Colorado and the park location",
+  "overview": "Ancestral Pueblo communities built remarkable stone dwellings beneath the cliffs and across the mesas of southwestern Colorado. Explore overlooks and archaeological sites, and reserve ranger-led visits when required to enter the cliff dwellings.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Cliff Palace Overlook and another visiting Spruce Tree House Overlook. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/meve/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "cliff-palace-overlook",
+      "name": "Cliff Palace Overlook",
+      "note": "Cliff Palace Overlook is a magnificent view point for Cliff Palace, the largest cliff dwelling in the park.",
+      "lat": 37.1668937469,
+      "lng": -108.473690272,
+      "side": "above",
+      "icon": "cliff-palace-overlook"
+    },
+    {
+      "id": "spruce-tree-house-overlook",
+      "name": "Spruce Tree House Overlook",
+      "note": "Enjoy wonderful views of Spruce Tree House, the third largest and best preserved cliff dwelling in the park from across a narrow canyon.",
+      "lat": 37.18428170697442,
+      "lng": -108.48820935789507,
+      "side": "right",
+      "icon": "spruce-tree-house-overlook"
+    },
+    {
+      "id": "far-view-community-sites",
+      "name": "Far View Community Sites",
+      "note": "The level, unpaved ¾-mile trail (1.2 km) leads you through a mesa top community includes Far View House, four other villages, and a dry reservoir.",
+      "lat": 37.2379056449,
+      "lng": -108.5036476,
+      "side": "below",
+      "icon": "far-view-community-sites"
+    },
+    {
+      "id": "park-point",
+      "name": "Park Point",
+      "note": "The highest elevation in the park at 8,572 feet (2,612 m) above sea level.",
+      "lat": 37.2796303806,
+      "lng": -108.461674259,
+      "side": "left",
+      "icon": "park-point"
+    },
+    {
+      "id": "sun-temple",
+      "name": "Sun Temple",
+      "note": "Walk around the walls of this large structure and notice how it differs from others you have seen.",
+      "lat": 37.1647045819,
+      "lng": -108.475404653,
+      "side": "above",
+      "icon": "sun-temple"
+    },
+    {
+      "id": "sun-point-view",
+      "name": "Sun Point View",
+      "note": "The canyon junction before you was once a bustling community.",
+      "lat": 37.1624819507,
+      "lng": -108.475095333,
+      "side": "right",
+      "icon": "sun-point-view"
+    },
+    {
+      "id": "square-tower-house",
+      "name": "Square Tower House",
+      "note": "Square Tower House Cliff Dwelling",
+      "lat": 37.166712468,
+      "lng": -108.491357046,
+      "side": "below",
+      "icon": "square-tower-house"
+    },
+    {
+      "id": "mesa-verde-visitor-and-research-center",
+      "name": "Mesa Verde Visitor and Research Center",
+      "note": "Located at the park entrance, off Highway 160, this is the park’s primary facility for orienting visitors to opportunities within the park and surrounding area.",
+      "lat": 37.3359733613,
+      "lng": -108.408172039,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "mesa-verde-museum",
+      "name": "Mesa Verde Museum",
+      "note": "Located at milepost 20, the Mesa Verde Mesa Museum offers exhibits and cultural objects that provide insight into the Ancestral Pueblo lifeways.",
+      "lat": 37.18453,
+      "lng": -108.488294,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/meve/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "cliff-palace-overlook",
+      "title": "Visit Cliff Palace Overlook",
+      "place": "cliff-palace-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Cliff Palace Overlook is a magnificent view point for Cliff Palace, the largest cliff dwelling in the park. With at least 150 rooms and 21 kivas, Cliff Palace is an exceptionally large cliff dwelling and possibly an important gathering place as an administrative center with ceremonial use for many nearby Ancestral Pueblo villages.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/cp_overlook.htm"
+      }
+    },
+    {
+      "id": "spruce-tree-house-overlook",
+      "title": "Visit Spruce Tree House Overlook",
+      "place": "spruce-tree-house-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Enjoy wonderful views of Spruce Tree House, the third largest and best preserved cliff dwelling in the park from across a narrow canyon.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/sth_overlook.htm"
+      }
+    },
+    {
+      "id": "far-view-community-sites",
+      "title": "Visit Far View Community Sites",
+      "place": "far-view-community-sites",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The level, unpaved ¾-mile trail (1.2 km) leads you through a mesa top community includes Far View House, four other villages, and a dry reservoir. Long before and even after the famous cliff dwellings were built, this area was a well-established Ancestral Puebloan farming community supporting dozens of families. In ancient times, the community was a place of modest homes interspersed with small farm fields. It was a place filled with people, vibrant life, and constant change.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/farviewsites.htm"
+      }
+    },
+    {
+      "id": "park-point",
+      "title": "Visit Park Point",
+      "place": "park-point",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The highest elevation in the park at 8,572 feet (2,612 m) above sea level, Park Point is a breezy and cool place to picnic or take in the view. To the north, the 13,000 and 14,000-foot (4,000+ meters) peaks of the San Juan Mountains are visible. To the south, the high deserts of New Mexico stretch out across rocky canyons. To the West is Sleeping Ute Mountain and to the East lies the La Plata Mountains.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/parkpoint_overlook.htm"
+      }
+    },
+    {
+      "id": "sun-temple",
+      "title": "Visit Sun Temple",
+      "place": "sun-temple",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Walk around the walls of this large structure and notice how it differs from others you have seen. Sun Temple was likely a communal building that played an important role in the Cliff Palace community. While this D-shaped structure resembles other Pueblo sites such as Pueblo Bonito in Chaco Canyon, it is the only building of its kind in the Pueblo world. The skillfully crafted four-foot-thick walls indicate that extensive effort went into Sun Temple's construction. Archeologists excavated 24 rooms of various shapes and sizes as well as three circular structures inside the main complex. An…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/sun-temple.htm"
+      }
+    },
+    {
+      "id": "sun-point-view",
+      "title": "Visit Sun Point View",
+      "place": "sun-point-view",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The canyon junction before you was once a bustling community. Over 30 cliff dwellings occupy these canyon alcoves and ledges. How many can you spot? Look around you. Imagine living here 800 years ago, seeing your neighbors’ doors glowing with firelight and hearing the sounds of singing, laughter, barking dogs, and crying babies echoing off the canyon walls. Think of all the many relationships that connected this community. What does your community mean to you?",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/sun-point-view.htm"
+      }
+    },
+    {
+      "id": "square-tower-house",
+      "title": "Visit Square Tower House",
+      "place": "square-tower-house",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Square Tower House Cliff Dwelling",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/square-tower-house.htm"
+      }
+    },
+    {
+      "id": "mesa-verde-visitor-and-research-center",
+      "title": "Visit Mesa Verde Visitor and Research Center",
+      "place": "mesa-verde-visitor-and-research-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Located at the park entrance, off Highway 160, this is the park’s primary facility for orienting visitors to opportunities within the park and surrounding area. Accessible exhibits explore the richness of Ancestral Pueblo culture and daily life. The Mesa Verde Museum Association Park Store offers books, trail guides, maps, and other items that you may find useful during or after your visit, and free Wi-Fi. Restrooms are located near the entrance to the visitor center.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/meve/planyourvisit/meve_vc.htm"
+      }
+    },
+    {
+      "id": "mesa-verde-museum",
+      "title": "Visit Mesa Verde Museum",
+      "place": "mesa-verde-museum",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Located at milepost 20, the Mesa Verde Mesa Museum offers exhibits and cultural objects that provide insight into the Ancestral Pueblo lifeways. An orientation film is shown on the hour and half-hour, providing an excellent overview of the history at Mesa Verde. A museum store, water, restrooms, café, gift shop, and post office are all located nearby. Just behind the museum is a stunning view of Spruce Tree House, the third largest and best-preserved cliff dwelling in the park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/meve/planyourvisit/museum.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-cliff-palace-overlook",
+      "title": "Visit Cliff Palace Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "cliff-palace-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-spruce-tree-house-overlook",
+      "title": "Visit Spruce Tree House Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "spruce-tree-house-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-far-view-community-sites",
+      "title": "Visit Far View Community Sites",
+      "halfDay": true,
+      "days": [
+        [
+          "far-view-community-sites"
+        ]
+      ]
+    },
+    {
+      "id": "visit-park-point",
+      "title": "Visit Park Point",
+      "halfDay": true,
+      "days": [
+        [
+          "park-point"
+        ]
+      ]
+    },
+    {
+      "id": "visit-sun-temple",
+      "title": "Visit Sun Temple",
+      "halfDay": true,
+      "days": [
+        [
+          "sun-temple"
+        ]
+      ]
+    },
+    {
+      "id": "visit-sun-point-view",
+      "title": "Visit Sun Point View",
+      "halfDay": true,
+      "days": [
+        [
+          "sun-point-view"
+        ]
+      ]
+    },
+    {
+      "id": "visit-square-tower-house",
+      "title": "Visit Square Tower House",
+      "halfDay": true,
+      "days": [
+        [
+          "square-tower-house"
+        ]
+      ]
+    },
+    {
+      "id": "visit-mesa-verde-visitor-and-research-center",
+      "title": "Visit Mesa Verde Visitor and Research Center",
+      "halfDay": true,
+      "days": [
+        [
+          "mesa-verde-visitor-and-research-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-mesa-verde-museum",
+      "title": "Visit Mesa Verde Museum",
+      "halfDay": true,
+      "days": [
+        [
+          "mesa-verde-museum"
+        ]
+      ]
+    },
+    {
+      "id": "day-cliff-palace-overlook",
+      "title": "Visit Cliff Palace Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "cliff-palace-overlook",
+          "spruce-tree-house-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-far-view-community-sites",
+      "title": "Visit Far View Community Sites and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "far-view-community-sites",
+          "spruce-tree-house-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-park-point",
+      "title": "Visit Park Point and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "park-point",
+          "far-view-community-sites"
+        ]
+      ]
+    },
+    {
+      "id": "day-sun-temple",
+      "title": "Visit Sun Temple and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "sun-temple",
+          "cliff-palace-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-sun-point-view",
+      "title": "Visit Sun Point View and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "sun-point-view",
+          "cliff-palace-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-square-tower-house",
+      "title": "Visit Square Tower House and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "square-tower-house",
+          "cliff-palace-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-mesa-verde-visitor-and-research-center",
+      "title": "Visit Mesa Verde Visitor and Research Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "mesa-verde-visitor-and-research-center",
+          "park-point"
+        ]
+      ]
+    },
+    {
+      "id": "day-mesa-verde-museum",
+      "title": "Visit Mesa Verde Museum and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "mesa-verde-museum",
+          "cliff-palace-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "cliff-palace-overlook"
+        ],
+        [
+          "spruce-tree-house-overlook"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

@@ -1,0 +1,38 @@
+{
+  "park": "https://www.nps.gov/chir/index.htm",
+  "locations": [
+    {
+      "id": "massai-point-overlook",
+      "url": "https://www.nps.gov/places/massai-point-parking-lot.htm"
+    },
+    {
+      "id": "massai-point-nature-trail",
+      "url": "https://www.nps.gov/thingstodo/hike-massai-point.htm"
+    },
+    {
+      "id": "echo-canyon-grottoes",
+      "url": "https://www.nps.gov/thingstodo/echo-canyon-grottoes.htm"
+    },
+    {
+      "id": "silver-spur-meadow-trail",
+      "url": "https://www.nps.gov/thingstodo/silver-spur-meadow-trail.htm"
+    },
+    {
+      "id": "bonita-creek-loop",
+      "url": "https://www.nps.gov/thingstodo/bonita-creek-loop.htm"
+    },
+    {
+      "id": "sugarloaf-mountain-trail",
+      "url": "https://www.nps.gov/thingstodo/sugarloaf-mountain-trail.htm"
+    },
+    {
+      "id": "chiricahua-national-park-visitor-center",
+      "url": "http://www.nps.gov/chir/planyourvisit/hours.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://www.openstreetmap.org/copyright",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=chir",
+  "artwork": "Original generated illustration"
+}

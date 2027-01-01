@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "slug": "badlands",
+  "code": "badl",
+  "name": "Badlands",
+  "officialName": "Badlands National Park",
+  "region": "South Dakota · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    46,
+    -102.482942,
+    43.68584846
+  ],
+  "heroAlt": "Illustrated striped eroded Badlands formations above prairie",
+  "locatorAlt": "Map showing South Dakota and the park location",
+  "overview": "Striped buttes, deep gullies and open prairie meet in the South Dakota Badlands. Follow the park road to sweeping overlooks, walk among the formations on the Door Trail, and keep an eye out for bison and prairie dogs.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Big Badlands Overlook and another visiting Door Trailhead. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/badl/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "big-badlands-overlook",
+      "name": "Big Badlands Overlook",
+      "note": "Big Badlands Overlook provides the opportunity to view the eastern portion of the Badlands wall.",
+      "lat": 43.78595130608262,
+      "lng": -101.90160544660205,
+      "side": "above",
+      "icon": "big-badlands-overlook"
+    },
+    {
+      "id": "door-trailhead",
+      "name": "Door Trailhead",
+      "note": "One of the park's most popular trails providing an accessible view of badlands buttes and formations.",
+      "lat": 43.761119664913174,
+      "lng": -101.92756541820297,
+      "side": "right",
+      "icon": "door-trailhead"
+    },
+    {
+      "id": "window-trailhead",
+      "name": "Window Trailhead",
+      "note": "This short trail leads to a natural window in the Badlands Wall with a view of an intricately eroded canyon.",
+      "lat": 43.76181538668625,
+      "lng": -101.92749408275485,
+      "side": "below",
+      "icon": "window-trailhead"
+    },
+    {
+      "id": "fossil-exhibit-trailhead",
+      "name": "Fossil Exhibit Trailhead",
+      "note": "Fossil Exhibit Trail is one of several features in the park that provide accessible enjoyment of the park's resources.",
+      "lat": 43.772242,
+      "lng": -102.003189,
+      "side": "left",
+      "icon": "fossil-exhibit-trailhead"
+    },
+    {
+      "id": "panorama-point-overlook",
+      "name": "Panorama Point Overlook",
+      "note": "Panorama Point offers a wide view of the Badlands landscape, downward towards the White River Valley.",
+      "lat": 43.795903745262294,
+      "lng": -102.06139719411836,
+      "side": "above",
+      "icon": "panorama-point-overlook"
+    },
+    {
+      "id": "yellow-mounds-overlook",
+      "name": "Yellow Mounds Overlook",
+      "note": "One of the more colorful features of the park.",
+      "lat": 43.84336926860922,
+      "lng": -102.19483414392572,
+      "side": "right",
+      "icon": "yellow-mounds-overlook"
+    },
+    {
+      "id": "pinnacles-overlook",
+      "name": "Pinnacles Overlook",
+      "note": "One of the most popular overlooks in the park, it provides an opportunity to see unparalleled views of the park's unique geology and dramatic sunsets.",
+      "lat": 43.86974854151382,
+      "lng": -102.23329159055226,
+      "side": "below",
+      "icon": "pinnacles-overlook"
+    },
+    {
+      "id": "ben-reifel-visitor-center",
+      "name": "Ben Reifel Visitor Center",
+      "note": "Located at park headquarters, the Ben Reifel Visitor Center features exhibits, an air conditioned theater,and restroom facilities.",
+      "lat": 43.74908,
+      "lng": -101.94166100000001,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "white-river-visitor-center",
+      "name": "White River Visitor Center",
+      "note": "The visitor center is located on the Pine Ridge Reservation and offers a staffed information desk, exhibits, restrooms, picnic tables, and water.",
+      "lat": 43.511612,
+      "lng": -102.49656099999999,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/badl/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "big-badlands-overlook",
+      "title": "Visit Big Badlands Overlook",
+      "place": "big-badlands-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Big Badlands Overlook provides the opportunity to view the eastern portion of the Badlands wall.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/big-badlands-overlook.htm"
+      }
+    },
+    {
+      "id": "door-trailhead",
+      "title": "Visit Door Trailhead",
+      "place": "door-trailhead",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "One of the park's most popular trails providing an accessible view of badlands buttes and formations.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/door-trail.htm"
+      }
+    },
+    {
+      "id": "window-trailhead",
+      "title": "Visit Window Trailhead",
+      "place": "window-trailhead",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This short trail leads to a natural window in the Badlands Wall with a view of an intricately eroded canyon.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/window-trail.htm"
+      }
+    },
+    {
+      "id": "fossil-exhibit-trailhead",
+      "title": "Visit Fossil Exhibit Trailhead",
+      "place": "fossil-exhibit-trailhead",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Fossil Exhibit Trail is one of several features in the park that provide accessible enjoyment of the park's resources.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/fossil-exhibit-trailhead.htm"
+      }
+    },
+    {
+      "id": "panorama-point-overlook",
+      "title": "Visit Panorama Point Overlook",
+      "place": "panorama-point-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Panorama Point offers a wide view of the Badlands landscape, downward towards the White River Valley. The view is similar to what is seen in the Big Foot Pass area.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/panorama-point.htm"
+      }
+    },
+    {
+      "id": "yellow-mounds-overlook",
+      "title": "Visit Yellow Mounds Overlook",
+      "place": "yellow-mounds-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "One of the more colorful features of the park. This overlook has a parking lot and provides views of some of the oldest layers in the park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/yellow-mounds-overlook.htm"
+      }
+    },
+    {
+      "id": "pinnacles-overlook",
+      "title": "Visit Pinnacles Overlook",
+      "place": "pinnacles-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "One of the most popular overlooks in the park, it provides an opportunity to see unparalleled views of the park's unique geology and dramatic sunsets.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/pinnacles-overlook.htm"
+      }
+    },
+    {
+      "id": "ben-reifel-visitor-center",
+      "title": "Visit Ben Reifel Visitor Center",
+      "place": "ben-reifel-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Located at park headquarters, the Ben Reifel Visitor Center features exhibits, an air conditioned theater,and restroom facilities.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/visit-ben-reifel.htm"
+      }
+    },
+    {
+      "id": "white-river-visitor-center",
+      "title": "Visit White River Visitor Center",
+      "place": "white-river-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The visitor center is located on the Pine Ridge Reservation and offers a staffed information desk, exhibits, restrooms, picnic tables, and water. Impromptu talks are available by request. This visitor center is only open during the summer season.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/white-river-vc.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-big-badlands-overlook",
+      "title": "Visit Big Badlands Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "big-badlands-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-door-trailhead",
+      "title": "Visit Door Trailhead",
+      "halfDay": true,
+      "days": [
+        [
+          "door-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "visit-window-trailhead",
+      "title": "Visit Window Trailhead",
+      "halfDay": true,
+      "days": [
+        [
+          "window-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "visit-fossil-exhibit-trailhead",
+      "title": "Visit Fossil Exhibit Trailhead",
+      "halfDay": true,
+      "days": [
+        [
+          "fossil-exhibit-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "visit-panorama-point-overlook",
+      "title": "Visit Panorama Point Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "panorama-point-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-yellow-mounds-overlook",
+      "title": "Visit Yellow Mounds Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "yellow-mounds-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-pinnacles-overlook",
+      "title": "Visit Pinnacles Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "pinnacles-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-ben-reifel-visitor-center",
+      "title": "Visit Ben Reifel Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "ben-reifel-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-white-river-visitor-center",
+      "title": "Visit White River Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "white-river-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-big-badlands-overlook",
+      "title": "Visit Big Badlands Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "big-badlands-overlook",
+          "door-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "day-window-trailhead",
+      "title": "Visit Window Trailhead and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "window-trailhead",
+          "big-badlands-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-fossil-exhibit-trailhead",
+      "title": "Visit Fossil Exhibit Trailhead and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "fossil-exhibit-trailhead",
+          "door-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "day-panorama-point-overlook",
+      "title": "Visit Panorama Point Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "panorama-point-overlook",
+          "fossil-exhibit-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "day-yellow-mounds-overlook",
+      "title": "Visit Yellow Mounds Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "yellow-mounds-overlook",
+          "pinnacles-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-ben-reifel-visitor-center",
+      "title": "Visit Ben Reifel Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "ben-reifel-visitor-center",
+          "big-badlands-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "big-badlands-overlook"
+        ],
+        [
+          "door-trailhead"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

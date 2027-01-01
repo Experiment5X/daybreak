@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "slug": "chiricahua",
+  "code": "chir",
+  "name": "Chiricahua",
+  "officialName": "Chiricahua National Park",
+  "region": "Arizona · USA",
+  "timeZone": "America/Phoenix",
+  "locator": [
+    4,
+    -109.341607,
+    32.01214618
+  ],
+  "heroAlt": "Illustrated distinctive balanced rhyolite rock pinnacles and wooded Arizona ranges",
+  "locatorAlt": "Map showing Arizona and the park location",
+  "overview": "Towering rhyolite pinnacles and balanced rocks rise from the wooded mountains of southeastern Arizona. Visit Massai Point for panoramic views, then explore the Echo Canyon area and the park's network of trails among the rock formations.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Massai Point Overlook and another visiting Massai Point Nature Trail. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/chir/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "massai-point-overlook",
+      "name": "Massai Point Overlook",
+      "note": "Massai Point sits at the end of the breathtaking 8-mile Bonita Canyon scenic drive.",
+      "lat": 32.007598325251195,
+      "lng": -109.31198000907898,
+      "side": "above",
+      "icon": "massai-point-overlook"
+    },
+    {
+      "id": "massai-point-nature-trail",
+      "name": "Massai Point Nature Trail",
+      "note": "A half-mile loop trail through balanced rocks starts at the top of the scenic drive, Massai Point parking area.",
+      "lat": 32.007255,
+      "lng": -109.312482,
+      "side": "right",
+      "icon": "massai-point-nature-trail"
+    },
+    {
+      "id": "echo-canyon-grottoes",
+      "name": "Echo Canyon Grottoes",
+      "note": "Just 1/2 mile from the parking area, on the Echo Canyon Trail, visitors can be amazed by the tunnel-like rock formations.",
+      "lat": 32.0120153295,
+      "lng": -109.315843518,
+      "side": "below",
+      "icon": "echo-canyon-grottoes"
+    },
+    {
+      "id": "silver-spur-meadow-trail",
+      "name": "Silver Spur Meadow Trail",
+      "note": "Beginning from the Visitor Center, Campground, or Faraway Ranch picnic area, this 1.2 mile/1.9 kilometer leisurely walk goes by the Faraway Ranch Historic District…",
+      "lat": 32.00921620616925,
+      "lng": -109.35915470123291,
+      "side": "left",
+      "icon": "silver-spur-meadow-trail"
+    },
+    {
+      "id": "bonita-creek-loop",
+      "name": "Bonita Creek Loop",
+      "note": "This Bonita Creek loops around the picnic area and takes you along the intermittent Bonita Creek.",
+      "lat": 32.00987243652344,
+      "lng": -109.38427734375,
+      "side": "above",
+      "icon": "bonita-creek-loop"
+    },
+    {
+      "id": "sugarloaf-mountain-trail",
+      "name": "Sugarloaf Mountain Trail",
+      "note": "A moderate, but steep trail with sweeping views of the park and valley.",
+      "lat": 32.01643872192224,
+      "lng": -109.32122262526184,
+      "side": "right",
+      "icon": "sugarloaf-mountain-trail"
+    },
+    {
+      "id": "chiricahua-national-park-visitor-center",
+      "name": "Chiricahua National Park Visitor Center",
+      "note": "The visitor center is on the right 2 miles after the entrance.",
+      "lat": 32.005433119638944,
+      "lng": -109.35641828182577,
+      "side": "below",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Bonita Creek Parking Lot - 29 ft Limit",
+      "lat": 32.00964531075583,
+      "lng": -109.38400268554688,
+      "capacity": 9,
+      "accessible": 2
+    },
+    {
+      "name": "Echo Canyon Parking - 24 ft Length Limit",
+      "lat": 32.01201532949921,
+      "lng": -109.31584351787188,
+      "capacity": 19,
+      "accessible": 2
+    },
+    {
+      "name": "Faraway Ranch, Trailer, and Oversized Vehicle Parking",
+      "lat": 32.00875403856185,
+      "lng": -109.37536943023554,
+      "capacity": 25,
+      "accessible": 2
+    },
+    {
+      "name": "Massai Point Parking - 24 ft Length Limit",
+      "lat": 32.007379977432635,
+      "lng": -109.31221604347229,
+      "capacity": 25,
+      "accessible": 3
+    },
+    {
+      "name": "Natural Bridge Parking Area - 24 ft Limit",
+      "lat": 32.022518148921634,
+      "lng": -109.34893994893775,
+      "capacity": 3,
+      "accessible": 0
+    },
+    {
+      "name": "Sugarloaf Parking - 24 ft Limit",
+      "lat": 32.0164387219,
+      "lng": -109.321222625,
+      "capacity": 17,
+      "accessible": 2
+    },
+    {
+      "name": "Visitor Center Overflow Parking",
+      "lat": 32.006101722476785,
+      "lng": -109.35851097106934,
+      "capacity": null,
+      "accessible": 0
+    },
+    {
+      "name": "Visitor Center Parking - 29 ft Length Limit",
+      "lat": 32.005606748675,
+      "lng": -109.35620580279294,
+      "capacity": 25,
+      "accessible": 2,
+      "center": "Chiricahua National Park Visitor Center"
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/chir/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "massai-point-overlook",
+      "title": "Visit Massai Point Overlook",
+      "place": "massai-point-overlook",
+      "area": "main",
+      "lot": "Massai Point Parking - 24 ft Length Limit",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Massai Point sits at the end of the breathtaking 8-mile Bonita Canyon scenic drive, offering some of the most spectacular and recognizable views in the park. From this scenic overlook, take in dramatic rock formations, sweeping valleys, and mountain ranges stretching across the horizon. Enhance your visit with a leisurely half-mile nature trail that leads to an exhibit building and features interpretive displays highlighting the park’s fascinating natural history. The first section of the trail is paved and wheelchair accessible, making it easy for visitors of all abilities to enjoy the…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/massai-point-parking-lot.htm"
+      }
+    },
+    {
+      "id": "massai-point-nature-trail",
+      "title": "Massai Point Nature Trail",
+      "place": "massai-point-nature-trail",
+      "area": "main",
+      "lot": "Massai Point Parking - 24 ft Length Limit",
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "A half-mile loop trail through balanced rocks starts at the top of the scenic drive, Massai Point parking area.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/hike-massai-point.htm"
+      }
+    },
+    {
+      "id": "echo-canyon-grottoes",
+      "title": "Echo Canyon Grottoes",
+      "place": "echo-canyon-grottoes",
+      "area": "main",
+      "lot": "Echo Canyon Parking - 24 ft Length Limit",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Just 1/2 mile from the parking area, on the Echo Canyon Trail, visitors can be amazed by the tunnel-like rock formations. The Echo Canyon Grottoes are a great option for those who want to experience the rocks but have limited time or mobility.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/echo-canyon-grottoes.htm"
+      }
+    },
+    {
+      "id": "silver-spur-meadow-trail",
+      "title": "Silver Spur Meadow Trail",
+      "place": "silver-spur-meadow-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Medium",
+      "terrain": "Beginning from the Visitor Center, Campground, or Faraway Ranch picnic area, this 1.2 mile/1.9 kilometer leisurely walk goes by the Faraway Ranch Historic District, Stafford Cabin, and Silver Spur Meadow. This is a dog-friendly trail.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/silver-spur-meadow-trail.htm"
+      }
+    },
+    {
+      "id": "bonita-creek-loop",
+      "title": "Bonita Creek Loop",
+      "place": "bonita-creek-loop",
+      "area": "main",
+      "lot": "Bonita Creek Parking Lot - 29 ft Limit",
+      "minutes": 15,
+      "difficulty": "Casual",
+      "terrain": "This Bonita Creek loops around the picnic area and takes you along the intermittent Bonita Creek. Watch for Apache plume and prickly poppy flowers in spring and early summer. Arizona whitetail deer are frequently seen in the lower portion of Bonita Canyon. This is a good trail to view grassland birds.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/bonita-creek-loop.htm"
+      }
+    },
+    {
+      "id": "sugarloaf-mountain-trail",
+      "title": "Sugarloaf Mountain Trail",
+      "place": "sugarloaf-mountain-trail",
+      "area": "main",
+      "lot": "Sugarloaf Parking - 24 ft Limit",
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "A moderate, but steep trail with sweeping views of the park and valley.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/sugarloaf-mountain-trail.htm"
+      }
+    },
+    {
+      "id": "chiricahua-national-park-visitor-center",
+      "title": "Visit Chiricahua National Park Visitor Center",
+      "place": "chiricahua-national-park-visitor-center",
+      "area": "main",
+      "lot": "Visitor Center Parking - 29 ft Length Limit",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The visitor center is on the right 2 miles after the entrance. Open from 8:30 am to 4:30 pm, it has an information desk, museum, park film, and gift shop. It provides free maps, junior ranger booklets, and information. The museum includes geology, biodiversity, and human history exhibits. Its architecture showcases Civilian Conservation Corps rock work and Mission 66 architecture. The park store has shirts, books, stickers, and other collectibles. It is cashless! So, bring your card or mobile pay!",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/chir/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-massai-point-overlook",
+      "title": "Visit Massai Point Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "massai-point-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-massai-point-nature-trail",
+      "title": "Massai Point Nature Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "massai-point-nature-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-echo-canyon-grottoes",
+      "title": "Echo Canyon Grottoes",
+      "halfDay": true,
+      "days": [
+        [
+          "echo-canyon-grottoes"
+        ]
+      ]
+    },
+    {
+      "id": "visit-silver-spur-meadow-trail",
+      "title": "Silver Spur Meadow Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "silver-spur-meadow-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-bonita-creek-loop",
+      "title": "Bonita Creek Loop",
+      "halfDay": true,
+      "days": [
+        [
+          "bonita-creek-loop"
+        ]
+      ]
+    },
+    {
+      "id": "visit-sugarloaf-mountain-trail",
+      "title": "Sugarloaf Mountain Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "sugarloaf-mountain-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-chiricahua-national-park-visitor-center",
+      "title": "Visit Chiricahua National Park Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "chiricahua-national-park-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-massai-point-overlook",
+      "title": "Visit Massai Point Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "massai-point-overlook",
+          "echo-canyon-grottoes"
+        ]
+      ]
+    },
+    {
+      "id": "day-bonita-creek-loop",
+      "title": "Bonita Creek Loop and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "bonita-creek-loop",
+          "massai-point-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-chiricahua-national-park-visitor-center",
+      "title": "Visit Chiricahua National Park Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "chiricahua-national-park-visitor-center",
+          "massai-point-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "massai-point-overlook"
+        ],
+        [
+          "massai-point-nature-trail"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

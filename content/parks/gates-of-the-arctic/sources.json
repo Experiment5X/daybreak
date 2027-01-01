@@ -1,0 +1,41 @@
+{
+  "park": "https://www.nps.gov/gaar/index.htm",
+  "locations": [
+    {
+      "id": "anaktuvuk-pass",
+      "url": "https://www.nps.gov/places/anaktuvuk-pass.htm"
+    },
+    {
+      "id": "arrigetch-peaks",
+      "url": "https://www.nps.gov/places/arrigetch-peaks.htm"
+    },
+    {
+      "id": "the-gates-of-the-arctic",
+      "url": "https://www.nps.gov/places/gates-of-the-arctic.htm"
+    },
+    {
+      "id": "walker-lake",
+      "url": "https://www.nps.gov/places/walker-lake.htm"
+    },
+    {
+      "id": "fairbanks-alaska-public-lands-information-center",
+      "url": "https://www.alaskacenters.gov/visitors-centers/fairbanks"
+    },
+    {
+      "id": "bettles-ranger-station-and-visitor-center",
+      "url": "https://www.nps.gov/gaar/planyourvisit/bettles.htm"
+    },
+    {
+      "id": "arctic-interagency-visitor-center",
+      "url": "https://www.nps.gov/gaar/planyourvisit/coldfoot.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": {
+    "source": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+    "status": "No features returned"
+  },
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=gaar",
+  "artwork": "Original generated illustration"
+}

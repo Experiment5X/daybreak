@@ -1,0 +1,42 @@
+{
+  "park": "https://www.nps.gov/kefj/index.htm",
+  "locations": [
+    {
+      "id": "exit-glacier-outwash-plain",
+      "url": "https://www.nps.gov/places/exit-glacier-outwash-plain.htm"
+    },
+    {
+      "id": "exit-glacier-2010-sign-and-end-of-trail",
+      "url": "https://www.nps.gov/places/exit-glacier-2010-sign-and-end-of-trail.htm"
+    },
+    {
+      "id": "explore-the-exit-glacier-area-in-a-couple-of-hours",
+      "url": "https://www.nps.gov/thingstodo/explore-the-exit-glacier-area-in-a-couple-of-hours.htm"
+    },
+    {
+      "id": "harding-icefield-trailhead",
+      "url": "https://www.nps.gov/places/harding-icefield-trail-trailhead.htm"
+    },
+    {
+      "id": "hike-the-harding-icefield-trail",
+      "url": "https://www.nps.gov/thingstodo/hike-the-harding-icefield-trail.htm"
+    },
+    {
+      "id": "marmot-meadows",
+      "url": "https://www.nps.gov/places/marmot-meadows.htm"
+    },
+    {
+      "id": "exit-glacier-nature-center",
+      "url": "https://www.nps.gov/kefj/planyourvisit/visitorcenters.htm#naturecenter"
+    },
+    {
+      "id": "kenai-fjords-national-park-visitor-center",
+      "url": "http://www.nps.gov/kefj/planyourvisit/visitorcenters.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=kefj",
+  "artwork": "Original generated illustration"
+}

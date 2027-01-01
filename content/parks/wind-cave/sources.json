@@ -1,0 +1,37 @@
+{
+  "park": "https://www.nps.gov/wica/index.htm",
+  "locations": [
+    {
+      "id": "prairie-vista-nature-trail",
+      "url": "https://www.nps.gov/places/prairie-vista-nature-trail.htm"
+    },
+    {
+      "id": "rankin-ridge-nature-trail",
+      "url": "https://www.nps.gov/places/rankin-ridge-nature-trail.htm"
+    },
+    {
+      "id": "wind-cave-canyon-trail",
+      "url": "https://www.nps.gov/places/wind-cave-canyon-trail.htm"
+    },
+    {
+      "id": "elk-mountain-nature-trail",
+      "url": "https://www.nps.gov/places/elk-mountain-nature-trail.htm"
+    },
+    {
+      "id": "wind-cave-visitor-center",
+      "url": "https://www.nps.gov/wica/planyourvisit/placestogo.htm"
+    },
+    {
+      "id": "lookout-point-trail",
+      "url": "https://www.nps.gov/places/lookout-point-trail.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": {
+    "source": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+    "status": "No features returned"
+  },
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=wica",
+  "artwork": "Original generated illustration"
+}

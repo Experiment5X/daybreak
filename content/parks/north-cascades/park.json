@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 1,
+  "slug": "north-cascades",
+  "code": "noca",
+  "name": "North Cascades",
+  "officialName": "North Cascades National Park",
+  "region": "Washington · USA",
+  "timeZone": "America/Los_Angeles",
+  "locator": [
+    53,
+    -121.2069423,
+    48.71171756
+  ],
+  "heroAlt": "Illustrated rugged snowy Pacific Northwest peaks above turquoise Diablo Lake",
+  "locatorAlt": "Map showing Washington and the park location",
+  "overview": "Jagged alpine peaks, deep forests and glaciers fill Washington's North Cascades. See the turquoise waters of Diablo Lake from the highway viewpoints or explore nearby forest trails, with remote valleys and the Stehekin area requiring additional travel.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Diablo Lake Overlook and another visiting Gorge Creek Falls. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/noca/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "diablo-lake-overlook",
+      "name": "Diablo Lake Overlook",
+      "note": "Considered one of the best scenic vistas in the park complex.",
+      "lat": 48.70985247224563,
+      "lng": -121.09699058962232,
+      "side": "above",
+      "icon": "diablo-lake-overlook"
+    },
+    {
+      "id": "gorge-creek-falls",
+      "name": "Gorge Creek Falls",
+      "note": "Take in views of a large waterfall and walk along a short, interpretive trail to an overlook.",
+      "lat": 48.68745211391122,
+      "lng": -121.23434954616,
+      "side": "right",
+      "icon": "gorge-creek-falls"
+    },
+    {
+      "id": "ross-dam-trail",
+      "name": "Ross Dam Trail",
+      "note": "Hike this moderate trail to walk across historic Ross Dam. Option for a longer hike or backpack along Ross Lake. 1.5 miles roundtrip.",
+      "lat": 48.727848474238215,
+      "lng": -121.06275551856444,
+      "side": "below",
+      "icon": "ross-dam-trail"
+    },
+    {
+      "id": "thunder-knob-trail",
+      "name": "Thunder Knob Trail",
+      "note": "Hike a popular Trail to a stunning view of Diablo Lake. 3.6 miles roundtrip.",
+      "lat": 48.69158378213367,
+      "lng": -121.10063773968096,
+      "side": "left",
+      "icon": "thunder-knob-trail"
+    },
+    {
+      "id": "rainbow-falls-north-cascades",
+      "name": "Rainbow Falls, North Cascades",
+      "note": "A 312-foot tall waterfall, located right off the Stehekin Valley Road.",
+      "lat": 48.342607,
+      "lng": -120.700807,
+      "side": "above",
+      "icon": "rainbow-falls-north-cascades"
+    },
+    {
+      "id": "cascade-pass-trail",
+      "name": "Cascade Pass Trail",
+      "note": "A popular day hike with spectacular views of peaks and glaciers. 7.4 miles roundtrip.",
+      "lat": 48.47558668242177,
+      "lng": -121.07510573905138,
+      "side": "right",
+      "icon": "cascade-pass-trail"
+    },
+    {
+      "id": "river-loop-trail",
+      "name": "River Loop Trail",
+      "note": "Enjoy a short, peaceful forest hike with river views. 1.8 miles roundtrip.",
+      "lat": 48.66654537475083,
+      "lng": -121.2663277440385,
+      "side": "below",
+      "icon": "river-loop-trail"
+    },
+    {
+      "id": "wilderness-information-center",
+      "name": "Wilderness Information Center",
+      "note": "The Wilderness Information Center is the main backcountry permit office for North Cascades National Park and the adjacent Ross Lake and Lake Chelan National…",
+      "lat": 48.5384199137,
+      "lng": -121.448105775,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "north-cascades-visitor-center",
+      "name": "North Cascades Visitor Center",
+      "note": "Location: Across the Skagit River from the North Cascades Highway (State Route 20) near milepost 120 and the town of Newhalem.",
+      "lat": 48.6663,
+      "lng": -121.266745,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "golden-west-visitor-center",
+      "name": "Golden West Visitor Center",
+      "note": "Visitor Center located short walk from the passenger ferry landing at Stehekin Landing inside what was the historic Golden West Lodge.",
+      "lat": 48.3083579,
+      "lng": -120.6563682,
+      "side": "right",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/noca/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "diablo-lake-overlook",
+      "title": "Visit Diablo Lake Overlook",
+      "place": "diablo-lake-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Considered one of the best scenic vistas in the park complex, Diablo Lake Overlook provides a stunning view of rugged mountains and a large glacial lake.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/diablo-lake-overlook.htm"
+      }
+    },
+    {
+      "id": "gorge-creek-falls",
+      "title": "Visit Gorge Creek Falls",
+      "place": "gorge-creek-falls",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Take in views of a large waterfall and walk along a short, interpretive trail to an overlook.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/gorge-creek-falls.htm"
+      }
+    },
+    {
+      "id": "ross-dam-trail",
+      "title": "Visit Ross Dam Trail",
+      "place": "ross-dam-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Hike this moderate trail to walk across historic Ross Dam. Option for a longer hike or backpack along Ross Lake. 1.5 miles roundtrip.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/ross-dam-trail.htm"
+      }
+    },
+    {
+      "id": "thunder-knob-trail",
+      "title": "Visit Thunder Knob Trail",
+      "place": "thunder-knob-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Hike a popular Trail to a stunning view of Diablo Lake. 3.6 miles roundtrip.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/thunder-knob-trail.htm"
+      }
+    },
+    {
+      "id": "rainbow-falls-north-cascades",
+      "title": "Visit Rainbow Falls, North Cascades",
+      "place": "rainbow-falls-north-cascades",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "A 312-foot tall waterfall, located right off the Stehekin Valley Road.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/rainbow-falls-north-cascades.htm"
+      }
+    },
+    {
+      "id": "cascade-pass-trail",
+      "title": "Visit Cascade Pass Trail",
+      "place": "cascade-pass-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "A popular day hike with spectacular views of peaks and glaciers. 7.4 miles roundtrip.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/cascade-pass-trail.htm"
+      }
+    },
+    {
+      "id": "river-loop-trail",
+      "title": "Visit River Loop Trail",
+      "place": "river-loop-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Enjoy a short, peaceful forest hike with river views. 1.8 miles roundtrip.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/river-loop-trail.htm"
+      }
+    },
+    {
+      "id": "wilderness-information-center",
+      "title": "Visit Wilderness Information Center",
+      "place": "wilderness-information-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Wilderness Information Center is the main backcountry permit office for North Cascades National Park and the adjacent Ross Lake and Lake Chelan National Recreation Areas. Backcountry permits are required for overnights in the park year-round and are available at an outdoor self-issue station when the center is closed during the winter season. Information desk. Sales area with books, maps, videos, and other items related to the national park and adjacent national forests.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/noca/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "north-cascades-visitor-center",
+      "title": "Visit North Cascades Visitor Center",
+      "place": "north-cascades-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Location: Across the Skagit River from the North Cascades Highway (State Route 20) near milepost 120 and the town of Newhalem. Adjacent to Newhalem Creek Campground. Exhibits: Relief map of the park and surrounding area, exhibit room featuring multimedia exhibits on the park's natural and cultural history. Available Facilities: Theater featuring large format slide program and video presentation. Several short, accessible interpretive trails and restrooms. Information desk. Bookstore.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/noca/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "golden-west-visitor-center",
+      "title": "Visit Golden West Visitor Center",
+      "place": "golden-west-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Visitor Center located short walk from the passenger ferry landing at Stehekin Landing inside what was the historic Golden West Lodge.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/noca/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-diablo-lake-overlook",
+      "title": "Visit Diablo Lake Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "diablo-lake-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-gorge-creek-falls",
+      "title": "Visit Gorge Creek Falls",
+      "halfDay": true,
+      "days": [
+        [
+          "gorge-creek-falls"
+        ]
+      ]
+    },
+    {
+      "id": "visit-ross-dam-trail",
+      "title": "Visit Ross Dam Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "ross-dam-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-thunder-knob-trail",
+      "title": "Visit Thunder Knob Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "thunder-knob-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-rainbow-falls-north-cascades",
+      "title": "Visit Rainbow Falls, North Cascades",
+      "halfDay": true,
+      "days": [
+        [
+          "rainbow-falls-north-cascades"
+        ]
+      ]
+    },
+    {
+      "id": "visit-cascade-pass-trail",
+      "title": "Visit Cascade Pass Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "cascade-pass-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-river-loop-trail",
+      "title": "Visit River Loop Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "river-loop-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-wilderness-information-center",
+      "title": "Visit Wilderness Information Center",
+      "halfDay": true,
+      "days": [
+        [
+          "wilderness-information-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-north-cascades-visitor-center",
+      "title": "Visit North Cascades Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "north-cascades-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-golden-west-visitor-center",
+      "title": "Visit Golden West Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "golden-west-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-gorge-creek-falls",
+      "title": "Visit Gorge Creek Falls and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "gorge-creek-falls",
+          "north-cascades-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-rainbow-falls-north-cascades",
+      "title": "Visit Rainbow Falls, North Cascades and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "rainbow-falls-north-cascades",
+          "golden-west-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "diablo-lake-overlook"
+        ],
+        [
+          "gorge-creek-falls"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

@@ -1,0 +1,50 @@
+{
+  "park": "https://www.nps.gov/bibe/index.htm",
+  "locations": [
+    {
+      "id": "chisos-basin-trailhead",
+      "url": "https://www.nps.gov/places/chisos-basin-trailhead.htm"
+    },
+    {
+      "id": "boquillas-overlook",
+      "url": "https://www.nps.gov/places/boquillas-overlook.htm"
+    },
+    {
+      "id": "fossil-discovery-exhibit",
+      "url": "https://www.nps.gov/places/fossil-discovery-exhibit.htm"
+    },
+    {
+      "id": "castolon-historic-district",
+      "url": "https://www.nps.gov/places/castolon-historic-district.htm"
+    },
+    {
+      "id": "homer-wilson-ranch-overlook",
+      "url": "https://www.nps.gov/places/homer-wilson-ranch-overlook.htm"
+    },
+    {
+      "id": "dugout-wells",
+      "url": "https://www.nps.gov/places/dugout-wells.htm"
+    },
+    {
+      "id": "hot-springs-historic-trail",
+      "url": "https://www.nps.gov/places/hot-springs-canyon-trailhead-hot-springs.htm"
+    },
+    {
+      "id": "panther-junction-visitor-center",
+      "url": "https://www.nps.gov/bibe/planyourvisit/big-bend-visitor-centers.htm"
+    },
+    {
+      "id": "persimmon-gap-visitor-center",
+      "url": "https://www.nps.gov/bibe/planyourvisit/big-bend-visitor-centers.htm"
+    },
+    {
+      "id": "castolon-visitor-center",
+      "url": "https://www.nps.gov/bibe/planyourvisit/big-bend-visitor-centers.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=bibe",
+  "artwork": "Original generated illustration"
+}

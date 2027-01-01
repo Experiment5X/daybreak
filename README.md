@@ -4,22 +4,74 @@ Illustrated guides to US national parks. Each one has editable day-by-day trip i
 
 ![Illustrated Zabriskie Point with golden badlands, Manly Beacon and distant mountains](public/parks/death-valley/hero.webp)
 
-| Park                   | Landmarks | Trip ideas |
-| ---------------------- | --------- | ---------- |
-| Acadia                 | 13        | 13         |
-| Carlsbad Caverns       | 11        | 10         |
-| Death Valley           | 13        | 10         |
-| Guadalupe Mountains    | 8         | 10         |
-| Haleakalā              | 14        | 11         |
-| Hawaiʻi Volcanoes      | 9         | 10         |
-| Indiana Dunes          | 13        | 11         |
-| Joshua Tree            | 13        | 13         |
-| Pinnacles              | 10        | 11         |
-| Redwood                | 12        | 13         |
-| Saguaro                | 12        | 12         |
-| Sequoia & Kings Canyon | 12        | 14         |
-| White Sands            | 10        | 11         |
-| Yosemite               | 13        | 15         |
+The catalog covers all 65 national parks in 64 guides, with Sequoia and Kings Canyon sharing a guide. See the [NPS national park list](https://www.nps.gov/aboutus/national-park-system.htm).
+
+| Park | Landmarks | Trip ideas |
+| --- | ---: | ---: |
+| Acadia | 13 | 13 |
+| American Samoa | 5 | 7 |
+| Arches | 8 | 11 |
+| Badlands | 9 | 16 |
+| Big Bend | 10 | 12 |
+| Biscayne | 5 | 7 |
+| Black Canyon of the Gunnison | 8 | 16 |
+| Bryce Canyon | 7 | 13 |
+| Canyonlands | 10 | 15 |
+| Capitol Reef | 8 | 16 |
+| Carlsbad Caverns | 11 | 10 |
+| Channel Islands | 9 | 11 |
+| Chiricahua | 7 | 11 |
+| Congaree | 7 | 14 |
+| Crater Lake | 8 | 13 |
+| Cuyahoga Valley | 9 | 17 |
+| Death Valley | 13 | 10 |
+| Denali | 9 | 14 |
+| Dry Tortugas | 6 | 8 |
+| Everglades | 10 | 13 |
+| Gates of the Arctic | 7 | 9 |
+| Gateway Arch | 7 | 14 |
+| Glacier | 9 | 11 |
+| Glacier Bay | 8 | 10 |
+| Grand Canyon | 7 | 13 |
+| Grand Teton | 10 | 16 |
+| Great Basin | 9 | 16 |
+| Great Sand Dunes | 8 | 15 |
+| Great Smoky Mountains | 10 | 16 |
+| Guadalupe Mountains | 8 | 10 |
+| Haleakalā | 14 | 11 |
+| Hawaiʻi Volcanoes | 9 | 10 |
+| Hot Springs | 8 | 16 |
+| Indiana Dunes | 13 | 11 |
+| Isle Royale | 10 | 12 |
+| Joshua Tree | 13 | 13 |
+| Katmai | 9 | 10 |
+| Kenai Fjords | 8 | 9 |
+| Kobuk Valley | 3 | 5 |
+| Lake Clark | 6 | 8 |
+| Lassen Volcanic | 8 | 15 |
+| Mammoth Cave | 7 | 14 |
+| Mesa Verde | 9 | 18 |
+| Mount Rainier | 9 | 17 |
+| New River Gorge | 10 | 16 |
+| North Cascades | 10 | 13 |
+| Ocmulgee Mounds | 7 | 14 |
+| Olympic | 9 | 14 |
+| Petrified Forest | 9 | 12 |
+| Pinnacles | 10 | 11 |
+| Redwood | 12 | 13 |
+| Rocky Mountain | 10 | 20 |
+| Saguaro | 12 | 12 |
+| Sequoia & Kings Canyon | 12 | 14 |
+| Shenandoah | 8 | 14 |
+| Theodore Roosevelt | 10 | 18 |
+| Virgin Islands | 8 | 16 |
+| Voyageurs | 9 | 11 |
+| White Sands | 10 | 11 |
+| Wind Cave | 6 | 8 |
+| Wrangell–St. Elias | 10 | 12 |
+| Yellowstone | 9 | 12 |
+| Yosemite | 13 | 15 |
+| Zion | 10 | 19 |
 
 Daybreak is independent and not affiliated with the National Park Service (NPS).
 
@@ -110,14 +162,14 @@ The browser tests run against the latest build on port 3160 and don't call the a
 ## Limits
 
 - **Closures:** a trip is hidden only when an alert's title names one of its stops as closed, or says the whole park is closed. Always read the full alerts. Seasonal closures use typical months, so check the real opening dates.
-- **Roads:** the map shows a snapshot of OpenStreetMap, not current closures. Very rough backcountry roads are left out.
-- **Trails:** also from OpenStreetMap, which volunteers maintain. Unnamed paths are left out, and lines are for planning, not navigation.
+- **Roads:** the map shows snapshots from public NPS and OpenStreetMap datasets, not current closures. Very rough backcountry roads are left out.
+- **Trails:** from NPS and OpenStreetMap. Some park maps have incomplete or unavailable route layers. Unnamed paths are left out, and lines are for planning, not navigation.
 - **Timings:** days are estimates. They use a set drive time where a stop has one, and straight-line distance everywhere else. Drive times come from NPS where it publishes them. The rest are estimates, from the OSRM routing service for the newer parks.
 - **Parking:** the app doesn't know how full a lot is. Capacities come from the NPS pages for [Guadalupe Mountains](https://www.nps.gov/gumo/planyourvisit/parking.htm) and [Hawaiʻi Volcanoes](https://www.nps.gov/havo/planyourvisit/parking.htm), and the NPS API for Pinnacles, Yosemite, Sequoia & Kings Canyon, Joshua Tree, Acadia and Indiana Dunes. None were found for the other parks.
 
 ## Credits
 
-Boundaries, alerts and park information come from the National Park Service, forecasts from the National Weather Service, and roads and trails from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Map tiles are from Esri.
+Boundaries, alerts and park information come from the National Park Service, forecasts from the National Weather Service, and roads and trails from NPS public geospatial datasets and [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Map tiles are from Esri.
 
 ## License
 

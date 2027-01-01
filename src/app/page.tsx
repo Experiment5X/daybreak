@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Brand from '../components/Brand'
-import { catalog } from '../server/parks'
+import { catalog, heroPath } from '../server/parks'
 export default function Home() {
   return (
     <>
@@ -19,7 +19,7 @@ export default function Home() {
               <div className="art">
                 {/* Phones crop to 2:1, so the picture is drawn 1.5x its box. */}
                 <Image
-                  src={'/parks/' + p.slug + '/hero.webp'}
+                  src={heroPath(p.slug)}
                   alt=""
                   width={2172}
                   height={724}
@@ -27,14 +27,13 @@ export default function Home() {
                   loading={i < 2 ? 'eager' : 'lazy'}
                 />
               </div>
-              <small>{p.region}</small>
+              <small>{p.region.replace(/ · USA$/, '')}</small>
               <h2>
                 <a href={'/parks/' + p.slug}>{p.name}</a>
               </h2>
               <p>{p.hook}</p>
             </li>
           ))}
-          <li className="next">More parks are on the way</li>
         </ul>
       </main>
       <footer>

@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "slug": "mount-rainier",
+  "code": "mora",
+  "name": "Mount Rainier",
+  "officialName": "Mount Rainier National Park",
+  "region": "Washington · USA",
+  "timeZone": "America/Los_Angeles",
+  "locator": [
+    53,
+    -121.7043885,
+    46.86075416
+  ],
+  "heroAlt": "Illustrated massive snowy Mount Rainier above subalpine wildflower meadows and evergreens",
+  "locatorAlt": "Map showing Washington and the park location",
+  "overview": "An enormous glacier-covered volcano dominates the landscape of this Washington park. Explore the historic Longmire area, waterfalls and Paradise's subalpine meadows, or visit Sunrise for a different perspective when its seasonal road is open.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Christine Falls and another visiting Narada Falls. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/mora/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "christine-falls",
+      "name": "Christine Falls",
+      "note": "Christine Falls is a scenic waterfall framed by a historic bridge. It is located between Longmire and Paradise, along the road to Paradise.",
+      "lat": 46.780831731,
+      "lng": -121.779560413,
+      "side": "above",
+      "icon": "christine-falls"
+    },
+    {
+      "id": "narada-falls",
+      "name": "Narada Falls",
+      "note": "Narada Falls is an impressive waterfall along the road to Paradise.",
+      "lat": 46.7750433345,
+      "lng": -121.746206805,
+      "side": "right",
+      "icon": "narada-falls"
+    },
+    {
+      "id": "longmire",
+      "name": "Longmire",
+      "note": "Open year-round, Longmire is a gateway to Mount Rainier.",
+      "lat": 46.750117,
+      "lng": -121.81293,
+      "side": "below",
+      "icon": "longmire"
+    },
+    {
+      "id": "henry-m-jackson-memorial-visitor-center",
+      "name": "Henry M Jackson Memorial Visitor Center",
+      "note": "Located at Paradise, on the south side of Mount Rainier, the Jackson Visitor Center is open throughout the summer and with limited days and…",
+      "lat": 46.7858581359299,
+      "lng": -121.736707706863,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "sunrise-visitor-center",
+      "name": "Sunrise Visitor Center",
+      "note": "Located on the northeast flank of Mount Rainier.",
+      "lat": 46.9144583533,
+      "lng": -121.643407921,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "inspiration-point",
+      "name": "Inspiration Point",
+      "note": "Inspiration Point is a large pullout and viewpoint on the west end of Stevens Canyon Road.",
+      "lat": 46.773311870041404,
+      "lng": -121.7438834243786,
+      "side": "right",
+      "icon": "inspiration-point"
+    },
+    {
+      "id": "box-canyon",
+      "name": "Box Canyon",
+      "note": "Box Canyon is an impressive slot canyon along Stevens Canyon Road carved by the Muddy Fork of the Cowlitz River.",
+      "lat": 46.7597128458,
+      "lng": -121.639336626,
+      "side": "below",
+      "icon": "box-canyon"
+    },
+    {
+      "id": "longmire-museum",
+      "name": "Longmire Museum",
+      "note": "Located on the south side of Mount Rainier at 2,700 feet above sea level, the museum makes up part of the historic Longmire district.",
+      "lat": 46.7497616262962,
+      "lng": -121.812359610396,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "ohanapecosh-visitor-center",
+      "name": "Ohanapecosh Visitor Center",
+      "note": "NOTE: The Ohanapecosh Visitor Center is CLOSED for the summer of 2026 as part of the Ohanapecosh Campground rehabilitation project.",
+      "lat": 46.73596097216929,
+      "lng": -121.56593008344686,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Paradise Parking (Upper Lot)",
+      "lat": 46.78576537423105,
+      "lng": -121.7355215549469,
+      "capacity": null,
+      "accessible": 0,
+      "center": "Henry M Jackson Memorial Visitor Center"
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/mora/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "christine-falls",
+      "title": "Visit Christine Falls",
+      "place": "christine-falls",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Christine Falls is a scenic waterfall framed by a historic bridge. It is located between Longmire and Paradise, along the road to Paradise.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/christine-falls.htm"
+      }
+    },
+    {
+      "id": "narada-falls",
+      "title": "Visit Narada Falls",
+      "place": "narada-falls",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Narada Falls is an impressive waterfall along the road to Paradise. Take the short walk down to the lower view point or stop for a picnic.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/narada-falls.htm"
+      }
+    },
+    {
+      "id": "longmire",
+      "title": "Visit Longmire",
+      "place": "longmire",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Open year-round, Longmire is a gateway to Mount Rainier. Longmire is the first developed area in the park, with many buildings showcasing NPS rustic architecture, and is a National Historic District. Learn about the history of the area and view volcanic mineral springs along the Trail of Shadows, stay overnight and enjoy a meal at the National Park Inn, or explore one the area's hiking trails.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/longmire.htm"
+      }
+    },
+    {
+      "id": "henry-m-jackson-memorial-visitor-center",
+      "title": "Visit Henry M Jackson Memorial Visitor Center",
+      "place": "henry-m-jackson-memorial-visitor-center",
+      "area": "main",
+      "lot": "Paradise Parking (Upper Lot)",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Located at Paradise, on the south side of Mount Rainier, the Jackson Visitor Center is open throughout the summer and with limited days and hours in the winter. Inside the visitor center are accessible restrooms, an information desk staffed by a ranger or volunteer, food services, gift shop, park movie, and exhibits about the plants, animals, and the volcano.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/mora/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "sunrise-visitor-center",
+      "title": "Visit Sunrise Visitor Center",
+      "place": "sunrise-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Located on the northeast flank of Mount Rainier, this visitor center is at the end of the Sunrise Road, 15 miles after the turn off from State Route 410. Only open and accessible in summer, the Sunrise Visitor Center has exhibits, books and maps for sale, and rangers and volunteers on duty to answer questions. Restrooms, gift shop, and food services are located nearby during the summer season.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/mora/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "inspiration-point",
+      "title": "Visit Inspiration Point",
+      "place": "inspiration-point",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Inspiration Point is a large pullout and viewpoint on the west end of Stevens Canyon Road. From the very beginning of the park, Inspiration Point has been a popular spot for visitors to pause and take in spectacular views of Mount Rainier.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/inspiration-point.htm"
+      }
+    },
+    {
+      "id": "box-canyon",
+      "title": "Visit Box Canyon",
+      "place": "box-canyon",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Box Canyon is an impressive slot canyon along Stevens Canyon Road carved by the Muddy Fork of the Cowlitz River. A popular stop when touring the park by vehicle, Box Canyon includes a comfort station and picnic area.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/box-canyon.htm"
+      }
+    },
+    {
+      "id": "longmire-museum",
+      "title": "Visit Longmire Museum",
+      "place": "longmire-museum",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Located on the south side of Mount Rainier at 2,700 feet above sea level, the museum makes up part of the historic Longmire district. Once a ranger office, the building now houses historic exhibits about the park's natural and geological history, and animals. A ranger or volunteer staffs the museum to assist with park information and book and map sales.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/mora/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "ohanapecosh-visitor-center",
+      "title": "Visit Ohanapecosh Visitor Center",
+      "place": "ohanapecosh-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "NOTE: The Ohanapecosh Visitor Center is CLOSED for the summer of 2026 as part of the Ohanapecosh Campground rehabilitation project. This visitor center is located in the southeast corner of the park on State Route 123, 12 miles north of the town of Packwood. It is next to the Ohanapecosh Campground and near the trailhead for the natural Hot Springs and Silver Falls Trails. There are restrooms, exhibits, and a ranger or volunteer on duty to answer questions when it is open for the summer season.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/mora/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-christine-falls",
+      "title": "Visit Christine Falls",
+      "halfDay": true,
+      "days": [
+        [
+          "christine-falls"
+        ]
+      ]
+    },
+    {
+      "id": "visit-narada-falls",
+      "title": "Visit Narada Falls",
+      "halfDay": true,
+      "days": [
+        [
+          "narada-falls"
+        ]
+      ]
+    },
+    {
+      "id": "visit-longmire",
+      "title": "Visit Longmire",
+      "halfDay": true,
+      "days": [
+        [
+          "longmire"
+        ]
+      ]
+    },
+    {
+      "id": "visit-henry-m-jackson-memorial-visitor-center",
+      "title": "Visit Henry M Jackson Memorial Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "henry-m-jackson-memorial-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-sunrise-visitor-center",
+      "title": "Visit Sunrise Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "sunrise-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-inspiration-point",
+      "title": "Visit Inspiration Point",
+      "halfDay": true,
+      "days": [
+        [
+          "inspiration-point"
+        ]
+      ]
+    },
+    {
+      "id": "visit-box-canyon",
+      "title": "Visit Box Canyon",
+      "halfDay": true,
+      "days": [
+        [
+          "box-canyon"
+        ]
+      ]
+    },
+    {
+      "id": "visit-longmire-museum",
+      "title": "Visit Longmire Museum",
+      "halfDay": true,
+      "days": [
+        [
+          "longmire-museum"
+        ]
+      ]
+    },
+    {
+      "id": "visit-ohanapecosh-visitor-center",
+      "title": "Visit Ohanapecosh Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "ohanapecosh-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-christine-falls",
+      "title": "Visit Christine Falls and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "christine-falls",
+          "narada-falls"
+        ]
+      ]
+    },
+    {
+      "id": "day-longmire",
+      "title": "Visit Longmire and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "longmire",
+          "christine-falls"
+        ]
+      ]
+    },
+    {
+      "id": "day-henry-m-jackson-memorial-visitor-center",
+      "title": "Visit Henry M Jackson Memorial Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "henry-m-jackson-memorial-visitor-center",
+          "christine-falls"
+        ]
+      ]
+    },
+    {
+      "id": "day-inspiration-point",
+      "title": "Visit Inspiration Point and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "inspiration-point",
+          "christine-falls"
+        ]
+      ]
+    },
+    {
+      "id": "day-box-canyon",
+      "title": "Visit Box Canyon and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "box-canyon",
+          "henry-m-jackson-memorial-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-longmire-museum",
+      "title": "Visit Longmire Museum and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "longmire-museum",
+          "christine-falls"
+        ]
+      ]
+    },
+    {
+      "id": "day-ohanapecosh-visitor-center",
+      "title": "Visit Ohanapecosh Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "ohanapecosh-visitor-center",
+          "box-canyon"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "christine-falls"
+        ],
+        [
+          "narada-falls"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

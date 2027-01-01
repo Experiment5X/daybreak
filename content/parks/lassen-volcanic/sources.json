@@ -1,0 +1,42 @@
+{
+  "park": "https://www.nps.gov/lavo/index.htm",
+  "locations": [
+    {
+      "id": "manzanita-lake-area",
+      "url": "https://www.nps.gov/places/manzanita-lake-area.htm"
+    },
+    {
+      "id": "sulphur-works",
+      "url": "https://www.nps.gov/places/sulphurworks.htm"
+    },
+    {
+      "id": "devastated-area",
+      "url": "https://www.nps.gov/places/devastated-area.htm"
+    },
+    {
+      "id": "lake-helen",
+      "url": "https://www.nps.gov/places/lake_helen.htm"
+    },
+    {
+      "id": "emerald-lake",
+      "url": "https://www.nps.gov/places/emerald-lake.htm"
+    },
+    {
+      "id": "loomis-museum",
+      "url": "https://www.nps.gov/places/loomis-museum.htm"
+    },
+    {
+      "id": "lassen-peak-scenic-vista",
+      "url": "https://www.nps.gov/places/lassen-peak-scenic-vista.htm"
+    },
+    {
+      "id": "kohm-yah-mah-nee-visitor-center",
+      "url": "http://www.nps.gov/lavo/planyourvisit/visitorcenters.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=lavo",
+  "artwork": "Original generated illustration"
+}

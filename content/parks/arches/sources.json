@@ -1,0 +1,42 @@
+{
+  "park": "https://www.nps.gov/arch/index.htm",
+  "locations": [
+    {
+      "id": "balanced-rock-viewpoint-and-trail",
+      "url": "https://www.nps.gov/places/balanced-rock-viewing-area.htm"
+    },
+    {
+      "id": "double-arch-viewpoint-and-trail",
+      "url": "https://www.nps.gov/places/double-arch.htm"
+    },
+    {
+      "id": "the-windows-viewpoint-and-trail",
+      "url": "https://www.nps.gov/places/the-windows-section-trailhead.htm"
+    },
+    {
+      "id": "delicate-arch-viewpoint-trails",
+      "url": "https://www.nps.gov/places/delicate-arch-viewpoints.htm"
+    },
+    {
+      "id": "park-avenue-viewpoint-and-trail",
+      "url": "https://www.nps.gov/places/park-avenue-viewpoint-and-trailhead.htm"
+    },
+    {
+      "id": "courthouse-towers-viewpoint-and-trailhead",
+      "url": "https://www.nps.gov/places/courthouse-towers-viewpoint.htm"
+    },
+    {
+      "id": "panorama-point-viewing-area",
+      "url": "https://www.nps.gov/places/panorama-point-viewing-area.htm"
+    },
+    {
+      "id": "arches-visitor-center",
+      "url": "https://www.nps.gov/arch/planyourvisit/visitorcenters.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=arch",
+  "artwork": "Original generated illustration"
+}

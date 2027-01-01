@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "slug": "virgin-islands",
+  "code": "viis",
+  "name": "Virgin Islands",
+  "officialName": "Virgin Islands National Park",
+  "region": "U.S. Virgin Islands · USA",
+  "timeZone": "America/Puerto_Rico",
+  "locator": [
+    78,
+    -64.74194451,
+    18.34279656
+  ],
+  "heroAlt": "Illustrated Trunk Bay crescent white beach, lush hills and turquoise Caribbean water",
+  "locatorAlt": "Map showing U.S. Virgin Islands and the park location",
+  "overview": "Forested hills descend to turquoise coves and white sand beaches across St. John. Explore Trunk Bay, Cinnamon Bay and Maho Bay, or visit historic plantation sites to learn about the island's complex history.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Trunk Bay and another visiting Cinnamon Bay Beach. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/viis/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "trunk-bay",
+      "name": "Trunk Bay",
+      "note": "Trunk Bay is considered one of the most beautiful beaches in the world.",
+      "lat": 18.3526067872,
+      "lng": -64.7682971125,
+      "side": "above",
+      "icon": "trunk-bay"
+    },
+    {
+      "id": "cinnamon-bay-beach",
+      "name": "Cinnamon Bay Beach",
+      "note": "One of the longest beaches in Virgin Islands National Park, Cinnamon Bay is the home of Cinnamon Bay Campground.",
+      "lat": 18.353948664350895,
+      "lng": -64.75529479988678,
+      "side": "right",
+      "icon": "cinnamon-bay-beach"
+    },
+    {
+      "id": "maho-beach",
+      "name": "Maho Beach",
+      "note": "Maho Bay offers .3 miles of beach for your walking enjoyment, and several large seagrass areas perfect for viewing turtles.",
+      "lat": 18.357086007614797,
+      "lng": -64.74493901129453,
+      "side": "below",
+      "icon": "maho-beach"
+    },
+    {
+      "id": "hawksnest-beach",
+      "name": "Hawksnest Beach",
+      "note": "This shady, family-friendly beach invites visitors to stay the day and have a picnic at one of the shelters. The snorkeling is great.",
+      "lat": 18.346097085071563,
+      "lng": -64.77948834389558,
+      "side": "left",
+      "icon": "hawksnest-beach"
+    },
+    {
+      "id": "annaburg-sugar-plantation",
+      "name": "Annaburg Sugar Plantation",
+      "note": "A path winds through the impressive remains of the Annaberg Plantation.",
+      "lat": 18.36342004754337,
+      "lng": -64.73111160258516,
+      "side": "above",
+      "icon": "annaburg-sugar-plantation"
+    },
+    {
+      "id": "francis-bay",
+      "name": "Francis Bay",
+      "note": "Francis Bay is one of the quieter areas of the park and is a great place to view turtles.",
+      "lat": 18.3647116002,
+      "lng": -64.7434827,
+      "side": "right",
+      "icon": "francis-bay"
+    },
+    {
+      "id": "salt-pond-bay",
+      "name": "Salt Pond Bay",
+      "note": "Salt Pond is perfect for someone looking for a pleasant stroll to a beautiful beach.",
+      "lat": 18.31222,
+      "lng": -64.70795,
+      "side": "below",
+      "icon": "salt-pond-bay"
+    },
+    {
+      "id": "cruz-bay-visitor-center",
+      "name": "Cruz Bay Visitor Center",
+      "note": "Visitor and Information Center for Virgin Islands National Park and Virgin Islands Coral Reef National Monument.",
+      "lat": 18.33277929991839,
+      "lng": -64.79371209998283,
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Visitor Center",
+      "lat": 18.3327793,
+      "lng": -64.7937121,
+      "capacity": 11,
+      "accessible": 1,
+      "center": "Cruz Bay Visitor Center"
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/viis/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "trunk-bay",
+      "title": "Visit Trunk Bay",
+      "place": "trunk-bay",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Trunk Bay is considered one of the most beautiful beaches in the world.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/trunk-bay.htm"
+      }
+    },
+    {
+      "id": "cinnamon-bay-beach",
+      "title": "Visit Cinnamon Bay Beach",
+      "place": "cinnamon-bay-beach",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "One of the longest beaches in Virgin Islands National Park, Cinnamon Bay is the home of Cinnamon Bay Campground. (Reopening December 2021.) Other amenities will include breakfast, lunch and dinner and souvenirs, clothing, grab-and-go food items and other essentials will be available at the Cinnamon Bay Beach Shop. A watersports center will also be located on the beach.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/cinnamon-bay-beach.htm"
+      }
+    },
+    {
+      "id": "maho-beach",
+      "title": "Visit Maho Beach",
+      "place": "maho-beach",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Maho Bay offers .3 miles of beach for your walking enjoyment, and several large seagrass areas perfect for viewing turtles. Amenities include pavilions to rent for your family party or wedding, as well as restrooms at the western end of the beach. There is a large parking area at the eastern end of the beach. Please respect closures and do not park on vegetation.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/maho-beach.htm"
+      }
+    },
+    {
+      "id": "hawksnest-beach",
+      "title": "Visit Hawksnest Beach",
+      "place": "hawksnest-beach",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This shady, family-friendly beach invites visitors to stay the day and have a picnic at one of the shelters. The snorkeling is great.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/hawksnest-beach.htm"
+      }
+    },
+    {
+      "id": "annaburg-sugar-plantation",
+      "title": "Visit Annaburg Sugar Plantation",
+      "place": "annaburg-sugar-plantation",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "A path winds through the impressive remains of the Annaberg Plantation. The intricate stonework of the factory and distinctive tall windmill give a glimpse of what life might have been like on the plantation. The stunning views from the headlands provides a jarring backdrop for the troubling history of the enslaved men and women who lived and worked the plantation and factory.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/annaburg-sugar-plantation.htm"
+      }
+    },
+    {
+      "id": "francis-bay",
+      "title": "Visit Francis Bay",
+      "place": "francis-bay",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Francis Bay is one of the quieter areas of the park and is a great place to view turtles, go for long swims, snorkel along the rock shoreline at the north end of the beach. A board walk provides access to some great birding opportunities along the salt pond located behind the beach. Visitors can also take the trail up to the remains of a \"Great House\" and the Francis Sugar Factory.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/francis-bay.htm"
+      }
+    },
+    {
+      "id": "salt-pond-bay",
+      "title": "Visit Salt Pond Bay",
+      "place": "salt-pond-bay",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Salt Pond is perfect for someone looking for a pleasant stroll to a beautiful beach. Just a half mile hike from the parking area to beach, has only a slight grade though the trail surface is uneven and rocky.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/salt-pond-bay.htm"
+      }
+    },
+    {
+      "id": "cruz-bay-visitor-center",
+      "title": "Visit Cruz Bay Visitor Center",
+      "place": "cruz-bay-visitor-center",
+      "area": "main",
+      "lot": "Visitor Center",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Visitor and Information Center for Virgin Islands National Park and Virgin Islands Coral Reef National Monument.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/viis/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-trunk-bay",
+      "title": "Visit Trunk Bay",
+      "halfDay": true,
+      "days": [
+        [
+          "trunk-bay"
+        ]
+      ]
+    },
+    {
+      "id": "visit-cinnamon-bay-beach",
+      "title": "Visit Cinnamon Bay Beach",
+      "halfDay": true,
+      "days": [
+        [
+          "cinnamon-bay-beach"
+        ]
+      ]
+    },
+    {
+      "id": "visit-maho-beach",
+      "title": "Visit Maho Beach",
+      "halfDay": true,
+      "days": [
+        [
+          "maho-beach"
+        ]
+      ]
+    },
+    {
+      "id": "visit-hawksnest-beach",
+      "title": "Visit Hawksnest Beach",
+      "halfDay": true,
+      "days": [
+        [
+          "hawksnest-beach"
+        ]
+      ]
+    },
+    {
+      "id": "visit-annaburg-sugar-plantation",
+      "title": "Visit Annaburg Sugar Plantation",
+      "halfDay": true,
+      "days": [
+        [
+          "annaburg-sugar-plantation"
+        ]
+      ]
+    },
+    {
+      "id": "visit-francis-bay",
+      "title": "Visit Francis Bay",
+      "halfDay": true,
+      "days": [
+        [
+          "francis-bay"
+        ]
+      ]
+    },
+    {
+      "id": "visit-salt-pond-bay",
+      "title": "Visit Salt Pond Bay",
+      "halfDay": true,
+      "days": [
+        [
+          "salt-pond-bay"
+        ]
+      ]
+    },
+    {
+      "id": "visit-cruz-bay-visitor-center",
+      "title": "Visit Cruz Bay Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "cruz-bay-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-trunk-bay",
+      "title": "Visit Trunk Bay and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "trunk-bay",
+          "cinnamon-bay-beach"
+        ]
+      ]
+    },
+    {
+      "id": "day-maho-beach",
+      "title": "Visit Maho Beach and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "maho-beach",
+          "trunk-bay"
+        ]
+      ]
+    },
+    {
+      "id": "day-hawksnest-beach",
+      "title": "Visit Hawksnest Beach and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "hawksnest-beach",
+          "trunk-bay"
+        ]
+      ]
+    },
+    {
+      "id": "day-annaburg-sugar-plantation",
+      "title": "Visit Annaburg Sugar Plantation and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "annaburg-sugar-plantation",
+          "trunk-bay"
+        ]
+      ]
+    },
+    {
+      "id": "day-francis-bay",
+      "title": "Visit Francis Bay and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "francis-bay",
+          "trunk-bay"
+        ]
+      ]
+    },
+    {
+      "id": "day-salt-pond-bay",
+      "title": "Visit Salt Pond Bay and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "salt-pond-bay",
+          "trunk-bay"
+        ]
+      ]
+    },
+    {
+      "id": "day-cruz-bay-visitor-center",
+      "title": "Visit Cruz Bay Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "cruz-bay-visitor-center",
+          "trunk-bay"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "trunk-bay"
+        ],
+        [
+          "cinnamon-bay-beach"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

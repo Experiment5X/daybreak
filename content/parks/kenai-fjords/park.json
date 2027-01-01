@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "slug": "kenai-fjords",
+  "code": "kefj",
+  "name": "Kenai Fjords",
+  "officialName": "Kenai Fjords National Park",
+  "region": "Alaska · USA",
+  "timeZone": "America/Anchorage",
+  "locator": [
+    2,
+    -150.106502,
+    59.81804414
+  ],
+  "heroAlt": "Illustrated blue glacier descending between snowy mountains into fjord",
+  "locatorAlt": "Map showing Alaska and the park location",
+  "overview": "Glaciers flow from the Harding Icefield into a maze of steep coastal fjords near Seward. Explore the Exit Glacier area by land, or arrange a boat trip to see the park's tidewater glaciers, seabirds and marine mammals.",
+  "stay": "Allow extra travel time",
+  "reason": "Many fjords are accessible only by boat. Check conditions and arrange transportation before traveling.",
+  "notices": [
+    {
+      "title": "Plan transportation",
+      "text": "Many fjords are accessible only by boat. Check conditions and arrange transportation before traveling. The itinerary times begin at the destination and exclude the journey into the park.",
+      "source": "https://www.nps.gov/kefj/index.htm"
+    },
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/kefj/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "exit-glacier-outwash-plain",
+      "name": "Exit Glacier Outwash Plain",
+      "note": "The Exit Glacier Outwash Plain is a complex matrix of plant communities in various successional states interconnected with an abundance of game trails.",
+      "lat": 60.18247042994838,
+      "lng": -149.63472094726563,
+      "side": "above",
+      "icon": "exit-glacier-outwash-plain"
+    },
+    {
+      "id": "exit-glacier-2010-sign-and-end-of-trail",
+      "name": "Exit Glacier 2010 Sign and end of trail",
+      "note": "This is the closest the trail gets to Exit Glacier.",
+      "lat": 60.17946964452476,
+      "lng": -149.6482016627197,
+      "side": "right",
+      "icon": "exit-glacier-2010-sign-and-end-of-trail"
+    },
+    {
+      "id": "explore-the-exit-glacier-area-in-a-couple-of-hours",
+      "name": "Explore the Exit Glacier area in a couple of hours",
+      "note": "Would you like to visit the Exit Glacier area, but only have a couple of hours?",
+      "lat": 60.18786453693251,
+      "lng": -149.6346459494198,
+      "side": "below",
+      "icon": "explore-the-exit-glacier-area-in-a-couple-of-hours"
+    },
+    {
+      "id": "harding-icefield-trailhead",
+      "name": "Harding Icefield Trailhead",
+      "note": "This is the trailhead for the 8 mile roundtrip Harding Icefield Trail.",
+      "lat": 60.1839995211,
+      "lng": -149.637760555,
+      "side": "left",
+      "icon": "harding-icefield-trailhead"
+    },
+    {
+      "id": "hike-the-harding-icefield-trail",
+      "name": "Hike the Harding Icefield Trail",
+      "note": "The 8.2-mile round trip Harding Icefield Trail is a spectacular day hike.",
+      "lat": 60.18878777211223,
+      "lng": -149.6308860778805,
+      "side": "above",
+      "icon": "hike-the-harding-icefield-trail"
+    },
+    {
+      "id": "marmot-meadows",
+      "name": "Marmot Meadows",
+      "note": "About 1/3 of the way up the Harding Icefield Trail, the surrounding forest opens up to Marmot Meadows.",
+      "lat": 60.1817597822,
+      "lng": -149.662905614,
+      "side": "right",
+      "icon": "marmot-meadows"
+    },
+    {
+      "id": "exit-glacier-nature-center",
+      "name": "Exit Glacier Nature Center",
+      "note": "The Exit Glacier Nature Center is the trailhead for all that the Exit Glacier area has to offer, including the Harding Icefield trail.",
+      "lat": 60.18832584166407,
+      "lng": -149.6316518248616,
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "kenai-fjords-national-park-visitor-center",
+      "name": "Kenai Fjords National Park Visitor Center",
+      "note": "The main park visitor center is located in the Seward small boat harbor.",
+      "lat": 60.1162744861,
+      "lng": -149.439743423,
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/kefj/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "exit-glacier-outwash-plain",
+      "title": "Visit Exit Glacier Outwash Plain",
+      "place": "exit-glacier-outwash-plain",
+      "area": "exit-glacier-outwash-plain",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "The Exit Glacier Outwash Plain is a complex matrix of plant communities in various successional states interconnected with an abundance of game trails. The plant communities range from dense spruce and cottonwood forests to open shrubby gravel beds. The Exit Glacier Outwash Plain was formed from rushing meltwater streams redistributing sediment from Exit Glacier, and depositing it in recessional moraines across the outwash plain. To get to the outwash plain follow the signs from the Glacier Overlook Trail. Access out to the Outwash Plain can be limited due to Exit Creek. Take Caution when…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/exit-glacier-outwash-plain.htm"
+      }
+    },
+    {
+      "id": "exit-glacier-2010-sign-and-end-of-trail",
+      "title": "Visit Exit Glacier 2010 Sign and end of trail",
+      "place": "exit-glacier-2010-sign-and-end-of-trail",
+      "area": "exit-glacier-2010-sign-and-end-of-trail",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "This is the closest the trail gets to Exit Glacier. The sign shows where Exit Glacier was located in 2010. Very few plants are growing here as this area has only been exposed recently from underneath Exit Glacier. Stop here to feel the powerful katabatic winds blowing off of Exit Glacier and to observe the land as it is uncovered due to glacial retreat.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/exit-glacier-2010-sign-and-end-of-trail.htm"
+      }
+    },
+    {
+      "id": "explore-the-exit-glacier-area-in-a-couple-of-hours",
+      "title": "Explore the Exit Glacier area in a couple of hours",
+      "place": "explore-the-exit-glacier-area-in-a-couple-of-hours",
+      "area": "explore-the-exit-glacier-area-in-a-couple-of-hours",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "Would you like to visit the Exit Glacier area, but only have a couple of hours? These are some suggestions for what you might do with that time.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/explore-the-exit-glacier-area-in-a-couple-of-hours.htm"
+      }
+    },
+    {
+      "id": "harding-icefield-trailhead",
+      "title": "Visit Harding Icefield Trailhead",
+      "place": "harding-icefield-trailhead",
+      "area": "harding-icefield-trailhead",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This is the trailhead for the 8 mile roundtrip Harding Icefield Trail. This trailhead is located off of the Glacier Overlook trail. From the Exit Glacier Nature Center walk down the concrete path towards the Glacier Overlook trial, and turn off when you see signs for the Harding Icefield Trail. From here, the trail is roughly 4 miles one way (8 miles round trip). The elevation increases to roughly 4000 feet by the trails end. The trail leads up to the Harding Icefield, which is the largest Icefield entirely within the United States. There are spectacular scenic views of Exit Glacier and the…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/harding-icefield-trail-trailhead.htm"
+      }
+    },
+    {
+      "id": "hike-the-harding-icefield-trail",
+      "title": "Hike the Harding Icefield Trail",
+      "place": "hike-the-harding-icefield-trail",
+      "area": "hike-the-harding-icefield-trail",
+      "lot": null,
+      "minutes": 360,
+      "difficulty": "Medium",
+      "terrain": "The 8.2-mile round trip Harding Icefield Trail is a spectacular day hike. Travel from the valley floor, through forests, meadows and the alpine, finishing with a breath-taking view of the Harding Icefield. The top of the trail is a window to past ice ages - a horizon of ice and snow that stretches as far as the eye can see, broken only by an occasional nunatak, or lonely peak.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/hike-the-harding-icefield-trail.htm"
+      }
+    },
+    {
+      "id": "marmot-meadows",
+      "title": "Visit Marmot Meadows",
+      "place": "marmot-meadows",
+      "area": "marmot-meadows",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "About 1/3 of the way up the Harding Icefield Trail, the surrounding forest opens up to Marmot Meadows. Although named for Hoary Marmots that were often seen here, they are less common now due to more plants growing and covering the land. Marmot Meadows offers some spectacular views of Exit Glacier from above it. To get to Marmot Meadows, start at the trailhead for the Harding Icefield Trail. Marmot Meadows is roughly 1.3 miles up the trail. The trail is quite steep, averaging roughly 1000 feet of elevation for every mile. Be sure to bring plenty of water and warm clothes, as weather can…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/marmot-meadows.htm"
+      }
+    },
+    {
+      "id": "exit-glacier-nature-center",
+      "title": "Visit Exit Glacier Nature Center",
+      "place": "exit-glacier-nature-center",
+      "area": "exit-glacier-nature-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Exit Glacier Nature Center is the trailhead for all that the Exit Glacier area has to offer, including the Harding Icefield trail. The building includes exhibits about the Exit Glacier area, an Alaska Geographic bookstore, and park rangers to help answer questions about the area.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/kefj/planyourvisit/visitorcenters.htm#naturecenter"
+      }
+    },
+    {
+      "id": "kenai-fjords-national-park-visitor-center",
+      "title": "Visit Kenai Fjords National Park Visitor Center",
+      "place": "kenai-fjords-national-park-visitor-center",
+      "area": "kenai-fjords-national-park-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The main park visitor center is located in the Seward small boat harbor. The visitor center provides opportunities to view the park film, an Alaska Geographic bookstore, and park rangers to help answer questions about the area.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/kefj/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-exit-glacier-outwash-plain",
+      "title": "Visit Exit Glacier Outwash Plain",
+      "halfDay": true,
+      "days": [
+        [
+          "exit-glacier-outwash-plain"
+        ]
+      ]
+    },
+    {
+      "id": "visit-exit-glacier-2010-sign-and-end-of-trail",
+      "title": "Visit Exit Glacier 2010 Sign and end of trail",
+      "halfDay": true,
+      "days": [
+        [
+          "exit-glacier-2010-sign-and-end-of-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-explore-the-exit-glacier-area-in-a-couple-of-hours",
+      "title": "Explore the Exit Glacier area in a couple of hours",
+      "halfDay": true,
+      "days": [
+        [
+          "explore-the-exit-glacier-area-in-a-couple-of-hours"
+        ]
+      ]
+    },
+    {
+      "id": "visit-harding-icefield-trailhead",
+      "title": "Visit Harding Icefield Trailhead",
+      "halfDay": true,
+      "days": [
+        [
+          "harding-icefield-trailhead"
+        ]
+      ]
+    },
+    {
+      "id": "visit-marmot-meadows",
+      "title": "Visit Marmot Meadows",
+      "halfDay": true,
+      "days": [
+        [
+          "marmot-meadows"
+        ]
+      ]
+    },
+    {
+      "id": "visit-exit-glacier-nature-center",
+      "title": "Visit Exit Glacier Nature Center",
+      "halfDay": true,
+      "days": [
+        [
+          "exit-glacier-nature-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-kenai-fjords-national-park-visitor-center",
+      "title": "Visit Kenai Fjords National Park Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "kenai-fjords-national-park-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-hike-the-harding-icefield-trail",
+      "title": "Hike the Harding Icefield Trail",
+      "halfDay": false,
+      "days": [
+        [
+          "hike-the-harding-icefield-trail"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "exit-glacier-outwash-plain"
+        ],
+        [
+          "exit-glacier-2010-sign-and-end-of-trail"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

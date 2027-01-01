@@ -1,0 +1,37 @@
+{
+  "park": "https://www.nps.gov/drto/index.htm",
+  "locations": [
+    {
+      "id": "fort-jefferson",
+      "url": "https://www.nps.gov/places/fort-jefferson.htm"
+    },
+    {
+      "id": "garden-key",
+      "url": "https://www.nps.gov/places/garden-key.htm"
+    },
+    {
+      "id": "garden-key-visitor-center",
+      "url": "https://www.nps.gov/drto/planyourvisit/garden-key.htm"
+    },
+    {
+      "id": "w-garden-key-dinghy-beach",
+      "url": "https://www.nps.gov/places/w-garden-key-dinghy-beach.htm"
+    },
+    {
+      "id": "loggerhead-key",
+      "url": "https://www.nps.gov/places/loggerhead-key.htm"
+    },
+    {
+      "id": "little-africa-patch-reef",
+      "url": "https://www.nps.gov/places/little-africa-patch-reef.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": {
+    "source": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+    "status": "No features returned"
+  },
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=drto",
+  "artwork": "Original generated illustration"
+}

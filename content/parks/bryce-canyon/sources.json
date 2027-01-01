@@ -1,0 +1,38 @@
+{
+  "park": "https://www.nps.gov/brca/index.htm",
+  "locations": [
+    {
+      "id": "bryce-point",
+      "url": "https://www.nps.gov/places/000/bryce-point.htm"
+    },
+    {
+      "id": "inspiration-point",
+      "url": "https://www.nps.gov/places/000/inspiration-point-viewpoint.htm"
+    },
+    {
+      "id": "fairyland-point",
+      "url": "https://www.nps.gov/places/000/fairyland-point.htm"
+    },
+    {
+      "id": "natural-bridge",
+      "url": "https://www.nps.gov/places/000/natural-bridge.htm"
+    },
+    {
+      "id": "mossy-cave",
+      "url": "https://www.nps.gov/places/000/mossy-cave.htm"
+    },
+    {
+      "id": "bristlecone-loop-trailhead",
+      "url": "https://www.nps.gov/places/000/bristlecone-loop-trailhead.htm"
+    },
+    {
+      "id": "bryce-canyon-visitor-center",
+      "url": "https://shop.brycecanyon.org/"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=brca",
+  "artwork": "Original generated illustration"
+}

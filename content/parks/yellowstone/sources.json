@@ -1,0 +1,46 @@
+{
+  "park": "https://www.nps.gov/yell/index.htm",
+  "locations": [
+    {
+      "id": "old-faithful-visitor-education-center",
+      "url": "https://www.nps.gov/yell/planyourvisit/oldfaithfulvec.htm"
+    },
+    {
+      "id": "artist-point-trailhead-4k8",
+      "url": "https://www.nps.gov/places/000/artist-point-trailhead-4k8.htm"
+    },
+    {
+      "id": "artists-paintpots-trail",
+      "url": "https://www.nps.gov/places/000/artists-paintpot-trail.htm"
+    },
+    {
+      "id": "biscuit-basin-trailhead-ok4",
+      "url": "https://www.nps.gov/places/000/biscuit-basin-trailhead-ok4.htm"
+    },
+    {
+      "id": "albright-visitor-center",
+      "url": "http://www.nps.gov/yell/planyourvisit/albright-visitor-center.htm"
+    },
+    {
+      "id": "west-thumb-information-station",
+      "url": "https://www.nps.gov/yell/planyourvisit/west-thumb-information-station.htm"
+    },
+    {
+      "id": "norris-geyser-basin-museum-and-information-station",
+      "url": "https://www.nps.gov/yell/planyourvisit/norris-geyser-basin-museum.htm"
+    },
+    {
+      "id": "canyon-visitor-education-center",
+      "url": "https://www.nps.gov/yell/planyourvisit/canyonvc.htm"
+    },
+    {
+      "id": "fishing-bridge-visitor-center-and-trailside-museum",
+      "url": "https://www.nps.gov/yell/planyourvisit/fishing-bridge-visitor-center.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=yell",
+  "artwork": "Original generated illustration"
+}

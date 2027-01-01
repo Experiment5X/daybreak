@@ -1,0 +1,50 @@
+{
+  "park": "https://www.nps.gov/zion/index.htm",
+  "locations": [
+    {
+      "id": "court-of-the-patriarchs",
+      "url": "https://www.nps.gov/places/court-of-the-patriarchs.htm"
+    },
+    {
+      "id": "temple-of-sinawava",
+      "url": "https://www.nps.gov/places/temple-of-sinawava.htm"
+    },
+    {
+      "id": "the-zion-grotto",
+      "url": "https://www.nps.gov/places/the-grotto-zion.htm"
+    },
+    {
+      "id": "big-bend",
+      "url": "https://www.nps.gov/places/big-bend.htm"
+    },
+    {
+      "id": "the-zion-lodge",
+      "url": "https://www.nps.gov/places/zion-lodge.htm"
+    },
+    {
+      "id": "zion-human-history-museum",
+      "url": "https://www.nps.gov/places/zion-human-history-museum.htm"
+    },
+    {
+      "id": "lava-point-overlook",
+      "url": "https://www.nps.gov/places/lava-point-overlook.htm"
+    },
+    {
+      "id": "zion-canyon-visitor-center",
+      "url": "https://www.nps.gov/zion/learn/nature/zion-canyon-visitor-center.htm"
+    },
+    {
+      "id": "zion-nature-center",
+      "url": "https://www.nps.gov/places/zion-nature-center.htm"
+    },
+    {
+      "id": "human-history-museum",
+      "url": "https://www.nps.gov/zion/learn/historyculture/zion-human-history-museum.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=zion",
+  "artwork": "Original generated illustration"
+}

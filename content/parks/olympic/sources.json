@@ -1,0 +1,46 @@
+{
+  "park": "https://www.nps.gov/olym/index.htm",
+  "locations": [
+    {
+      "id": "hall-of-mosses",
+      "url": "https://www.nps.gov/places/000/hall-of-mosses.htm"
+    },
+    {
+      "id": "hoh-rain-forest-visitor-center",
+      "url": "https://www.nps.gov/olym/planyourvisit/visitorcenters.htm"
+    },
+    {
+      "id": "cirque-rim-overlook",
+      "url": "https://www.nps.gov/places/000/cirque-rim-overlook.htm"
+    },
+    {
+      "id": "hurricane-ridge-visitor-contact-station",
+      "url": ""
+    },
+    {
+      "id": "beach-4",
+      "url": "https://www.nps.gov/places/000/beach-4.htm"
+    },
+    {
+      "id": "big-cedar-tree",
+      "url": "https://www.nps.gov/places/000/big-cedar-tree.htm"
+    },
+    {
+      "id": "ancient-groves-main-trailhead",
+      "url": "https://www.nps.gov/places/000/ancient-groves-main-trailhead.htm"
+    },
+    {
+      "id": "kalaloch-ranger-station",
+      "url": "https://www.nps.gov/olym/planyourvisit/visitorcenters.htm"
+    },
+    {
+      "id": "quinault-rain-forest-ranger-station",
+      "url": "https://www.nps.gov/olym/planyourvisit/visitorcenters.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://www.openstreetmap.org/copyright",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=olym",
+  "artwork": "Original generated illustration"
+}

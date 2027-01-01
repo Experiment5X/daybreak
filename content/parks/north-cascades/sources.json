@@ -1,0 +1,50 @@
+{
+  "park": "https://www.nps.gov/noca/index.htm",
+  "locations": [
+    {
+      "id": "diablo-lake-overlook",
+      "url": "https://www.nps.gov/places/diablo-lake-overlook.htm"
+    },
+    {
+      "id": "gorge-creek-falls",
+      "url": "https://www.nps.gov/places/gorge-creek-falls.htm"
+    },
+    {
+      "id": "ross-dam-trail",
+      "url": "https://www.nps.gov/places/ross-dam-trail.htm"
+    },
+    {
+      "id": "thunder-knob-trail",
+      "url": "https://www.nps.gov/places/thunder-knob-trail.htm"
+    },
+    {
+      "id": "rainbow-falls-north-cascades",
+      "url": "https://www.nps.gov/places/rainbow-falls-north-cascades.htm"
+    },
+    {
+      "id": "cascade-pass-trail",
+      "url": "https://www.nps.gov/places/cascade-pass-trail.htm"
+    },
+    {
+      "id": "river-loop-trail",
+      "url": "https://www.nps.gov/places/river-loop-trail.htm"
+    },
+    {
+      "id": "wilderness-information-center",
+      "url": "http://www.nps.gov/noca/planyourvisit/visitorcenters.htm"
+    },
+    {
+      "id": "north-cascades-visitor-center",
+      "url": "http://www.nps.gov/noca/planyourvisit/visitorcenters.htm"
+    },
+    {
+      "id": "golden-west-visitor-center",
+      "url": "http://www.nps.gov/noca/planyourvisit/visitorcenters.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://www.openstreetmap.org/copyright",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=noca",
+  "artwork": "Original generated illustration"
+}

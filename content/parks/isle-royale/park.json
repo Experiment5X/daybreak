@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "slug": "isle-royale",
+  "code": "isro",
+  "name": "Isle Royale",
+  "officialName": "Isle Royale National Park",
+  "region": "Michigan · USA",
+  "timeZone": "America/Detroit",
+  "locator": [
+    26,
+    -88.82780657,
+    48.01145819
+  ],
+  "heroAlt": "Illustrated Lake Superior rocky shore, pine-covered islands and secluded harbor",
+  "locatorAlt": "Map showing Michigan and the park location",
+  "overview": "This rugged island in Lake Superior is surrounded by a chain of small, rocky islands and sheltered harbors. Arrive by ferry or seaplane to explore the shore, forests and historic lighthouses near Rock Harbor or Windigo.",
+  "stay": "Allow extra travel time",
+  "reason": "Access is by ferry or seaplane. Reserve transport and confirm seasonal operating dates.",
+  "notices": [
+    {
+      "title": "Plan transportation",
+      "text": "Access is by ferry or seaplane. Reserve transport and confirm seasonal operating dates. The itinerary times begin at the destination and exclude the journey into the park.",
+      "source": "https://www.nps.gov/isro/index.htm"
+    },
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/isro/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "rock-harbor-marina",
+      "name": "Rock Harbor Marina",
+      "note": "The Rock Harbor Marina on Isle Royale National Park’s northeastern end is a portal to wilderness for private vessels.",
+      "lat": 48.14598069577162,
+      "lng": -88.48576426506042,
+      "side": "above",
+      "icon": "rock-harbor-marina"
+    },
+    {
+      "id": "suzy-s-cave",
+      "name": "Suzy's Cave",
+      "note": "Observe the lasting impact of wave action at Suzy’s Cave- an inland sea arch on Isle Royale National Park, formed over 4,000 years ago.",
+      "lat": 48.13189530268534,
+      "lng": -88.51422786712646,
+      "side": "right",
+      "icon": "suzy-s-cave"
+    },
+    {
+      "id": "rock-harbor-lighthouse",
+      "name": "Rock Harbor Lighthouse",
+      "note": "The Rock Harbor Lighthouse at the southwest entrance to Rock Harbor is the most viewed and visited lighthouse at Isle Royale National Park.",
+      "lat": 48.09014244303254,
+      "lng": -88.57957314996158,
+      "side": "below",
+      "icon": "rock-harbor-lighthouse"
+    },
+    {
+      "id": "lookout-louise",
+      "name": "Lookout Louise",
+      "note": "Lookout Louise is a popular scenic overlook at the east end of Isle Royale National Park.",
+      "lat": 48.165387326421424,
+      "lng": -88.48095545715555,
+      "side": "left",
+      "icon": "lookout-louise"
+    },
+    {
+      "id": "windigo-marina",
+      "name": "Windigo Marina",
+      "note": "A portal to wilderness, the Windigo Marina is located on Isle Royale National Park’s southwest end and is easily accessible by private boat, ferry…",
+      "lat": 47.912071830260764,
+      "lng": -89.15778100474199,
+      "side": "above",
+      "icon": "windigo-marina"
+    },
+    {
+      "id": "grace-creek-overlook",
+      "name": "Grace Creek Overlook",
+      "note": "Grace Creek Overlook is a popular scenic day hike destination on the west end of Isle Royale National Park.",
+      "lat": 47.892205825309674,
+      "lng": -89.1842685274405,
+      "side": "right",
+      "icon": "grace-creek-overlook"
+    },
+    {
+      "id": "mount-franklin",
+      "name": "Mount Franklin",
+      "note": "Mount Franklin is a a scenic hike destination for day hikers and backpackers on Isle Royale National Park.",
+      "lat": 48.12678475292654,
+      "lng": -88.56682062149048,
+      "side": "below",
+      "icon": "mount-franklin"
+    },
+    {
+      "id": "houghton-visitor-center",
+      "name": "Houghton Visitor Center",
+      "note": "The Houghton Visitor Center is located in Houghton, Michigan, serving as the mainland headquarters for Isle Royale National Park.",
+      "lat": 47.122935730970674,
+      "lng": -88.56367707252502,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "rock-harbor-visitor-center",
+      "name": "Rock Harbor Visitor Center",
+      "note": "The Rock Harbor Visitor Center is located in Rock Harbor on the northeast end of Isle Royale National Park.",
+      "lat": 48.145944902483436,
+      "lng": -88.4862631559372,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "windigo-visitor-center",
+      "name": "Windigo Visitor Center",
+      "note": "The Windigo Visitor Center is located in Windigo on the southwest end of Isle Royale National Park.",
+      "lat": 47.911804555916106,
+      "lng": -89.15714263916016,
+      "side": "right",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/isro/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "rock-harbor-marina",
+      "title": "Visit Rock Harbor Marina",
+      "place": "rock-harbor-marina",
+      "area": "rock-harbor-marina",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The Rock Harbor Marina on Isle Royale National Park’s northeastern end is a portal to wilderness for private vessels.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/rock-harbor-marina.htm"
+      }
+    },
+    {
+      "id": "suzy-s-cave",
+      "title": "Visit Suzy's Cave",
+      "place": "suzy-s-cave",
+      "area": "suzy-s-cave",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Observe the lasting impact of wave action at Suzy’s Cave- an inland sea arch on Isle Royale National Park, formed over 4,000 years ago.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/suzy-s-cave.htm"
+      }
+    },
+    {
+      "id": "rock-harbor-lighthouse",
+      "title": "Visit Rock Harbor Lighthouse",
+      "place": "rock-harbor-lighthouse",
+      "area": "rock-harbor-lighthouse",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "The Rock Harbor Lighthouse at the southwest entrance to Rock Harbor is the most viewed and visited lighthouse at Isle Royale National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/rock-harbor-lighthouse.htm"
+      }
+    },
+    {
+      "id": "lookout-louise",
+      "title": "Visit Lookout Louise",
+      "place": "lookout-louise",
+      "area": "lookout-louise",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Lookout Louise is a popular scenic overlook at the east end of Isle Royale National Park, capturing a view of Thunder Bay across roughly 15 miles of Lake Superior.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/lookout-louise.htm"
+      }
+    },
+    {
+      "id": "windigo-marina",
+      "title": "Visit Windigo Marina",
+      "place": "windigo-marina",
+      "area": "windigo-marina",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "A portal to wilderness, the Windigo Marina is located on Isle Royale National Park’s southwest end and is easily accessible by private boat, ferry, or seaplane.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/windigo-marina.htm"
+      }
+    },
+    {
+      "id": "grace-creek-overlook",
+      "title": "Visit Grace Creek Overlook",
+      "place": "grace-creek-overlook",
+      "area": "grace-creek-overlook",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Grace Creek Overlook is a popular scenic day hike destination on the west end of Isle Royale National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/grace-creek-overlook.htm"
+      }
+    },
+    {
+      "id": "mount-franklin",
+      "title": "Visit Mount Franklin",
+      "place": "mount-franklin",
+      "area": "mount-franklin",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Mount Franklin is a a scenic hike destination for day hikers and backpackers on Isle Royale National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/mount-franklin.htm"
+      }
+    },
+    {
+      "id": "houghton-visitor-center",
+      "title": "Visit Houghton Visitor Center",
+      "place": "houghton-visitor-center",
+      "area": "houghton-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Houghton Visitor Center is located in Houghton, Michigan, serving as the mainland headquarters for Isle Royale National Park. Assistance with Ranger III reservations and trip planning, a park film, and the park store are available to visitors.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/isro/planyourvisit/houghton.htm"
+      }
+    },
+    {
+      "id": "rock-harbor-visitor-center",
+      "title": "Visit Rock Harbor Visitor Center",
+      "place": "rock-harbor-visitor-center",
+      "area": "rock-harbor-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Rock Harbor Visitor Center is located in Rock Harbor on the northeast end of Isle Royale National Park. It is only accessible by boat or seaplane. Permitting and fee payment, trip planning assistance, and a park store area available.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/isro/planyourvisit/rock-harbor.htm"
+      }
+    },
+    {
+      "id": "windigo-visitor-center",
+      "title": "Visit Windigo Visitor Center",
+      "place": "windigo-visitor-center",
+      "area": "windigo-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Windigo Visitor Center is located in Windigo on the southwest end of Isle Royale National Park. It is only accessible by boat or seaplane. Permitting and fee payment, trip planning assistance, a park store, and exhibits are available.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/isro/planyourvisit/windigo.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-rock-harbor-marina",
+      "title": "Visit Rock Harbor Marina",
+      "halfDay": true,
+      "days": [
+        [
+          "rock-harbor-marina"
+        ]
+      ]
+    },
+    {
+      "id": "visit-suzy-s-cave",
+      "title": "Visit Suzy's Cave",
+      "halfDay": true,
+      "days": [
+        [
+          "suzy-s-cave"
+        ]
+      ]
+    },
+    {
+      "id": "visit-rock-harbor-lighthouse",
+      "title": "Visit Rock Harbor Lighthouse",
+      "halfDay": true,
+      "days": [
+        [
+          "rock-harbor-lighthouse"
+        ]
+      ]
+    },
+    {
+      "id": "visit-lookout-louise",
+      "title": "Visit Lookout Louise",
+      "halfDay": true,
+      "days": [
+        [
+          "lookout-louise"
+        ]
+      ]
+    },
+    {
+      "id": "visit-windigo-marina",
+      "title": "Visit Windigo Marina",
+      "halfDay": true,
+      "days": [
+        [
+          "windigo-marina"
+        ]
+      ]
+    },
+    {
+      "id": "visit-grace-creek-overlook",
+      "title": "Visit Grace Creek Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "grace-creek-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-mount-franklin",
+      "title": "Visit Mount Franklin",
+      "halfDay": true,
+      "days": [
+        [
+          "mount-franklin"
+        ]
+      ]
+    },
+    {
+      "id": "visit-houghton-visitor-center",
+      "title": "Visit Houghton Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "houghton-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-rock-harbor-visitor-center",
+      "title": "Visit Rock Harbor Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "rock-harbor-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-windigo-visitor-center",
+      "title": "Visit Windigo Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "windigo-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "full-day-rock-harbor-marina",
+      "title": "A day at Rock Harbor Marina",
+      "halfDay": false,
+      "days": [
+        [
+          "rock-harbor-marina"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "rock-harbor-marina"
+        ],
+        [
+          "suzy-s-cave"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

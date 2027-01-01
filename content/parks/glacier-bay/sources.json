@@ -1,0 +1,42 @@
+{
+  "park": "https://www.nps.gov/glba/index.htm",
+  "locations": [
+    {
+      "id": "bartlett-cove",
+      "url": "https://www.nps.gov/places/bartlett-cove.htm"
+    },
+    {
+      "id": "experience-the-huna-tribal-house",
+      "url": "https://www.nps.gov/thingstodo/huna-tribal-house.htm"
+    },
+    {
+      "id": "forest-loop-trail-boardwalk",
+      "url": "https://www.nps.gov/places/forest-loop-trail-boardwalk.htm"
+    },
+    {
+      "id": "grand-pacific-glacier",
+      "url": "https://www.nps.gov/places/grand-pacific-glacier.htm"
+    },
+    {
+      "id": "beardslee-islands",
+      "url": "https://www.nps.gov/places/beardslee-islands.htm"
+    },
+    {
+      "id": "gloomy-knob",
+      "url": "https://www.nps.gov/places/gloomy-knob.htm"
+    },
+    {
+      "id": "glacier-bay-national-park-visitor-center",
+      "url": "http://www.nps.gov/glba/planyourvisit/visitorcenters.htm"
+    },
+    {
+      "id": "visitor-information-station-backcountry-office",
+      "url": "http://www.nps.gov/glba/planyourvisit/visitorcenters.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=glba",
+  "artwork": "Original generated illustration"
+}

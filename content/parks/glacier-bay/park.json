@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "slug": "glacier-bay",
+  "code": "glba",
+  "name": "Glacier Bay",
+  "officialName": "Glacier Bay National Park & Preserve",
+  "region": "Alaska · USA",
+  "timeZone": "America/Anchorage",
+  "locator": [
+    2,
+    -136.8407579,
+    58.80086718
+  ],
+  "heroAlt": "Illustrated blue tidewater glacier face meeting fjord and snowy peaks",
+  "locatorAlt": "Map showing Alaska and the park location",
+  "overview": "Tidewater glaciers, snowy mountains and sheltered fjords shape this coastal Alaska park. Explore the forest and shoreline at Bartlett Cove, or arrange a boat trip into the bay for glacier and wildlife viewing.",
+  "stay": "Allow extra travel time",
+  "reason": "Much of the park is accessible only by boat or aircraft. Confirm transport and weather before setting out.",
+  "notices": [
+    {
+      "title": "Plan transportation",
+      "text": "Much of the park is accessible only by boat or aircraft. Confirm transport and weather before setting out. The itinerary times begin at the destination and exclude the journey into the park.",
+      "source": "https://www.nps.gov/glba/index.htm"
+    },
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/glba/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "bartlett-cove",
+      "name": "Bartlett Cove",
+      "note": "Bartlett Cove is the launch point for adventures into Glacier Bay.",
+      "lat": 58.4500039795,
+      "lng": -135.916687418,
+      "side": "above",
+      "icon": "bartlett-cove"
+    },
+    {
+      "id": "experience-the-huna-tribal-house",
+      "name": "Experience the Huna Tribal House",
+      "note": "Take a walk on the Łingít trail to see the first permanent clan house in Glacier Bay since Łingít villages were destroyed by an…",
+      "lat": 58.45549298721174,
+      "lng": -135.8801630802464,
+      "side": "right",
+      "icon": "experience-the-huna-tribal-house"
+    },
+    {
+      "id": "forest-loop-trail-boardwalk",
+      "name": "Forest Loop Trail - Boardwalk",
+      "note": "The Forest Loop in Glacier Bay features a beautiful accessible boardwalk to guide you through a lush forest.",
+      "lat": 58.4515,
+      "lng": -135.8837,
+      "side": "below",
+      "icon": "forest-loop-trail-boardwalk"
+    },
+    {
+      "id": "grand-pacific-glacier",
+      "name": "Grand Pacific Glacier",
+      "note": "Grand Pacific Glacier, once the largest glacier in Glacier Bay, now sits dormant at the top of Tarr Inlet.",
+      "lat": 59.0699706,
+      "lng": -137.0474133,
+      "side": "left",
+      "icon": "grand-pacific-glacier"
+    },
+    {
+      "id": "beardslee-islands",
+      "name": "Beardslee Islands",
+      "note": "The Beardslee Islands are a collection of islands just north of Glacier Bay's park headquarters in Bartlett Cove.",
+      "lat": 58.533333,
+      "lng": -135.916667,
+      "side": "above",
+      "icon": "beardslee-islands"
+    },
+    {
+      "id": "gloomy-knob",
+      "name": "Gloomy Knob",
+      "note": "Gloomy knob is a smooth rocky outcropping rising steeply from Glacier Bay. Mountain goats love this terrain and are often seen scaling the cliffs.",
+      "lat": 58.832637587447046,
+      "lng": -136.47496634126907,
+      "side": "right",
+      "icon": "gloomy-knob"
+    },
+    {
+      "id": "glacier-bay-national-park-visitor-center",
+      "name": "Glacier Bay National Park Visitor Center",
+      "note": "The Visitor Center is located on the second floor of the Glacier Bay Lodge in Bartlett Cove, 10 miles from Gustavus.",
+      "lat": 58.45466075179063,
+      "lng": -135.8824124883217,
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "visitor-information-station-backcountry-office",
+      "name": "Visitor Information Station - Backcountry Office",
+      "note": "Located near the head of the public-use dock in Bartlett Cove, 10 miles from Gustavus.",
+      "lat": 58.45432067340542,
+      "lng": -135.88515642953357,
+      "side": "left",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/glba/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "bartlett-cove",
+      "title": "Visit Bartlett Cove",
+      "place": "bartlett-cove",
+      "area": "bartlett-cove",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Bartlett Cove is the launch point for adventures into Glacier Bay. Bartlett Cove contains Glacier Bay's headquarters, as well as the lodge, visitor center, campground, and visitor information station (VIS).",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/bartlett-cove.htm"
+      }
+    },
+    {
+      "id": "experience-the-huna-tribal-house",
+      "title": "Experience the Huna Tribal House",
+      "place": "experience-the-huna-tribal-house",
+      "area": "experience-the-huna-tribal-house",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Casual",
+      "terrain": "Take a walk on the Łingít trail to see the first permanent clan house in Glacier Bay since Łingít villages were destroyed by an advancing glacier over 250 years ago.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/huna-tribal-house.htm"
+      }
+    },
+    {
+      "id": "forest-loop-trail-boardwalk",
+      "title": "Visit Forest Loop Trail - Boardwalk",
+      "place": "forest-loop-trail-boardwalk",
+      "area": "forest-loop-trail-boardwalk",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "The Forest Loop in Glacier Bay features a beautiful accessible boardwalk to guide you through a lush forest.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/forest-loop-trail-boardwalk.htm"
+      }
+    },
+    {
+      "id": "grand-pacific-glacier",
+      "title": "Visit Grand Pacific Glacier",
+      "place": "grand-pacific-glacier",
+      "area": "grand-pacific-glacier",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "Grand Pacific Glacier, once the largest glacier in Glacier Bay, now sits dormant at the top of Tarr Inlet. Its story of advance and retreat is tied to the history, geology, and culture of Glacier Bay National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/grand-pacific-glacier.htm"
+      }
+    },
+    {
+      "id": "beardslee-islands",
+      "title": "Visit Beardslee Islands",
+      "place": "beardslee-islands",
+      "area": "beardslee-islands",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "The Beardslee Islands are a collection of islands just north of Glacier Bay's park headquarters in Bartlett Cove. Experience wilderness in its purest form from a human-powered boat, walk countless miles of wild coastline, and explore limitless lush forests.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/beardslee-islands.htm"
+      }
+    },
+    {
+      "id": "gloomy-knob",
+      "title": "Visit Gloomy Knob",
+      "place": "gloomy-knob",
+      "area": "gloomy-knob",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Gloomy knob is a smooth rocky outcropping rising steeply from Glacier Bay. Mountain goats love this terrain and are often seen scaling the cliffs.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/gloomy-knob.htm"
+      }
+    },
+    {
+      "id": "glacier-bay-national-park-visitor-center",
+      "title": "Visit Glacier Bay National Park Visitor Center",
+      "place": "glacier-bay-national-park-visitor-center",
+      "area": "glacier-bay-national-park-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Visitor Center is located on the second floor of the Glacier Bay Lodge in Bartlett Cove, 10 miles from Gustavus. An info desk on the second floor of the Glacier Bay lodge is staffed in the summer with park rangers. Stop by for exhibits, park information, trip planning, bookstore, reading area, interpretive programs, park films, brochures, and much more.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/glba/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "visitor-information-station-backcountry-office",
+      "title": "Visit Visitor Information Station - Backcountry Office",
+      "place": "visitor-information-station-backcountry-office",
+      "area": "visitor-information-station-backcountry-office",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Located near the head of the public-use dock in Bartlett Cove, 10 miles from Gustavus. The \"VIS\" provides trip planning information, boating and camping permits, and offers boater/camper orientation sessions for visitors heading into the wild backcountry of Glacier Bay. Stop by and meet a park ranger. Open annually between May and September.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/glba/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-bartlett-cove",
+      "title": "Visit Bartlett Cove",
+      "halfDay": true,
+      "days": [
+        [
+          "bartlett-cove"
+        ]
+      ]
+    },
+    {
+      "id": "visit-experience-the-huna-tribal-house",
+      "title": "Experience the Huna Tribal House",
+      "halfDay": true,
+      "days": [
+        [
+          "experience-the-huna-tribal-house"
+        ]
+      ]
+    },
+    {
+      "id": "visit-forest-loop-trail-boardwalk",
+      "title": "Visit Forest Loop Trail - Boardwalk",
+      "halfDay": true,
+      "days": [
+        [
+          "forest-loop-trail-boardwalk"
+        ]
+      ]
+    },
+    {
+      "id": "visit-grand-pacific-glacier",
+      "title": "Visit Grand Pacific Glacier",
+      "halfDay": true,
+      "days": [
+        [
+          "grand-pacific-glacier"
+        ]
+      ]
+    },
+    {
+      "id": "visit-beardslee-islands",
+      "title": "Visit Beardslee Islands",
+      "halfDay": true,
+      "days": [
+        [
+          "beardslee-islands"
+        ]
+      ]
+    },
+    {
+      "id": "visit-gloomy-knob",
+      "title": "Visit Gloomy Knob",
+      "halfDay": true,
+      "days": [
+        [
+          "gloomy-knob"
+        ]
+      ]
+    },
+    {
+      "id": "visit-glacier-bay-national-park-visitor-center",
+      "title": "Visit Glacier Bay National Park Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "glacier-bay-national-park-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-visitor-information-station-backcountry-office",
+      "title": "Visit Visitor Information Station - Backcountry Office",
+      "halfDay": true,
+      "days": [
+        [
+          "visitor-information-station-backcountry-office"
+        ]
+      ]
+    },
+    {
+      "id": "full-day-bartlett-cove",
+      "title": "A day at Bartlett Cove",
+      "halfDay": false,
+      "days": [
+        [
+          "bartlett-cove"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "bartlett-cove"
+        ],
+        [
+          "experience-the-huna-tribal-house"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

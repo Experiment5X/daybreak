@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "slug": "biscayne",
+  "code": "bisc",
+  "name": "Biscayne",
+  "officialName": "Biscayne National Park",
+  "region": "Florida · USA",
+  "timeZone": "America/New_York",
+  "locator": [
+    12,
+    -80.21023851,
+    25.490587
+  ],
+  "heroAlt": "Illustrated clear turquoise Biscayne Bay, mangrove islands and visible shallow reef",
+  "locatorAlt": "Map showing Florida and the park location",
+  "overview": "Clear tropical water covers most of Biscayne, protecting coral reefs, mangrove shorelines and islands off the coast of Miami. Start at Convoy Point, then arrange a boat outing to explore the bay and its maritime history.",
+  "stay": "Allow extra travel time",
+  "reason": "Many destinations are reached only by boat. Arrange transportation and confirm marine conditions before visiting.",
+  "notices": [
+    {
+      "title": "Plan transportation",
+      "text": "Many destinations are reached only by boat. Arrange transportation and confirm marine conditions before visiting. The itinerary times begin at the destination and exclude the journey into the park.",
+      "source": "https://www.nps.gov/bisc/index.htm"
+    },
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/bisc/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "birding-at-convoy-point",
+      "name": "Birding at Convoy Point",
+      "note": "Along with incredible array of marine life, Biscayne National Park is also home to significant populations of birds including protected species.",
+      "lat": 25.46444320678711,
+      "lng": -80.33482360839844,
+      "side": "above",
+      "icon": "birding-at-convoy-point"
+    },
+    {
+      "id": "birding-at-elliott-key",
+      "name": "Birding at Elliott Key",
+      "note": "Along with incredible array of marine life, Biscayne National Park is also home to significant populations of birds including protected species.",
+      "lat": 25.453166961669922,
+      "lng": -80.19644165039062,
+      "side": "right",
+      "icon": "birding-at-elliott-key"
+    },
+    {
+      "id": "fowey-rocks-lighthouse",
+      "name": "Fowey Rocks Lighthouse",
+      "note": "The Cape Florida light at the southern tip of Key Biscayne was built in 1825.",
+      "lat": 25.590611,
+      "lng": -80.096667,
+      "side": "below",
+      "icon": "fowey-rocks-lighthouse"
+    },
+    {
+      "id": "mandalay",
+      "name": "Mandalay",
+      "note": "On New Years Day, 1966, the schooner Mandalay ran aground on Long Reef.",
+      "lat": 25.442167,
+      "lng": -80.121683,
+      "side": "left",
+      "icon": "mandalay"
+    },
+    {
+      "id": "dante-fascell-visitor-center",
+      "name": "Dante Fascell Visitor Center",
+      "note": "The Dante Fascell Visitor Center is located at Convoy Point, 9 miles East of the city of Homestead, Florida.",
+      "lat": 25.464444,
+      "lng": -80.334822,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/bisc/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "birding-at-convoy-point",
+      "title": "Birding at Convoy Point",
+      "place": "birding-at-convoy-point",
+      "area": "birding-at-convoy-point",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Casual",
+      "terrain": "Along with incredible array of marine life, Biscayne National Park is also home to significant populations of birds including protected species. Natural habitats for migratory stopover, feeding, and nesting make the park a wonderful place to watch and enjoy birds particularly in the winter months.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/birding-at-convoy-point.htm"
+      }
+    },
+    {
+      "id": "birding-at-elliott-key",
+      "title": "Birding at Elliott Key",
+      "place": "birding-at-elliott-key",
+      "area": "birding-at-elliott-key",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Casual",
+      "terrain": "Along with incredible array of marine life, Biscayne National Park is also home to significant populations of birds including protected species. Natural habitats for migratory stopover, feeding, and nesting make the park a wonderful place to watch and enjoy birds particularly in the winter months.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thingstodo/birding-at-elliott-key.htm"
+      }
+    },
+    {
+      "id": "fowey-rocks-lighthouse",
+      "title": "Visit Fowey Rocks Lighthouse",
+      "place": "fowey-rocks-lighthouse",
+      "area": "fowey-rocks-lighthouse",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "The Cape Florida light at the southern tip of Key Biscayne was built in 1825. Fifty years later, the light served little purpose and was extinguished. Ships did not need to be warned of the island, but rather of the knife-edged reef that lay 5 miles offshore. Iron-pile lighthouses further south in the Keys had been quite successful at marking the reef, so the Light House Board contracted to have one built at Fowey Rocks, southeast of Cape Florida. Construction began in 1875 when a staging platform was built at the site. Materials were initially delivered to Soldier Key, then ferried out to…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/fowey-rocks-lighthouse.htm"
+      }
+    },
+    {
+      "id": "mandalay",
+      "title": "Visit Mandalay",
+      "place": "mandalay",
+      "area": "mandalay",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "On New Years Day, 1966, the schooner Mandalay ran aground on Long Reef. The wreck now lies in the eastern part of Biscayne National Park and is one of the best shallow dive spots in the park. John G. Alden Naval Architects, Inc. designed Mandalay , originally named Hardi Biou , for Dr. Henry D. Lloyd of Brookline, Massachusetts. The 110’ 6” long, steel hulled schooner was built by George Lawley & Son, Corporation in 1928, at a cost of $177,000. The schooner was sold in 1931 and renamed Valor , and subsequently had 5 other owners under that name. Michael Burke, owner of Windjammer Cruises,…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/mandalay.htm"
+      }
+    },
+    {
+      "id": "dante-fascell-visitor-center",
+      "title": "Visit Dante Fascell Visitor Center",
+      "place": "dante-fascell-visitor-center",
+      "area": "dante-fascell-visitor-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Dante Fascell Visitor Center is located at Convoy Point, 9 miles East of the city of Homestead, Florida. A beautiful museum offers a virtual journey through the park's four ecosystems using dioramas, audio and video. Several films are available to help you learn about the park, including the 20-minute feature presentation: Connections. The Gallery highlights the works of local artists who find inspiration in the park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/bisc/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-birding-at-convoy-point",
+      "title": "Birding at Convoy Point",
+      "halfDay": true,
+      "days": [
+        [
+          "birding-at-convoy-point"
+        ]
+      ]
+    },
+    {
+      "id": "visit-birding-at-elliott-key",
+      "title": "Birding at Elliott Key",
+      "halfDay": true,
+      "days": [
+        [
+          "birding-at-elliott-key"
+        ]
+      ]
+    },
+    {
+      "id": "visit-fowey-rocks-lighthouse",
+      "title": "Visit Fowey Rocks Lighthouse",
+      "halfDay": true,
+      "days": [
+        [
+          "fowey-rocks-lighthouse"
+        ]
+      ]
+    },
+    {
+      "id": "visit-mandalay",
+      "title": "Visit Mandalay",
+      "halfDay": true,
+      "days": [
+        [
+          "mandalay"
+        ]
+      ]
+    },
+    {
+      "id": "visit-dante-fascell-visitor-center",
+      "title": "Visit Dante Fascell Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "dante-fascell-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "full-day-birding-at-convoy-point",
+      "title": "A day at Birding at Convoy Point",
+      "halfDay": false,
+      "days": [
+        [
+          "birding-at-convoy-point"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "birding-at-convoy-point"
+        ],
+        [
+          "birding-at-elliott-key"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

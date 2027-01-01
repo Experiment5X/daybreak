@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "slug": "kobuk-valley",
+  "code": "kova",
+  "name": "Kobuk Valley",
+  "officialName": "Kobuk Valley National Park",
+  "region": "Alaska · USA",
+  "timeZone": "America/Anchorage",
+  "locator": [
+    2,
+    -159.2002293,
+    67.35631336
+  ],
+  "heroAlt": "Illustrated Great Kobuk Sand Dunes and far boreal spruce and Brooks Range",
+  "locatorAlt": "Map showing Alaska and the park location",
+  "overview": "Sand dunes rise from the Arctic wilderness of northwest Alaska, surrounded by forest, tundra and the Kobuk River. The park has no road access, so arrange a flight and wilderness logistics before visiting the dunes or river country.",
+  "stay": "Allow extra travel time",
+  "reason": "There are no roads into the park. Arrange air access and wilderness support with park staff before traveling.",
+  "notices": [
+    {
+      "title": "Plan transportation",
+      "text": "There are no roads into the park. Arrange air access and wilderness support with park staff before traveling. The itinerary times begin at the destination and exclude the journey into the park.",
+      "source": "https://www.nps.gov/kova/index.htm"
+    },
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/kova/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "great-kobuk-sand-dunes",
+      "name": "Great Kobuk Sand Dunes",
+      "note": "Great Kobuk Sand Dunes are an iconic view spot in Kobuk Valley National Park",
+      "lat": 67.044439,
+      "lng": -158.883489,
+      "side": "above",
+      "icon": "great-kobuk-sand-dunes"
+    },
+    {
+      "id": "jade-mountains",
+      "name": "Jade Mountains",
+      "note": "Jade Mountains mark the eastern boarder of Kobuk Valley National Park.",
+      "lat": 67.21336,
+      "lng": -158.014728,
+      "side": "right",
+      "icon": "jade-mountains"
+    },
+    {
+      "id": "northwest-arctic-heritage-center",
+      "name": "Northwest Arctic Heritage Center",
+      "note": "Large, half-dome shaped, blue and grey building with just over 11,000 square feet of space.",
+      "lat": 66.892539,
+      "lng": -162.605111,
+      "side": "below",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/kova/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "great-kobuk-sand-dunes",
+      "title": "Visit Great Kobuk Sand Dunes",
+      "place": "great-kobuk-sand-dunes",
+      "area": "great-kobuk-sand-dunes",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "Great Kobuk Sand Dunes are an iconic view spot in Kobuk Valley National Park",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/great-kobuk-sand-dunes.htm"
+      }
+    },
+    {
+      "id": "jade-mountains",
+      "title": "Visit Jade Mountains",
+      "place": "jade-mountains",
+      "area": "jade-mountains",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Medium",
+      "terrain": "Jade Mountains mark the eastern boarder of Kobuk Valley National Park.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/jade-mountains.htm"
+      }
+    },
+    {
+      "id": "northwest-arctic-heritage-center",
+      "title": "Visit Northwest Arctic Heritage Center",
+      "place": "northwest-arctic-heritage-center",
+      "area": "northwest-arctic-heritage-center",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Large, half-dome shaped, blue and grey building with just over 11,000 square feet of space. The museum space is just over 1,800 square feet and contains animal displays, soundscapes, tactile exhibits and more. The Heritage Center also contains a bookstore, restroom, art gallery, and sitting area. The Northwest Arctic Heritage Center serves as the visitor centers for the Western Arctic National Parklands: Kobuk Valley National Park, Cape Krusenstern National Monument, and Noatak National Preserve.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/kova/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-great-kobuk-sand-dunes",
+      "title": "Visit Great Kobuk Sand Dunes",
+      "halfDay": true,
+      "days": [
+        [
+          "great-kobuk-sand-dunes"
+        ]
+      ]
+    },
+    {
+      "id": "visit-jade-mountains",
+      "title": "Visit Jade Mountains",
+      "halfDay": true,
+      "days": [
+        [
+          "jade-mountains"
+        ]
+      ]
+    },
+    {
+      "id": "visit-northwest-arctic-heritage-center",
+      "title": "Visit Northwest Arctic Heritage Center",
+      "halfDay": true,
+      "days": [
+        [
+          "northwest-arctic-heritage-center"
+        ]
+      ]
+    },
+    {
+      "id": "full-day-great-kobuk-sand-dunes",
+      "title": "A day at Great Kobuk Sand Dunes",
+      "halfDay": false,
+      "days": [
+        [
+          "great-kobuk-sand-dunes"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "great-kobuk-sand-dunes"
+        ],
+        [
+          "jade-mountains"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

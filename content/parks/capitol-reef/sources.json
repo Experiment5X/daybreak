@@ -1,0 +1,42 @@
+{
+  "park": "https://www.nps.gov/care/index.htm",
+  "locations": [
+    {
+      "id": "the-castle-viewpoint",
+      "url": "https://www.nps.gov/places/the-castle.htm"
+    },
+    {
+      "id": "capitol-reef-orchards",
+      "url": "https://www.nps.gov/places/fruita-orchards.htm"
+    },
+    {
+      "id": "fruita-schoolhouse",
+      "url": "https://www.nps.gov/places/fruita-schoolhouse.htm"
+    },
+    {
+      "id": "gifford-house",
+      "url": "https://www.nps.gov/places/gifford-house.htm"
+    },
+    {
+      "id": "petroglyph-panel",
+      "url": "https://www.nps.gov/places/petroglyph-panel.htm"
+    },
+    {
+      "id": "panorama-point",
+      "url": "https://www.nps.gov/places/panorama-point-capitol-reef.htm"
+    },
+    {
+      "id": "capitol-reef-national-park-s-scenic-drive",
+      "url": "https://www.nps.gov/places/capitol-reef-scenic-drive.htm"
+    },
+    {
+      "id": "capitol-reef-national-park-visitor-center",
+      "url": "http://www.nps.gov/care"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=care",
+  "artwork": "Original generated illustration"
+}

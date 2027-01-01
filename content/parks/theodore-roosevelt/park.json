@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "slug": "theodore-roosevelt",
+  "code": "thro",
+  "name": "Theodore Roosevelt",
+  "officialName": "Theodore Roosevelt National Park",
+  "region": "North Dakota · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    38,
+    -103.4300083,
+    47.17777274
+  ],
+  "heroAlt": "Illustrated striped badlands buttes and Little Missouri River winding through prairie with bison",
+  "locatorAlt": "Map showing North Dakota and the park location",
+  "overview": "Colorful badlands, rolling prairie and the Little Missouri River shape Theodore Roosevelt National Park in western North Dakota. Explore scenic drives, short walks and overlooks, while watching for bison, prairie dogs and wild horses from a safe distance.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Painted Canyon Overlook and another visiting Boicourt Overlook. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/thro/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "painted-canyon-overlook",
+      "name": "Painted Canyon Overlook",
+      "note": "This part of the park is most known for its great views of the North Dakota Badlands.",
+      "lat": 46.89585161100007,
+      "lng": -103.38154378599995,
+      "side": "above",
+      "icon": "painted-canyon-overlook"
+    },
+    {
+      "id": "boicourt-overlook",
+      "name": "Boicourt Overlook",
+      "note": "Stop at this overlook to enjoy the awesome vista that is the Little Missouri Badlands.",
+      "lat": 46.963005,
+      "lng": -103.405403,
+      "side": "right",
+      "icon": "boicourt-overlook"
+    },
+    {
+      "id": "buck-hill",
+      "name": "Buck Hill",
+      "note": "One of the highest points in the South Unit of Theodore Roosevelt National Park, Buck Hill offers incredible, 360° views.",
+      "lat": 46.9266083790001,
+      "lng": -103.389793638,
+      "side": "below",
+      "icon": "buck-hill"
+    },
+    {
+      "id": "prairie-dog-colony-pulloff",
+      "name": "Prairie Dog Colony Pulloff",
+      "note": "Priarie Dog Colony Roadside Pulloff",
+      "lat": 46.95380921800006,
+      "lng": -103.50921830799996,
+      "side": "left",
+      "icon": "prairie-dog-colony-pulloff"
+    },
+    {
+      "id": "wind-canyon",
+      "name": "Wind Canyon",
+      "note": "The gusty winds that give Wind Canyon its name have also carved it into a beautiful and fascinating place.",
+      "lat": 46.988682,
+      "lng": -103.485281,
+      "side": "above",
+      "icon": "wind-canyon"
+    },
+    {
+      "id": "river-bend-overlook",
+      "name": "River Bend Overlook",
+      "note": "A shelter built by the CCC at River Bend Overlook, with a beautiful view of the surrounding badlands.",
+      "lat": 47.608948,
+      "lng": -103.377894,
+      "side": "right",
+      "icon": "river-bend-overlook"
+    },
+    {
+      "id": "oxbow-overlook",
+      "name": "Oxbow Overlook",
+      "note": "Enjoy a stunning scenic vista of the meandering Little Missouri River surrounded by tall cottonwood trees and impressive buttes.",
+      "lat": 47.60272,
+      "lng": -103.441606,
+      "side": "below",
+      "icon": "oxbow-overlook"
+    },
+    {
+      "id": "north-unit-visitor-center",
+      "name": "North Unit Visitor Center",
+      "note": "A small visitor center is located at the park entrance for visitors to the North Unit.",
+      "lat": 47.6,
+      "lng": -103.2601,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "south-unit-visitor-center",
+      "name": "South Unit Visitor Center",
+      "note": "Rangers staff the desk, assist visitors with trip planning, and issue backcountry permits.",
+      "lat": 46.9164980360001,
+      "lng": -103.526209062,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "painted-canyon-visitor-center",
+      "name": "Painted Canyon Visitor Center",
+      "note": "Features: Panoramic views, wildlife viewing, hiking trails, staffed information desk, exhibits and displays, gift shop, picnic shelters, drinking fountain, vending machines, public telephone, and…",
+      "lat": 46.8954875850001,
+      "lng": -103.381780253,
+      "side": "right",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/thro/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "painted-canyon-overlook",
+      "title": "Visit Painted Canyon Overlook",
+      "place": "painted-canyon-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This part of the park is most known for its great views of the North Dakota Badlands. The buttes scattered throughout the canyon show the distinct layers of rock of various colors that come together to create a “painted” appearance. You can also see some other prominent features of the park, such as Buck Hill across the canyon, and the Painted Canyon Trail meandering below you. Let us dive into the fascinating geologic history of the park and learn how the landscapes before you were formed. Our park’s story begins around 65 million years ago, in the Paleogene epoch. The park looked quite…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/painted-canyon-overlook.htm"
+      }
+    },
+    {
+      "id": "boicourt-overlook",
+      "title": "Visit Boicourt Overlook",
+      "place": "boicourt-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Stop at this overlook to enjoy the awesome vista that is the Little Missouri Badlands.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/boicourt-overlook.htm"
+      }
+    },
+    {
+      "id": "buck-hill",
+      "title": "Visit Buck Hill",
+      "place": "buck-hill",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "One of the highest points in the South Unit of Theodore Roosevelt National Park, Buck Hill offers incredible, 360° views.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/buck-hill.htm"
+      }
+    },
+    {
+      "id": "prairie-dog-colony-pulloff",
+      "title": "Visit Prairie Dog Colony Pulloff",
+      "place": "prairie-dog-colony-pulloff",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Priarie Dog Colony Roadside Pulloff",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/prairie-dog-colony-pulloff.htm"
+      }
+    },
+    {
+      "id": "wind-canyon",
+      "title": "Visit Wind Canyon",
+      "place": "wind-canyon",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "The gusty winds that give Wind Canyon its name have also carved it into a beautiful and fascinating place.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/wind-canyon.htm"
+      }
+    },
+    {
+      "id": "river-bend-overlook",
+      "title": "Visit River Bend Overlook",
+      "place": "river-bend-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "A shelter built by the CCC at River Bend Overlook, with a beautiful view of the surrounding badlands.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/river-bend-overlook.htm"
+      }
+    },
+    {
+      "id": "oxbow-overlook",
+      "title": "Visit Oxbow Overlook",
+      "place": "oxbow-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Enjoy a stunning scenic vista of the meandering Little Missouri River surrounded by tall cottonwood trees and impressive buttes.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/oxbow-overlook.htm"
+      }
+    },
+    {
+      "id": "north-unit-visitor-center",
+      "title": "Visit North Unit Visitor Center",
+      "place": "north-unit-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "A small visitor center is located at the park entrance for visitors to the North Unit. Speak with a ranger, receive assistance with any trip planning needs, obtain a backcountry permit, purchase a souvenir at the bookstore, or watch the park film, Refuge of the American Spirit. Restrooms are available at this location.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thro/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "south-unit-visitor-center",
+      "title": "Visit South Unit Visitor Center",
+      "place": "south-unit-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Rangers staff the desk, assist visitors with trip planning, and issue backcountry permits. Theodore Roosevelt's Maltese Cross Cabin, located just outside, is open for self-guided tours year-round. Ranger-led cabin tours are offered in the summer. The park film, Refuge of the American Spirit, shows in the theater. A bookstore sells books, postcards, and more. A museum houses artifacts from Theodore Roosevelt's presidency and time in the badlands.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thro/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "painted-canyon-visitor-center",
+      "title": "Visit Painted Canyon Visitor Center",
+      "place": "painted-canyon-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Features: Panoramic views, wildlife viewing, hiking trails, staffed information desk, exhibits and displays, gift shop, picnic shelters, drinking fountain, vending machines, public telephone, and restrooms are wheelchair accessible.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/thro/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-painted-canyon-overlook",
+      "title": "Visit Painted Canyon Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "painted-canyon-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-boicourt-overlook",
+      "title": "Visit Boicourt Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "boicourt-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-buck-hill",
+      "title": "Visit Buck Hill",
+      "halfDay": true,
+      "days": [
+        [
+          "buck-hill"
+        ]
+      ]
+    },
+    {
+      "id": "visit-prairie-dog-colony-pulloff",
+      "title": "Visit Prairie Dog Colony Pulloff",
+      "halfDay": true,
+      "days": [
+        [
+          "prairie-dog-colony-pulloff"
+        ]
+      ]
+    },
+    {
+      "id": "visit-wind-canyon",
+      "title": "Visit Wind Canyon",
+      "halfDay": true,
+      "days": [
+        [
+          "wind-canyon"
+        ]
+      ]
+    },
+    {
+      "id": "visit-river-bend-overlook",
+      "title": "Visit River Bend Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "river-bend-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-oxbow-overlook",
+      "title": "Visit Oxbow Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "oxbow-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-north-unit-visitor-center",
+      "title": "Visit North Unit Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "north-unit-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-south-unit-visitor-center",
+      "title": "Visit South Unit Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "south-unit-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-painted-canyon-visitor-center",
+      "title": "Visit Painted Canyon Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "painted-canyon-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-painted-canyon-overlook",
+      "title": "Visit Painted Canyon Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "painted-canyon-overlook",
+          "boicourt-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-buck-hill",
+      "title": "Visit Buck Hill and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "buck-hill",
+          "painted-canyon-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-prairie-dog-colony-pulloff",
+      "title": "Visit Prairie Dog Colony Pulloff and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "prairie-dog-colony-pulloff",
+          "boicourt-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-wind-canyon",
+      "title": "Visit Wind Canyon and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "wind-canyon",
+          "boicourt-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-river-bend-overlook",
+      "title": "Visit River Bend Overlook and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "river-bend-overlook",
+          "oxbow-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-south-unit-visitor-center",
+      "title": "Visit South Unit Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "south-unit-visitor-center",
+          "prairie-dog-colony-pulloff"
+        ]
+      ]
+    },
+    {
+      "id": "day-painted-canyon-visitor-center",
+      "title": "Visit Painted Canyon Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "painted-canyon-visitor-center",
+          "painted-canyon-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "painted-canyon-overlook"
+        ],
+        [
+          "boicourt-overlook"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "slug": "yellowstone",
+  "code": "yell",
+  "name": "Yellowstone",
+  "officialName": "Yellowstone National Park",
+  "region": "Wyoming, Montana & Idaho · USA",
+  "timeZone": "America/Denver",
+  "locator": [
+    56,
+    -110.5471695,
+    44.59824417
+  ],
+  "heroAlt": "Illustrated Old Faithful erupting near steaming mineral terraces and distant pines",
+  "locatorAlt": "Map showing Wyoming, Montana & Idaho and the park location",
+  "overview": "Geysers, hot springs and colorful mineral terraces reveal the volcanic forces beneath Yellowstone. Explore the Old Faithful and Norris geyser basins, visit the Grand Canyon of the Yellowstone, and allow time for wildlife viewing and travel between the park's widely separated areas.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Old Faithful Visitor Education Center and another visiting Artist Point Trailhead (4K8). Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/yell/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "old-faithful-visitor-education-center",
+      "name": "Old Faithful Visitor Education Center",
+      "note": "Located near Old Faithful Geyser, this visitor center offers views of the geyser's eruption from the tall, windowed front of the visitor center.",
+      "lat": 44.4586122483,
+      "lng": -110.829226883,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "artist-point-trailhead-4k8",
+      "name": "Artist Point Trailhead (4K8)",
+      "note": "This trailhead starts at the eastern end of the Artist Point parking area.",
+      "lat": 44.7201768001,
+      "lng": -110.479724,
+      "side": "right",
+      "icon": "artist-point-trailhead-4k8"
+    },
+    {
+      "id": "artists-paintpots-trail",
+      "name": "Artists Paintpots Trail",
+      "note": "This is a one-mile (1.6 km) trail that enters a partially burned lodgepole pine forest, then winds across a wet meadow on a boardwalk.",
+      "lat": 44.6962772502,
+      "lng": -110.741012983,
+      "side": "below",
+      "icon": "artists-paintpots-trail"
+    },
+    {
+      "id": "biscuit-basin-trailhead-ok4",
+      "name": "Biscuit Basin Trailhead (OK4)",
+      "note": "Trailhead in the Old Faithful Area",
+      "lat": 44.48505,
+      "lng": -110.852587,
+      "side": "left",
+      "icon": "biscuit-basin-trailhead-ok4"
+    },
+    {
+      "id": "albright-visitor-center",
+      "name": "Albright Visitor Center",
+      "note": "Here you can gather park information, orient yourself to the rest of the park (including road conditions, and campground and lodge availability), shop for…",
+      "lat": 44.976369049265756,
+      "lng": -110.69953498336167,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "west-thumb-information-station",
+      "name": "West Thumb Information Station",
+      "note": "This facility is closed until further notice as of July 2026.",
+      "lat": 44.415789348696904,
+      "lng": -110.57328548293867,
+      "side": "right",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "norris-geyser-basin-museum-and-information-station",
+      "name": "Norris Geyser Basin Museum and Information Station",
+      "note": "Situated on the ridge overlooking the Norris Geyser Basin.",
+      "lat": 44.7264949996,
+      "lng": -110.7036294,
+      "side": "below",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "canyon-visitor-education-center",
+      "name": "Canyon Visitor Education Center",
+      "note": "Stop by the Canyon Visitor Education Center to learn more about the geologic story of the area.",
+      "lat": 44.7347149995,
+      "lng": -110.491852,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "fishing-bridge-visitor-center-and-trailside-museum",
+      "name": "Fishing Bridge Visitor Center and Trailside Museum",
+      "note": "The distinctive stone-and-log architecture of this old building—known as \"parkitecture\"—was one of several prototypes for park buildings around the country.",
+      "lat": 44.5630151001843,
+      "lng": -110.37775490014269,
+      "side": "above",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [
+    {
+      "name": "Canyon Village",
+      "lat": 44.734463,
+      "lng": -110.490576,
+      "capacity": 351,
+      "accessible": 14,
+      "center": "Canyon Visitor Education Center"
+    },
+    {
+      "name": "Fairy Falls Parking Lot",
+      "lat": 44.515399,
+      "lng": -110.832505,
+      "capacity": 97,
+      "accessible": 1
+    },
+    {
+      "name": "Grand Canyon of the Yellowstone: Artist Point Parking Lot",
+      "lat": 44.719327,
+      "lng": -110.480889,
+      "capacity": 109,
+      "accessible": 5
+    },
+    {
+      "name": "Grand Canyon of the Yellowstone: North Rim Parking Lot",
+      "lat": 44.719698,
+      "lng": -110.497531,
+      "capacity": 139,
+      "accessible": 5
+    },
+    {
+      "name": "Grand Canyon of the Yellowstone: Upper Falls Parking Lot",
+      "lat": 44.714469,
+      "lng": -110.50088,
+      "capacity": 101,
+      "accessible": 0
+    },
+    {
+      "name": "Grand Canyon of the Yellowstone: Upper Falls Viewpoints Parking Lot",
+      "lat": 44.715003,
+      "lng": -110.495785,
+      "capacity": 92,
+      "accessible": 4
+    },
+    {
+      "name": "Grand Canyon of the Yellowstone: Wapati Lake Parking Lot",
+      "lat": 44.707891,
+      "lng": -110.500767,
+      "capacity": 45,
+      "accessible": 0
+    },
+    {
+      "name": "Midway Geyser Basin Parking Lot",
+      "lat": 44.528951,
+      "lng": -110.836206,
+      "capacity": 55,
+      "accessible": 12
+    },
+    {
+      "name": "Old Faithful Central Parking Lot",
+      "lat": 44.457681,
+      "lng": -110.830667,
+      "capacity": 342,
+      "accessible": 28,
+      "center": "Old Faithful Visitor Education Center"
+    },
+    {
+      "name": "Old Faithful East Parking Lot",
+      "lat": 44.457386,
+      "lng": -110.825867,
+      "capacity": 674,
+      "accessible": 11
+    },
+    {
+      "name": "Old Faithful Inn Parking Lot",
+      "lat": 44.460707,
+      "lng": -110.831762,
+      "capacity": 150,
+      "accessible": 0
+    }
+  ],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/yell/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "old-faithful-visitor-education-center",
+      "title": "Visit Old Faithful Visitor Education Center",
+      "place": "old-faithful-visitor-education-center",
+      "area": "main",
+      "lot": "Old Faithful Central Parking Lot",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Located near Old Faithful Geyser, this visitor center offers views of the geyser's eruption from the tall, windowed front of the visitor center. Additionally, you can gather park information, talk with a park ranger at the front desk, shop for souvenirs in the park store, delve into the natural wonders of Yellowstone in the exhibit hall, join a ranger program, or use the restrooms.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/yell/planyourvisit/oldfaithfulvec.htm"
+      }
+    },
+    {
+      "id": "artist-point-trailhead-4k8",
+      "title": "Visit Artist Point Trailhead (4K8)",
+      "place": "artist-point-trailhead-4k8",
+      "area": "main",
+      "lot": "Grand Canyon of the Yellowstone: Artist Point Parking Lot",
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This trailhead starts at the eastern end of the Artist Point parking area. The trail leads to the popular Artist Point Overlook. East of the overlook where you can embark on the following trails:- Artist Point-Point Sublime Trail- Clear Lake-Ribbon Lake TrailThere is a large parking lot here, though it is often busy during the peak of the summer season. Vault toilets are located at the western end of the parking lot. Artist Point-Point Sublime Trail This 2.6-mile (4.2-km) the",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/artist-point-trailhead-4k8.htm"
+      }
+    },
+    {
+      "id": "artists-paintpots-trail",
+      "title": "Visit Artists Paintpots Trail",
+      "place": "artists-paintpots-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "This is a one-mile (1.6 km) trail that enters a partially burned lodgepole pine forest, then winds across a wet meadow on a boardwalk. This trail is a short loop. The hydrothermal area has colorful hot springs, mudpots, and small geysers. Watch out for flying mud. Stay on the trail and boardwalks. AccessibilityThe trail is relatively flat from the parking lot to the hydrothermal features. The trail is over bare ground. There is a mixture of boardwalks and bare ground trails",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/artists-paintpot-trail.htm"
+      }
+    },
+    {
+      "id": "biscuit-basin-trailhead-ok4",
+      "title": "Visit Biscuit Basin Trailhead (OK4)",
+      "place": "biscuit-basin-trailhead-ok4",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Trailhead in the Old Faithful Area",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/000/biscuit-basin-trailhead-ok4.htm"
+      }
+    },
+    {
+      "id": "albright-visitor-center",
+      "title": "Visit Albright Visitor Center",
+      "place": "albright-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Here you can gather park information, orient yourself to the rest of the park (including road conditions, and campground and lodge availability), shop for souvenirs, explore exhibits to learn more about the wildlife and history of Yellowstone, join a ranger program, pick up a fishing permit (fees are payable by debit or credit card), or use the restrooms.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/yell/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "west-thumb-information-station",
+      "title": "Visit West Thumb Information Station",
+      "place": "west-thumb-information-station",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "This facility is closed until further notice as of July 2026. A small facility at the start of the West Thumb Geyser Basin boardwalks, where you can visit with a park ranger and gather park information, shop for souvenirs in the park store, or join a ranger program. The structure was built in 1925 and is an example of historic ranger-station architecture in Yellowstone.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/yell/planyourvisit/west-thumb-information-station.htm"
+      }
+    },
+    {
+      "id": "norris-geyser-basin-museum-and-information-station",
+      "title": "Visit Norris Geyser Basin Museum and Information Station",
+      "place": "norris-geyser-basin-museum-and-information-station",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Situated on the ridge overlooking the Norris Geyser Basin, this historic building is staffed during the summer with rangers who provide park information and facilitate ranger programs. Visitors have been seeking information here since 1930 when the museum was built as a \"trailside museum\" to serve people traveling in their own automobiles without a guide. Restrooms are located in the parking lot.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/yell/planyourvisit/norris-geyser-basin-museum.htm"
+      }
+    },
+    {
+      "id": "canyon-visitor-education-center",
+      "title": "Visit Canyon Visitor Education Center",
+      "place": "canyon-visitor-education-center",
+      "area": "main",
+      "lot": "Canyon Village",
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Stop by the Canyon Visitor Education Center to learn more about the geologic story of the area, including the Yellowstone volcano, and view a room-size relief map of Yellowstone. You can also get orientation information, pick up a fishing permit (fees are payable by debit or credit card), shop for a souvenir, find out what ranger programs are available, watch a 20-minute film, or use the restrooms. Restrooms are available 24 hours a day.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/yell/planyourvisit/canyonvc.htm"
+      }
+    },
+    {
+      "id": "fishing-bridge-visitor-center-and-trailside-museum",
+      "title": "Visit Fishing Bridge Visitor Center and Trailside Museum",
+      "place": "fishing-bridge-visitor-center-and-trailside-museum",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The distinctive stone-and-log architecture of this old building—known as \"parkitecture\"—was one of several prototypes for park buildings around the country. Today, the visitor center and museum highlight the ecology of Yellowstone Lake, focusing on birds. Also stop by to visit with a ranger and find out when ranger programs are scheduled, pick up a souvenir, or take in some truly stunning views of Yellowstone Lake and the surrounding mountains.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/yell/planyourvisit/fishing-bridge-visitor-center.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-old-faithful-visitor-education-center",
+      "title": "Visit Old Faithful Visitor Education Center",
+      "halfDay": true,
+      "days": [
+        [
+          "old-faithful-visitor-education-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-artist-point-trailhead-4k8",
+      "title": "Visit Artist Point Trailhead (4K8)",
+      "halfDay": true,
+      "days": [
+        [
+          "artist-point-trailhead-4k8"
+        ]
+      ]
+    },
+    {
+      "id": "visit-artists-paintpots-trail",
+      "title": "Visit Artists Paintpots Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "artists-paintpots-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-biscuit-basin-trailhead-ok4",
+      "title": "Visit Biscuit Basin Trailhead (OK4)",
+      "halfDay": true,
+      "days": [
+        [
+          "biscuit-basin-trailhead-ok4"
+        ]
+      ]
+    },
+    {
+      "id": "visit-albright-visitor-center",
+      "title": "Visit Albright Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "albright-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-west-thumb-information-station",
+      "title": "Visit West Thumb Information Station",
+      "halfDay": true,
+      "days": [
+        [
+          "west-thumb-information-station"
+        ]
+      ]
+    },
+    {
+      "id": "visit-norris-geyser-basin-museum-and-information-station",
+      "title": "Visit Norris Geyser Basin Museum and Information Station",
+      "halfDay": true,
+      "days": [
+        [
+          "norris-geyser-basin-museum-and-information-station"
+        ]
+      ]
+    },
+    {
+      "id": "visit-canyon-visitor-education-center",
+      "title": "Visit Canyon Visitor Education Center",
+      "halfDay": true,
+      "days": [
+        [
+          "canyon-visitor-education-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-fishing-bridge-visitor-center-and-trailside-museum",
+      "title": "Visit Fishing Bridge Visitor Center and Trailside Museum",
+      "halfDay": true,
+      "days": [
+        [
+          "fishing-bridge-visitor-center-and-trailside-museum"
+        ]
+      ]
+    },
+    {
+      "id": "day-old-faithful-visitor-education-center",
+      "title": "Visit Old Faithful Visitor Education Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "old-faithful-visitor-education-center",
+          "biscuit-basin-trailhead-ok4"
+        ]
+      ]
+    },
+    {
+      "id": "day-artist-point-trailhead-4k8",
+      "title": "Visit Artist Point Trailhead (4K8) and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "artist-point-trailhead-4k8",
+          "canyon-visitor-education-center"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "old-faithful-visitor-education-center"
+        ],
+        [
+          "artist-point-trailhead-4k8"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

@@ -9,7 +9,7 @@ export type View = {
   maxZoom: number
 }
 // deck.gl counts zoom from a 512px world, one level below common web maps.
-const limits = { minZoom: 5, maxZoom: 16 }
+const limits = { minZoom: 2, maxZoom: 16 }
 
 export function viewport(node: HTMLElement, view: View) {
   return new WebMercatorViewport({

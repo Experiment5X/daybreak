@@ -1,0 +1,30 @@
+{
+  "park": "https://www.nps.gov/bisc/index.htm",
+  "locations": [
+    {
+      "id": "birding-at-convoy-point",
+      "url": "https://www.nps.gov/thingstodo/birding-at-convoy-point.htm"
+    },
+    {
+      "id": "birding-at-elliott-key",
+      "url": "https://www.nps.gov/thingstodo/birding-at-elliott-key.htm"
+    },
+    {
+      "id": "fowey-rocks-lighthouse",
+      "url": "https://www.nps.gov/places/fowey-rocks-lighthouse.htm"
+    },
+    {
+      "id": "mandalay",
+      "url": "https://www.nps.gov/places/mandalay.htm"
+    },
+    {
+      "id": "dante-fascell-visitor-center",
+      "url": "http://www.nps.gov/bisc/planyourvisit/convoypoint.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=bisc",
+  "artwork": "Original generated illustration"
+}

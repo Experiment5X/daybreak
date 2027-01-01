@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "slug": "new-river-gorge",
+  "code": "neri",
+  "name": "New River Gorge",
+  "officialName": "New River Gorge National Park & Preserve",
+  "region": "West Virginia · USA",
+  "timeZone": "America/New_York",
+  "locator": [
+    54,
+    -80.99956002,
+    37.86878554
+  ],
+  "heroAlt": "Illustrated great steel New River Gorge arch bridge spanning wooded river canyon",
+  "locatorAlt": "Map showing West Virginia and the park location",
+  "overview": "The New River winds through a steep forested Appalachian gorge in southern West Virginia. Explore the bridge viewpoints, historic coal settlements and river overlooks, with Sandstone Falls and Grandview providing distinct outings farther south.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Canyon Rim Boardwalk and another visiting New River Gorge Bridge. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/neri/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "canyon-rim-boardwalk",
+      "name": "Canyon Rim Boardwalk",
+      "note": "Labeled (2) on the Fayetteville - Lansing Trails map LENGTH: 0.1 miles/0.16 km (One-way).",
+      "lat": 38.070030212402344,
+      "lng": -81.0758285522461,
+      "side": "above",
+      "icon": "canyon-rim-boardwalk"
+    },
+    {
+      "id": "new-river-gorge-bridge",
+      "name": "New River Gorge Bridge",
+      "note": "When the New River Gorge Bridge was completed on October 22, 1977, a travel challenge was solved.",
+      "lat": 38.06923,
+      "lng": -81.08263,
+      "side": "right",
+      "icon": "new-river-gorge-bridge"
+    },
+    {
+      "id": "grandview",
+      "name": "Grandview",
+      "note": "Grandview provides some of the most dramatic scenery found in the park and is a popular place for hiking, picnicing, and sight seeing.",
+      "lat": 37.833019,
+      "lng": -81.065807,
+      "side": "below",
+      "icon": "grandview"
+    },
+    {
+      "id": "sandstone-falls-boardwalk",
+      "name": "Sandstone Falls Boardwalk",
+      "note": "Labeled (3) on the Sandstone Brooks Area Trails map; LENGTH: 0.2 miles/0.32 km (One-way).",
+      "lat": 37.75957,
+      "lng": -80.90519,
+      "side": "left",
+      "icon": "sandstone-falls-boardwalk"
+    },
+    {
+      "id": "sandstone-falls-overlook",
+      "name": "Sandstone Falls Overlook",
+      "note": "Labeled (1) on the Sandstone Brooks Area Trails map; LENGTH: 0.1 mi/0.16 km.",
+      "lat": 37.752833,
+      "lng": -80.903542,
+      "side": "above",
+      "icon": "sandstone-falls-overlook"
+    },
+    {
+      "id": "nuttallburg-historic-site",
+      "name": "Nuttallburg Historic Site",
+      "note": "Nuttallburg was one of almost fifty towns that sprang up along the New River in response to a growing nation's need for coal.",
+      "lat": 38.05018997192383,
+      "lng": -81.03975677490234,
+      "side": "right",
+      "icon": "nuttallburg-historic-site"
+    },
+    {
+      "id": "long-point-trail",
+      "name": "Long Point Trail",
+      "note": "Labeled (12) on the Fayetteville - Lansing Area Trails map; LENGTH: 1.6 miles/1.29 km (One-way).",
+      "lat": 38.04151153564453,
+      "lng": -81.07788848876953,
+      "side": "below",
+      "icon": "long-point-trail"
+    },
+    {
+      "id": "thurmond-depot-visitor-center",
+      "name": "Thurmond Depot Visitor Center",
+      "note": "Thurmond Depot is a restored railroad depot located in the historic railroad town of Thurmond.",
+      "lat": 37.957294,
+      "lng": -81.07879,
+      "side": "left",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "grandview-visitor-center",
+      "name": "Grandview Visitor Center",
+      "note": "The Grandview Visitor Center is one of our seasonal visitor centers, typically open from Memorial Day to Labor Day.",
+      "lat": 37.831658,
+      "lng": -81.064841,
+      "side": "above",
+      "icon": "visitor-center"
+    },
+    {
+      "id": "sandstone-visitor-center",
+      "name": "Sandstone Visitor Center",
+      "note": "Sandstone Visitor Center is one of the primary visitor centers for New River Gorge National Park and Preserve.",
+      "lat": 37.783199,
+      "lng": -80.897851,
+      "side": "right",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/neri/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "canyon-rim-boardwalk",
+      "title": "Visit Canyon Rim Boardwalk",
+      "place": "canyon-rim-boardwalk",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Labeled (2) on the Fayetteville - Lansing Trails map LENGTH: 0.1 miles/0.16 km (One-way). DIFFICULTY: Easy/strenuous. TRAIL TYPE: Hiking and accessible to the top overlook This boardwalk offers scenic views of the gorge and New River Gorge Bridge. An easy walk on a fully accessible ramp leads to the first viewing point, while 178 steps descend to the lower overlook.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/canyon-rim-boardwalk.htm"
+      }
+    },
+    {
+      "id": "new-river-gorge-bridge",
+      "title": "Visit New River Gorge Bridge",
+      "place": "new-river-gorge-bridge",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "When the New River Gorge Bridge was completed on October 22, 1977, a travel challenge was solved. The bridge reduced a 40-minute drive down narrow mountain roads and across one of North America's oldest rivers to less than a minute. When it comes to road construction, mountains do pose a challenge. In the case of the New River Gorge Bridge, challenge was transformed into a work of structural art - the longest steel span in the western hemisphere.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/new-river-gorge-bridge.htm"
+      }
+    },
+    {
+      "id": "grandview",
+      "title": "Visit Grandview",
+      "place": "grandview",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Grandview provides some of the most dramatic scenery found in the park and is a popular place for hiking, picnicing, and sight seeing. Grandview is a peaceful place to relax and unwind while enjoying outstanding views of the New River. From 1400 feet above the river at Main Overlook, visitors are rewarded with one of the most outstanding views in the park. On a clear day you can see directly into the heart of New River Gorge National Park and Preserve, including seven miles of the New River and its watershed. From Main Overlook visitors can also get a glimpse of some of the gorge's unique…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/grandview.htm"
+      }
+    },
+    {
+      "id": "sandstone-falls-boardwalk",
+      "title": "Visit Sandstone Falls Boardwalk",
+      "place": "sandstone-falls-boardwalk",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Labeled (3) on the Sandstone Brooks Area Trails map; LENGTH: 0.2 miles/0.32 km (One-way). DIFFICULTY: Easy. TRAIL TYPE: Hiking and accessible. Sandstone Falls is a sight that should not be missed. This is the largest waterfall on the New River spanning 1500 feet across. Divided by islands, the falls drop from 10 to 25 feet. A ¼ mile, handicapped accessible boardwalk crosses two bridges leading to islands and observation decks offering fantastic views of the falls.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/sandstone-falls-boardwalk.htm"
+      }
+    },
+    {
+      "id": "sandstone-falls-overlook",
+      "title": "Visit Sandstone Falls Overlook",
+      "place": "sandstone-falls-overlook",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Labeled (1) on the Sandstone Brooks Area Trails map; LENGTH: 0.1 mi/0.16 km. DIFFICULTY: Moderate. TRAIL TYPE: Hiking only. See all of Sandstone Falls at this scenic overlook just off of the highway. This short, gravel walkway descends briefly from the parking lot to a view of the falls and river, 600 feet below.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/sandstone-falls-overlook.htm"
+      }
+    },
+    {
+      "id": "nuttallburg-historic-site",
+      "title": "Visit Nuttallburg Historic Site",
+      "place": "nuttallburg-historic-site",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Nuttallburg was one of almost fifty towns that sprang up along the New River in response to a growing nation's need for coal. In 1870, England-born entrepreneur John Nuttall saw opportunity in the coal rich New River gorge and began buying land and building infrastructure along the Keeneys Creek drainage. When the Chesapeake & Ohio Railway was completed through the gorge in 1873, the town was ready for its arrival. Nuttallburg became the second mining town in the New River gorge to ship the \"smokeless\" coal, processed from a mineral seam hundreds of feet above the river corridor and shipped…",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/nuttallburg-historic-site.htm"
+      }
+    },
+    {
+      "id": "long-point-trail",
+      "title": "Visit Long Point Trail",
+      "place": "long-point-trail",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Medium",
+      "terrain": "Labeled (12) on the Fayetteville - Lansing Area Trails map; LENGTH: 1.6 miles/1.29 km (One-way). DIFFICULTY: Moderate. TRAIL TYPE: Hiking and biking . This trail traverses field and forest on the way to a rock outcrop (Long Point) with panoramic views of the gorge and New River Gorge Bridge. Most of this trail lazily descends through the forest, but it does include one steep section just before you arrive at the point.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/long-point-trail.htm"
+      }
+    },
+    {
+      "id": "thurmond-depot-visitor-center",
+      "title": "Visit Thurmond Depot Visitor Center",
+      "place": "thurmond-depot-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Thurmond Depot is a restored railroad depot located in the historic railroad town of Thurmond. Open seasonally (typically Memorial Day to Labor Day), the Depot is an information center and a park store.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/neri/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "grandview-visitor-center",
+      "title": "Visit Grandview Visitor Center",
+      "place": "grandview-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "The Grandview Visitor Center is one of our seasonal visitor centers, typically open from Memorial Day to Labor Day. Here there are overlooks of the New River, five hiking trails, ranger-led walks and talks, summer outdoor dramas, and picnic areas with playgrounds.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/neri/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "sandstone-visitor-center",
+      "title": "Visit Sandstone Visitor Center",
+      "place": "sandstone-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Sandstone Visitor Center is one of the primary visitor centers for New River Gorge National Park and Preserve. It is a green design building where visitors can learn about the park and the watershed through exhibits and a park film. The center also features a native plant garden, picnic areas, and book store.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/neri/planyourvisit/index.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-canyon-rim-boardwalk",
+      "title": "Visit Canyon Rim Boardwalk",
+      "halfDay": true,
+      "days": [
+        [
+          "canyon-rim-boardwalk"
+        ]
+      ]
+    },
+    {
+      "id": "visit-new-river-gorge-bridge",
+      "title": "Visit New River Gorge Bridge",
+      "halfDay": true,
+      "days": [
+        [
+          "new-river-gorge-bridge"
+        ]
+      ]
+    },
+    {
+      "id": "visit-grandview",
+      "title": "Visit Grandview",
+      "halfDay": true,
+      "days": [
+        [
+          "grandview"
+        ]
+      ]
+    },
+    {
+      "id": "visit-sandstone-falls-boardwalk",
+      "title": "Visit Sandstone Falls Boardwalk",
+      "halfDay": true,
+      "days": [
+        [
+          "sandstone-falls-boardwalk"
+        ]
+      ]
+    },
+    {
+      "id": "visit-sandstone-falls-overlook",
+      "title": "Visit Sandstone Falls Overlook",
+      "halfDay": true,
+      "days": [
+        [
+          "sandstone-falls-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "visit-nuttallburg-historic-site",
+      "title": "Visit Nuttallburg Historic Site",
+      "halfDay": true,
+      "days": [
+        [
+          "nuttallburg-historic-site"
+        ]
+      ]
+    },
+    {
+      "id": "visit-long-point-trail",
+      "title": "Visit Long Point Trail",
+      "halfDay": true,
+      "days": [
+        [
+          "long-point-trail"
+        ]
+      ]
+    },
+    {
+      "id": "visit-thurmond-depot-visitor-center",
+      "title": "Visit Thurmond Depot Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "thurmond-depot-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-grandview-visitor-center",
+      "title": "Visit Grandview Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "grandview-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "visit-sandstone-visitor-center",
+      "title": "Visit Sandstone Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "sandstone-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-canyon-rim-boardwalk",
+      "title": "Visit Canyon Rim Boardwalk and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "canyon-rim-boardwalk",
+          "new-river-gorge-bridge"
+        ]
+      ]
+    },
+    {
+      "id": "day-grandview",
+      "title": "Visit Grandview and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "grandview",
+          "grandview-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-sandstone-falls-boardwalk",
+      "title": "Visit Sandstone Falls Boardwalk and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "sandstone-falls-boardwalk",
+          "sandstone-falls-overlook"
+        ]
+      ]
+    },
+    {
+      "id": "day-nuttallburg-historic-site",
+      "title": "Visit Nuttallburg Historic Site and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "nuttallburg-historic-site",
+          "canyon-rim-boardwalk"
+        ]
+      ]
+    },
+    {
+      "id": "day-sandstone-visitor-center",
+      "title": "Visit Sandstone Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "sandstone-visitor-center",
+          "sandstone-falls-boardwalk"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "canyon-rim-boardwalk"
+        ],
+        [
+          "new-river-gorge-bridge"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

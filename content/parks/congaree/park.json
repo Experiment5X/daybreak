@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "slug": "congaree",
+  "code": "cong",
+  "name": "Congaree",
+  "officialName": "Congaree National Park",
+  "region": "South Carolina · USA",
+  "timeZone": "America/New_York",
+  "locator": [
+    45,
+    -80.74867805,
+    33.79187523
+  ],
+  "heroAlt": "Illustrated bald cypress and tupelo bottomland forests and knees reflected in still floodplain waters",
+  "locatorAlt": "Map showing South Carolina and the park location",
+  "overview": "South Carolina's Congaree protects an old-growth floodplain forest of towering hardwoods, bald cypresses and tupelos. Follow the elevated boardwalk into the forest, where seasonal flooding shapes the wetlands and their wildlife.",
+  "stay": "1–2 days",
+  "reason": "Spend a day exploring Start of the Boardwalk and another visiting Congaree Self Guided Boardwalk Tour Stop #1. Allow extra time for travel and longer walks.",
+  "notices": [
+    {
+      "title": "Check current access",
+      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
+      "source": "https://www.nps.gov/cong/index.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "start-of-the-boardwalk",
+      "name": "Start of the Boardwalk",
+      "note": "Where the Trail Begins The Boardwalk begins (and ends) just outside the Harry Hampton Visitor Center.",
+      "lat": 33.82953961250073,
+      "lng": -80.82374453544617,
+      "side": "above",
+      "icon": "start-of-the-boardwalk"
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-1",
+      "name": "Congaree Self Guided Boardwalk Tour Stop #1",
+      "note": "American Beech Tree This American beech (Fagus grandifolia) tree, identified by its smooth gray bark, is likely over 100 years old.",
+      "lat": 33.82956189354246,
+      "lng": -80.82488715648651,
+      "side": "right",
+      "icon": "congaree-self-guided-boardwalk-tour-stop-1"
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-5",
+      "name": "Congaree Self Guided Boardwalk Tour Stop #5",
+      "note": "Switch Cane Due to a slight increase in elevation of only a few inches, switch cane dominates the forest floor in this area.",
+      "lat": 33.822813940510464,
+      "lng": -80.82551358447614,
+      "side": "below",
+      "icon": "congaree-self-guided-boardwalk-tour-stop-5"
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-10",
+      "name": "Congaree Self Guided Boardwalk Tour Stop #10",
+      "note": "This overlook on Weston Lake is an excellent place to spot wildlife.",
+      "lat": 33.821972193630664,
+      "lng": -80.81961638230365,
+      "side": "left",
+      "icon": "congaree-self-guided-boardwalk-tour-stop-10"
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-15",
+      "name": "Congaree Self Guided Boardwalk Tour Stop #15",
+      "note": "Moonshine Still The 18th Amendment was passed in 1919, prohibiting the sale and consumption of alcohol in the United States.",
+      "lat": 33.82700844835919,
+      "lng": -80.81784904003143,
+      "side": "above",
+      "icon": "congaree-self-guided-boardwalk-tour-stop-15"
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-20",
+      "name": "Congaree Self Guided Boardwalk Tour Stop #20",
+      "note": "Congaree This forest existed long before it was protected as a national park.",
+      "lat": 33.82814926400885,
+      "lng": -80.82347095012665,
+      "side": "right",
+      "icon": "congaree-self-guided-boardwalk-tour-stop-20"
+    },
+    {
+      "id": "harry-hampton-visitor-center",
+      "name": "Harry Hampton Visitor Center",
+      "note": "Open 9:00 a.m. to 5:00 p.m. daily. Closed New Year's Day, Washington's Birthday, Columbus Day, Thanksgiving Day, and Christmas Day. Hours may be affected…",
+      "lat": 33.8296192003,
+      "lng": -80.8233726996,
+      "side": "below",
+      "icon": "visitor-center"
+    }
+  ],
+  "parking": [],
+  "parkingChecked": "2026-12-31",
+  "parkingSource": "https://www.nps.gov/cong/planyourvisit/index.htm",
+  "activities": [
+    {
+      "id": "start-of-the-boardwalk",
+      "title": "Visit Start of the Boardwalk",
+      "place": "start-of-the-boardwalk",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Where the Trail Begins The Boardwalk begins (and ends) just outside the Harry Hampton Visitor Center. Please be aware, there are no restrooms, water fountains, trash cans, or facilities beyond this point. Please be sure you have everything you need before you go, and be prepared to pack out any waste! Dog waste bags are available 24/7 on the wall outside the visitor center, to the right of the map station.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/start-of-the-boardwalk.htm"
+      }
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-1",
+      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #1",
+      "place": "congaree-self-guided-boardwalk-tour-stop-1",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "American Beech Tree This American beech (Fagus grandifolia) tree, identified by its smooth gray bark, is likely over 100 years old. The species was an important source of food in the floodplain for American Indians and early settlers; beech nuts were collected and ground into four for bread and meal cakes.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/self-guided-boardwalk-tour-congaree-stop-1.htm"
+      }
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-5",
+      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #5",
+      "place": "congaree-self-guided-boardwalk-tour-stop-5",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Switch Cane Due to a slight increase in elevation of only a few inches, switch cane dominates the forest floor in this area. Although it looks similar to bamboo, an invasive plant in South Carolina, it is more closely related to sugar cane. A dense growth of switch cane is called a canebrake. Canebrakes were so prevalent in South Carolina during early European settlement that the phrase was historically used on maps to describe vast areas of switch cane.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/congaree-self-guided-boardwalk-tour-stop-5.htm"
+      }
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-10",
+      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #10",
+      "place": "congaree-self-guided-boardwalk-tour-stop-10",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "This overlook on Weston Lake is an excellent place to spot wildlife. Throughout the year you may see a variety of birds including great egrets, great blue herons, and cormorants. In the spring and summer you may see turtles, snakes, and alligators both in the water and on logs. Occassionally, we see otters on Weston Lake, as well. Please remember to give all wildlife plenty of space, and to keep pets away from the water for their safety.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/congaree-boardwalk-tour-stop-10.htm"
+      }
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-15",
+      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #15",
+      "place": "congaree-self-guided-boardwalk-tour-stop-15",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Moonshine Still The 18th Amendment was passed in 1919, prohibiting the sale and consumption of alcohol in the United States. Moonshiners and bootleggers found refuge in places like the Congaree River floodplain to earn a living. The iron box you see in the distance is an old still used to make alcohol. Water and corn squeezings were used to make mash. The mash was heated and distilled through copper tubing to produce moonshine. The Congaree floodplain’s difficult terrain and tall trees made it a perfect place for moonshiners to hide stills and produce their illegal liquor.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/congaree-self-guided-boardwalk-tour-stop-15.htm"
+      }
+    },
+    {
+      "id": "congaree-self-guided-boardwalk-tour-stop-20",
+      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #20",
+      "place": "congaree-self-guided-boardwalk-tour-stop-20",
+      "area": "main",
+      "lot": null,
+      "minutes": 30,
+      "difficulty": "Casual",
+      "terrain": "Congaree This forest existed long before it was protected as a national park. The natural sounds you hear today are some of the same sounds heard by the Congaree and Catawba tribes that came here long ago. Take a moment to listen to the forest. You may be surprised by what you hear. The forest comes alive with the sounds of songbirds, frogs, and the wind blowing through the trees. What would this forest look and sound like if it had not been protected?",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/places/congaree-self-guided-boardwalk-tour-stop-20.htm"
+      }
+    },
+    {
+      "id": "harry-hampton-visitor-center",
+      "title": "Visit Harry Hampton Visitor Center",
+      "place": "harry-hampton-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 45,
+      "difficulty": "Casual",
+      "terrain": "Open 9:00 a.m. to 5:00 p.m. daily. Closed New Year's Day, Washington's Birthday, Columbus Day, Thanksgiving Day, and Christmas Day. Hours may be affected by events, such as the annual Firefly Viewing Event in May, or by resource management activity. Please check park alerts prior to your visit.",
+      "safety": {
+        "note": "Check the official location page for current access and visit requirements.",
+        "source": "https://www.nps.gov/cong/planyourvisit/hours.htm"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "visit-start-of-the-boardwalk",
+      "title": "Visit Start of the Boardwalk",
+      "halfDay": true,
+      "days": [
+        [
+          "start-of-the-boardwalk"
+        ]
+      ]
+    },
+    {
+      "id": "visit-congaree-self-guided-boardwalk-tour-stop-1",
+      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #1",
+      "halfDay": true,
+      "days": [
+        [
+          "congaree-self-guided-boardwalk-tour-stop-1"
+        ]
+      ]
+    },
+    {
+      "id": "visit-congaree-self-guided-boardwalk-tour-stop-5",
+      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #5",
+      "halfDay": true,
+      "days": [
+        [
+          "congaree-self-guided-boardwalk-tour-stop-5"
+        ]
+      ]
+    },
+    {
+      "id": "visit-congaree-self-guided-boardwalk-tour-stop-10",
+      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #10",
+      "halfDay": true,
+      "days": [
+        [
+          "congaree-self-guided-boardwalk-tour-stop-10"
+        ]
+      ]
+    },
+    {
+      "id": "visit-congaree-self-guided-boardwalk-tour-stop-15",
+      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #15",
+      "halfDay": true,
+      "days": [
+        [
+          "congaree-self-guided-boardwalk-tour-stop-15"
+        ]
+      ]
+    },
+    {
+      "id": "visit-congaree-self-guided-boardwalk-tour-stop-20",
+      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #20",
+      "halfDay": true,
+      "days": [
+        [
+          "congaree-self-guided-boardwalk-tour-stop-20"
+        ]
+      ]
+    },
+    {
+      "id": "visit-harry-hampton-visitor-center",
+      "title": "Visit Harry Hampton Visitor Center",
+      "halfDay": true,
+      "days": [
+        [
+          "harry-hampton-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "day-start-of-the-boardwalk",
+      "title": "Visit Start of the Boardwalk and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "start-of-the-boardwalk",
+          "congaree-self-guided-boardwalk-tour-stop-1"
+        ]
+      ]
+    },
+    {
+      "id": "day-congaree-self-guided-boardwalk-tour-stop-5",
+      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #5 and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "congaree-self-guided-boardwalk-tour-stop-5",
+          "start-of-the-boardwalk"
+        ]
+      ]
+    },
+    {
+      "id": "day-congaree-self-guided-boardwalk-tour-stop-10",
+      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #10 and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "congaree-self-guided-boardwalk-tour-stop-10",
+          "start-of-the-boardwalk"
+        ]
+      ]
+    },
+    {
+      "id": "day-congaree-self-guided-boardwalk-tour-stop-15",
+      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #15 and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "congaree-self-guided-boardwalk-tour-stop-15",
+          "start-of-the-boardwalk"
+        ]
+      ]
+    },
+    {
+      "id": "day-congaree-self-guided-boardwalk-tour-stop-20",
+      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #20 and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "congaree-self-guided-boardwalk-tour-stop-20",
+          "start-of-the-boardwalk"
+        ]
+      ]
+    },
+    {
+      "id": "day-harry-hampton-visitor-center",
+      "title": "Visit Harry Hampton Visitor Center and nearby sights",
+      "halfDay": false,
+      "days": [
+        [
+          "harry-hampton-visitor-center",
+          "start-of-the-boardwalk"
+        ]
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Explore two park highlights",
+      "halfDay": false,
+      "days": [
+        [
+          "start-of-the-boardwalk"
+        ],
+        [
+          "congaree-self-guided-boardwalk-tour-stop-1"
+        ]
+      ]
+    }
+  ],
+  "mapSource": "nps"
+}

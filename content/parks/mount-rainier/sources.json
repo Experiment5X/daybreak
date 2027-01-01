@@ -1,0 +1,49 @@
+{
+  "park": "https://www.nps.gov/mora/index.htm",
+  "locations": [
+    {
+      "id": "christine-falls",
+      "url": "https://www.nps.gov/places/christine-falls.htm"
+    },
+    {
+      "id": "narada-falls",
+      "url": "https://www.nps.gov/places/narada-falls.htm"
+    },
+    {
+      "id": "longmire",
+      "url": "https://www.nps.gov/places/longmire.htm"
+    },
+    {
+      "id": "henry-m-jackson-memorial-visitor-center",
+      "url": "http://www.nps.gov/mora/planyourvisit/paradise.htm"
+    },
+    {
+      "id": "sunrise-visitor-center",
+      "url": "http://www.nps.gov/mora/planyourvisit/sunrise.htm"
+    },
+    {
+      "id": "inspiration-point",
+      "url": "https://www.nps.gov/places/inspiration-point.htm"
+    },
+    {
+      "id": "box-canyon",
+      "url": "https://www.nps.gov/places/box-canyon.htm"
+    },
+    {
+      "id": "longmire-museum",
+      "url": "http://www.nps.gov/mora/planyourvisit/longmire.htm"
+    },
+    {
+      "id": "ohanapecosh-visitor-center",
+      "url": "http://www.nps.gov/mora/planyourvisit/ohanapecosh.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": {
+    "source": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+    "status": "No features returned"
+  },
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=mora",
+  "artwork": "Original generated illustration"
+}

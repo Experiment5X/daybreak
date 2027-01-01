@@ -1,0 +1,50 @@
+{
+  "park": "https://www.nps.gov/neri/index.htm",
+  "locations": [
+    {
+      "id": "canyon-rim-boardwalk",
+      "url": "https://www.nps.gov/places/canyon-rim-boardwalk.htm"
+    },
+    {
+      "id": "new-river-gorge-bridge",
+      "url": "https://www.nps.gov/places/new-river-gorge-bridge.htm"
+    },
+    {
+      "id": "grandview",
+      "url": "https://www.nps.gov/places/grandview.htm"
+    },
+    {
+      "id": "sandstone-falls-boardwalk",
+      "url": "https://www.nps.gov/places/sandstone-falls-boardwalk.htm"
+    },
+    {
+      "id": "sandstone-falls-overlook",
+      "url": "https://www.nps.gov/places/sandstone-falls-overlook.htm"
+    },
+    {
+      "id": "nuttallburg-historic-site",
+      "url": "https://www.nps.gov/places/nuttallburg-historic-site.htm"
+    },
+    {
+      "id": "long-point-trail",
+      "url": "https://www.nps.gov/places/long-point-trail.htm"
+    },
+    {
+      "id": "thurmond-depot-visitor-center",
+      "url": "http://www.nps.gov/neri/planyourvisit/thurmond.htm"
+    },
+    {
+      "id": "grandview-visitor-center",
+      "url": "http://www.nps.gov/neri/planyourvisit/grandview.htm"
+    },
+    {
+      "id": "sandstone-visitor-center",
+      "url": "http://www.nps.gov/neri/planyourvisit/sandstone.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=neri",
+  "artwork": "Original generated illustration"
+}

@@ -1,0 +1,50 @@
+{
+  "park": "https://www.nps.gov/grsm/index.htm",
+  "locations": [
+    {
+      "id": "cades-cove-overlook",
+      "url": "https://www.nps.gov/places/cades-cove-overlook.htm"
+    },
+    {
+      "id": "kuwohi-observation-tower",
+      "url": "https://www.nps.gov/places/kuwohi-observation-tower.htm"
+    },
+    {
+      "id": "cataract-falls",
+      "url": "https://www.nps.gov/places/cataract-falls.htm"
+    },
+    {
+      "id": "cable-mill-historic-area",
+      "url": "https://www.nps.gov/places/cable-mill-historic-area.htm"
+    },
+    {
+      "id": "john-oliver-place",
+      "url": "https://www.nps.gov/places/john-oliver-place.htm"
+    },
+    {
+      "id": "alum-cave-bluffs",
+      "url": "https://www.nps.gov/places/alumcave.htm"
+    },
+    {
+      "id": "cades-cove-picnic-area",
+      "url": "https://www.nps.gov/places/cades-cove-picnic-area.htm"
+    },
+    {
+      "id": "kuwohi-visitor-center",
+      "url": "https://www.nps.gov/grsm/planyourvisit/visitorcenters.htm#CP_JUMP_899351"
+    },
+    {
+      "id": "cades-cove-visitor-center",
+      "url": ""
+    },
+    {
+      "id": "oconaluftee-visitor-center",
+      "url": "https://www.nps.gov/grsm/planyourvisit/visitorcenters.htm#CP_JUMP_897119"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Roads/MapServer/0",
+  "trails": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=grsm",
+  "artwork": "Original generated illustration"
+}

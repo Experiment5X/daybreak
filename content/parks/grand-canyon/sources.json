@@ -1,0 +1,41 @@
+{
+  "park": "https://www.nps.gov/grca/index.htm",
+  "locations": [
+    {
+      "id": "mather-point",
+      "url": "https://www.nps.gov/places/000/mather-point.htm"
+    },
+    {
+      "id": "desert-view-amphitheater",
+      "url": "https://www.nps.gov/places/000/desert-view-amphitheater.htm"
+    },
+    {
+      "id": "grand-canyon-visitor-center-shuttle-bus-terminal",
+      "url": "https://www.nps.gov/places/000/grand-canyon-visitor-center-shuttle-bus-terminal.htm"
+    },
+    {
+      "id": "bright-angel-trailhead",
+      "url": "https://www.nps.gov/places/000/bright-angel-trailhead.htm"
+    },
+    {
+      "id": "hopi-point",
+      "url": "https://www.nps.gov/places/000/hopi-point.htm"
+    },
+    {
+      "id": "grand-canyon-visitor-center-south-rim",
+      "url": "https://www.nps.gov/grca/planyourvisit/grand-canyon-visitor-center.htm"
+    },
+    {
+      "id": "verkamp-s-visitor-center-south-rim",
+      "url": "https://www.nps.gov/grca/planyourvisit/verkamps.htm"
+    }
+  ],
+  "boundary": "https://www.nps.gov/subjects/gisandmapping/index.htm",
+  "roads": "https://www.openstreetmap.org/copyright",
+  "trails": {
+    "source": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/MapServer/0",
+    "status": "No features returned"
+  },
+  "parking": "https://developer.nps.gov/api/v1/parkinglots?parkCode=grca",
+  "artwork": "Original generated illustration"
+}
