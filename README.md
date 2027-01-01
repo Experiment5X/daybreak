@@ -130,6 +130,8 @@ The same data is available as JSON from `/api/parks`, `/api/parks/<slug>`, `/api
 ### Notes on park.json
 
 - **Units:** minutes for visits and opening hours (480 is 8 AM), meters for distance and climb, and Sunday = 0 for weekdays.
+- **`stay`:** start with the number of days, such as `1–2 days`, so the park list can sort by it. Anything else sorts last.
+- **`visits`:** recreation visits in 2025 from [NPS visitor statistics](https://irma.nps.gov/Stats/). Update every park together, along with the year in `src/components/Catalog.tsx` and `src/schema.ts`.
 - **`locator`:** state FIPS number, longitude, latitude. It also sets where the forecast is for.
 - **IDs:** keep them the same once published, because saved plans refer to them.
 - **`established`:** the date it became a national park, such as `June 12, 1944`, not when it was authorized or first protected as a monument.

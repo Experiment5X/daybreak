@@ -22,13 +22,26 @@ export function heroPath(slug: string) {
 }
 export function catalog() {
   return slugs.map((slug) => {
-    const { name, region, heroAlt, code, overview, places } = park(slug)!
+    const {
+      name,
+      region,
+      heroAlt,
+      code,
+      overview,
+      places,
+      stay,
+      established,
+      visits,
+    } = park(slug)!
     return {
       slug,
       name,
       region,
       heroAlt,
       code,
+      stay,
+      established,
+      visits,
       // The opening sentence introduces the park on its own. "St." is a name.
       hook: overview.match(/^.+?(?<!\bSt)[.!?](?=\s|$)/)?.[0] ?? overview,
       landmarks: places

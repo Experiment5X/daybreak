@@ -30,6 +30,28 @@ test('the park catalog lists every guide and fits its art', async ({
     ).toBeLessThanOrEqual(width)
   }
 })
+test('the park catalog sorts by days, date and visits', async ({ page }) => {
+  await page.goto('/parks')
+  const sort = page.getByLabel('Sort by')
+  const names = page.locator('.catalog h2')
+  const notes = page.locator('.catalog small')
+  await expect(names.first()).toHaveText('Acadia')
+  await sort.selectOption('Days recommended')
+  await expect(names.first()).toHaveText('Carlsbad Caverns')
+  await expect(notes.first()).toContainText('1 day')
+  await expect(names.nth(50)).toHaveText('Yosemite')
+  await expect(notes.last()).toContainText('Allow extra travel time')
+  await sort.selectOption('Date established')
+  await expect(names.first()).toHaveText('Yellowstone')
+  await expect(notes.first()).toContainText('March 1, 1872')
+  await expect(names.nth(1)).toHaveText('Sequoia & Kings Canyon')
+  await expect(names.last()).toHaveText('Ocmulgee Mounds')
+  await sort.selectOption('Most visited')
+  await expect(names.first()).toHaveText('Great Smoky Mountains')
+  await expect(names.last()).toHaveText('Kobuk Valley')
+  await sort.selectOption('Name')
+  await expect(names.first()).toHaveText('Acadia')
+})
 test('a park opens from its picture and from the keyboard', async ({
   page,
 }) => {

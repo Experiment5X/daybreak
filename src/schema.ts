@@ -89,6 +89,8 @@ export const parkSchema = z
     locatorAlt: text,
     overview: text,
     stay: text,
+    // NPS recreation visits in 2025.
+    visits: count,
     reason: text,
     // Only surprises that affect nearly every visitor, not fees or single hikes.
     notices: z

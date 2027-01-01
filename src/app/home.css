@@ -17,6 +17,10 @@
   padding: 0;
   list-style: none;
 }
+.home .filters {
+  max-width: 260px;
+  margin-top: 32px;
+}
 .home .catalog {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
