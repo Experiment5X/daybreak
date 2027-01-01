@@ -132,6 +132,7 @@ The same data is available as JSON from `/api/parks`, `/api/parks/<slug>`, `/api
 - **Units:** minutes for visits and opening hours (480 is 8 AM), meters for distance and climb, and Sunday = 0 for weekdays.
 - **`locator`:** state FIPS number, longitude, latitude. It also sets where the forecast is for.
 - **IDs:** keep them the same once published, because saved plans refer to them.
+- **`established`:** the date it became a national park, such as `June 12, 1944`, not when it was authorized or first protected as a monument.
 - **`trips`:** each day is a list of activity IDs.
 - **`parking`:** use `null` when a capacity is unknown. Activities refer to lots by name.
 - **`area`:** set it when parts of the park aren't linked by road or are hours apart. A day never mixes areas.

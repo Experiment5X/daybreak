@@ -39,6 +39,7 @@ export default async function ParkPage({
           <small>{p.region}</small>
           <h1>{p.name}</h1>
           <p>{p.overview}</p>
+          <p>Established as a national park on {p.established}.</p>
         </article>
         <aside>
           <small>Recommended stay</small>

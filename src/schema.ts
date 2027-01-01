@@ -78,6 +78,8 @@ export const parkSchema = z
     name: text,
     officialName: text,
     region: text,
+    // When it became a national park, not an earlier monument or reserve.
+    established: text,
     timeZone: text.refine((t) =>
       Intl.supportedValuesOf('timeZone').includes(t),
     ),
