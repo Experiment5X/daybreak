@@ -1,0 +1,50 @@
+name: Update map data
+on:
+  schedule:
+    - cron: '17 9 1 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      # OpenStreetMap's server is shared, so go slowly and retry once.
+      - name: Fetch roads and trails
+        run: |
+          for dir in content/parks/*/; do
+            slug=$(basename "$dir")
+            for kind in roads trails; do
+              npm run -s $kind -- "$slug" ||
+                { sleep 60; npm run -s $kind -- "$slug"; } ||
+                echo "$kind for $slug" >> "$RUNNER_TEMP/failed"
+              sleep 10
+            done
+          done
+      # A pull request opened by an Action does not start the other checks.
+      - run: npm run validate
+      - run: npm test
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add public/parks/*/roads.geojson public/parks/*/trails.geojson
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c map-data
+          git commit -m 'Update roads and trails from OpenStreetMap'
+          git push --force origin map-data
+          [ -n "$(gh pr list --head map-data --json number --jq '.[]')" ] ||
+            gh pr create --title 'Update roads and trails' \
+              --body 'Monthly refresh from OpenStreetMap. Check the changed parks on the map before merging.'
+      - name: Report parks that could not be updated
+        run: |
+          if [ -f "$RUNNER_TEMP/failed" ]; then cat "$RUNNER_TEMP/failed"; exit 1; fi
