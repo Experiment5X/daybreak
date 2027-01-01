@@ -16,13 +16,6 @@
   "overview": "Volcanic eruptions around 23 million years ago left the rocky spires you see here today. Climb among the High Peaks, walk through caves formed by fallen boulders and watch for California condors overhead.",
   "stay": "1–2 days",
   "reason": "Give yourself a day for a cave walk and the High Peaks. Add a second day for the west side. No road crosses the park, so you’ll need to drive around between entrances.",
-  "notices": [
-    {
-      "title": "No cash",
-      "text": "Pay the entrance fee by card or phone, or buy a pass online before you go.",
-      "source": "https://www.nps.gov/pinn/planyourvisit/fees.htm"
-    }
-  ],
   "places": [
     {
       "id": "peaks",
