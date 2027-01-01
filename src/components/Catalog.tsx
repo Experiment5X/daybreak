@@ -9,13 +9,13 @@ const sorts: Record<
   string,
   { compare: (a: Entry, b: Entry) => number; note?: (p: Entry) => string }
 > = {
-  Name: { compare: (a, b) => a.name.localeCompare(b.name, 'en') },
-  'Days recommended': {
+  'A–Z': { compare: (a, b) => a.name.localeCompare(b.name, 'en') },
+  'Shortest stay': {
     // Stays without a number of days start with a letter, so they come last.
     compare: (a, b) => a.stay.localeCompare(b.stay, 'en', { numeric: true }),
     note: (p) => p.stay,
   },
-  'Date established': {
+  Oldest: {
     compare: (a, b) => founded(a) - founded(b),
     note: (p) => 'Established ' + p.established,
   },
@@ -25,19 +25,23 @@ const sorts: Record<
   },
 }
 export default function Catalog({ parks }: { parks: Entry[] }) {
-  const [sort, setSort] = useState('Name')
+  const [sort, setSort] = useState('A–Z')
   const { compare, note } = sorts[sort]
   return (
     <>
-      <div className="filters">
-        <label>
-          Sort by
-          <select value={sort} onChange={(e) => setSort(e.target.value)}>
-            {Object.keys(sorts).map((s) => (
-              <option key={s}>{s}</option>
-            ))}
-          </select>
-        </label>
+      <div className="sort" role="group" aria-labelledby="sort-label">
+        <span id="sort-label">Sort by</span>
+        <div>
+          {Object.keys(sorts).map((s) => (
+            <button
+              key={s}
+              aria-pressed={s === sort}
+              onClick={() => setSort(s)}
+            >
+              {s}
+            </button>
+          ))}
+        </div>
       </div>
       <ul className="catalog">
         {[...parks].sort(compare).map((p, i) => (
@@ -53,13 +57,11 @@ export default function Catalog({ parks }: { parks: Entry[] }) {
                 loading={i < 2 ? 'eager' : 'lazy'}
               />
             </div>
-            <small>
-              {p.region.replace(/ · USA$/, '')}
-              {note && ' · ' + note(p)}
-            </small>
+            <small>{p.region.replace(/ · USA$/, '')}</small>
             <h2>
               <a href={'/parks/' + p.slug}>{p.name}</a>
             </h2>
+            {note && <p className="fact">{note(p)}</p>}
             <p>{p.hook}</p>
           </li>
         ))}
