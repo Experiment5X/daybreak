@@ -1,15 +1,15 @@
 .home {
   display: block;
-  padding: 36px 0 72px;
+  padding: 20px 0 72px;
 }
 .home h1 {
   margin: 0;
-  font-size: clamp(36px, 4.45vw, 60px);
+  font-size: clamp(30px, 3.6vw, 42px);
   letter-spacing: -0.04em;
 }
 .home .lede {
   max-width: 56ch;
-  font-size: 19px;
+  font-size: 17px;
   text-wrap: pretty;
 }
 .home ul {
@@ -22,7 +22,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 8px 14px;
-  margin-top: 36px;
+  margin-top: 28px;
   color: #48514e;
   font-size: 15px;
 }
@@ -138,9 +138,6 @@ header:has(+ .home) svg {
 @media (max-width: 760px) {
   .home {
     padding: 16px 0 48px;
-  }
-  .home .lede {
-    font-size: 17px;
   }
   .sort > div {
     width: 100%;
