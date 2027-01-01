@@ -37,7 +37,7 @@ export default async function ParkPage({
             alt={p.locatorAlt}
           />
           <small>
-            {p.region.replace(/ · USA$/, '')} · Est.{' '}
+            {p.region.replace(/ · USA$/, '')} – Est.{' '}
             {p.established.match(/\d{4}/)?.[0]}
           </small>
           <h1>{p.name}</h1>
