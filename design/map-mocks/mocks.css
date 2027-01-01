@@ -1,0 +1,167 @@
+/* Colors follow the passport book's regions, tuned to sit with the park art. */
+[data-r='pn'] { --land: #a3ace3; --ink: #3f4aa6; }
+[data-r='we'] { --land: #a3d1a4; --ink: #2b6f36; }
+[data-r='rm'] { --land: #f1dc86; --ink: #7d6205; }
+[data-r='sw'] { --land: #c2c5bf; --ink: #50564f; }
+[data-r='mw'] { --land: #f4b982; --ink: #a34d0c; }
+[data-r='se'] { --land: #cfaedd; --ink: #713b8b; }
+[data-r='ma'] { --land: #9dd0e2; --ink: #176a85; }
+[data-r='na'] { --land: #d9b383; --ink: #80511a; }
+[data-r='nc'] { --land: #e08a80; --ink: #a32f24; }
+
+* { box-sizing: border-box; }
+html { scrollbar-color: #7fa396 transparent; }
+body { margin: 0; color: #141817; font: 16px 'Helvetica Neue', Arial, sans-serif; }
+::selection { background: #f1dc86; color: #141817; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid #174f43; outline-offset: 2px; }
+#card:focus:not(:focus-visible) { outline: none; }
+h1, h2, p, ul, figure { margin: 0; padding: 0; }
+
+#switch { display: flex; align-items: center; gap: 4px; padding: 6px 12px; overflow-x: auto; background: #141817; color: #c9d2ce; font-size: 13px; white-space: nowrap; }
+#switch b { margin-right: 8px; }
+#switch a { padding: 7px 12px; border-radius: 6px; color: inherit; text-decoration: none; }
+#switch a:hover { color: white; }
+#switch a[aria-current] { background: white; color: #141817; }
+#switch :focus-visible { outline-color: #f1dc86; outline-offset: -3px; }
+
+header, main { width: min(90%, 1180px); margin: auto; }
+header { display: flex; align-items: center; gap: 24px; height: 78px; font-weight: 500; }
+strong { display: flex; align-items: center; gap: 7px; margin-right: auto; font-size: 28px; letter-spacing: -1.6px; }
+main { padding: 36px 0 72px; }
+h1 { font-size: clamp(36px, 4.45vw, 60px); line-height: 1.04; letter-spacing: -0.04em; text-wrap: balance; }
+h2 { font-size: 28px; line-height: 1.15; letter-spacing: -0.04em; text-wrap: balance; }
+.lede { max-width: 56ch; margin-top: 14px; color: #48514e; font-size: 19px; line-height: 1.5; }
+
+/* Legend */
+#legend { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 28px; }
+#legend button { display: flex; align-items: center; gap: 6px; min-height: 40px; padding: 8px 9px; border: 1px solid #d5dcd8; border-radius: 9px; background: white; color: #22302b; font-size: 13px; }
+#legend i, .place i { flex: none; width: 14px; height: 14px; border: 2px solid var(--ink); border-radius: 50%; background: var(--land); }
+#legend b { color: var(--ink); font-variant-numeric: tabular-nums; }
+#legend button:hover { border-color: var(--ink); }
+#legend button[aria-pressed='true'] { border-color: var(--ink); background: var(--land); color: #141817; }
+#legend button[aria-pressed='true'] b { color: #141817; }
+
+/* Map */
+#canvas { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 8px 12px; margin-top: 20px; padding: 12px; border: 1px solid #dfe5e1; border-radius: 16px; background: #f3f6f4; }
+.mainland { grid-row: 1 / span 4; align-self: center; }
+.inset { padding: 8px 3px 3px; border: 1px solid #dfe5e1; border-radius: 10px; background: #fbfcfb; }
+figcaption { color: #48514e; font-size: 12px; font-weight: 600; text-align: center; }
+.geo { position: relative; }
+.geo svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.region { transition: opacity 0.25s; }
+.edge path { fill: none; stroke: #f3f6f4; stroke-width: 5; stroke-linejoin: round; }
+.inset .edge path { stroke: none; }
+.land path { fill: var(--land); fill-rule: evenodd; }
+.lines path { fill: none; stroke: #ffffffa6; stroke-width: 1; stroke-linejoin: round; }
+.region image { display: none; }
+.region.dim { opacity: 0.28; }
+.dot { position: absolute; width: 16px; height: 16px; padding: 0; border: 2px solid white; border-radius: 50%; background: var(--ink); box-shadow: 0 1px 3px #173d3959; translate: -50% -50%; transition: opacity 0.25s, scale 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+.inset .dot { width: 12px; height: 12px; border-width: 1.5px; }
+.dot.dim { opacity: 0.25; }
+.dot:hover, .dot:focus-visible, .dot[aria-pressed='true'] { z-index: 3; scale: 1.3; }
+.dot[aria-pressed='true'] { outline: 3px solid var(--ink); outline-offset: 2px; }
+.dot span { position: absolute; top: 50%; left: calc(100% + 7px); translate: 0 -50%; scale: 0.77; transform-origin: left; padding: 6px 10px; border-radius: 6px; background: white; color: #183a30; box-shadow: 0 2px 8px #15382640; font-size: 17px; font-weight: 600; white-space: nowrap; pointer-events: none; display: none; }
+.dot[data-side='left'] span { right: calc(100% + 7px); left: auto; transform-origin: right; }
+.dot:hover span, .dot:focus-visible span { display: block; }
+@media (pointer: coarse) { .dot::after { content: ''; position: absolute; inset: -9px; } }
+
+/* Park card */
+#card { position: absolute; z-index: 5; top: 50%; width: min(400px, 46%); translate: 0 -50%; overflow: hidden; border-radius: 14px; background: white; color: #141817; box-shadow: 0 2px 6px #173d3926, 0 18px 44px #173d3940; }
+#card.at-right { left: 42%; }
+#card.at-left { left: 24px; }
+#card img { display: block; width: 100%; aspect-ratio: 3/1; background: #12665f; }
+#card > div { padding: 16px 20px 20px; }
+#card p { margin-top: 8px; color: #48514e; font-size: 15px; line-height: 1.55; text-wrap: pretty; }
+#card .place { display: flex; align-items: center; gap: 7px; color: var(--ink); font-size: 14px; font-weight: 600; }
+.go { display: inline-block; margin-top: 16px; padding: 11px 18px; border-radius: 8px; background: #174f43; color: white; font-size: 14px; font-weight: 600; text-decoration: none; }
+.go:hover { background: #0f3a31; }
+.close { position: absolute; top: 8px; right: 8px; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: white; }
+
+/* Region strip */
+#strip:not(:empty) { margin-top: 32px; }
+#strip ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 20px 16px; margin-top: 16px; list-style: none; }
+#strip button { width: 100%; padding: 0; border: 0; border-radius: 10px; background: none; color: inherit; font-weight: 600; text-align: left; }
+#strip img { display: block; width: 100%; aspect-ratio: 2/1; margin-bottom: 8px; border-radius: 10px; object-fit: cover; }
+
+/* What each mock shows */
+#pano, #time, #big-year { display: none; }
+[data-mode='illustrated'] #legend, [data-mode='years'] #legend,
+[data-mode='illustrated'] #strip, [data-mode='years'] #strip { display: none; }
+
+/* B: one panorama, ordered west to east like the map under it. */
+[data-mode='panorama'] { position: relative; }
+[data-mode='panorama'] header { position: relative; z-index: 2; color: white; }
+[data-mode='panorama'] #pano { position: relative; display: flex; height: clamp(440px, 43vw, 640px); margin-top: -78px; overflow: hidden; background: #0c3b3b; }
+#pano button { position: relative; flex: 1; min-width: 0; padding: 0; border: 0; background: none; }
+#pano button::before { content: ''; position: absolute; inset: 0 -22%; background: var(--art) var(--at) 100% / auto 76% no-repeat; -webkit-mask: linear-gradient(90deg, transparent, #000 30%, #000 70%, transparent); mask: linear-gradient(90deg, transparent, #000 30%, #000 70%, transparent); }
+#pano button:first-child::before { left: 0; -webkit-mask: linear-gradient(90deg, #000 70%, transparent); mask: linear-gradient(90deg, #000 70%, transparent); }
+#pano button:last-child::before { right: 0; -webkit-mask: linear-gradient(90deg, transparent, #000 30%); mask: linear-gradient(90deg, transparent, #000 30%); }
+#pano::after { content: ''; position: absolute; inset: 0; background: linear-gradient(#0c3b3b 24%, #0c3b3bd9 36%, #0c3b3b00 62%); pointer-events: none; }
+#pano span { position: absolute; z-index: 2; bottom: 18px; left: 50%; translate: -50%; padding: 6px 10px; border-radius: 6px; background: #0c3b3b; color: white; font-size: 13px; font-weight: 600; white-space: nowrap; }
+#pano button:hover span { background: white; color: #0c3b3b; }
+#pano button:focus-visible { z-index: 3; outline: 3px solid white; outline-offset: -6px; }
+[data-mode='panorama'] .title { position: absolute; z-index: 2; top: 148px; color: white; pointer-events: none; }
+[data-mode='panorama'] .lede { color: #d9e8e2; }
+[data-mode='panorama'] main { padding-top: 4px; }
+
+/* C: the land is made of the park art. */
+body[data-mode='illustrated'] { background: #0c3b3b; color: white; }
+[data-mode='illustrated'] .lede { color: #c4dbd3; }
+[data-mode='illustrated'] main { padding-top: 20px; }
+[data-mode='illustrated'] #canvas { grid-template-columns: repeat(4, 1fr); margin-top: 0; padding: 0; border: 0; background: none; }
+[data-mode='illustrated'] .mainland { grid-area: 1 / 1 / auto / -1; }
+[data-mode='illustrated'] .inset { border: 0; background: none; }
+[data-mode='illustrated'] figcaption { color: #c4dbd3; font-size: 14px; }
+[data-mode='illustrated'] .region image { display: block; }
+[data-mode='illustrated'] .land { display: none; }
+[data-mode='illustrated'] .region[data-r='nc'] { display: none; }
+[data-mode='illustrated'] .edge path { stroke: #0c3b3b; stroke-width: 6; }
+[data-mode='illustrated'] .lines path { stroke: #ffffff40; stroke-width: 0.7; }
+[data-mode='illustrated'] .region.dim { opacity: 0.35; }
+[data-mode='illustrated'] .dot { border: 3px solid #0c3b3b; background: white; }
+[data-mode='illustrated'] .dot[aria-pressed='true'] { outline-color: white; background: #f5a81c; }
+[data-mode='illustrated'] :focus-visible { outline-color: #f5a81c; }
+
+/* D: the map fills in as the years pass. */
+[data-mode='years'] #big-year { position: absolute; bottom: 18px; left: 24px; display: block; font-size: clamp(44px, 6vw, 84px); font-weight: 700; line-height: 1; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+#big-year small { display: block; margin-top: 4px; color: #48514e; font-size: 17px; font-weight: 500; letter-spacing: 0; }
+[data-mode='years'] #time { display: grid; grid-template-columns: auto 1fr; gap: 8px 20px; align-items: center; margin-top: 20px; }
+#play { min-width: 84px; min-height: 44px; border: 0; border-radius: 9px; background: #174f43; color: white; font-weight: 600; }
+#play:hover { background: #0f3a31; }
+#year { width: 100%; height: 44px; margin: 0; accent-color: #174f43; cursor: pointer; }
+#added { grid-column: 2; min-height: 1.5em; color: #48514e; line-height: 1.5; }
+.dot.later { opacity: 0; scale: 0; visibility: hidden; }
+.dot.new { z-index: 2; scale: 1.7; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media (max-width: 1000px) {
+  #canvas { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .mainland { grid-area: 1 / 1 / auto / -1; }
+  #card.at-left, #card.at-right { position: fixed; top: auto; bottom: 8px; left: 8px; right: 8px; width: auto; max-width: 480px; margin: auto; translate: none; }
+  .close { width: 44px; height: 44px; }
+  [data-mode='years'] #big-year { position: static; grid-column: 1 / -1; grid-row: 2; padding: 0 8px 8px; }
+}
+@media (max-width: 760px) {
+  header { height: 64px; gap: 16px; font-size: 14px; }
+  strong { font-size: 20px; }
+  strong svg { width: 26px; }
+  main { padding-top: 16px; }
+  .lede { font-size: 17px; }
+  #canvas, [data-mode='illustrated'] #canvas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #canvas { padding: 5px; }
+  .mainland .dot { width: 12px; height: 12px; border-width: 1.5px; }
+  [data-mode='illustrated'] .dot { border-width: 2px; }
+  #legend { display: grid; grid-template-columns: 1fr 1fr; }
+  #legend button { min-height: 44px; padding: 8px 10px; font-size: 13px; text-align: left; }
+  #legend b { margin-left: auto; }
+  #strip ul { grid-template-columns: 1fr 1fr; }
+  /* Three of the six scenes fit a phone without turning into slivers. */
+  #pano button:nth-child(even) { display: none; }
+  [data-mode='panorama'] #pano { margin-top: -64px; }
+  #pano button:nth-child(5)::before { right: 0; }
+  [data-mode='panorama'] .title { top: 128px; width: 90%; }
+  #pano::after { background: linear-gradient(#0c3b3b 48%, #0c3b3bd9 56%, #0c3b3b00 74%); }
+  [data-mode='panorama'] #pano { height: 520px; }
+  #pano span { white-space: normal; width: 90%; }
+}
