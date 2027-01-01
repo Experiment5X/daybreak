@@ -29,8 +29,8 @@ export function catalog() {
       region,
       heroAlt,
       code,
-      // The opening sentence introduces the park on its own.
-      hook: overview.match(/^.+?[.!?](?=\s|$)/)?.[0] ?? overview,
+      // The opening sentence introduces the park on its own. "St." is a name.
+      hook: overview.match(/^.+?(?<!\bSt)[.!?](?=\s|$)/)?.[0] ?? overview,
       landmarks: places
         .filter((x) => x.icon !== 'visitor-center')
         .slice(0, 3)
