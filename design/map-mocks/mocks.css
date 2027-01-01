@@ -11,7 +11,7 @@
 
 * { box-sizing: border-box; }
 html { scrollbar-color: #7fa396 transparent; }
-body { margin: 0; color: #141817; font: 16px 'Helvetica Neue', Arial, sans-serif; }
+body { margin: 0; background: white; color: #141817; font: 16px 'Helvetica Neue', Arial, sans-serif; }
 ::selection { background: #f1dc86; color: #141817; }
 button { font: inherit; cursor: pointer; }
 :focus-visible { outline: 3px solid #174f43; outline-offset: 2px; }
@@ -20,18 +20,18 @@ h1, h2, p, ul, figure { margin: 0; padding: 0; }
 
 #switch { display: flex; align-items: center; gap: 4px; padding: 6px 12px; overflow-x: auto; background: #141817; color: #c9d2ce; font-size: 13px; white-space: nowrap; }
 #switch b { margin-right: 8px; }
-#switch a { padding: 7px 12px; border-radius: 6px; color: inherit; text-decoration: none; }
-#switch a:hover { color: white; }
-#switch a[aria-current] { background: white; color: #141817; }
+#switch button { padding: 7px 12px; border: 0; border-radius: 6px; background: none; color: inherit; }
+#switch button:hover { color: white; }
+#switch button[aria-pressed='true'] { background: white; color: #141817; }
 #switch :focus-visible { outline-color: #f1dc86; outline-offset: -3px; }
 
 header, main { width: min(90%, 1180px); margin: auto; }
 header { display: flex; align-items: center; gap: 24px; height: 78px; font-weight: 500; }
 strong { display: flex; align-items: center; gap: 7px; margin-right: auto; font-size: 28px; letter-spacing: -1.6px; }
-main { padding: 36px 0 72px; }
-h1 { font-size: clamp(36px, 4.45vw, 60px); line-height: 1.04; letter-spacing: -0.04em; text-wrap: balance; }
+main { padding: 8px 0 72px; }
+h1 { font-size: clamp(30px, 3.6vw, 42px); line-height: 1.04; letter-spacing: -0.04em; text-wrap: balance; }
 h2 { font-size: 28px; line-height: 1.15; letter-spacing: -0.04em; text-wrap: balance; }
-.lede { max-width: 56ch; margin-top: 14px; color: #48514e; font-size: 19px; line-height: 1.5; }
+.lede { max-width: 56ch; margin-top: 8px; color: #48514e; font-size: 17px; line-height: 1.5; }
 
 /* Legend */
 #legend { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 28px; }
@@ -90,20 +90,29 @@ figcaption { color: #48514e; font-size: 12px; font-weight: 600; text-align: cent
 [data-mode='illustrated'] #strip, [data-mode='years'] #strip { display: none; }
 
 /* B: one panorama, ordered west to east like the map under it. */
-[data-mode='panorama'] { position: relative; }
+[data-mode='panorama'] { --ground: #f4f1e8; }
 [data-mode='panorama'] header { position: relative; z-index: 2; color: white; }
-[data-mode='panorama'] #pano { position: relative; display: flex; height: clamp(440px, 43vw, 640px); margin-top: -78px; overflow: hidden; background: #0c3b3b; }
-#pano button { position: relative; flex: 1; min-width: 0; padding: 0; border: 0; background: none; }
-#pano button::before { content: ''; position: absolute; inset: 0 -22%; background: var(--art) var(--at) 100% / auto 76% no-repeat; -webkit-mask: linear-gradient(90deg, transparent, #000 30%, #000 70%, transparent); mask: linear-gradient(90deg, transparent, #000 30%, #000 70%, transparent); }
-#pano button:first-child::before { left: 0; -webkit-mask: linear-gradient(90deg, #000 70%, transparent); mask: linear-gradient(90deg, #000 70%, transparent); }
-#pano button:last-child::before { right: 0; -webkit-mask: linear-gradient(90deg, transparent, #000 30%); mask: linear-gradient(90deg, transparent, #000 30%); }
-#pano::after { content: ''; position: absolute; inset: 0; background: linear-gradient(#0c3b3b 24%, #0c3b3bd9 36%, #0c3b3b00 62%); pointer-events: none; }
-#pano span { position: absolute; z-index: 2; bottom: 18px; left: 50%; translate: -50%; padding: 6px 10px; border-radius: 6px; background: #0c3b3b; color: white; font-size: 13px; font-weight: 600; white-space: nowrap; }
-#pano button:hover span { background: white; color: #0c3b3b; }
-#pano button:focus-visible { z-index: 3; outline: 3px solid white; outline-offset: -6px; }
-[data-mode='panorama'] .title { position: absolute; z-index: 2; top: 148px; color: white; pointer-events: none; }
-[data-mode='panorama'] .lede { color: #d9e8e2; }
-[data-mode='panorama'] main { padding-top: 4px; }
+[data-mode='panorama'] #pano { display: block; margin-top: -78px; padding-top: 158px; overflow-x: auto; overflow-y: hidden; background: #0c3b3b; scrollbar-width: none; }
+#pano > div { position: relative; min-width: 1180px; }
+#pano img { display: block; width: 100%; -webkit-mask: linear-gradient(transparent, #000 34%); mask: linear-gradient(transparent, #000 34%); }
+#pano button { position: absolute; bottom: 20px; display: flex; align-items: center; gap: 7px; min-height: 36px; padding: 0 13px 0 10px; translate: -50%; border: 0; border-radius: 8px; background: white; color: #183a30; box-shadow: 0 2px 8px #15382640; font-size: 14px; font-weight: 600; white-space: nowrap; transition: translate 0.25s cubic-bezier(0.16, 1, 0.3, 1); }
+#pano i { width: 12px; height: 12px; border-radius: 50%; background: var(--ink); }
+#pano button:hover { translate: -50% -4px; }
+[data-mode='panorama'] .title { position: absolute; z-index: 2; top: 127px; color: white; pointer-events: none; }
+[data-mode='panorama'] .lede { color: #dcebe5; }
+[data-mode='panorama'] main { padding-top: 0; }
+[data-mode='panorama'] #canvas { grid-template-columns: minmax(0, 1fr) 236px; margin-top: 14px; padding: 16px; border: 0; background: var(--ground); }
+[data-mode='panorama'] .inset { border: 0; background: none; }
+[data-mode='panorama'] .edge path { stroke: var(--ground); }
+/* Region hues pulled toward the inks in the park art. */
+[data-mode='panorama'] [data-r='pn'] { --land: #a2aed6; --ink: #37478f; }
+[data-mode='panorama'] [data-r='we'] { --land: #9cc597; --ink: #2a6636; }
+[data-mode='panorama'] [data-r='rm'] { --land: #efcf72; --ink: #7a5a05; }
+[data-mode='panorama'] [data-r='sw'] { --land: #bfc0b4; --ink: #4d5148; }
+[data-mode='panorama'] [data-r='mw'] { --land: #eda76d; --ink: #98440c; }
+[data-mode='panorama'] [data-r='se'] { --land: #c8a2cb; --ink: #6c377c; }
+[data-mode='panorama'] [data-r='ma'] { --land: #8fc5d1; --ink: #17627a; }
+[data-mode='panorama'] [data-r='na'] { --land: #cfa272; --ink: #774a17; }
 
 /* C: the land is made of the park art. */
 body[data-mode='illustrated'] { background: #0c3b3b; color: white; }
@@ -135,8 +144,13 @@ body[data-mode='illustrated'] { background: #0c3b3b; color: white; }
 .dot.new { z-index: 2; scale: 1.7; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media (max-width: 1300px) {
+  #legend { display: grid; grid-template-columns: repeat(4, 1fr); }
+  #legend b { margin-left: auto; }
+  #pano button { gap: 6px; padding: 0 10px 0 8px; font-size: 13px; }
+}
 @media (max-width: 1000px) {
-  #canvas { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  #canvas, [data-mode='panorama'] #canvas { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .mainland { grid-area: 1 / 1 / auto / -1; }
   #card.at-left, #card.at-right { position: fixed; top: auto; bottom: 8px; left: 8px; right: 8px; width: auto; max-width: 480px; margin: auto; translate: none; }
   .close { width: 44px; height: 44px; }
@@ -146,8 +160,6 @@ body[data-mode='illustrated'] { background: #0c3b3b; color: white; }
   header { height: 64px; gap: 16px; font-size: 14px; }
   strong { font-size: 20px; }
   strong svg { width: 26px; }
-  main { padding-top: 16px; }
-  .lede { font-size: 17px; }
   #canvas, [data-mode='illustrated'] #canvas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #canvas { padding: 5px; }
   .mainland .dot { width: 12px; height: 12px; border-width: 1.5px; }
@@ -156,12 +168,9 @@ body[data-mode='illustrated'] { background: #0c3b3b; color: white; }
   #legend button { min-height: 44px; padding: 8px 10px; font-size: 13px; text-align: left; }
   #legend b { margin-left: auto; }
   #strip ul { grid-template-columns: 1fr 1fr; }
-  /* Three of the six scenes fit a phone without turning into slivers. */
-  #pano button:nth-child(even) { display: none; }
-  [data-mode='panorama'] #pano { margin-top: -64px; }
-  #pano button:nth-child(5)::before { right: 0; }
-  [data-mode='panorama'] .title { top: 128px; width: 90%; }
-  #pano::after { background: linear-gradient(#0c3b3b 48%, #0c3b3bd9 56%, #0c3b3b00 74%); }
-  [data-mode='panorama'] #pano { height: 520px; }
-  #pano span { white-space: normal; width: 90%; }
+  /* The panorama swipes from coast to coast. */
+  [data-mode='panorama'] #pano { margin-top: -64px; padding-top: 176px; }
+  [data-mode='panorama'] .title { top: 117px; width: 90%; }
+  [data-mode='panorama'] #canvas { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 8px; }
+  #pano button { min-height: 44px; }
 }

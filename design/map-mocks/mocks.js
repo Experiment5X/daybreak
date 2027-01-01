@@ -9,15 +9,8 @@ const REGIONS = {
   na: { name: 'North Atlantic', art: 'acadia', focus: 0.84 },
 }
 const INSET_ART = ['', 'denali', 'hawaii-volcanoes', 'american-samoa', 'virgin-islands']
-// West to east, the same order as the map below it. `at` is the crop's focus.
-const PANORAMA = [
-  ['mount-rainier', 'Mount Rainier', 58],
-  ['yosemite', 'Yosemite', 17],
-  ['grand-canyon', 'Grand Canyon', 85],
-  ['yellowstone', 'Yellowstone', 50],
-  ['great-smoky-mountains', 'Great Smoky Mountains', 62],
-  ['acadia', 'Acadia', 84],
-]
+// West to east, like the map below, with each scene's middle as a percentage.
+const PANORAMA = __PANORAMA__
 const COPY = {
   regions: ['Explore the national parks', 'Discover all 65 national parks, grouped by passport region.'],
   panorama: ['Explore the national parks', 'Discover all 65 national parks and plan your next adventure.'],
@@ -26,15 +19,18 @@ const COPY = {
 }
 const $ = (s, el = document) => el.querySelector(s)
 const $$ = (s, el = document) => [...el.querySelectorAll(s)]
-const hero = (slug) => `../../public/parks/${slug}/hero.webp`
+const hero = (slug) => IMAGES[slug]
+const wide = (slug) => IMAGES['wide/' + slug] ?? IMAGES[slug]
 const parks = MAPS.flatMap((m) => m.parks)
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches
 let mode, region, timer
 
-$('#pano').innerHTML = PANORAMA.map(
-  ([slug, name, at]) =>
-    `<button data-slug="${slug}" style="--art:url(${hero(slug)});--at:${at}%"><span>${name}</span></button>`,
-).join('')
+$('#pano').innerHTML = `<div><img src="${IMAGES.panorama}" alt="Six national parks joined into one landscape, from Mount Rainier in the west to Acadia in the east">${PANORAMA.map(
+  ([slug, at]) => {
+    const p = parks.find((p) => p.id === slug)
+    return `<button data-slug="${slug}" data-r="${p.r}" style="left:${at}%"><i></i>${p.name}</button>`
+  },
+).join('')}</div>`
 
 $('#legend').innerHTML = Object.entries(REGIONS)
   .map(([id, r]) => `<button data-r="${id}" aria-pressed="false"><i></i>${r.name} <b>${parks.filter((p) => p.r === id).length}</b></button>`)
@@ -62,7 +58,7 @@ function paint(i, r, slug, focus = 0.5) {
   const box = $('.edge', g).getBBox()
   const h = Math.max(box.height, box.width / 3)
   const img = $('image', g)
-  img.setAttribute('href', hero(slug))
+  img.setAttribute('href', wide(slug))
   img.setAttribute('width', h * 3)
   img.setAttribute('height', h)
   img.setAttribute('x', box.x - (h * 3 - box.width) * focus)
@@ -91,7 +87,7 @@ function open(p) {
   const card = $('#card')
   const main = MAPS[0].parks.includes(p)
   $$('.dot').forEach((d) => d.setAttribute('aria-pressed', d.id === 'dot-' + p.id))
-  card.innerHTML = `<img src="${hero(p.slug)}" alt=""><button class="close" aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="2"><path d="M2 2l10 10M12 2L2 12"/></svg></button><div><h2>${p.name}</h2><p class="place" data-r="${p.r}"><i></i>${REGIONS[p.r].name} · ${p.e}</p><p>${p.hook}</p><a class="go" href="http://localhost:3000/parks/${p.slug}">View park guide</a></div>`
+  card.innerHTML = `<img src="${hero(p.slug)}" alt=""><button class="close" aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="2"><path d="M2 2l10 10M12 2L2 12"/></svg></button><div><h2>${p.name}</h2><p class="place" data-r="${p.r}"><i></i>${REGIONS[p.r].name} · established ${p.year}</p><p>${p.hook}</p><a class="go" target="_blank" href="http://localhost:3000/parks/${p.slug}">View park guide</a></div>`
   card.className = main && p.x > 380 ? 'at-left' : 'at-right'
   card.hidden = false
   card.focus({ preventScroll: true })
@@ -134,10 +130,10 @@ function tick() {
   timer = setTimeout(tick, parks.some((p) => p.year === y + 1) ? 650 : 60)
 }
 
-function setMode() {
-  mode = COPY[location.hash.slice(1)] ? location.hash.slice(1) : 'regions'
+function setMode(next) {
+  mode = next
   document.body.dataset.mode = mode
-  $$('#switch a').forEach((a) => a.toggleAttribute('aria-current', a.hash === '#' + mode))
+  $$('#switch button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.mock === mode))
   $('h1').textContent = COPY[mode][0]
   $('.lede').textContent = COPY[mode][1]
   stop()
@@ -153,7 +149,9 @@ document.addEventListener('click', (e) => {
   const t = e.target
   const dot = t.closest('.dot')
   const pick = t.closest('[data-id], [data-slug]')
-  if (dot) open(parks.find((p) => 'dot-' + p.id === dot.id))
+  const mock = t.closest('[data-mock]')
+  if (mock) setMode(mock.dataset.mock)
+  else if (dot) open(parks.find((p) => 'dot-' + p.id === dot.id))
   else if (pick) {
     open(parks.find((p) => p.id === (pick.dataset.id ?? pick.dataset.slug)))
     $('#canvas').scrollIntoView({ block: 'center', behavior: still ? 'auto' : 'smooth' })
@@ -162,7 +160,7 @@ document.addEventListener('click', (e) => {
 })
 document.addEventListener('keydown', (e) => e.key === 'Escape' && close())
 $('#canvas').addEventListener('pointerover', (e) => {
-  if (e.pointerType === 'mouse' && !region && (mode === 'regions' || mode === 'illustrated'))
+  if (e.pointerType === 'mouse' && !region && mode !== 'years')
     light(e.target.closest('[data-r]:not(.place)')?.dataset.r)
 })
 $('#canvas').addEventListener('pointerleave', () => light(region))
@@ -173,5 +171,4 @@ $('#play').addEventListener('click', () => {
   $('#play').textContent = 'Pause'
   timer = setTimeout(tick, 650)
 })
-addEventListener('hashchange', setMode)
-setMode()
+setMode(COPY[location.hash.slice(1)] ? location.hash.slice(1) : 'panorama')

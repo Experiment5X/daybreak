@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daybreak · Map page mocks</title>
+<link rel="stylesheet" href="mocks.css">
+<nav id="switch" aria-label="Mocks">
+  <b>Mocks</b>
+  <button data-mock="regions">A · Passport regions</button>
+  <button data-mock="panorama">B · Coast to coast</button>
+  <button data-mock="illustrated">C · Illustrated map</button>
+  <button data-mock="years">D · Through the years</button>
+</nav>
+<header>
+  <strong><svg width="42" height="26" viewBox="0 0 42 26" aria-hidden="true"><path d="M2 23L14 9L24 21M18 14L27 4L40 23" fill="none" stroke="currentColor" stroke-width="5"/></svg> Daybreak</strong>
+  <span aria-current="page">Map</span><span>All parks</span>
+</header>
+<div id="pano"></div>
+<main>
+  <div class="title"><h1></h1><p class="lede"></p></div>
+  <div id="legend" role="group" aria-label="Filter by passport region"></div>
+  <div id="canvas"></div>
+  <div id="time">
+    <button id="play">Play</button>
+    <input id="year" type="range" min="1872" max="2026" value="2026" aria-label="Year">
+    <p id="added" aria-live="polite"></p>
+  </div>
+  <section id="strip" aria-live="polite"></section>
+</main>
+<script src="images.js"></script>
+<script src="data.js"></script>
+<script src="mocks.js"></script>
+</html>
