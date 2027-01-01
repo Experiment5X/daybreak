@@ -108,12 +108,15 @@ for (const [slug, lots] of [
       /^\d{4}-\d{2}-\d{2}$/,
     )
     await expect(page.getByLabel('Length of stay')).toHaveValue('1 day')
-    const slider = page.getByLabel('Hiking difficulty')
-    await expect(slider).toHaveValue('0')
+    const slider = page.getByLabel('Max difficulty')
+    await expect(slider).toHaveValue('1')
+    await slider.press('Home')
+    await expect(slider).toHaveAttribute('aria-valuetext', 'Casual')
+    await expect(
+      page.locator('.options').getByText(/^(Medium|Tough) ·/),
+    ).toHaveCount(0)
     await slider.press('End')
     await expect(slider).toHaveAttribute('aria-valuetext', 'Tough')
-    await slider.press('Home')
-    await expect(slider).toHaveAttribute('aria-valuetext', 'All levels')
     await page.getByLabel('Length of stay').selectOption({ label: '2 days' })
     await page.locator('.options button').first().press('Enter')
     await expect(page.locator('.day')).toHaveCount(2)
@@ -182,6 +185,7 @@ test('a failed refresh keeps the last alerts', async ({ page }) => {
       : route.abort(),
   )
   await page.goto('/parks/guadalupe-mountains')
+  await page.getByLabel('Max difficulty').press('End')
   await expect(page.getByText('1 park alerts')).toBeVisible()
   online = false
   await page.clock.runFor(900000)
@@ -205,6 +209,7 @@ for (const [title, message, trips] of [
       }),
     )
     await page.goto('/parks/guadalupe-mountains')
+    await page.getByLabel('Max difficulty').press('End')
     await expect(page.getByText(message)).toBeVisible()
     await expect(page.getByText('No matching trips')).toHaveCount(0)
     await expect(page.locator('.options button')).toHaveCount(trips)
@@ -233,6 +238,7 @@ test('summit safety and long drives show without opening a stop', async ({
 }) => {
   await page.route('**/api/parks/**', (route) => route.abort())
   await page.goto('/parks/guadalupe-mountains')
+  await page.getByLabel('Max difficulty').press('End')
   await page.getByRole('button', { name: 'Summit day' }).click()
   await expect(page.getByText('2,999 ft climb')).toBeVisible()
   await expect(page.getByText('gallon of water')).toBeVisible()
@@ -246,6 +252,7 @@ test('summit safety and long drives show without opening a stop', async ({
 test('show on map frames the stop and its parking', async ({ page }) => {
   await page.route('**/api/parks/**', (route) => route.abort())
   await page.goto('/parks/guadalupe-mountains')
+  await page.getByLabel('Max difficulty').press('End')
   await page.getByRole('button', { name: 'Summit day' }).click()
   await page.getByRole('button', { name: /^Show Guadalupe Peak/ }).click()
   await expect(page.locator('#terrain')).toBeInViewport({ ratio: 0.9 })
@@ -260,6 +267,7 @@ test('show on map frames the stop and its parking', async ({ page }) => {
 test('every stop number is visible on the map', async ({ page }) => {
   await page.route('**/api/parks/**', (route) => route.abort())
   await page.goto('/parks/guadalupe-mountains')
+  await page.getByLabel('Max difficulty').press('End')
   await page.getByRole('button', { name: 'Fossils and canyon' }).click()
   await page.locator('#terrain').scrollIntoViewIfNeeded()
   const numbers = page.locator('#terrain .numbered em')
@@ -286,6 +294,7 @@ test('phones show every landmark and roomy header links', async ({ page }) => {
   for (const width of [320, 375, 390]) {
     await page.setViewportSize({ width, height: 812 })
     await page.goto('/parks/guadalupe-mountains')
+    await page.getByLabel('Max difficulty').press('End')
     const list = page.locator('#landmarks')
     expect(
       await list.evaluate((el) => el.scrollHeight <= el.clientHeight),

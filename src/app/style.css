@@ -248,7 +248,6 @@ main > * {
 }
 .difficulty {
   position: relative;
-  border-radius: 9px;
   height: 46px;
 }
 .difficulty[data-level='Casual'] {
@@ -262,9 +261,10 @@ main > * {
 }
 .difficulty svg {
   position: absolute;
-  inset: 0 0 11px;
+  box-sizing: border-box;
   width: 100%;
-  height: 35px;
+  height: 37px;
+  border-bottom: 4px solid #bed0cb;
 }
 .difficulty path {
   fill: #3f8f5f;
@@ -276,31 +276,24 @@ main > * {
 .difficulty path:nth-child(3) {
   fill: #b9432f;
 }
-.difficulty[data-level='Casual'] path:not(:nth-child(1)),
-.difficulty[data-level='Medium'] path:not(:nth-child(2)),
-.difficulty[data-level='Tough'] path:not(:nth-child(3)) {
+.difficulty[data-level='Casual'] path:not(:first-child),
+.difficulty[data-level='Medium'] path:last-child {
   opacity: 0.2;
 }
-/* Ends short of the right edge so each stop sits under its peak. */
+/* The side padding puts each stop under its peak: 15%, 50% and 85% across. */
 .filters .difficulty input {
   position: absolute;
-  inset: 0 auto 0 0;
-  width: calc(86.7% + 11px);
   height: 46px;
-  padding: 24px 0 0;
+  padding: 24px calc(15% - 11px) 0;
   border: 0;
   background: none;
   cursor: pointer;
 }
 .difficulty ::-webkit-slider-runnable-track {
   height: 4px;
-  border-radius: 2px;
-  background: #bed0cb;
 }
 .difficulty ::-moz-range-track {
   height: 4px;
-  border-radius: 2px;
-  background: #bed0cb;
 }
 .difficulty ::-webkit-slider-thumb {
   appearance: none;
@@ -310,7 +303,7 @@ main > * {
   height: 22px;
   border: 3px solid white;
   border-radius: 50%;
-  background: var(--level, #174f43);
+  background: var(--level);
   box-shadow: 0 1px 5px #15382680;
 }
 .difficulty ::-moz-range-thumb {
@@ -319,13 +312,9 @@ main > * {
   height: 22px;
   border: 3px solid white;
   border-radius: 50%;
-  background: var(--level, #174f43);
+  background: var(--level);
   box-shadow: 0 1px 5px #15382680;
 }
-.filters .difficulty input:focus-visible {
-  outline: none;
-}
-.difficulty:has(:focus-visible),
 .filters :is(input, select):focus-visible {
   outline: 2px solid #247663;
   outline-offset: 2px;

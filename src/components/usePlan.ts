@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import type { Park, Trip } from '../schema'
-import { duration, restore } from '../plan'
+import { difficulty, duration, restore } from '../plan'
 export function usePlan(p: Park, route: (ids: string[]) => void) {
   // The app's old name, kept so plans people already saved still load.
   const key = 'parkside-' + p.slug
@@ -12,7 +12,7 @@ export function usePlan(p: Park, route: (ids: string[]) => void) {
       ? '1 day'
       : duration(p.trips[0]),
   )
-  const [level, setLevel] = useState('')
+  const [level, setLevel] = useState('Medium')
   const [message, say] = useState('')
   function select(t: Trip) {
     pick(t)
@@ -38,6 +38,7 @@ export function usePlan(p: Park, route: (ids: string[]) => void) {
       edit(saved.days)
       setDate(saved.date || today)
       setStay(duration(saved.trip))
+      if (difficulty(p, saved.trip) === 'Tough') setLevel('Tough')
     } catch {
       say('Local storage unavailable.')
     }

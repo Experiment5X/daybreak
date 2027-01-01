@@ -30,7 +30,9 @@ export default function Planner(
     save,
   } = usePlan(p, route)
   const chosen = p.trips.filter(
-    (t) => duration(t) === stay && (!level || difficulty(p, t) === level),
+    (t) =>
+      duration(t) === stay &&
+      levels.indexOf(difficulty(p, t)) <= levels.indexOf(level),
   )
   const matching = chosen.filter(
     (t) =>
@@ -81,22 +83,22 @@ export default function Planner(
         </label>
         <label>
           <span className="bar">
-            Hiking difficulty <b>{level || 'All'}</b>
+            Max difficulty <b>{level}</b>
           </span>
           <div className="difficulty" data-level={level}>
             <svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden>
-              <path d="M30 40 72 28 90 24 108 29 150 40Z" />
-              <path d="M105 40 145 24 156 25 175 13 192 23 203 22 235 40Z" />
-              <path d="M190 40 222 20 232 21 260 1 277 18 284 18 300 40Z" />
+              <path d="M0 40 28 28 45 24 62 29 102 40Z" />
+              <path d="M80 40 120 24 131 25 150 13 167 23 178 22 210 40Z" />
+              <path d="M185 40 217 20 227 21 255 1 272 18 279 18 300 40Z" />
             </svg>
             <input
               type="range"
-              aria-label="Hiking difficulty"
-              aria-valuetext={level || 'All levels'}
-              max={levels.length}
-              value={levels.indexOf(level) + 1}
+              aria-label="Max difficulty"
+              aria-valuetext={level}
+              max={levels.length - 1}
+              value={levels.indexOf(level)}
               onChange={(e) => {
-                setLevel(levels[+e.target.value - 1] ?? '')
+                setLevel(levels[+e.target.value])
                 pick(undefined)
                 edit([])
                 say('')
@@ -168,7 +170,7 @@ export default function Planner(
         </p>
       )}
       {!chosen.length && !parkClosed && (
-        <p>No matching trips. Try another stay or select all levels.</p>
+        <p>No matching trips. Try another stay or a higher difficulty.</p>
       )}
       <span role="status">{message}</span>
       {trip && (
