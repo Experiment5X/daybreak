@@ -19,7 +19,7 @@ const lines = z.object({
 for (const slug of slugs) {
   const p = park(slug)!
   const dir = 'public/parks/' + slug + '/'
-  accessSync(dir + 'hero.png')
+  accessSync(dir + 'hero.webp')
   for (const place of p.places)
     accessSync('public' + iconPath(slug, place.icon))
   z.object({ features: z.array(z.object({ geometry })).min(1) }).parse(

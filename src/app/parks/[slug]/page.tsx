@@ -29,7 +29,7 @@ export default async function ParkPage({
         </a>
       </header>
       <main id="overview">
-        <img src={base + 'hero.png'} alt={p.heroAlt} />
+        <img src={base + 'hero.webp'} alt={p.heroAlt} />
         <article>
           <img
             className="locator"

@@ -19,7 +19,7 @@ export default function Home() {
               <div className="art">
                 {/* Phones crop to 2:1, so the picture is drawn 1.5x its box. */}
                 <Image
-                  src={'/parks/' + p.slug + '/hero.png'}
+                  src={'/parks/' + p.slug + '/hero.webp'}
                   alt=""
                   width={2172}
                   height={724}

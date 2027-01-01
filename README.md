@@ -2,7 +2,7 @@
 
 Illustrated guides to US national parks. Each one has editable day-by-day trip ideas, a map, current park alerts and a weather forecast. Free, with no sign-in.
 
-![Illustrated Death Valley landscape with golden badlands, snowy peaks, dunes and salt flats](public/parks/death-valley/hero.png)
+![Illustrated Zabriskie Point with golden badlands, Manly Beacon and distant mountains](public/parks/death-valley/hero.webp)
 
 | Park                   | Landmarks | Trip ideas |
 | ---------------------- | --------- | ---------- |
@@ -70,7 +70,7 @@ The same data is available as JSON from `/api/parks`, `/api/parks/<slug>`, `/api
    ```
 
 2. **Write the guide.** Copy [the Guadalupe Mountains guide](content/parks/guadalupe-mountains/park.json) to `content/parks/<slug>/park.json` and replace its contents. Use `notices` (a yellow box) only for surprises that affect nearly every visitor, such as timed entry. See the notes below.
-3. **Add the pictures and boundary** to `public/parks/<slug>/`: `hero.png` (2172 × 724) and `boundary.geojson` from the draft's `boundary`. Draw the landmark icons in `content/parks/<slug>/icons.mts` with the shapes in `src/shapes.mts`, then run `npm run icons -- <slug>` to write the SVGs and a preview in `drafts/`. In Claude Code, the `landmark-icons` skill covers this step.
+3. **Add the pictures and boundary** to `public/parks/<slug>/`: `hero.webp` (2172 × 724) and `boundary.geojson` from the draft's `boundary`. Draw the landmark icons in `content/parks/<slug>/icons.mts` with the shapes in `src/shapes.mts`, then run `npm run icons -- <slug>` to write the SVGs and a preview in `drafts/`. In Claude Code, the `landmark-icons` skill covers this step.
 4. **Add the roads.** `npm run roads -- <slug>` writes `roads.geojson` from OpenStreetMap, clipped to the boundary. Check the result on the map. Then `npm run trails -- <slug>` does the same for named trails.
 5. **Validate.** `npm run validate` checks every guide and draws `locator.svg`. Restart the app to see the new park.
 6. **Update the tests.** Add the park to `tests/guides.spec.ts` and `src/plan.test.mts`, and raise the park count in `tests/home.spec.ts`.
