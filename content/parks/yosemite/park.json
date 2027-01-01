@@ -16,13 +16,6 @@
   "overview": "Glaciers carved Yosemite Valley and left granite walls more than 3,000 feet high. Waterfalls pour over the cliffs in spring, giant sequoias grow to the south, and high meadows open when the snow melts.",
   "stay": "3–4 days",
   "reason": "Give yourself two days for the Valley’s waterfalls and trails. In summer and early fall, add Glacier Point and Tuolumne Meadows. Snow closes both roads for the rest of the year.",
-  "notices": [
-    {
-      "title": "Permit for Half Dome",
-      "text": "Hiking to the top needs a permit, given out by lottery, whenever the cables are up.",
-      "source": "https://www.nps.gov/yose/planyourvisit/hdpermits.htm"
-    }
-  ],
   "places": [
     {
       "id": "falls",

@@ -87,7 +87,7 @@ export const parkSchema = z
     overview: text,
     stay: text,
     reason: text,
-    // What visitors must book or know before they reach the gate.
+    // Only surprises that affect nearly every visitor, not fees or single hikes.
     notices: z
       .array(z.object({ title: text, text, source: z.url() }))
       .min(1)
