@@ -47,7 +47,7 @@ Both are optional. Put them in `.env.local`, which Git ignores, and restart the 
 
 - **Next.js and React** render every park from one page, `src/app/parks/[slug]/page.tsx`. **deck.gl** draws the map.
 - **There is no database.** Each park is a `park.json` file plus a folder of pictures and map data. Saved plans stay in the visitor's browser, and shared links carry the plan in the URL.
-- **Alerts and forecasts** are fetched when someone opens a park, then kept in memory for 15 minutes. After a failure the app waits five minutes before trying again.
+- **Alerts and forecasts** are fetched when someone opens a park, then shared between visitors for 15 minutes. After a failure the app waits five minutes before trying again.
 
 | Path                             | What's there                                                              |
 | -------------------------------- | ------------------------------------------------------------------------- |
@@ -87,6 +87,12 @@ The same data is available as JSON from `/api/parks`, `/api/parks/<slug>`, `/api
 - **`drive`:** set it when the road is much longer than the straight line. Give the time from the main visitor area, and the same `road` to stops along one road.
 
 Check trail details, hours and seasonal closures with NPS before publishing.
+
+## Hosting
+
+Vercel's free plan runs the app as it is. Import the repository there and set the two variables above. Every push to `main` then deploys.
+
+GitHub Actions refreshes roads and trails on the first of each month and opens a pull request. This needs **Settings → Actions → General → Allow GitHub Actions to create and approve pull requests**. GitHub pauses the schedule after 60 days without activity in the repository; turn it back on from the Actions tab.
 
 ## Checks
 
