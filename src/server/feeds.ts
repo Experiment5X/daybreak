@@ -1,6 +1,8 @@
+import { unstable_cache } from 'next/cache'
 import { z } from 'zod'
 import { cached } from './cache'
 import { park } from './parks'
+const ttl = 900000
 async function json(url: string) {
   const res = await fetch(url, {
     cache: 'no-store',
@@ -20,17 +22,21 @@ const alert = z.object({
   url: z.string(),
   lastIndexedDate: z.string().optional(),
 })
-export const conditions = cached(async (slug) => {
-  const { code } = park(slug)!
-  const key = encodeURIComponent(process.env.NPS_API_KEY || 'DEMO_KEY')
-  const response = await json(
-    'https://developer.nps.gov/api/v1/alerts?parkCode=' +
-      code +
-      '&api_key=' +
-      key,
-  )
-  return z.array(alert).parse(response.data)
-})
+export const conditions = cached(
+  async (slug) => {
+    const { code } = park(slug)!
+    const key = encodeURIComponent(process.env.NPS_API_KEY || 'DEMO_KEY')
+    const response = await json(
+      'https://developer.nps.gov/api/v1/alerts?parkCode=' +
+        code +
+        '&api_key=' +
+        key,
+    )
+    return z.array(alert).parse(response.data)
+  },
+  ttl,
+  (f) => unstable_cache(f, ['conditions'], { revalidate: ttl / 1000 }),
+)
 const period = z.object({
   isDaytime: z.boolean(),
   name: z.string(),
@@ -40,18 +46,24 @@ const period = z.object({
   temperatureUnit: z.string(),
   shortForecast: z.string(),
 })
-export const weather = cached(async (slug) => {
-  const [, lon, lat] = park(slug)!.locator
-  const point = await json('https://api.weather.gov/points/' + lat + ',' + lon)
-  const url = new URL(point.properties.forecast)
-  if (url.origin !== 'https://api.weather.gov') throw Error('Forecast host')
-  const res = await json(url.href)
-  const periods = z
-    .array(period)
-    .parse(res.properties.periods)
-    .filter((p) => Date.parse(p.endTime) > Date.now())
-  if (!periods.length) throw Error('Expired forecast')
-  return periods
-})
+export const weather = cached(
+  async (slug) => {
+    const [, lon, lat] = park(slug)!.locator
+    const point = await json(
+      'https://api.weather.gov/points/' + lat + ',' + lon,
+    )
+    const url = new URL(point.properties.forecast)
+    if (url.origin !== 'https://api.weather.gov') throw Error('Forecast host')
+    const res = await json(url.href)
+    const periods = z
+      .array(period)
+      .parse(res.properties.periods)
+      .filter((p) => Date.parse(p.endTime) > Date.now())
+    if (!periods.length) throw Error('Expired forecast')
+    return periods
+  },
+  ttl,
+  (f) => unstable_cache(f, ['weather'], { revalidate: ttl / 1000 }),
+)
 export type Alerts = Awaited<ReturnType<typeof conditions>>
 export type Forecast = Awaited<ReturnType<typeof weather>>

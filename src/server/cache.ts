@@ -3,7 +3,20 @@ export type Result<T> = {
   checkedAt: number | null
   data: T | null
 }
-export function cached<T>(load: (id: string) => Promise<T>, ttl = 900000) {
+type Loaded<T> = (
+  id: string,
+  period: number,
+) => Promise<{ data: T; checkedAt: number }>
+// `share` can wrap the load in a cache that other servers also read.
+export function cached<T>(
+  load: (id: string) => Promise<T>,
+  ttl = 900000,
+  share = (fetchOnce: Loaded<T>) => fetchOnce,
+) {
+  const fetchOnce = share(async (id) => ({
+    data: await load(id),
+    checkedAt: Date.now(),
+  }))
   const entries = new Map<string, Result<T>>()
   const pending = new Map<string, Promise<Result<T>>>()
   const retry = new Map<string, number>()
@@ -11,9 +24,9 @@ export function cached<T>(load: (id: string) => Promise<T>, ttl = 900000) {
     const last = entries.get(id)
     if (last && Date.now() < (retry.get(id) ?? 0)) return last
     if (pending.has(id)) return pending.get(id)!
-    const task = load(id)
-      .then((data) => {
-        const checkedAt = Date.now()
+    // A new period is a new cache key, so old alerts are never served as fresh.
+    const task = fetchOnce(id, Math.floor(Date.now() / ttl))
+      .then(({ data, checkedAt }) => {
         retry.set(id, checkedAt + ttl)
         return { status: 'fresh' as const, data, checkedAt }
       })

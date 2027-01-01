@@ -1,4 +1,4 @@
-import test from 'node:test'
+import test, { mock } from 'node:test'
 import assert from 'node:assert/strict'
 import { cached } from './server/cache.ts'
 import { park } from './server/parks.ts'
@@ -23,6 +23,29 @@ test('cache coalesces requests and preserves last success', async () => {
   assert.equal(stale.status, 'stale')
   assert.equal(stale.data, 'ok')
   assert.equal((await get('b')).status, 'unavailable')
+})
+test('servers share one load per period and report when it happened', async () => {
+  let calls = 0
+  const store = new Map<string, Promise<{ data: number; checkedAt: number }>>()
+  const server = () =>
+    cached(
+      async () => ++calls,
+      900000,
+      (load) => (id, period) => {
+        const key = id + period
+        if (!store.has(key)) store.set(key, load(id, period))
+        return store.get(key)!
+      },
+    )
+  mock.timers.enable({ apis: ['Date'], now: 900000 })
+  const first = await server()('a')
+  mock.timers.tick(899999)
+  const late = server()
+  assert.deepEqual(await late('a'), first)
+  mock.timers.tick(1)
+  assert.equal((await late('a')).data, 2)
+  assert.equal(calls, 2)
+  mock.timers.reset()
 })
 test('a day cannot mix areas with no road between them', () => {
   const p = park('pinnacles')!

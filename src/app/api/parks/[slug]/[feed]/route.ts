@@ -12,6 +12,11 @@ export async function GET(
   const result = await load(slug)
   return Response.json(result, {
     status: result.data ? 200 : 503,
-    headers: { 'Cache-Control': 'no-store' },
+    headers: {
+      // The CDN absorbs bursts of traffic. Failures are never cached there.
+      'Cache-Control': result.data
+        ? 'public, max-age=0, s-maxage=60'
+        : 'no-store',
+    },
   })
 }
