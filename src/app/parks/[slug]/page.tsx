@@ -45,6 +45,18 @@ export default async function ParkPage({
           <h2>{p.stay}</h2>
           <p>{p.reason}</p>
         </aside>
+        {p.notices && (
+          <div className="notices" role="region" aria-label="Before you go">
+            {p.notices.map((n) => (
+              <p key={n.title}>
+                <b>{n.title}.</b> {n.text}{' '}
+                <a href={n.source} aria-label={'NPS details: ' + n.title}>
+                  NPS details ↗
+                </a>
+              </p>
+            ))}
+          </div>
+        )}
         <Guide key={p.slug} park={p} />
       </main>
     </>

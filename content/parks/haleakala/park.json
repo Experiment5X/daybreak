@@ -16,6 +16,18 @@
   "overview": "Haleakalā climbs from rainforest to a cold volcanic summit above 10,000 feet. Walk among cinder cones and silverswords up high, or through bamboo to a 400-foot waterfall in coastal Kīpahulu.",
   "stay": "2 days",
   "reason": "Give the summit and Kīpahulu a day each. No road inside the park connects them, and each is hours from Kahului. Add more time to hike deeper into the volcanic valley.",
+  "notices": [
+    {
+      "title": "Reservation for sunrise",
+      "text": "Every vehicle entering the Summit District between 3 and 7 AM needs one. Book online up to 60 days ahead.",
+      "source": "https://www.nps.gov/hale/planyourvisit/fees.htm"
+    },
+    {
+      "title": "No cash",
+      "text": "Pay the entrance fee by card or phone, or buy a pass online before you go.",
+      "source": "https://www.nps.gov/hale/planyourvisit/fees.htm"
+    }
+  ],
   "places": [
     {
       "id": "hosmer",

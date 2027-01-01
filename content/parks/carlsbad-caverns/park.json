@@ -16,6 +16,13 @@
   "overview": "Below the desert lies one of the largest cave chambers in North America. Walk down through the Natural Entrance, circle the Big Room among giant formations, and watch bats leave at dusk in the warm months.",
   "stay": "1 day",
   "reason": "Most people see the cavern in one day. Book a timed entry before you go. Add a second day for a ranger tour, desert trails and Rattlesnake Springs.",
+  "notices": [
+    {
+      "title": "Timed entry for the cavern",
+      "text": "Reserve an entry time online before you go, then buy your entrance ticket at the visitor center.",
+      "source": "https://www.nps.gov/cave/planyourvisit/fees.htm"
+    }
+  ],
   "places": [
     {
       "id": "visitor",

@@ -69,7 +69,7 @@ The same data is available as JSON from `/api/parks`, `/api/parks/<slug>`, `/api
    node --env-file=.env.local src/ingest.mts gumo
    ```
 
-2. **Write the guide.** Copy [the Guadalupe Mountains guide](content/parks/guadalupe-mountains/park.json) to `content/parks/<slug>/park.json` and replace its contents. See the notes below.
+2. **Write the guide.** Copy [the Guadalupe Mountains guide](content/parks/guadalupe-mountains/park.json) to `content/parks/<slug>/park.json` and replace its contents. List any required reservations or similar entry rules in `notices`, which show in a yellow box. See the notes below.
 3. **Add the pictures and boundary** to `public/parks/<slug>/`: `hero.png` (2172 × 724) and `boundary.geojson` from the draft's `boundary`. Draw the landmark icons in `content/parks/<slug>/icons.mts` with the shapes in `src/shapes.mts`, then run `npm run icons -- <slug>` to write the SVGs and a preview in `drafts/`. In Claude Code, the `landmark-icons` skill covers this step.
 4. **Add the roads.** `npm run roads -- <slug>` writes `roads.geojson` from OpenStreetMap, clipped to the boundary. Check the result on the map. Then `npm run trails -- <slug>` does the same for named trails.
 5. **Validate.** `npm run validate` checks every guide and draws `locator.svg`. Restart the app to see the new park.

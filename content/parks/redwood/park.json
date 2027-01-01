@@ -16,6 +16,13 @@
   "overview": "The tallest trees in the world grow along this foggy stretch of coast. Walk through quiet redwood groves and a canyon covered in ferns, then watch for elk and whales by the ocean.",
   "stay": "2–3 days",
   "reason": "The parks stretch about 50 miles along the coast. Give yourself a day for the groves around Prairie Creek and another for the north near Crescent City.",
+  "notices": [
+    {
+      "title": "Permits for Tall Trees and Fern Canyon",
+      "text": "Both are free and must be booked online at least a day ahead. Tall Trees needs one all year. Driving to Fern Canyon needs one from mid-May to mid-September.",
+      "source": "https://www.nps.gov/redw/planyourvisit/permits.htm"
+    }
+  ],
   "places": [
     {
       "id": "bigtree",

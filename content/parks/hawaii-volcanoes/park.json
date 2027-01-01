@@ -16,6 +16,13 @@
   "overview": "At Kīlauea, rainforest gives way to a vast volcanic crater. Follow the slopes toward the Pacific to see how successive lava flows have reshaped the coast.",
   "stay": "1–2 days",
   "reason": "Spend one day exploring the crater rim and coast. Add another for a hike across the floor of Kīlauea Iki.",
+  "notices": [
+    {
+      "title": "No cash",
+      "text": "Pay the entrance fee by card or phone, or buy a pass online before you go.",
+      "source": "https://www.nps.gov/havo/planyourvisit/fees.htm"
+    }
+  ],
   "places": [
     {
       "id": "caldera",

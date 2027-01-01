@@ -16,6 +16,13 @@
   "overview": "Death Valley drops to the lowest point in North America, with salt flats and sand dunes below mountains that can hold snow in winter. Record summer heat and rare floods still shape the land.",
   "stay": "2–3 days",
   "reason": "Give yourself one day for the salt flats and badlands, and another for the dunes and Mosaic Canyon. Low-elevation hikes are best from November through March, when it’s cooler.",
+  "notices": [
+    {
+      "title": "No cash",
+      "text": "Pay the entrance fee by card or phone, or buy a pass online before you go.",
+      "source": "https://www.nps.gov/deva/planyourvisit/fees.htm"
+    }
+  ],
   "places": [
     {
       "id": "basin",

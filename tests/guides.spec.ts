@@ -348,3 +348,18 @@ test('hovering a trail shows its name', async ({ page }) => {
   await expect(page.locator('#terrain .pin').first()).toBeAttached()
   await hoverName(page, 'pinnacles', 'trails')
 })
+
+test('entry rules show above the alerts, only where a park has them', async ({
+  page,
+}) => {
+  await page.goto('/parks/carlsbad-caverns')
+  const notice = page.getByRole('region', { name: 'Before you go' })
+  await expect(notice).toContainText('Timed entry for the cavern')
+  const alerts = page.locator('.conditions')
+  expect((await notice.boundingBox())!.y).toBeLessThan(
+    (await alerts.boundingBox())!.y,
+  )
+  await page.goto('/parks/joshua-tree')
+  await expect(alerts).toBeVisible()
+  await expect(notice).toHaveCount(0)
+})

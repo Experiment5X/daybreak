@@ -16,6 +16,13 @@
   "overview": "Wind has piled gypsum sand into bright white dunes that cover much of the Tularosa Basin. Drive among them, sled down their sides, and walk out until only sand and mountains remain in view.",
   "stay": "1 day",
   "reason": "One day covers the Dunes Drive, a dune hike and sledding. Stay a second day for the longer Alkali Flat Trail, or to see the dunes in different light. Missile tests can close the road for up to three hours.",
+  "notices": [
+    {
+      "title": "Missile tests can close the road",
+      "text": "Dunes Drive may shut for up to three hours. Check the closure schedule the day before you go.",
+      "source": "https://www.nps.gov/whsa/planyourvisit/park-closures.htm"
+    }
+  ],
   "places": [
     {
       "id": "visitor",

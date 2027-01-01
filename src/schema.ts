@@ -87,6 +87,11 @@ export const parkSchema = z
     overview: text,
     stay: text,
     reason: text,
+    // What visitors must book or know before they reach the gate.
+    notices: z
+      .array(z.object({ title: text, text, source: z.url() }))
+      .min(1)
+      .optional(),
     places: z.array(place).min(1),
     parking: z.array(lot),
     parkingChecked: z.iso.date(),

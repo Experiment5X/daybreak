@@ -1,5 +1,5 @@
 main {
-  grid-template-areas: 'art art' 'intro tip' 'live live' 'stay stay' 'map map';
+  grid-template-areas: 'art art' 'intro tip' 'notice notice' 'live live' 'stay stay' 'map map';
   row-gap: 28px;
 }
 header strong a,
@@ -167,7 +167,7 @@ button:disabled {
 }
 @media (max-width: 760px) {
   main {
-    grid-template-areas: 'art' 'intro' 'tip' 'live' 'stay' 'map';
+    grid-template-areas: 'art' 'intro' 'tip' 'notice' 'live' 'stay' 'map';
   }
   .planner {
     padding: 12px;
