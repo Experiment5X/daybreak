@@ -13,6 +13,28 @@ export default function ParkMap({ regions }: { regions: MapRegion[] }) {
     if (!selected) return
     card.current?.focus({ preventScroll: true })
     dot(selected)?.scrollIntoView({ block: 'nearest' })
+    // A press outside the card closes it. Dragging the map, scrolling and the
+    // map's own buttons leave it open.
+    let start: PointerEvent | undefined
+    const controller = new AbortController()
+    const { signal } = controller
+    document.addEventListener('pointerdown', (e) => (start = e), { signal })
+    document.addEventListener(
+      'pointerup',
+      (e) => {
+        if (
+          start &&
+          Math.hypot(e.clientX - start.clientX, e.clientY - start.clientY) <
+            6 &&
+          !(start.target as Element).closest(
+            '.park-map-card, .park-map-canvas button',
+          )
+        )
+          select(undefined)
+      },
+      { signal },
+    )
+    return () => controller.abort()
   }, [selected])
 
   function close() {
@@ -22,72 +44,66 @@ export default function ParkMap({ regions }: { regions: MapRegion[] }) {
 
   return (
     <div
+      className="park-map-canvas"
+      role="group"
+      aria-label="Map of national parks"
       onKeyDown={(e) => {
         if (e.key === 'Escape' && selected) close()
       }}
     >
-      <div
-        className="park-map-canvas"
-        role="group"
-        aria-label="Map of national parks"
-      >
-        <ParkMapViewport
-          region={regions[0]}
-          selected={selected}
-          choose={select}
-          card={
-            selected && (
-              <section
-                key={selected.id}
-                ref={card}
-                className="park-map-card"
-                aria-label={selected.name}
-                tabIndex={-1}
+      <ParkMapViewport
+        region={regions[0]}
+        selected={selected}
+        choose={select}
+        card={
+          selected && (
+            <section
+              key={selected.id}
+              ref={card}
+              className="park-map-card"
+              aria-label={selected.name}
+              tabIndex={-1}
+            >
+              <Image
+                src={selected.image}
+                alt=""
+                width={2172}
+                height={724}
+                sizes="(max-width: 1000px) 480px, 420px"
+                loading="eager"
+              />
+              <div>
+                <h2>{selected.name}</h2>
+                <p className="park-map-place">
+                  {selected.region.replace(/ · USA$/, '')}
+                </p>
+                <p>{selected.hook}</p>
+                <a className="park-map-guide" href={'/parks/' + selected.slug}>
+                  Explore the park
+                </a>
+              </div>
+              <button
+                type="button"
+                className="park-map-close"
+                aria-label="Close preview"
+                onClick={close}
               >
-                <Image
-                  src={selected.image}
-                  alt=""
-                  width={2172}
-                  height={724}
-                  sizes="(max-width: 1000px) 480px, 420px"
-                  loading="eager"
-                />
-                <div>
-                  <h2>{selected.name}</h2>
-                  <p className="park-map-place">
-                    {selected.region.replace(/ · USA$/, '')}
-                  </p>
-                  <p>{selected.hook}</p>
-                  <a
-                    className="park-map-guide"
-                    href={'/parks/' + selected.slug}
-                  >
-                    Explore the park
-                  </a>
-                </div>
-                <button
-                  type="button"
-                  className="park-map-close"
-                  aria-label="Close preview"
-                  onClick={close}
-                >
-                  <Icon name="close" />
-                </button>
-              </section>
-            )
-          }
-        />
-        <div className="park-map-insets">
-          {regions.slice(1).map((region) => (
-            <ParkMapViewport
-              key={region.name}
-              region={region}
-              inset
-              selected={selected}
-              choose={select}
-            />
-          ))}
-        </div>
+                <Icon name="close" />
+              </button>
+            </section>
+          )
+        }
+      />
+      <div className="park-map-insets">
+        {regions.slice(1).map((region) => (
+          <ParkMapViewport
+            key={region.name}
+            region={region}
+            inset
+            selected={selected}
+            choose={select}
+          />
+        ))}
       </div>
     </div>
   )

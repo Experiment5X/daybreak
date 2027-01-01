@@ -84,6 +84,36 @@ test('home maps all 65 parks and opens a selected guide', async ({ page }) => {
   await expect(page).toHaveURL(/\/parks$/)
 })
 
+test('pressing outside the preview closes it', async ({ page }) => {
+  await page.goto('/')
+  const card = page.getByRole('region', { name: 'Acadia', exact: true })
+  const marker = page.getByRole('button', { name: 'Acadia', exact: true })
+  await marker.press('Enter')
+  await card.getByRole('heading').click()
+  await page.getByRole('button', { name: 'Zoom in' }).press('Enter')
+  await expect(card).toBeVisible()
+  // Empty map, then the page around it.
+  const map = (await page
+    .locator('.park-map-main .park-map-geography')
+    .boundingBox())!
+  await page.mouse.click(map.x + 4, map.y + map.height / 3)
+  await expect(card).toHaveCount(0)
+  await page.getByRole('button', { name: 'Zoom out' }).click()
+  await marker.press('Enter')
+  await expect(card).toBeVisible()
+  await page.locator('.lede').click({ position: { x: 5, y: 5 } })
+  await expect(card).toHaveCount(0)
+  // Another dot swaps the preview.
+  await marker.press('Enter')
+  await page
+    .getByRole('button', { name: 'Glacier', exact: true })
+    .click({ position: { x: 4, y: 4 } })
+  await expect(
+    page.getByRole('region', { name: 'Glacier', exact: true }),
+  ).toBeVisible()
+  await expect(card).toHaveCount(0)
+})
+
 test('a tap on crowded dots zooms in before choosing', async ({
   page,
   isMobile,
