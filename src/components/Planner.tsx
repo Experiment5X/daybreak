@@ -80,22 +80,29 @@ export default function Planner(
           </select>
         </label>
         <label>
-          Hiking difficulty
-          <select
-            aria-label="Hiking difficulty"
-            value={level}
-            onChange={(e) => {
-              setLevel(e.target.value)
-              pick(undefined)
-              edit([])
-              say('')
-            }}
-          >
-            <option value="">All levels</option>
-            {levels.map((l) => (
-              <option key={l}>{l}</option>
-            ))}
-          </select>
+          <span className="bar">
+            Hiking difficulty <b>{level || 'All'}</b>
+          </span>
+          <div className="difficulty" data-level={level}>
+            <svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden>
+              <path d="M30 40 72 28 90 24 108 29 150 40Z" />
+              <path d="M105 40 145 24 156 25 175 13 192 23 203 22 235 40Z" />
+              <path d="M190 40 222 20 232 21 260 1 277 18 284 18 300 40Z" />
+            </svg>
+            <input
+              type="range"
+              aria-label="Hiking difficulty"
+              aria-valuetext={level || 'All levels'}
+              max={levels.length}
+              value={levels.indexOf(level) + 1}
+              onChange={(e) => {
+                setLevel(levels[+e.target.value - 1] ?? '')
+                pick(undefined)
+                edit([])
+                say('')
+              }}
+            />
+          </div>
         </label>
         <label>
           Start date{' '}

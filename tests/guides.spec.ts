@@ -108,7 +108,12 @@ for (const [slug, lots] of [
       /^\d{4}-\d{2}-\d{2}$/,
     )
     await expect(page.getByLabel('Length of stay')).toHaveValue('1 day')
-    await expect(page.getByLabel('Hiking difficulty')).toHaveValue('')
+    const slider = page.getByLabel('Hiking difficulty')
+    await expect(slider).toHaveValue('0')
+    await slider.press('End')
+    await expect(slider).toHaveAttribute('aria-valuetext', 'Tough')
+    await slider.press('Home')
+    await expect(slider).toHaveAttribute('aria-valuetext', 'All levels')
     await page.getByLabel('Length of stay').selectOption({ label: '2 days' })
     await page.locator('.options button').first().press('Enter')
     await expect(page.locator('.day')).toHaveCount(2)

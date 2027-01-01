@@ -246,6 +246,86 @@ main > * {
   background-repeat: no-repeat;
   background-position: right 13px center;
 }
+.difficulty {
+  position: relative;
+  border-radius: 9px;
+  height: 46px;
+}
+.difficulty[data-level='Casual'] {
+  --level: #3f8f5f;
+}
+.difficulty[data-level='Medium'] {
+  --level: #d08a1d;
+}
+.difficulty[data-level='Tough'] {
+  --level: #b9432f;
+}
+.difficulty svg {
+  position: absolute;
+  inset: 0 0 11px;
+  width: 100%;
+  height: 35px;
+}
+.difficulty path {
+  fill: #3f8f5f;
+  transition: opacity 0.2s;
+}
+.difficulty path:nth-child(2) {
+  fill: #d08a1d;
+}
+.difficulty path:nth-child(3) {
+  fill: #b9432f;
+}
+.difficulty[data-level='Casual'] path:not(:nth-child(1)),
+.difficulty[data-level='Medium'] path:not(:nth-child(2)),
+.difficulty[data-level='Tough'] path:not(:nth-child(3)) {
+  opacity: 0.2;
+}
+/* Ends short of the right edge so each stop sits under its peak. */
+.filters .difficulty input {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: calc(86.7% + 11px);
+  height: 46px;
+  padding: 24px 0 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.difficulty ::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: #bed0cb;
+}
+.difficulty ::-moz-range-track {
+  height: 4px;
+  border-radius: 2px;
+  background: #bed0cb;
+}
+.difficulty ::-webkit-slider-thumb {
+  appearance: none;
+  margin-top: -9px;
+  box-sizing: border-box;
+  width: 22px;
+  height: 22px;
+  border: 3px solid white;
+  border-radius: 50%;
+  background: var(--level, #174f43);
+  box-shadow: 0 1px 5px #15382680;
+}
+.difficulty ::-moz-range-thumb {
+  box-sizing: border-box;
+  width: 22px;
+  height: 22px;
+  border: 3px solid white;
+  border-radius: 50%;
+  background: var(--level, #174f43);
+  box-shadow: 0 1px 5px #15382680;
+}
+.filters .difficulty input:focus-visible {
+  outline: none;
+}
+.difficulty:has(:focus-visible),
 .filters :is(input, select):focus-visible {
   outline: 2px solid #247663;
   outline-offset: 2px;
