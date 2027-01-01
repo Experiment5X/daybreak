@@ -16,13 +16,6 @@
   "overview": "The Chisos Mountains rise above a vast stretch of the Chihuahuan Desert along the Rio Grande. Explore mountain viewpoints, the river canyons, the Fossil Discovery Exhibit and the park's historic settlements.",
   "stay": "1–2 days",
   "reason": "Spend a day exploring Chisos Basin Trailhead and another visiting Boquillas Overlook. Allow extra time for travel and longer walks.",
-  "notices": [
-    {
-      "title": "Check current access",
-      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
-      "source": "https://www.nps.gov/bibe/index.htm"
-    }
-  ],
   "places": [
     {
       "id": "chisos-basin-trailhead",

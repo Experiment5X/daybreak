@@ -16,13 +16,6 @@
   "overview": "The stainless-steel Gateway Arch rises above the Mississippi River on the St. Louis waterfront. Explore the park grounds, museum and historic Old Courthouse, or reserve a tram ride to the observation area at the top.",
   "stay": "1–2 days",
   "reason": "Spend a day exploring Gateway Arch Monument and another visiting Old Courthouse. Allow extra time for travel and longer walks.",
-  "notices": [
-    {
-      "title": "Check current access",
-      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
-      "source": "https://www.nps.gov/jeff/index.htm"
-    }
-  ],
   "places": [
     {
       "id": "gateway-arch-monument",

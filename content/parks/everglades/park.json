@@ -16,13 +16,6 @@
   "overview": "Florida's Everglades protects an immense subtropical wetland of sawgrass, freshwater sloughs and mangrove forests. Search for alligators and wading birds on the Anhinga Trail, explore the waterways near Flamingo, or visit Shark Valley on a separate outing.",
   "stay": "1–2 days",
   "reason": "Spend a day exploring Anhinga Trail and another visiting Gumbo Limbo Trail. Allow extra time for travel and longer walks.",
-  "notices": [
-    {
-      "title": "Check current access",
-      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
-      "source": "https://www.nps.gov/ever/index.htm"
-    }
-  ],
   "places": [
     {
       "id": "anhinga-trail",

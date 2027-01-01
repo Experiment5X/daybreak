@@ -16,13 +16,6 @@
   "overview": "Geysers, hot springs and colorful mineral terraces reveal the volcanic forces beneath Yellowstone. Explore the Old Faithful and Norris geyser basins, visit the Grand Canyon of the Yellowstone, and allow time for wildlife viewing and travel between the park's widely separated areas.",
   "stay": "1–2 days",
   "reason": "Spend a day exploring Old Faithful Visitor Education Center and another visiting Artist Point Trailhead (4K8). Allow extra time for travel and longer walks.",
-  "notices": [
-    {
-      "title": "Check current access",
-      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
-      "source": "https://www.nps.gov/yell/index.htm"
-    }
-  ],
   "places": [
     {
       "id": "old-faithful-visitor-education-center",

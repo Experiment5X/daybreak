@@ -16,13 +16,6 @@
   "overview": "North America's highest mountain dominates a vast wilderness of tundra, spruce forest and glacier-fed rivers. Begin near the park entrance, explore nearby trails and viewpoints, and check current road and bus access before venturing deeper into the park.",
   "stay": "1–2 days",
   "reason": "Spend a day exploring Denali's Mountain Vista and another visiting Sled Dog Kennels. Allow extra time for travel and longer walks.",
-  "notices": [
-    {
-      "title": "Check current access",
-      "text": "These introductory trip suggestions use official park locations and approximate visit times. Confirm trail, tour, reservation and transportation details on the official park website before departure.",
-      "source": "https://www.nps.gov/dena/index.htm"
-    }
-  ],
   "places": [
     {
       "id": "denali-s-mountain-vista",
