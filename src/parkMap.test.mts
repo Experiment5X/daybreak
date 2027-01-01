@@ -1,6 +1,23 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { passportRegions } from './passport.ts'
 import { parkMap } from './server/parkMap.ts'
+
+test('every state and park has a passport region', () => {
+  const regions = parkMap()
+  const parks = regions.flatMap((r) => r.parks)
+  const count = (id: string) => parks.filter((p) => p.passport === id).length
+  assert.deepEqual(
+    passportRegions.map((r) => count(r.id)),
+    [12, 15, 5, 1, 17, 5, 8, 2, 0],
+  )
+  assert.equal(
+    regions[0].land.reduce((sum, group) => sum + group.paths.length, 0),
+    49,
+  )
+  const states = passportRegions.flatMap((r) => r.states)
+  assert.equal(new Set(states).size, states.length)
+})
 
 test('park dots stay apart and close to their true location', () => {
   for (const { parks } of parkMap())

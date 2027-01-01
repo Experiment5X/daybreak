@@ -1,4 +1,4 @@
-// Joins six park banners into panorama.webp, west to east. Run from the repo root.
+// Joins six park banners into the home page's public/panorama.webp, west to east. Run from the repo root.
 // Each join follows the path where the two scenes differ least, so hills meet hills.
 import sharp from 'sharp'
 
@@ -69,4 +69,4 @@ function findSeam(art, width, left) {
 
 await sharp(out, { raw: { width: W, height: H, channels: 3 } })
   .webp({ quality: 74 })
-  .toFile('design/map-mocks/panorama.webp')
+  .toFile('public/panorama.webp')

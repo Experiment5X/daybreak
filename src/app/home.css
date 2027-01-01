@@ -178,13 +178,12 @@ header:has(+ .home) > a:first-of-type {
 }
 .park-map-canvas {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 210px;
+  grid-template-columns: minmax(0, 1fr) 236px;
   gap: 12px;
   align-items: center;
-  margin-top: 32px;
-  padding: 12px;
-  background: #e9f1ee;
-  border: 1px solid #d3e2dc;
+  margin-top: 14px;
+  padding: 16px;
+  background: #f4f1e8;
   border-radius: 16px;
 }
 .park-map-main {
@@ -200,9 +199,8 @@ header:has(+ .home) > a:first-of-type {
   height: 100%;
 }
 .park-map-land {
-  fill: #b8d3c6;
-  stroke: #eff6f1;
-  stroke-width: 1.3;
+  stroke: #fffc;
+  stroke-width: 1.2;
   stroke-linejoin: round;
   fill-rule: evenodd;
 }
@@ -214,19 +212,19 @@ header:has(+ .home) > a:first-of-type {
   padding: 0;
   border: 2px solid #fff;
   border-radius: 50%;
-  background: #195f50;
+  background: var(--ink);
   box-shadow: 0 1px 3px #173d3959;
   translate: -50% -50%;
   cursor: pointer;
 }
 .park-map-marker:hover {
-  background: #195f50;
+  background: var(--ink);
 }
 .park-map-marker[aria-pressed='true'] {
   z-index: 3;
-  background: #cd542a;
-  outline: 3px solid #cd542a44;
-  outline-offset: 1px;
+  background: var(--ink);
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
   scale: 1.18;
 }
 /* A finger needs more room than the dot shows. */
@@ -265,7 +263,7 @@ header:has(+ .home) > a:first-of-type {
 @media (hover: hover) {
   .park-map-marker:hover {
     z-index: 3;
-    background: #cd542a;
+    scale: 1.18;
   }
   .park-map-marker:hover > .park-map-name {
     visibility: visible;
@@ -282,17 +280,13 @@ header:has(+ .home) > a:first-of-type {
 }
 .park-map-inset {
   min-width: 0;
-  background: #f4f8f5;
-  border: 1px solid #d3e2dc;
-  border-radius: 10px;
-  padding: 8px 3px 3px;
 }
 .park-map-region {
   display: block;
-  font-size: 11px;
+  font-size: 12px;
   text-align: center;
   font-weight: 600;
-  color: #467066;
+  color: #48514e;
 }
 .park-map-inset .park-map-marker {
   width: 12px;
@@ -306,6 +300,7 @@ header:has(+ .home) > a:first-of-type {
 }
 .park-map-card {
   position: relative;
+  scroll-margin: 24px;
   overflow: hidden;
   border-radius: 14px;
   background: white;
@@ -414,8 +409,7 @@ header:has(+ .home) > a:first-of-type {
 }
 @media (max-width: 760px) {
   .park-map-canvas {
-    margin-top: 16px;
-    padding: 5px;
+    padding: 8px;
   }
   .park-map-insets {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -444,6 +438,15 @@ header:has(+ .home) > a:first-of-type {
 }
 .park-map-land path {
   vector-effect: non-scaling-stroke;
+}
+.park-map-land .park-map-border {
+  stroke: #f4f1e8;
+  stroke-width: 5;
+}
+/* Islands have no state lines, so a matching edge rounds their rough outlines. */
+.park-map-inset .park-map-land path:not(.park-map-border) {
+  stroke: var(--land);
+  stroke-width: 3;
 }
 /* The lower left is open water and Mexico, so no park sits beneath. */
 .park-map-zoom {
@@ -485,4 +488,195 @@ header:has(+ .home) > a:first-of-type {
   height: 42px;
   padding: 0 14px;
   font-size: 14px;
+}
+
+/* Passport region colors, warmed to match the park art. */
+[data-passport] {
+  fill: var(--land);
+}
+[data-passport='pacific'] {
+  --land: #a2aed6;
+  --ink: #37478f;
+}
+[data-passport='western'] {
+  --land: #9cc597;
+  --ink: #2a6636;
+}
+[data-passport='rocky'] {
+  --land: #efcf72;
+  --ink: #7a5a05;
+}
+[data-passport='southwest'] {
+  --land: #bfc0b4;
+  --ink: #4d5148;
+}
+[data-passport='midwest'] {
+  --land: #eda76d;
+  --ink: #98440c;
+}
+[data-passport='southeast'] {
+  --land: #c8a2cb;
+  --ink: #6c377c;
+}
+[data-passport='mid-atlantic'] {
+  --land: #8fc5d1;
+  --ink: #17627a;
+}
+[data-passport='capital'] {
+  --land: #dd8b80;
+  --ink: #a32f24;
+}
+[data-passport='north-atlantic'] {
+  --land: #cfa272;
+  --ink: #774a17;
+}
+[data-faded='true'] {
+  opacity: 0.28;
+}
+.passport-filter {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 24px;
+}
+.passport-filter button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 8px 9px;
+  border-color: #d5dcd8;
+  color: #22302b;
+  font-size: 13px;
+  text-align: left;
+}
+.passport-filter i {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--land);
+}
+.passport-filter b {
+  margin-left: auto;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.passport-filter button:hover {
+  border-color: var(--ink);
+  background: white;
+  color: #22302b;
+}
+.passport-filter button[aria-pressed='true'] {
+  border-color: var(--ink);
+  background: var(--land);
+  color: #141817;
+}
+.passport-filter [aria-pressed='true'] b {
+  color: inherit;
+}
+.passport-parks {
+  margin-top: 32px;
+}
+.passport-parks ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
+  gap: 20px 16px;
+  margin-top: 16px;
+}
+.passport-parks button {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #141817;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+}
+.passport-parks button:hover {
+  background: none;
+  color: #141817;
+  text-decoration: underline;
+}
+.passport-parks img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2/1;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* The panorama runs edge to edge behind the header. */
+header:has(+ .park-map-home) {
+  position: relative;
+  z-index: 1;
+  color: white;
+}
+header:has(+ .park-map-home) a:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 2px;
+}
+.park-map-home {
+  width: auto;
+  padding-top: 0;
+}
+.park-map-home > :not(.panorama),
+.panorama > :not(img) {
+  width: min(90%, 1180px);
+  margin-right: auto;
+  margin-left: auto;
+}
+.panorama {
+  margin-top: -78px;
+  padding-top: 86px;
+  background: #0c3b3b;
+  color: white;
+}
+.panorama .lede {
+  max-width: none;
+  color: #dcebe5;
+}
+/* The art fades up into the dark band, so the title never sits on detail. */
+.panorama img {
+  display: block;
+  width: 100%;
+  height: clamp(230px, 25.14vw, 480px);
+  object-fit: cover;
+  object-position: 50% 100%;
+  mask: linear-gradient(transparent, #000 34%);
+}
+@media (max-width: 760px) {
+  .panorama {
+    margin-top: -64px;
+    padding-top: 72px;
+  }
+  .passport-filter {
+    gap: 5px;
+    margin-top: 16px;
+  }
+  /* Four across keeps the map's layout, so the name drops below the count. */
+  .passport-filter button {
+    flex-wrap: wrap;
+    align-content: start;
+    padding: 8px 6px;
+    font-size: 12px;
+  }
+  .passport-filter span {
+    order: 1;
+    width: 100%;
+    line-height: 1.25;
+  }
+  .passport-parks ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .park-map-land g,
+  .park-map-marker {
+    transition: opacity 0.25s;
+  }
 }

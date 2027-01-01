@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { feature } from 'topojson-client'
 import type { GeometryCollection, Topology } from 'topojson-specification'
+import { passportRegion, passportRegions } from '../passport.ts'
 import { catalog, heroPath, park } from './parks.ts'
 
 const atlas: Topology<{ states: GeometryCollection }> = JSON.parse(
@@ -14,6 +15,7 @@ export type MapPark = {
   slug: string
   name: string
   region: string
+  passport: string
   hook: string
   image: string
   x: number
@@ -25,7 +27,7 @@ export type MapRegion = {
   name: string
   width: number
   height: number
-  paths: string[]
+  land: { passport: string; paths: string[] }[]
   parks: MapPark[]
 }
 
@@ -68,6 +70,7 @@ export function parkMap(): MapRegion[] {
       region: entry.region,
       hook: entry.hook,
       image: heroPath(entry.slug),
+      passport: passportRegion(state),
       state,
     }
     if (entry.slug === 'sequoia-kings-canyon') {
@@ -98,17 +101,16 @@ export function parkMap(): MapRegion[] {
       const r = Math.sqrt(1.35122 - 1.205674 * Math.sin(y * rad))
       return [r * Math.sin(a), r * Math.cos(a)]
     }
-    const shapes = states
-      .filter((s) => includes(Number(s.id)))
-      .map(({ geometry }) => {
-        const rings =
-          geometry.type === 'Polygon'
-            ? geometry.coordinates
-            : geometry.type === 'MultiPolygon'
-              ? geometry.coordinates.flat()
-              : []
-        return rings.map((ring) => ring.map(project))
-      })
+    const shown = states.filter((s) => includes(Number(s.id)))
+    const shapes = shown.map(({ geometry }) => {
+      const rings =
+        geometry.type === 'Polygon'
+          ? geometry.coordinates
+          : geometry.type === 'MultiPolygon'
+            ? geometry.coordinates.flat()
+            : []
+      return rings.map((ring) => ring.map(project))
+    })
     const points = shapes.flat(2)
     const left = Math.min(...points.map((p) => p[0]))
     const right = Math.max(...points.map((p) => p[0]))
@@ -166,6 +168,7 @@ export function parkMap(): MapRegion[] {
         slug: p.slug,
         name: p.name,
         region: p.region,
+        passport: p.passport,
         hook: p.hook,
         image: p.image,
         x,
@@ -174,6 +177,14 @@ export function parkMap(): MapRegion[] {
         originY,
       })
     }
-    return { name, width, height, paths, parks }
+    const land = passportRegions
+      .map(({ id }) => ({
+        passport: id,
+        paths: paths.filter(
+          (_, i) => passportRegion(Number(shown[i].id)) === id,
+        ),
+      }))
+      .filter((group) => group.paths.length)
+    return { name, width, height, land, parks }
   })
 }

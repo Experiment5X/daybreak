@@ -111,6 +111,50 @@ test('home maps all 65 parks and opens a selected guide', async ({ page }) => {
   await expect(page).toHaveURL(/\/parks$/)
 })
 
+test('a passport region highlights its parks and opens one on the map', async ({
+  page,
+}) => {
+  await page.goto('/')
+  await expect
+    .poll(() =>
+      page
+        .locator('.panorama img')
+        .evaluate((x: HTMLImageElement) => x.naturalWidth),
+    )
+    .toBeGreaterThan(0)
+  const filter = page
+    .getByRole('group', { name: 'Highlight a passport region' })
+    .getByRole('button', { name: 'Southeast' })
+  await filter.click()
+  await expect(filter).toHaveAttribute('aria-pressed', 'true')
+  await expect(
+    page.locator('.park-map-marker[data-faded="false"]'),
+  ).toHaveCount(8)
+  await expect(page.locator('.passport-parks li')).toHaveCount(8)
+  // A park from the list shows even when the map was zoomed in elsewhere.
+  for (let i = 0; i < 5; i++)
+    await page.getByRole('button', { name: 'Zoom in' }).press('Enter')
+  await expect(
+    page.getByRole('button', { name: 'Everglades', exact: true }),
+  ).toBeHidden()
+  await page.getByRole('button', { name: 'Show Everglades on the map' }).click()
+  const card = page.getByRole('region', { name: 'Everglades', exact: true })
+  await expect(card).toBeInViewport({ ratio: 1 })
+  await expect(
+    page.getByRole('button', { name: 'Everglades', exact: true }),
+  ).toBeInViewport()
+  await page.keyboard.press('Escape')
+  await filter.click()
+  await expect(page.locator('.passport-parks')).toHaveCount(0)
+  await expect(page.locator('[data-faded="true"]')).toHaveCount(0)
+  for (const width of [320, 390, 768, 1100, 1440]) {
+    await page.setViewportSize({ width, height: 900 })
+    expect(
+      await page.evaluate(() => document.documentElement.scrollWidth),
+    ).toBeLessThanOrEqual(width)
+  }
+})
+
 test('pressing outside the preview closes it', async ({ page }) => {
   await page.goto('/')
   const card = page.getByRole('region', { name: 'Acadia', exact: true })

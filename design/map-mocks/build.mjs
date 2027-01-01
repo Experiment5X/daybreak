@@ -19,7 +19,7 @@ const art = async (slug, width) =>
 const js = read('mocks.js').replace('__PANORAMA__', () =>
   JSON.stringify(middles),
 )
-const images = { panorama: uri(readFileSync(dir + 'panorama.webp')) }
+const images = { panorama: uri(readFileSync('public/panorama.webp')) }
 await Promise.all(
   readdirSync('public/parks').map(async (slug) => {
     if (slug.startsWith('.')) return

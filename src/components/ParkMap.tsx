@@ -3,16 +3,22 @@
 import { useEffect, useRef, useState } from 'react'
 import Image from 'next/image'
 import Icon from './Icon'
+import { passportRegions } from '../passport'
 import type { MapPark, MapRegion } from '../server/parkMap'
 
 export default function ParkMap({ regions }: { regions: MapRegion[] }) {
   const [selected, select] = useState<MapPark>()
+  const [passport, setPassport] = useState<string>()
+  // A new key returns every map to its full view.
+  const [fullView, showFullView] = useState(0)
+  const parks = regions.flatMap((region) => region.parks)
   const card = useRef<HTMLElement>(null)
 
   useEffect(() => {
     if (!selected) return
     card.current?.focus({ preventScroll: true })
     dot(selected)?.scrollIntoView({ block: 'nearest' })
+    card.current?.scrollIntoView({ block: 'nearest' })
     // A press outside the card closes it. Dragging the map, scrolling and the
     // map's own buttons leave it open.
     let start: PointerEvent | undefined
@@ -43,69 +49,132 @@ export default function ParkMap({ regions }: { regions: MapRegion[] }) {
   }
 
   return (
-    <div
-      className="park-map-canvas"
-      role="group"
-      aria-label="Map of national parks"
-      onKeyDown={(e) => {
-        if (e.key === 'Escape' && selected) close()
-      }}
-    >
-      <ParkMapViewport
-        region={regions[0]}
-        selected={selected}
-        choose={select}
-        card={
-          selected && (
-            <section
-              key={selected.id}
-              ref={card}
-              className="park-map-card"
-              aria-label={selected.name}
-              tabIndex={-1}
-            >
-              <Image
-                src={selected.image}
-                alt=""
-                width={2172}
-                height={724}
-                sizes="(max-width: 1000px) 480px, 420px"
-                loading="eager"
-              />
-              <div>
-                <h2>{selected.name}</h2>
-                <p className="park-map-place">
-                  {selected.region.replace(/ · USA$/, '')}
-                </p>
-                <p>{selected.hook}</p>
-                <a className="park-map-guide" href={'/parks/' + selected.slug}>
-                  Explore the park
-                </a>
-              </div>
+    <>
+      <div
+        className="passport-filter"
+        role="group"
+        aria-label="Highlight a passport region"
+      >
+        {passportRegions.map(({ id, name }) => {
+          const count = parks.filter((p) => p.passport === id).length
+          return (
+            count > 0 && (
               <button
+                key={id}
                 type="button"
-                className="park-map-close"
-                aria-label="Close preview"
-                onClick={close}
+                data-passport={id}
+                aria-pressed={passport === id}
+                onClick={() => setPassport(passport === id ? undefined : id)}
               >
-                <Icon name="close" />
+                <i />
+                <span>{name}</span> <b>{count}</b>
               </button>
-            </section>
+            )
           )
-        }
-      />
-      <div className="park-map-insets">
-        {regions.slice(1).map((region) => (
-          <ParkMapViewport
-            key={region.name}
-            region={region}
-            inset
-            selected={selected}
-            choose={select}
-          />
-        ))}
+        })}
       </div>
-    </div>
+      <div
+        className="park-map-canvas"
+        role="group"
+        aria-label="Map of national parks"
+        onKeyDown={(e) => {
+          if (e.key === 'Escape' && selected) close()
+        }}
+      >
+        <ParkMapViewport
+          key={fullView}
+          region={regions[0]}
+          passport={passport}
+          selected={selected}
+          choose={select}
+          card={
+            selected && (
+              <section
+                key={selected.id}
+                ref={card}
+                className="park-map-card"
+                aria-label={selected.name}
+                tabIndex={-1}
+              >
+                <Image
+                  src={selected.image}
+                  alt=""
+                  width={2172}
+                  height={724}
+                  sizes="(max-width: 1000px) 480px, 420px"
+                  loading="eager"
+                />
+                <div>
+                  <h2>{selected.name}</h2>
+                  <p className="park-map-place">
+                    {selected.region.replace(/ · USA$/, '')}
+                  </p>
+                  <p>{selected.hook}</p>
+                  <a
+                    className="park-map-guide"
+                    href={'/parks/' + selected.slug}
+                  >
+                    Explore the park
+                  </a>
+                </div>
+                <button
+                  type="button"
+                  className="park-map-close"
+                  aria-label="Close preview"
+                  onClick={close}
+                >
+                  <Icon name="close" />
+                </button>
+              </section>
+            )
+          }
+        />
+        <div className="park-map-insets">
+          {regions.slice(1).map((region) => (
+            <ParkMapViewport
+              key={region.name + fullView}
+              region={region}
+              passport={passport}
+              inset
+              selected={selected}
+              choose={select}
+            />
+          ))}
+        </div>
+      </div>
+      {passport && (
+        <section className="passport-parks" aria-labelledby="passport-name">
+          <h2 id="passport-name">
+            {passportRegions.find((r) => r.id === passport)!.name}
+          </h2>
+          <ul>
+            {parks
+              .filter((p) => p.passport === passport)
+              .map((p) => (
+                <li key={p.id}>
+                  <button
+                    type="button"
+                    aria-label={`Show ${p.name} on the map`}
+                    onClick={() => {
+                      showFullView(fullView + 1)
+                      select(p)
+                    }}
+                  >
+                    <Image
+                      src={p.image}
+                      alt=""
+                      width={2172}
+                      height={724}
+                      sizes="(max-width: 760px) 70vw, 360px"
+                    />
+                    {p.name}
+                  </button>
+                </li>
+              ))}
+          </ul>
+        </section>
+      )}
+    </>
   )
 }
 
@@ -116,12 +185,14 @@ const initialView: MapView = { x: 0, y: 0, scale: 1 }
 
 function ParkMapViewport({
   region,
+  passport,
   inset = false,
   selected,
   choose,
   card,
 }: {
   region: MapRegion
+  passport?: string
   inset?: boolean
   selected?: MapPark
   choose: (park: MapPark) => void
@@ -304,16 +375,26 @@ function ParkMapViewport({
           aria-hidden="true"
         >
           <g className="park-map-land">
-            {region.paths.map((d, i) => (
-              <path key={i} d={d} />
+            {region.land.map((group) => (
+              <g
+                key={group.passport}
+                data-passport={group.passport}
+                data-faded={!!passport && passport !== group.passport}
+              >
+                <path className="park-map-border" d={group.paths.join('')} />
+                {group.paths.map((d, i) => (
+                  <path key={i} d={d} />
+                ))}
+              </g>
             ))}
           </g>
-          <g stroke="#5d887a" strokeWidth={1.1 / view.scale}>
+          <g stroke="#4d5148" strokeWidth={1.1 / view.scale}>
             {locations
               .filter((p) => p.x !== p.originX || p.y !== p.originY)
               .map((p) => (
                 <line
                   key={p.id}
+                  data-faded={!!passport && passport !== p.passport}
                   x1={p.originX}
                   y1={p.originY}
                   x2={p.x}
@@ -330,6 +411,8 @@ function ParkMapViewport({
               key={p.id}
               id={'park-dot-' + p.id}
               className="park-map-marker"
+              data-passport={p.passport}
+              data-faded={!!passport && passport !== p.passport}
               type="button"
               aria-label={p.name}
               aria-pressed={selected?.id === p.id}

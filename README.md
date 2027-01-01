@@ -109,6 +109,7 @@ Both are optional. Put them in `.env.local`, which Git ignores, and restart the 
 | `src/plan.ts`                    | Day timings, closures and saved plans                                     |
 | `src/server/`                    | Park loading, alerts, forecasts and caching                               |
 | `src/components/`                | The page, planner and map                                                 |
+| `src/passport.ts`                | Which states belong to each passport region on the home map               |
 | `design/`                        | Early prototypes. The app still uses some of its stylesheets, so keep it. |
 
 The same data is available as JSON from `/api/parks`, `/api/parks/<slug>`, `/api/parks/<slug>/conditions` and `/api/parks/<slug>/weather`.
@@ -132,7 +133,7 @@ The same data is available as JSON from `/api/parks`, `/api/parks/<slug>`, `/api
 - **Units:** minutes for visits and opening hours (480 is 8 AM), meters for distance and climb, and Sunday = 0 for weekdays.
 - **`stay`:** start with the number of days, such as `1–2 days`, so the park list can sort by it. Anything else sorts last.
 - **`visits`:** recreation visits in 2025 from [NPS visitor statistics](https://irma.nps.gov/Stats/). Update every park together, along with the year in `src/components/Catalog.tsx` and `src/schema.ts`.
-- **`locator`:** state FIPS number, longitude, latitude. It also sets where the forecast is for.
+- **`locator`:** state FIPS number, longitude, latitude. It also sets where the forecast is for. Use a spot inside the park: the middle of a park split across islands is open water.
 - **IDs:** keep them the same once published, because saved plans refer to them.
 - **`established`:** the date it became a national park, such as `June 12, 1944`, not when it was authorized or first protected as a monument.
 - **`trips`:** each day is a list of activity IDs.
