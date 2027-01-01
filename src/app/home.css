@@ -112,3 +112,343 @@ header:has(+ .home) svg {
     font-size: 26px;
   }
 }
+
+/* The nationwide map uses geographic outlines and independent insets. */
+header:has(+ .home) > a:first-of-type {
+  display: flex;
+}
+.park-map-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 24px;
+}
+.park-map-find {
+  flex: 0 0 260px;
+}
+.park-map-find label {
+  display: block;
+  margin-bottom: 8px;
+  color: #3e655b;
+  font-size: 14px;
+  font-weight: 600;
+}
+.park-map-find select {
+  width: 100%;
+}
+.park-map-canvas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 210px;
+  gap: 12px;
+  align-items: center;
+  margin-top: 32px;
+  padding: 12px;
+  background: #e9f1ee;
+  border: 1px solid #d3e2dc;
+  border-radius: 16px;
+}
+.park-map-main {
+  position: relative;
+}
+.park-map-geography {
+  position: relative;
+  width: 100%;
+}
+.park-map-geography svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.park-map-land {
+  fill: #b8d3c6;
+  stroke: #eff6f1;
+  stroke-width: 1.3;
+  stroke-linejoin: round;
+  fill-rule: evenodd;
+}
+.park-map-marker {
+  position: absolute;
+  display: block;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #195f50;
+  box-shadow: 0 1px 3px #173d3959;
+  translate: -50% -50%;
+  cursor: pointer;
+}
+.park-map-marker:hover {
+  background: #195f50;
+}
+.park-map-marker[aria-pressed='true'] {
+  z-index: 3;
+  background: #cd542a;
+  outline: 3px solid #cd542a44;
+  outline-offset: 1px;
+  scale: 1.18;
+}
+/* A finger needs more room than the dot shows. */
+@media (pointer: coarse) {
+  .park-map-marker::after {
+    content: '';
+    position: absolute;
+    inset: -9px;
+    border-radius: 50%;
+  }
+}
+.park-map-name {
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 7px);
+  translate: 0 -50%;
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: white;
+  color: #183a30;
+  box-shadow: 0 2px 8px #15382640;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  pointer-events: none;
+  visibility: hidden;
+}
+[data-side='left'] > .park-map-name {
+  right: calc(100% + 7px);
+  left: auto;
+}
+.park-map-marker:focus-visible > .park-map-name {
+  visibility: visible;
+}
+@media (hover: hover) {
+  .park-map-marker:hover {
+    z-index: 3;
+    background: #cd542a;
+  }
+  .park-map-marker:hover > .park-map-name {
+    visibility: visible;
+  }
+}
+.park-map-marker:focus-visible {
+  z-index: 4;
+  outline: 3px solid #174f43;
+  outline-offset: 2px;
+}
+.park-map-insets {
+  display: grid;
+  gap: 8px;
+}
+.park-map-inset {
+  min-width: 0;
+  background: #f4f8f5;
+  border: 1px solid #d3e2dc;
+  border-radius: 10px;
+  padding: 8px 3px 3px;
+}
+.park-map-region {
+  display: block;
+  font-size: 11px;
+  text-align: center;
+  font-weight: 600;
+  color: #467066;
+}
+.park-map-inset .park-map-marker {
+  width: 12px;
+  height: 12px;
+  border-width: 1.5px;
+}
+.park-map-popup {
+  position: absolute;
+  z-index: 5;
+  width: min(420px, 46%);
+}
+.park-map-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  background: white;
+  box-shadow:
+    0 2px 6px #173d3926,
+    0 18px 44px #173d3940;
+}
+.park-map-card:focus {
+  outline: none;
+}
+.park-map-card:focus-visible {
+  outline: 3px solid #174f43;
+  outline-offset: 2px;
+}
+.park-map-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 1;
+  background: #12665f;
+}
+.park-map-card > div {
+  padding: 16px 20px 20px;
+}
+.park-map-card h2 {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.park-map-card p {
+  margin: 8px 0 0;
+  font-size: 15px;
+  text-wrap: pretty;
+}
+.park-map-card .park-map-place {
+  margin-top: 2px;
+  color: #3e655b;
+  font-size: 14px;
+  font-weight: 600;
+}
+.park-map-guide {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 11px 18px;
+  border-radius: 8px;
+  background: #174f43;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+.park-map-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .park-map-card {
+    animation: park-map-open 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  @keyframes park-map-open {
+    from {
+      opacity: 0.4;
+      translate: 0 10px;
+    }
+  }
+}
+@media (max-width: 1000px) {
+  .park-map-canvas {
+    grid-template-columns: 100%;
+  }
+  .park-map-insets {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+  }
+  /* The preview becomes a sheet, and the chosen dot scrolls clear of it. */
+  .park-map-popup {
+    position: fixed;
+    inset: auto 8px calc(8px + env(safe-area-inset-bottom)) !important;
+    width: auto;
+    max-width: 480px;
+    margin: auto;
+    translate: none !important;
+  }
+  .park-map-marker {
+    scroll-margin: 24px 0 400px;
+  }
+  .park-map-canvas:has(.park-map-card) {
+    margin-bottom: 240px;
+  }
+  .park-map-guide {
+    display: block;
+    text-align: center;
+  }
+  .park-map-close {
+    width: 44px;
+    height: 44px;
+  }
+}
+@media (max-width: 760px) {
+  .park-map-intro {
+    display: block;
+  }
+  .park-map-find {
+    margin-top: 20px;
+  }
+  .park-map-canvas {
+    margin-top: 16px;
+    padding: 5px;
+  }
+  .park-map-insets {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .park-map-main .park-map-marker {
+    width: 12px;
+    height: 12px;
+    border-width: 1.5px;
+  }
+}
+
+.park-map-geography {
+  overflow: clip;
+  touch-action: pan-y;
+}
+.park-map-geography[data-zoomed='true'] {
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+}
+.park-map-geography[data-zoomed='true']:active {
+  cursor: grabbing;
+}
+.park-map-geography .park-map-marker[hidden] {
+  display: none;
+}
+.park-map-land path {
+  vector-effect: non-scaling-stroke;
+}
+/* The lower left is open water and Mexico, so no park sits beneath. */
+.park-map-zoom {
+  position: absolute;
+  z-index: 4;
+  bottom: 8px;
+  left: 8px;
+  display: flex;
+  overflow: hidden;
+  border: 1px solid #bcd1c7;
+  border-radius: 9px;
+  background: white;
+  box-shadow: 0 1px 5px #193d3622;
+}
+.park-map-zoom button {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  font-size: 22px;
+  line-height: 1;
+}
+.park-map-zoom button + button {
+  border-left: 1px solid #d3e2dc;
+}
+.park-map-reset {
+  position: absolute;
+  z-index: 4;
+  right: 8px;
+  bottom: 8px;
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+.park-map-main .park-map-reset {
+  right: auto;
+  left: 98px;
+  height: 42px;
+  padding: 0 14px;
+  font-size: 14px;
+}

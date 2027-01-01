@@ -1,11 +1,13 @@
 import { test, expect } from '@playwright/test'
-test('home lists every park and fits its art', async ({ page }) => {
+test('the park catalog lists every guide and fits its art', async ({
+  page,
+}) => {
   let bytes = 0
   page.on('response', async (r) => {
     if (r.url().includes('/_next/image'))
       bytes += (await r.body().catch(() => Buffer.alloc(0))).length
   })
-  await page.goto('/')
+  await page.goto('/parks')
   await expect(page.getByRole('link', { name: 'Daybreak home' })).toBeVisible()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(
     'Plan a national park trip',
@@ -31,12 +33,12 @@ test('home lists every park and fits its art', async ({ page }) => {
 test('a park opens from its picture and from the keyboard', async ({
   page,
 }) => {
-  await page.goto('/')
+  await page.goto('/parks')
   const link = page.getByRole('link', { name: 'Pinnacles', exact: true })
   await link.focus()
   await page.keyboard.press('Enter')
   await expect(page).toHaveURL(/\/parks\/pinnacles$/)
-  await page.goto('/')
+  await page.goto('/parks')
   const art = page
     .locator('.catalog > li', { hasText: 'Guadalupe Mountains' })
     .locator('.art')
@@ -44,4 +46,127 @@ test('a park opens from its picture and from the keyboard', async ({
   const box = (await art.boundingBox())!
   await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
   await expect(page).toHaveURL(/\/parks\/guadalupe-mountains$/)
+})
+
+test('home maps all 65 parks and opens a selected guide', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.locator('.park-map-marker')).toHaveCount(65)
+  await expect(
+    page.getByRole('button', { name: 'Kings Canyon', exact: true }),
+  ).toBeAttached()
+  await expect(
+    page.getByRole('button', { name: 'American Samoa', exact: true }),
+  ).toBeAttached()
+  const marker = page.getByRole('button', { name: 'Yellowstone', exact: true })
+  const card = page.getByRole('region', { name: 'Yellowstone', exact: true })
+  await marker.focus()
+  await expect(card).toHaveCount(0)
+  await marker.press('Enter')
+  await expect(marker).toHaveAttribute('aria-pressed', 'true')
+  await expect(card).toBeFocused()
+  await page.keyboard.press('Tab')
+  await expect(
+    card.getByRole('link', { name: 'Explore the park' }),
+  ).toBeFocused()
+  await page.keyboard.press('Escape')
+  await expect(card).toHaveCount(0)
+  await expect(marker).toBeFocused()
+  await page.getByLabel('Find a park').selectOption('crater-lake')
+  await expect(
+    page.getByRole('heading', { name: 'Crater Lake', exact: true }),
+  ).toBeVisible()
+  await page.getByRole('link', { name: 'Explore the park' }).click()
+  await expect(page).toHaveURL(/\/parks\/crater-lake$/)
+  await page.goto('/')
+  await page.getByRole('link', { name: 'All parks', exact: true }).click()
+  await expect(page).toHaveURL(/\/parks$/)
+})
+
+test('a tap on crowded dots zooms in before choosing', async ({
+  page,
+  isMobile,
+}) => {
+  test.skip(!isMobile, 'Touch test')
+  await page.goto('/')
+  const map = page.locator('.park-map-main .park-map-geography')
+  await page.getByRole('button', { name: 'Acadia', exact: true }).tap()
+  await expect(page.getByRole('region', { name: 'Acadia' })).toBeInViewport({
+    ratio: 1,
+  })
+  await page.getByRole('button', { name: 'Close preview' }).tap()
+  const zion = page.getByRole('button', { name: 'Zion', exact: true })
+  await zion.tap()
+  await expect(map).toHaveAttribute('data-zoomed', 'true')
+  const card = page.getByRole('region', { name: 'Zion', exact: true })
+  await expect(card).toHaveCount(0)
+  await zion.tap()
+  await expect(card).toBeInViewport({ ratio: 1 })
+  // The chosen dot stays clear of the sheet.
+  const dot = (await zion.boundingBox())!
+  expect(dot.y).toBeGreaterThan(0)
+  expect(dot.y + dot.height).toBeLessThan((await card.boundingBox())!.y)
+  // A park outside the zoomed view comes into it when chosen from the list.
+  await page.getByLabel('Find a park').selectOption('everglades')
+  await expect(
+    page.getByRole('button', { name: 'Everglades', exact: true }),
+  ).toBeVisible()
+})
+
+test('trackpad pinching zooms the home map around the pointer', async ({
+  page,
+  isMobile,
+}) => {
+  test.skip(isMobile, 'Trackpad gesture test')
+  await page.goto('/')
+  const map = page.locator('.park-map-main .park-map-geography')
+  const svg = map.locator('svg')
+  const initial = await svg.getAttribute('viewBox')
+  const box = (await map.boundingBox())!
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2)
+  await page.mouse.wheel(0, 60)
+  await expect(svg).toHaveAttribute('viewBox', initial!)
+  await map.scrollIntoViewIfNeeded()
+  const center = (await map.boundingBox())!
+  await page.mouse.move(
+    center.x + center.width / 2,
+    center.y + center.height / 2,
+  )
+  await page.keyboard.down('Control')
+  await page.mouse.wheel(0, -50)
+  await page.keyboard.up('Control')
+  await expect(map).toHaveAttribute('data-zoomed', 'true')
+  await expect(svg).not.toHaveAttribute('viewBox', initial!)
+  const zoomed = await svg.getAttribute('viewBox')
+  await page.mouse.move(
+    center.x + center.width / 2,
+    center.y + center.height / 2,
+  )
+  await page.mouse.down()
+  await page.mouse.move(
+    center.x + center.width / 2 + 65,
+    center.y + center.height / 2 + 35,
+    { steps: 5 },
+  )
+  await page.mouse.up()
+  await expect(svg).not.toHaveAttribute('viewBox', zoomed!)
+  await page
+    .getByRole('button', { name: 'Reset Contiguous United States map' })
+    .click()
+  await expect(svg).toHaveAttribute('viewBox', initial!)
+  await map.evaluate((element) => {
+    const start = new MouseEvent('gesturestart', {
+      bubbles: true,
+      cancelable: true,
+    })
+    element.dispatchEvent(start)
+    const change = new MouseEvent('gesturechange', {
+      bubbles: true,
+      cancelable: true,
+      clientX: element.getBoundingClientRect().left + element.clientWidth / 2,
+      clientY: element.getBoundingClientRect().top + element.clientHeight / 2,
+    })
+    Object.defineProperty(change, 'scale', { value: 2 })
+    element.dispatchEvent(change)
+  })
+  await expect(map).toHaveAttribute('data-zoomed', 'true')
 })
