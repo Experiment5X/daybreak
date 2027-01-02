@@ -1,10 +1,10 @@
 import { iconPath } from '../iconPath'
 import Icon from './Icon'
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef, useCallback } from 'react'
 import type { Park } from '../schema'
-import type { Controller } from './terrain'
+import { useTerrain } from './useTerrain'
 export default function Explorer({
-  park: p,
+  park,
   focus,
   route,
 }: {
@@ -12,20 +12,18 @@ export default function Explorer({
   focus?: { id: string; lot: string | null }
   route: string[]
 }) {
-  const [parking, toggle] = useState(false)
-  const [active, set] = useState('')
-  const [expanded, expand] = useState(false)
-  const [list, showList] = useState(false)
+  const [parking, setParking] = useState(false)
+  const [active, setActive] = useState('')
+  const [expanded, setExpanded] = useState(false)
+  const [list, setList] = useState(false)
   const dialog = useRef<HTMLDialogElement>(null)
   const fullscreen = useRef<HTMLButtonElement>(null)
   const scrollToMap = useRef(false)
-  const [controller, ready] = useState<Controller>()
-  const [error, fail] = useState(false)
   const frame = useRef<HTMLDivElement>(null)
   const shown = useRef<typeof focus>(undefined)
   const lot = focus?.id === active ? focus.lot : null
   const rows = parking
-    ? p.parking.map((lot, i) => ({
+    ? park.parking.map((lot, i) => ({
         ...lot,
         id: 'lot' + i,
         icon: '',
@@ -35,53 +33,26 @@ export default function Explorer({
             : lot.capacity + ' total spaces') +
           (lot.accessible ? ' · ' + lot.accessible + ' accessible' : ''),
       }))
-    : p.places
-  useEffect(() => {
-    const node = frame.current!
-    let instance: Controller | undefined,
-      stop = false
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) return
-        observer.disconnect()
-        import('./terrain')
-          .then(({ init }) => {
-            if (stop) return
-            instance = init(
-              node,
-              p,
-              (id) => {
-                toggle(/^lot\d+$/.test(id))
-                set(id)
-                // On phones the map and list are alternate views.
-                if (
-                  !dialog.current?.matches(':modal') &&
-                  matchMedia('(min-width: 851px)').matches
-                )
-                  document
-                    .getElementById('row-' + id)
-                    ?.scrollIntoView({ block: 'nearest' })
-              },
-              () => fail(true),
-            )
-            ready(instance)
-          })
-          .catch(() => fail(true))
-      },
-      { rootMargin: '350px' },
-    )
-    observer.observe(node)
-    return () => {
-      stop = true
-      observer.disconnect()
-      instance?.destroy()
+    : park.places
+  const activeRow = rows.find((row) => row.id === active)
+  const selectMapPin = useCallback((id: string) => {
+    setParking(/^lot\d+$/.test(id))
+    setActive(id)
+
+    // On phones the map and list are alternate views.
+    const canScrollList =
+      !dialog.current?.matches(':modal') &&
+      matchMedia('(min-width: 851px)').matches
+    if (canScrollList) {
+      document.getElementById('row-' + id)?.scrollIntoView({ block: 'nearest' })
     }
-  }, [p])
+  }, [])
+  const { controller, error } = useTerrain(frame, park, selectMapPin)
   useEffect(() => {
     if (focus) {
-      toggle(false)
-      set(focus.id)
-      showList(false)
+      setParking(false)
+      setActive(focus.id)
+      setList(false)
     }
   }, [focus])
   // Wait for the map view to be visible before scrolling to a trip stop.
@@ -117,7 +88,7 @@ export default function Explorer({
 
   function openMap() {
     if (list) {
-      showList(false)
+      setList(false)
       scrollToMap.current = true
     } else {
       frame.current?.scrollIntoView({ block: 'nearest' })
@@ -129,12 +100,12 @@ export default function Explorer({
     if (expanded) {
       node.close()
       node.setAttribute('open', '')
-      expand(false)
+      setExpanded(false)
       fullscreen.current?.focus({ preventScroll: true })
     } else {
       node.removeAttribute('open')
       node.showModal()
-      expand(true)
+      setExpanded(true)
       fullscreen.current?.focus({ preventScroll: true })
     }
   }
@@ -145,14 +116,14 @@ export default function Explorer({
           {parking ? 'Parking' : 'Landmarks'} ({rows.length})
         </h2>
         <div className="tools">
-          {p.parking
+          {park.parking
             .filter((l) => l.center)
             .map((lot) => (
               <button
                 key={lot.name}
                 onClick={() => {
-                  toggle(true)
-                  set('lot' + p.parking.indexOf(lot))
+                  setParking(true)
+                  setActive('lot' + park.parking.indexOf(lot))
                   openMap()
                 }}
               >
@@ -162,8 +133,8 @@ export default function Explorer({
             ))}
           <button
             onClick={() => {
-              toggle(!parking)
-              set('')
+              setParking(!parking)
+              setActive('')
             }}
           >
             {parking ? 'Show landmarks' : 'Parking lots'}
@@ -171,10 +142,10 @@ export default function Explorer({
         </div>
       </div>
       <div className="map-view-switch" role="group" aria-label="Landmark view">
-        <button aria-pressed={!list} onClick={() => showList(false)}>
+        <button aria-pressed={!list} onClick={() => setList(false)}>
           Map
         </button>
-        <button aria-pressed={list} onClick={() => showList(true)}>
+        <button aria-pressed={list} onClick={() => setList(true)}>
           List
         </button>
       </div>
@@ -198,8 +169,8 @@ export default function Explorer({
       {parking && (
         <p>
           Lot capacity only. Live availability unknown.{' '}
-          <a href={p.parkingSource}>NPS parking ↗</a> · Reviewed{' '}
-          {p.parkingChecked}
+          <a href={park.parkingSource}>NPS parking ↗</a> · Reviewed{' '}
+          {park.parkingChecked}
         </p>
       )}
       <div className="explore" data-view={list ? 'list' : 'map'}>
@@ -210,14 +181,14 @@ export default function Explorer({
               key={x.id}
               aria-pressed={active === x.id}
               onClick={() => {
-                set(x.id)
+                setActive(x.id)
                 openMap()
               }}
             >
               {'center' in x && x.center ? (
                 <img src="/visitor-center.svg" width="48" alt="" />
               ) : x.icon ? (
-                <img alt="" width="80" src={iconPath(p.slug, x.icon)} />
+                <img alt="" width="80" src={iconPath(park.slug, x.icon)} />
               ) : (
                 <strong>P</strong>
               )}
@@ -272,7 +243,7 @@ export default function Explorer({
             <button
               id="reset"
               onClick={() => {
-                set('')
+                setActive('')
                 controller?.reset()
               }}
             >
@@ -289,8 +260,7 @@ export default function Explorer({
             </button>
             {active && (
               <div className="caption" role="status">
-                {rows.find((x) => x.id === active)?.name} ·{' '}
-                {rows.find((x) => x.id === active)?.note}
+                {activeRow?.name} · {activeRow?.note}
                 {lot && ' · Park at ' + lot}
               </div>
             )}

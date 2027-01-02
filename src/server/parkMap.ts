@@ -1,15 +1,14 @@
-import { readFileSync } from 'node:fs'
-import { feature } from 'topojson-client'
-import type { GeometryCollection, Topology } from 'topojson-specification'
+import {
+  fitProjection,
+  inContiguousUS,
+  polygonRings,
+  projection,
+  ringPath,
+  states,
+} from '../geography.ts'
 import { passportRegion, passportRegions } from '../passport.ts'
 import { catalog, heroPath, park } from './parks.ts'
 
-const atlas: Topology<{ states: GeometryCollection }> = JSON.parse(
-  readFileSync('node_modules/us-atlas/states-10m.json', 'utf8'),
-)
-const states = feature(atlas, atlas.objects.states).features
-
-type Point = [number, number]
 export type MapPark = {
   id: string
   slug: string
@@ -107,23 +106,11 @@ export function parkMap(): MapRegion[] {
     ({ name, state, width, height, lon, lat, margin = 32 }) => {
       const mainland = state === 0
       const includes = (id: number) =>
-        mainland ? id <= 56 && id !== 2 && id !== 15 : id === state
-      const rad = Math.PI / 180
-      const project = ([x, y]: number[]): Point => {
-        if (!mainland)
-          return [(((x - lon + 540) % 360) - 180) * Math.cos(lat * rad), -y]
-        const a = 0.602837 * (x + 96) * rad
-        const r = Math.sqrt(1.35122 - 1.205674 * Math.sin(y * rad))
-        return [r * Math.sin(a), r * Math.cos(a)]
-      }
+        mainland ? inContiguousUS(id) : id === state
+      const project = projection(mainland, lon, lat)
       const shown = states.filter((s) => includes(Number(s.id)))
       const shapes = shown.map(({ geometry }) => {
-        const rings =
-          geometry.type === 'Polygon'
-            ? geometry.coordinates
-            : geometry.type === 'MultiPolygon'
-              ? geometry.coordinates.flat()
-              : []
+        const rings = polygonRings(geometry)
         // American Samoa's small eastern islands are 60 miles out, which would
         // leave its inset mostly ocean, so it shows the main island alone.
         return rings
@@ -131,39 +118,14 @@ export function parkMap(): MapRegion[] {
           .map((ring) => (state === 60 ? soften(soften(ring)) : ring))
           .map((ring) => ring.map(project))
       })
-      const points = shapes.flat(2)
-      const left = Math.min(...points.map((p) => p[0]))
-      const right = Math.max(...points.map((p) => p[0]))
-      const top = Math.min(...points.map((p) => p[1]))
-      const bottom = Math.max(...points.map((p) => p[1]))
-      const scale = Math.min(
-        (width - margin) / (right - left),
-        (height - 32) / (bottom - top),
-      )
-      const xy = ([x, y]: Point): Point => [
-        Math.round(width / 2 + (x - (left + right) / 2) * scale),
-        Math.round(height / 2 + (y - (top + bottom) / 2) * scale),
-      ]
+      const toPixel = fitProjection(shapes.flat(2), width, height, margin, 32)
       const paths = shapes.map((rings) =>
-        rings
-          .map((ring) => {
-            const kept: Point[] = []
-            for (const point of ring.map(xy)) {
-              const last = kept.at(-1)
-              if (
-                !last ||
-                Math.hypot(point[0] - last[0], point[1] - last[1]) >= 1
-              )
-                kept.push(point)
-            }
-            return kept.length > 2 ? 'M' + kept.join(' ') + 'Z' : ''
-          })
-          .join(''),
+        rings.map((ring) => ringPath(ring, toPixel, 1)).join(''),
       )
       const parks: MapPark[] = []
       const spacing = 14
       for (const p of markers.filter((p) => includes(p.state))) {
-        const [originX, originY] = xy(project([p.lng, p.lat]))
+        const [originX, originY] = toPixel(project([p.lng, p.lat]))
         let x = originX,
           y = originY
         // Spiral outward to the nearest free spot so a dot stays by its park.

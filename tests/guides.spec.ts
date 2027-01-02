@@ -499,8 +499,20 @@ for (const slug of [
       .toBeGreaterThan(0)
     await page.getByLabel('Max difficulty').press('End')
     await page.getByLabel('Length of stay').selectOption({ label: '2 days' })
-    await page.locator('.options button').first().click()
-    await expect(page.locator('.day')).toHaveCount(2)
-    await expect(page.locator('.stop')).toHaveCount(2)
+    const option = page.locator('.options button').first()
+    const title = await option.locator('b').innerText()
+    const trip = park.trips.find(
+      (trip) => trip.title === title && trip.days.length === 2,
+    )
+    if (!trip) throw new Error(`Unknown two-day trip: ${title}`)
+
+    await option.click()
+    const days = page.locator('.day')
+    await expect(days).toHaveCount(trip.days.length)
+    for (const [index, activities] of trip.days.entries()) {
+      await expect(days.nth(index).locator('.stop')).toHaveCount(
+        activities.length,
+      )
+    }
   })
 }

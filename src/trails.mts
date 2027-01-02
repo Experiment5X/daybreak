@@ -52,33 +52,44 @@ export function join(lines: Point[][]) {
 
 // Drop points that move the line by less than about 3 meters.
 export function simplify(line: Point[], limit = 0.00003): Point[] {
-  const [a, b] = [line[0], line.at(-1)!]
-  const [dx, dy] = [b[0] - a[0], b[1] - a[1]]
-  const length = dx * dx + dy * dy
-  let far = 0,
-    most = limit
-  for (const [i, p] of line.entries()) {
-    const t = length
-      ? Math.max(
-          0,
-          Math.min(1, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / length),
-        )
+  const start = line[0]
+  const end = line.at(-1)!
+  const dx = end[0] - start[0]
+  const dy = end[1] - start[1]
+  const lengthSquared = dx * dx + dy * dy
+  let furthestIndex = 0
+  let furthestDistance = limit
+
+  // Find the point furthest from the straight line between the endpoints.
+  for (const [index, point] of line.entries()) {
+    const offsetX = point[0] - start[0]
+    const offsetY = point[1] - start[1]
+    const fraction = lengthSquared
+      ? Math.max(0, Math.min(1, (offsetX * dx + offsetY * dy) / lengthSquared))
       : 0
-    const off = Math.hypot(p[0] - a[0] - t * dx, p[1] - a[1] - t * dy)
-    if (off > most) [far, most] = [i, off]
+    const distance = Math.hypot(
+      offsetX - fraction * dx,
+      offsetY - fraction * dy,
+    )
+    if (distance > furthestDistance) {
+      furthestIndex = index
+      furthestDistance = distance
+    }
   }
-  return far
-    ? [
-        ...simplify(line.slice(0, far + 1), limit).slice(0, -1),
-        ...simplify(line.slice(far), limit),
-      ]
-    : [a, b]
+
+  if (!furthestIndex) return [start, end]
+
+  // Keep the furthest point and simplify both sides of it (Ramer–Douglas–Peucker).
+  return [
+    ...simplify(line.slice(0, furthestIndex + 1), limit).slice(0, -1),
+    ...simplify(line.slice(furthestIndex), limit),
+  ]
 }
 
 if (import.meta.main) {
   const slug = process.argv[2]
   if (!/^[a-z0-9-]+$/.test(slug || ''))
-    throw Error('Usage: npm run trails -- guadalupe-mountains')
+    throw Error('Usage: bun run trails guadalupe-mountains')
   const dir = 'public/parks/' + slug + '/'
   const rings = parkRings(dir)
   const found = await ways(

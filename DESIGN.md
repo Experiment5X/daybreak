@@ -68,7 +68,7 @@ Define a runtime schema and infer strict TypeScript types from it. Validate ever
 ## Rendering and live information
 
 - **Page** — Use Next.js and React to render the overview, trip summaries and landmark list as HTML. Keep each section in a small component. Use client code for map interactions, date selection and trip edits. Share selection by place ID.
-- **Map** — Keep the working Leaflet implementation for the first migration. Replace hardcoded park switches in the current map, boundary and locator code with park data. Keep the renderer separate so a later MapLibre trial can compare trail coverage, style control, mobile performance and tile costs before a switch.
+- **Map** — Use deck.gl for interactive park terrain, roads, trails and boundaries. Use SVG for the nationwide park overview and locator illustrations. Keep the renderer separate from park data.
 - **Conditions** — A server endpoint keyed by park code fetches official NPS alerts. Cache results per park, target a 15-minute refresh where allowed and show the last successful check with the source link. Keep credentials server-side. Never write live status into park.json.
 - **Failures** — On refresh failure, label cached information stale. With no cache, show unavailable and link to the official page. A missing alert never proves a trail is open. Suppress affected recommendations only for confirmed closures with reliable place matches. Flag saved trips and keep ambiguous alerts visible park-wide.
 - **Other sources** — Verify coverage for weather, warnings, roads, fees, permits, fire restrictions and hours. Link to official guidance where feeds are unavailable. Keep estimated total spaces separate from live availability. Display occupancy only with a fresh, reliable source.

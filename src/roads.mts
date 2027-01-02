@@ -1,4 +1,5 @@
 import { readFileSync, writeFileSync } from 'node:fs'
+import type { FeatureCollection, Polygon, MultiPolygon } from 'geojson'
 export type Point = [number, number]
 export type Way = {
   id: number
@@ -9,38 +10,65 @@ export type Way = {
 // Split each line where it crosses the boundary and keep the inside pieces.
 // Even-odd counting preserves holes and multiple polygons.
 export function clip(line: Point[], rings: Point[][]) {
-  const edges = rings.flatMap((r) => r.slice(1).map((b, i) => [r[i], b]))
-  const inside = ([x, y]: Point) =>
-    edges.filter(
-      ([a, b]) =>
-        a[1] > y !== b[1] > y &&
-        x < ((b[0] - a[0]) * (y - a[1])) / (b[1] - a[1]) + a[0],
-    ).length %
-      2 ===
-    1
+  const edges = rings.flatMap((ring) =>
+    ring.slice(1).map((end, i) => [ring[i], end]),
+  )
+
+  function inside([x, y]: Point) {
+    // Count the crossings of a horizontal ray extending to the right.
+    const crossings = edges.filter(([start, end]) => {
+      const [startX, startY] = start
+      const [endX, endY] = end
+      const crossesRay = startY > y !== endY > y
+      return (
+        crossesRay &&
+        x < startX + ((endX - startX) * (y - startY)) / (endY - startY)
+      )
+    })
+    return crossings.length % 2 === 1
+  }
+
   const pieces: Point[][] = []
   let piece: Point[] = []
   for (const [i, end] of line.slice(1).entries()) {
     const start = line[i]
-    const [dx, dy] = [end[0] - start[0], end[1] - start[1]]
-    const at = (t: number): Point => [start[0] + dx * t, start[1] + dy * t]
+    const dx = end[0] - start[0]
+    const dy = end[1] - start[1]
+    const pointAt = (fraction: number): Point => [
+      start[0] + dx * fraction,
+      start[1] + dy * fraction,
+    ]
+
+    // Find every boundary crossing along the line segment (fractions 0–1).
     const cuts = [0, 1]
-    for (const [a, b] of edges) {
-      const [ex, ey] = [b[0] - a[0], b[1] - a[1]]
-      const cross = dx * ey - dy * ex
+    for (const [edgeStart, edgeEnd] of edges) {
+      const edgeDx = edgeEnd[0] - edgeStart[0]
+      const edgeDy = edgeEnd[1] - edgeStart[1]
+      const cross = dx * edgeDy - dy * edgeDx
       if (!cross) continue
-      const [ox, oy] = [a[0] - start[0], a[1] - start[1]]
-      const t = (ox * ey - oy * ex) / cross
-      const u = (ox * dy - oy * dx) / cross
-      if (t > 0 && t < 1 && u >= 0 && u <= 1) cuts.push(t)
+
+      const offsetX = edgeStart[0] - start[0]
+      const offsetY = edgeStart[1] - start[1]
+      const lineFraction = (offsetX * edgeDy - offsetY * edgeDx) / cross
+      const edgeFraction = (offsetX * dy - offsetY * dx) / cross
+      if (
+        lineFraction > 0 &&
+        lineFraction < 1 &&
+        edgeFraction >= 0 &&
+        edgeFraction <= 1
+      ) {
+        cuts.push(lineFraction)
+      }
     }
     cuts.sort((a, b) => a - b)
+
+    // If a segment's midpoint is inside, that entire piece is inside.
     for (const [j, to] of cuts.slice(1).entries()) {
       const from = cuts[j]
       if (from === to) continue
-      if (inside(at((from + to) / 2))) {
-        if (!piece.length) piece.push(at(from))
-        piece.push(at(to))
+      if (inside(pointAt((from + to) / 2))) {
+        if (!piece.length) piece.push(pointAt(from))
+        piece.push(pointAt(to))
       } else if (piece.length) {
         pieces.push(piece)
         piece = []
@@ -83,12 +111,16 @@ export const unpaved = (t: Way['tags']) =>
   )
 
 export function parkRings(dir: string): Point[][] {
-  const boundary = JSON.parse(readFileSync(dir + 'boundary.geojson', 'utf8'))
-  return boundary.features.flatMap(
-    (f: { geometry: { type: string; coordinates: never[] } }) =>
-      f.geometry.type === 'Polygon'
-        ? f.geometry.coordinates
-        : f.geometry.coordinates.flat(),
+  const boundary: FeatureCollection<Polygon | MultiPolygon> = JSON.parse(
+    readFileSync(dir + 'boundary.geojson', 'utf8'),
+  )
+  const rings = boundary.features.flatMap(({ geometry }) =>
+    geometry.type === 'Polygon'
+      ? geometry.coordinates
+      : geometry.coordinates.flat(),
+  )
+  return rings.map((ring) =>
+    ring.map(([longitude, latitude]) => [longitude, latitude]),
   )
 }
 
@@ -121,7 +153,7 @@ export async function ways(rings: Point[][], filter: string) {
 if (import.meta.main) {
   const slug = process.argv[2]
   if (!/^[a-z0-9-]+$/.test(slug || ''))
-    throw Error('Usage: npm run roads -- guadalupe-mountains')
+    throw Error('Usage: bun run roads guadalupe-mountains')
   const dir = 'public/parks/' + slug + '/'
   const rings = parkRings(dir)
   const elements = await ways(rings, '[highway]')
