@@ -21,11 +21,6 @@ export default function ParkCatalog() {
           parks={catalog().map((p) => ({ ...p, image: heroPath(p.slug) }))}
         />
       </main>
-      <footer>
-        Daybreak is independent and not affiliated with the National Park
-        Service. Alerts come from the National Park Service and forecasts from
-        the National Weather Service.
-      </footer>
     </>
   )
 }

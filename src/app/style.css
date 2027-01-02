@@ -57,6 +57,10 @@ button:disabled {
 .bar {
   justify-content: space-between;
 }
+/* Give the final section enough room to scroll to its heading. */
+#stay {
+  min-height: 100dvh;
+}
 #stay > div {
   margin: 0;
 }
@@ -470,5 +474,8 @@ dialog.frame.expanded {
   #stay,
   #terrain {
     scroll-margin-top: 56px;
+  }
+  #stay {
+    min-height: calc(100dvh - 56px);
   }
 }

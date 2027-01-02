@@ -12,7 +12,14 @@ export const metadata = {
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {children}
+        <footer>
+          Daybreak is independent and not affiliated with the National Park
+          Service. Alerts come from the National Park Service and forecasts from
+          the National Weather Service.
+        </footer>
+      </body>
     </html>
   )
 }
