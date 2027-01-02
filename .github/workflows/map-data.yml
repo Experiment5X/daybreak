@@ -14,23 +14,25 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
-          cache: npm
-      - run: npm ci
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.2
+      - run: bun install --frozen-lockfile
       # OpenStreetMap's server is shared, so go slowly and retry once.
       - name: Fetch roads and trails
         run: |
           for dir in content/parks/*/; do
             slug=$(basename "$dir")
             for kind in roads trails; do
-              npm run -s $kind -- "$slug" ||
-                { sleep 60; npm run -s $kind -- "$slug"; } ||
+              bun run --silent $kind "$slug" ||
+                { sleep 60; bun run --silent $kind "$slug"; } ||
                 echo "$kind for $slug" >> "$RUNNER_TEMP/failed"
               sleep 10
             done
           done
       # A pull request opened by an Action does not start the other checks.
-      - run: npm run validate
-      - run: npm test
+      - run: bun run validate
+      - run: bun run test
       - name: Open a pull request
         env:
           GH_TOKEN: ${{ github.token }}

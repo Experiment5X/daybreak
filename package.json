@@ -6,7 +6,7 @@
     "build": "next build --webpack",
     "lint": "eslint src",
     "locator": "node src/locator.mts",
-    "prebuild": "npm run validate",
+    "prebuild": "bun run validate",
     "test": "node --test src/*.test.mts",
     "validate": "node src/validate.mts",
     "dev": "next dev --webpack",
@@ -44,5 +44,6 @@
     "@types/topojson-client": "^3.1.5",
     "us-atlas": "^3.0.1"
   },
-  "type": "module"
+  "type": "module",
+  "packageManager": "bun@1.4.2"
 }

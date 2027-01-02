@@ -1,6 +1,6 @@
 import { mkdir, writeFile } from 'node:fs/promises'
 const code = process.argv[2]?.toLowerCase()
-if (!/^[a-z]{4}$/.test(code || '')) throw Error('Usage: npm run ingest -- gumo')
+if (!/^[a-z]{4}$/.test(code || '')) throw Error('Usage: bun run ingest gumo')
 const base =
   'https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/NPS_Land_Resources_Division_Boundary_and_Tract_Data_Service/FeatureServer/2/query'
 const query = new URLSearchParams({

@@ -4,7 +4,7 @@ import { park } from './server/parks.ts'
 import { icon, type Drawings } from './shapes.mts'
 const slug = process.argv[2]
 if (!/^[a-z][a-z0-9-]*$/.test(slug ?? ''))
-  throw Error('Usage: npm run icons -- yosemite')
+  throw Error('Usage: bun run icons yosemite')
 const { default: drawings }: { default: Drawings } = await import(
   `../content/parks/${slug}/icons.mts`
 )

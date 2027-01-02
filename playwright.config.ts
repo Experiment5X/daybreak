@@ -13,7 +13,7 @@ export default defineConfig({
     },
   },
   webServer: {
-    command: 'npm start -- --hostname 127.0.0.1 --port 3160',
+    command: 'bun run start --hostname 127.0.0.1 --port 3160',
     url: 'http://127.0.0.1:3160',
   },
   projects: [

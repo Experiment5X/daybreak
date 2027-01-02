@@ -90,11 +90,11 @@ Daybreak is an independent project. Official park information is available from 
 
 ## Getting started
 
-Requires **Node.js 24** (see [`.nvmrc`](.nvmrc)) and npm.
+Requires **Node.js 24** (see [`.nvmrc`](.nvmrc)) and **Bun 1.4.2**.
 
 ```sh
-npm ci
-npm run dev
+bun install --frozen-lockfile
+bun run dev
 ```
 
 Open [localhost:3000](http://localhost:3000).
@@ -102,8 +102,8 @@ Open [localhost:3000](http://localhost:3000).
 To run a production build locally:
 
 ```sh
-npm run build
-npm start
+bun run build
+bun run start
 ```
 
 ### Environment variables
@@ -152,12 +152,12 @@ Live feeds include `status` (`fresh`, `stale` or `unavailable`), `checkedAt` and
 ## Development and checks
 
 ```sh
-npm run lint
-npm run typecheck
-npm test
-npm run build
-npx playwright install chromium
-npm run test:browser
+bun run lint
+bun run typecheck
+bun run test
+bun run build
+bunx playwright install chromium
+bun run test:browser
 ```
 
 The build validates the guides and regenerates locator artwork. Playwright tests use the production build on port 3160, exercise desktop and mobile browsers, and mock the alert and forecast services. GitHub Actions runs these checks on every push and pull request. The repository's pre-commit hook runs lint, type checking and unit tests.
@@ -171,9 +171,9 @@ The build validates the guides and regenerates locator artwork. Playwright tests
    ```
 
 2. **Write the guide.** Copy [the Guadalupe Mountains guide](content/parks/guadalupe-mountains/park.json) to `content/parks/<slug>/park.json` and replace its contents. Use `notices` (a yellow box) only for surprises that affect nearly every visitor, such as timed entry. See the notes below.
-3. **Add the pictures and boundary** to `public/parks/<slug>/`: `hero.webp` (2172 × 724) and `boundary.geojson` from the draft's `boundary`. Draw the landmark icons in `content/parks/<slug>/icons.mts` with the shapes in `src/shapes.mts`, then run `npm run icons -- <slug>` to write the SVGs and a preview in `drafts/`.
-4. **Add the roads.** `npm run roads -- <slug>` writes `roads.geojson` from OpenStreetMap, clipped to the boundary. Check the result on the map. Then `npm run trails -- <slug>` does the same for named trails.
-5. **Validate.** `npm run validate` checks every guide and draws `locator.svg`. Restart the app to see the new park.
+3. **Add the pictures and boundary** to `public/parks/<slug>/`: `hero.webp` (2172 × 724) and `boundary.geojson` from the draft's `boundary`. Draw the landmark icons in `content/parks/<slug>/icons.mts` with the shapes in `src/shapes.mts`, then run `bun run icons <slug>` to write the SVGs and a preview in `drafts/`.
+4. **Add the roads.** `bun run roads <slug>` writes `roads.geojson` from OpenStreetMap, clipped to the boundary. Check the result on the map. Then `bun run trails <slug>` does the same for named trails.
+5. **Validate.** `bun run validate` checks every guide and draws `locator.svg`. Restart the app to see the new park.
 6. **Update the tests.** Add the park to `tests/guides.spec.ts` and `src/plan.test.mts`, and raise the park count in `tests/home.spec.ts`.
 
 ### Guide data conventions
