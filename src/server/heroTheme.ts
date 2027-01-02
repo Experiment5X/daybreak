@@ -1,5 +1,18 @@
 import sharp from 'sharp'
 
+const TOP_FRACTION = 0.1
+const MAX_CHANNEL = 255
+// The WCAG relative luminance formula.
+const LINEAR_LIMIT = 0.04045
+const LINEAR_DIVISOR = 12.92
+const GAMMA_OFFSET = 0.055
+const GAMMA = 2.4
+const RED_WEIGHT = 0.2126
+const GREEN_WEIGHT = 0.7152
+const BLUE_WEIGHT = 0.0722
+// Above this, black text has more contrast than white.
+const LIGHT_LUMINANCE = 0.179
+
 // Park pages are prerendered, so the navigation colors are available in the
 // initial HTML and automatically follow changes to the illustration.
 export async function heroTheme(slug: string) {
@@ -10,7 +23,7 @@ export async function heroTheme(slug: string) {
       left: 0,
       top: 0,
       width,
-      height: Math.max(1, Math.round(height * 0.1)),
+      height: Math.max(1, Math.round(height * TOP_FRACTION)),
     })
     .resize(1, 1)
     .toColourspace('srgb')
@@ -18,14 +31,15 @@ export async function heroTheme(slug: string) {
     .raw()
     .toBuffer()
   const linear = (value: number) => {
-    const channel = value / 255
-    return channel <= 0.04045
-      ? channel / 12.92
-      : ((channel + 0.055) / 1.055) ** 2.4
+    const channel = value / MAX_CHANNEL
+    return channel <= LINEAR_LIMIT
+      ? channel / LINEAR_DIVISOR
+      : ((channel + GAMMA_OFFSET) / (1 + GAMMA_OFFSET)) ** GAMMA
   }
-  const luminance = 0.2126 * linear(r) + 0.7152 * linear(g) + 0.0722 * linear(b)
+  const luminance =
+    RED_WEIGHT * linear(r) + GREEN_WEIGHT * linear(g) + BLUE_WEIGHT * linear(b)
   return {
     backgroundColor: `rgb(${r}, ${g}, ${b})`,
-    color: luminance > 0.179 ? '#000' : '#fff',
+    color: luminance > LIGHT_LUMINANCE ? '#000' : '#fff',
   }
 }

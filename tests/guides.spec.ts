@@ -186,10 +186,10 @@ test('a failed refresh keeps the last alerts', async ({ page }) => {
   )
   await page.goto('/parks/guadalupe-mountains')
   await page.getByLabel('Max difficulty').press('End')
-  await expect(page.getByText('1 park alerts')).toBeVisible()
+  await expect(page.getByText('1 park alert')).toBeVisible()
   online = false
   await page.clock.runFor(900000)
-  await expect(page.getByText('1 park alerts · Outdated')).toBeVisible()
+  await expect(page.getByText('1 park alert · Outdated')).toBeVisible()
   await expect(page.getByRole('button', { name: 'Summit day' })).toHaveCount(0)
 })
 for (const [title, message, trips] of [
@@ -260,6 +260,21 @@ test('show on map frames the stop and its parking', async ({ page }) => {
     'Park at Pine Springs Trailhead',
   )
 })
+test('choosing a parking pin scrolls the list to its row', async ({
+  page,
+  isMobile,
+}) => {
+  test.skip(isMobile, 'Phones show the map and list separately')
+  await page.route('**/api/parks/**', (route) => route.abort())
+  await page.goto('/parks/acadia')
+  await page.locator('#terrain').scrollIntoViewIfNeeded()
+  await expect(page.locator('#terrain .pin')).toHaveCount(13)
+  // The last lot starts out below the visible part of the list.
+  const lots = page.locator('#terrain .access:not([aria-label*="Zoom in"])')
+  await lots.last().press('Enter')
+  const row = page.locator('#landmarks button[aria-pressed="true"]')
+  await expect(row).toBeInViewport()
+})
 test('every stop number is visible on the map', async ({ page }) => {
   await page.route('**/api/parks/**', (route) => route.abort())
   await page.goto('/parks/guadalupe-mountains')
@@ -270,15 +285,14 @@ test('every stop number is visible on the map', async ({ page }) => {
   await expect(numbers).toHaveCount(3)
   await expect
     .poll(() =>
-      numbers.evaluateAll((els) =>
-        els.every((el) => {
+      numbers.evaluateAll((els) => {
+        for (const el of els) {
           const r = el.getBoundingClientRect()
-          return (
-            document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2) ===
-            el
-          )
-        }),
-      ),
+          const [x, y] = [r.x + r.width / 2, r.y + r.height / 2]
+          if (document.elementFromPoint(x, y) !== el) return false
+        }
+        return true
+      }),
     )
     .toBe(true)
   await expect(
@@ -380,6 +394,8 @@ test('pinching a trackpad zooms the map but scrolling moves the page', async ({
     await page.waitForTimeout(300)
     expect(await spread()).toBe(before)
   }).toPass()
+  const reset = page.getByRole('button', { name: 'Reset', exact: true })
+  await expect(reset).toBeHidden()
   const start = await spread()
   const box = (await map.boundingBox())!
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2)
@@ -391,8 +407,12 @@ test('pinching a trackpad zooms the map but scrolling moves the page', async ({
   await page.mouse.wheel(0, -25)
   await page.keyboard.up('Control')
   await expect.poll(spread).toBeGreaterThan(start * 1.3)
+  await reset.click()
+  await expect(reset).toBeHidden()
+  expect(await spread()).toBeCloseTo(start, 0)
   await page.getByRole('button', { name: 'Full screen' }).click()
-  await page.getByRole('button', { name: 'Show all' }).click()
+  // Full screen refits the map to its new size.
+  await expect.poll(spread).toBeGreaterThan(start)
   const full = await spread()
   await page.mouse.wheel(0, -100)
   await expect.poll(spread).toBeGreaterThan(full * 1.2)

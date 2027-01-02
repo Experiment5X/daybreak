@@ -4,7 +4,7 @@
   "license": "PolyForm-Noncommercial-1.0.0",
   "scripts": {
     "build": "next build --webpack",
-    "lint": "eslint src",
+    "lint": "biome lint --error-on-warnings",
     "locator": "node src/locator.mts",
     "prebuild": "bun run validate",
     "test": "node --test src/*.test.mts",
@@ -29,7 +29,6 @@
     "@types/suncalc": "^1.9.2",
     "d3-selection": "^3.0.1",
     "d3-zoom": "^3.0.1",
-    "eslint": "^9.39.5",
     "next": "^16.5.3",
     "prettier": "^3.10.3",
     "react": "^19.3.1",
@@ -37,10 +36,10 @@
     "suncalc": "^1.9.0",
     "topojson-client": "^3.1.0",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.79.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
     "@playwright/test": "^1.66.1",
     "@types/d3-selection": "^3.0.14",
     "@types/d3-zoom": "^3.0.9",

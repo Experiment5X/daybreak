@@ -1,3 +1,5 @@
+const DOT_STROKE_WIDTH = 4
+const ICON_STROKE_WIDTH = 1.8
 const paths = {
   map: 'M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16M15 5v16',
   time: 'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 7v5l3 2',
@@ -21,7 +23,7 @@ export default function Icon({ name }: { name: keyof typeof paths }) {
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
-      strokeWidth={name === 'more' ? 4 : 1.8}
+      strokeWidth={name === 'more' ? DOT_STROKE_WIDTH : ICON_STROKE_WIDTH}
       strokeLinecap="round"
       strokeLinejoin="round"
     >

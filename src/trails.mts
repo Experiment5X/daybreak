@@ -1,5 +1,15 @@
 import { writeFileSync } from 'node:fs'
-import { clip, parkRings, ways, type Point, type Way } from './roads.mts'
+import {
+  clip,
+  linePoints,
+  parkRings,
+  rounded,
+  ways,
+  type Point,
+  type Way,
+} from './roads.mts'
+
+const TRAIL_COORDINATE_PRECISION = 5
 
 // Climbers' ways to a rock face, shortcuts, and names that say nothing.
 const unhelpful =
@@ -21,9 +31,7 @@ export function trail(t: Way['tags']) {
     !closed.test(t.foot ?? t.access ?? '') &&
     t.informal !== 'yes' &&
     !/^(sidewalk|crossing)$/.test(t.footway ?? '') &&
-    (/^(path|footway|steps|bridleway)$/.test(t.highway) ||
-      (t.highway === 'track' &&
-        closed.test(t.motor_vehicle ?? t.vehicle ?? t.access ?? '')))
+    walkableHighway(t)
   )
 }
 
@@ -35,13 +43,9 @@ export function join(lines: Point[][]) {
     let line = left.pop()!
     for (let i = 0; i < left.length; i++) {
       const next = left[i]
-      const [a, b] = [line[0], line.at(-1)!].map(String)
-      const [c, d] = [next[0], next.at(-1)!].map(String)
-      if (b === c) line = [...line, ...next.slice(1)]
-      else if (b === d) line = [...line, ...next.reverse().slice(1)]
-      else if (a === d) line = [...next, ...line.slice(1)]
-      else if (a === c) line = [...next.reverse(), ...line.slice(1)]
-      else continue
+      const match = joinPair(line, next)
+      if (!match) continue
+      line = match
       left.splice(i, 1)
       i = -1
     }
@@ -101,11 +105,10 @@ if (import.meta.main) {
     (w) => label(w.tags.name),
   )
   const features = [...named].flatMap(([name, parts]) => {
-    const coordinates = join(
-      parts.map((w) => w.geometry.map((p): Point => [p.lon, p.lat])),
+    const coordinates = rounded(
+      join(parts.map(linePoints)).flatMap((l) => clip(simplify(l), rings)),
+      TRAIL_COORDINATE_PRECISION,
     )
-      .flatMap((l) => clip(simplify(l), rings))
-      .map((l) => l.map((p) => p.map((n) => +n.toFixed(5))))
     return coordinates.length
       ? [
           {
@@ -123,4 +126,22 @@ if (import.meta.main) {
     JSON.stringify({ type: 'FeatureCollection', features }) + '\n',
   )
   console.log(slug, features.length, 'named trails')
+}
+
+function walkableHighway(t: Way['tags']) {
+  return (
+    /^(path|footway|steps|bridleway)$/.test(t.highway) ||
+    (t.highway === 'track' &&
+      /^(no|private)$/.test(t.motor_vehicle ?? t.vehicle ?? t.access ?? ''))
+  )
+}
+
+function joinPair(line: Point[], next: Point[]) {
+  const [a, b] = [line[0], line.at(-1)!].map(String)
+  const [c, d] = [next[0], next.at(-1)!].map(String)
+  if (b === c) return [...line, ...next.slice(1)]
+  if (b === d) return [...line, ...next.reverse().slice(1)]
+  if (a === d) return [...next, ...line.slice(1)]
+  if (a === c) return [...next.reverse(), ...line.slice(1)]
+  return null
 }

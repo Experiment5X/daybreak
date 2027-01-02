@@ -1,14 +1,17 @@
 import { useEffect, useRef, useState } from 'react'
 import type { MapPark } from '../server/parkMap'
 
+const CLICK_MOVEMENT_THRESHOLD = 6
+
 export function useParkMapSelection() {
   const [selected, select] = useState<MapPark>()
   const card = useRef<HTMLElement>(null)
+  const marker = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
     if (!selected) return
     card.current?.focus({ preventScroll: true })
-    dot(selected)?.scrollIntoView({ block: 'nearest' })
+    marker.current?.scrollIntoView({ block: 'nearest' })
     card.current?.scrollIntoView({ block: 'nearest' })
     // A press outside the card closes it. Dragging the map, scrolling and the
     // map's own buttons leave it open.
@@ -22,7 +25,7 @@ export function useParkMapSelection() {
         if (
           start &&
           Math.hypot(e.clientX - start.clientX, e.clientY - start.clientY) <
-            6 &&
+            CLICK_MOVEMENT_THRESHOLD &&
           !(start.target as Element).closest(
             '.park-map-card, .park-map-canvas button',
           )
@@ -35,11 +38,9 @@ export function useParkMapSelection() {
   }, [selected])
 
   function close() {
-    if (selected) dot(selected)?.focus({ preventScroll: true })
+    marker.current?.focus({ preventScroll: true })
     select(undefined)
   }
 
-  return { selected, select, card, close }
+  return { selected, select, card, marker, close }
 }
-
-const dot = (p: MapPark) => document.getElementById('park-dot-' + p.id)

@@ -9,7 +9,7 @@ import ParkMapViewport from './ParkMapViewport'
 import type { MapPark, MapRegion } from '../server/parkMap'
 
 export default function ParkMap({ regions }: { regions: MapRegion[] }) {
-  const { selected, select, card, close } = useParkMapSelection()
+  const { selected, select, card, marker, close } = useParkMapSelection()
   const [passport, setPassport] = useState<string>()
   // A new key returns every map to its full view.
   const [fullView, showFullView] = useState(0)
@@ -40,6 +40,7 @@ export default function ParkMap({ regions }: { regions: MapRegion[] }) {
           region={regions[0]}
           passport={passport}
           selected={selected}
+          marker={marker}
           choose={select}
           card={
             selected && (
@@ -60,6 +61,7 @@ export default function ParkMap({ regions }: { regions: MapRegion[] }) {
               passport={passport}
               inset
               selected={selected}
+              marker={marker}
               choose={select}
             />
           ))}

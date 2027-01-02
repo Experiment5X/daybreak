@@ -3,6 +3,16 @@ import { feature } from 'topojson-client'
 import type { Geometry } from 'geojson'
 import type { GeometryCollection, Topology } from 'topojson-specification'
 
+const LAST_STATE_FIPS = 56
+const ALASKA_FIPS = 2
+const HAWAII_FIPS = 15
+const HALF_TURN = 180
+const FULL_TURN = 360
+const ALBERS_CONE_CONSTANT = 0.602837
+const ALBERS_CENTRAL_MERIDIAN = -96
+const ALBERS_RADIAL_CONSTANT = 1.35122
+const ALBERS_LATITUDE_FACTOR = 1.205674
+
 const atlas: Topology<{ states: GeometryCollection }> = JSON.parse(
   readFileSync('node_modules/us-atlas/states-10m.json', 'utf8'),
 )
@@ -11,7 +21,9 @@ export const states = feature(atlas, atlas.objects.states).features
 export type Point = [number, number]
 
 export function inContiguousUS(state: number) {
-  return state <= 56 && state !== 2 && state !== 15
+  return (
+    state <= LAST_STATE_FIPS && state !== ALASKA_FIPS && state !== HAWAII_FIPS
+  )
 }
 
 export function polygonRings(geometry: Geometry): number[][][] {
@@ -25,17 +37,23 @@ export function projection(
   centerLongitude: number,
   centerLatitude: number,
 ) {
-  const radians = Math.PI / 180
+  const radians = Math.PI / HALF_TURN
 
   // Albers equal-area conic projection for the contiguous United States.
   // The insets use a local equirectangular projection with longitude wrapping.
   return ([longitude, latitude]: number[]): Point => {
     if (!mainland) {
-      const offset = ((longitude - centerLongitude + 540) % 360) - 180
+      const offset =
+        ((longitude - centerLongitude + FULL_TURN + HALF_TURN) % FULL_TURN) -
+        HALF_TURN
       return [offset * Math.cos(centerLatitude * radians), -latitude]
     }
-    const angle = 0.602837 * (longitude + 96) * radians
-    const radius = Math.sqrt(1.35122 - 1.205674 * Math.sin(latitude * radians))
+    const angle =
+      ALBERS_CONE_CONSTANT * (longitude - ALBERS_CENTRAL_MERIDIAN) * radians
+    const radius = Math.sqrt(
+      ALBERS_RADIAL_CONSTANT -
+        ALBERS_LATITUDE_FACTOR * Math.sin(latitude * radians),
+    )
     return [radius * Math.sin(angle), radius * Math.cos(angle)]
   }
 }

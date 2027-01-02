@@ -1,7 +1,15 @@
 import Icon from './Icon'
 import Stop from './Stop'
 import type { Park } from '../schema'
-import { clock, schedule, dayInfo, closed } from '../plan'
+import {
+  clock,
+  schedule,
+  dayInfo,
+  closed,
+  DAY_START_MINUTES,
+  LONG_DAY_MINUTES,
+  MAX_STOPS_PER_DAY,
+} from '../plan'
 import type { Alerts, Forecast } from '../server/feeds'
 export type Inputs = {
   park: Park
@@ -40,30 +48,13 @@ export default function Day({
   }
   return (
     <div className="day">
-      <div className="bar day-title">
-        <h3>
-          Day {index + 1}{' '}
-          {info &&
-            ' · ' +
-              info.instant.toLocaleDateString('en-US', {
-                timeZone: p.timeZone,
-                weekday: 'short',
-                month: 'short',
-                day: 'numeric',
-              })}
-        </h3>
-        {info && (
-          <span>
-            <Icon name="sunset" /> Sunset{' '}
-            {Number.isFinite(info.sunset) ? clock(info.sunset) : 'unavailable'}
-            {forecast && ' · ' + forecast.shortForecast}
-          </span>
-        )}
-      </div>
-      {info && (end > info.sunset || 480 < info.sunrise) && (
-        <p className="warn">Part of this plan falls outside daylight hours.</p>
-      )}
-      {end > 1200 && <p className="warn">Long day. Consider removing stops.</p>}
+      <DayHeading
+        index={index}
+        park={p}
+        info={info}
+        forecast={forecast}
+        end={end}
+      />
       {stops.map((stop, i) => (
         <Stop
           key={i + stop.activity.id}
@@ -87,7 +78,7 @@ export default function Day({
         <select
           aria-label={'Add stop on day ' + (index + 1)}
           value=""
-          disabled={day.length >= 20}
+          disabled={day.length >= MAX_STOPS_PER_DAY}
           onChange={(e) => change([...day, e.target.value])}
         >
           <option value="" disabled>
@@ -108,5 +99,50 @@ export default function Day({
         </select>
       </div>
     </div>
+  )
+}
+
+function DayHeading({
+  index,
+  park: p,
+  info,
+  forecast,
+  end,
+}: {
+  index: number
+  park: Park
+  info: ReturnType<typeof dayInfo> | null
+  forecast: Inputs['weather'][number] | null | undefined
+  end: number
+}) {
+  return (
+    <>
+      <div className="bar day-title">
+        <h3>
+          Day {index + 1}{' '}
+          {info &&
+            ' · ' +
+              info.instant.toLocaleDateString('en-US', {
+                timeZone: p.timeZone,
+                weekday: 'short',
+                month: 'short',
+                day: 'numeric',
+              })}
+        </h3>
+        {info && (
+          <span>
+            <Icon name="sunset" /> Sunset{' '}
+            {Number.isFinite(info.sunset) ? clock(info.sunset) : 'unavailable'}
+            {forecast && ' · ' + forecast.shortForecast}
+          </span>
+        )}
+      </div>
+      {info && (end > info.sunset || DAY_START_MINUTES < info.sunrise) && (
+        <p className="warn">Part of this plan falls outside daylight hours.</p>
+      )}
+      {end > LONG_DAY_MINUTES && (
+        <p className="warn">Long day. Consider removing stops.</p>
+      )}
+    </>
   )
 }

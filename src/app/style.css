@@ -413,18 +413,13 @@ dialog.frame.expanded {
   top: max(14px, env(safe-area-inset-top));
   right: max(14px, env(safe-area-inset-right));
 }
-.frame.expanded .zoom {
-  top: max(14px, env(safe-area-inset-top));
-  left: max(14px, env(safe-area-inset-left));
+#terrain:not([data-moved]) ~ #reset {
+  visibility: hidden;
 }
 #map .expand {
   min-width: 44px;
   min-height: 44px;
   bottom: max(32px, calc(20px + env(safe-area-inset-bottom)));
-}
-#map .frame .zoom button {
-  width: 44px;
-  height: 44px;
 }
 @media (max-width: 850px) {
   .map-view-switch {

@@ -1,0 +1,94 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "files": {
+    "includes": [
+      "src/**/*.ts",
+      "src/**/*.tsx",
+      "src/**/*.mts",
+      "tests/**/*.ts",
+      "content/**/*.mts",
+      "*.ts",
+      "*.mjs"
+    ]
+  },
+  "formatter": {
+    "enabled": false
+  },
+  "assist": {
+    "enabled": false
+  },
+  "linter": {
+    "rules": {
+      "complexity": {
+        "noExcessiveCognitiveComplexity": {
+          "level": "error",
+          "options": {
+            "maxAllowedComplexity": 15
+          }
+        },
+        "noExcessiveLinesPerFunction": {
+          "level": "error",
+          "options": {
+            "maxLines": 75,
+            "skipBlankLines": true
+          }
+        },
+        "noExcessiveNestedCallbacks": {
+          "level": "error",
+          "options": {
+            "max": 2
+          }
+        }
+      },
+      "preset": "recommended",
+      "style": {
+        "noNestedTernary": "error",
+        "noNonNullAssertion": "off",
+        "useTemplate": "off",
+        "noMagicNumbers": "error"
+      },
+      "performance": {
+        "noImgElement": "off"
+      },
+      "suspicious": {
+        "noArrayIndexKey": "off"
+      },
+      "a11y": {
+        "useSemanticElements": "off"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "includes": [
+        "**/*.test.mts",
+        "tests/**",
+        "content/**",
+        "src/shapes.mts",
+        "src/passport.ts"
+      ],
+      "linter": {
+        "rules": {
+          "style": {
+            "noMagicNumbers": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": ["**/*.test.mts", "tests/**"],
+      "linter": {
+        "rules": {
+          "complexity": {
+            "noExcessiveNestedCallbacks": {
+              "level": "error",
+              "options": {
+                "max": 3
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -7,6 +7,8 @@ import Explorer from './Explorer'
 import Planner from './Planner'
 import Conditions from './Conditions'
 
+const FEED_REFRESH_MS = 900000
+
 function useFeed<T>(path: string) {
   const [result, set] = useState<Result<T> | null>()
   useEffect(() => {
@@ -23,7 +25,7 @@ function useFeed<T>(path: string) {
         )
     }
     check()
-    const timer = setInterval(check, 900000)
+    const timer = setInterval(check, FEED_REFRESH_MS)
     return () => {
       active = false
       clearInterval(timer)

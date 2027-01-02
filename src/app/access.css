@@ -52,31 +52,9 @@
 .access:is(:hover, :focus-visible) .map-tip {
   visibility: visible;
 }
-.zoom,
 .credit {
   position: absolute;
   z-index: 2;
-}
-.zoom {
-  top: 14px;
-  left: 14px;
-  display: grid;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 1px 6px #1233;
-}
-#map .zoom button {
-  width: 36px;
-  height: 36px;
-  padding: 0;
-  border-radius: 0;
-  font-size: 22px;
-  line-height: 1;
-}
-#map .zoom button:first-child {
-  border-bottom: 1px solid #dce4dd;
-}
-.credit {
   right: 0;
   bottom: 0;
   max-width: 100%;

@@ -1,9 +1,10 @@
+const LABEL_GAP = 3
 function overlaps(a: DOMRect, b: DOMRect) {
   return (
-    a.left < b.right + 3 &&
-    a.right + 3 > b.left &&
-    a.top < b.bottom + 3 &&
-    a.bottom + 3 > b.top
+    a.left < b.right + LABEL_GAP &&
+    a.right + LABEL_GAP > b.left &&
+    a.top < b.bottom + LABEL_GAP &&
+    a.bottom + LABEL_GAP > b.top
   )
 }
 
@@ -26,31 +27,42 @@ export function arrangeLabels(frame: HTMLElement) {
     const dot = pin.getBoundingClientRect()
     if (!overlaps(box, dot)) continue
     label.style.visibility = 'hidden'
-    for (const side of new Set([
-      pin.dataset.side,
-      'above',
-      'below',
-      'right',
-      'left',
-    ])) {
-      label.className = side!
-      const r = label.getBoundingClientRect()
-      if (
-        r.left < box.left ||
-        r.top < box.top ||
-        r.right > box.right ||
-        r.bottom > box.bottom
-      )
-        continue
-      if (occupied.some((other) => overlaps(r, other))) continue
-      if (
-        !pin.matches('.chosen') &&
-        dots.some((other) => !overlaps(dot, other) && overlaps(r, other))
-      )
-        continue
-      label.style.visibility = 'visible'
-      occupied.push(r)
-      break
-    }
+    positionLabel(pin, label, dot, box, occupied, dots)
+  }
+}
+
+function positionLabel(
+  pin: HTMLElement,
+  label: HTMLSpanElement,
+  dot: DOMRect,
+  box: DOMRect,
+  occupied: DOMRect[],
+  dots: DOMRect[],
+) {
+  for (const side of new Set([
+    pin.dataset.side,
+    'above',
+    'below',
+    'right',
+    'left',
+  ])) {
+    label.className = side!
+    const r = label.getBoundingClientRect()
+    if (
+      r.left < box.left ||
+      r.top < box.top ||
+      r.right > box.right ||
+      r.bottom > box.bottom
+    )
+      continue
+    if (occupied.some((other) => overlaps(r, other))) continue
+    if (
+      !pin.matches('.chosen') &&
+      dots.some((other) => !overlaps(dot, other) && overlaps(r, other))
+    )
+      continue
+    label.style.visibility = 'visible'
+    occupied.push(r)
+    break
   }
 }

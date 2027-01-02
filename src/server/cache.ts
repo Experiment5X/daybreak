@@ -1,3 +1,4 @@
+const RETRY_DELAY_MS = 300000
 export type Result<T> = {
   status: 'fresh' | 'stale' | 'unavailable'
   checkedAt: number | null
@@ -10,7 +11,7 @@ type Loaded<T> = (
 // `share` can wrap the load in a cache that other servers also read.
 export function cached<T>(
   load: (id: string) => Promise<T>,
-  ttl = 900000,
+  ttl: number,
   share = (fetchOnce: Loaded<T>) => fetchOnce,
 ) {
   const fetchOnce = share(async (id) => ({
@@ -31,7 +32,7 @@ export function cached<T>(
         return { status: 'fresh' as const, data, checkedAt }
       })
       .catch(() => {
-        retry.set(id, Date.now() + 300000)
+        retry.set(id, Date.now() + RETRY_DELAY_MS)
         return last?.data != null
           ? { ...last, status: 'stale' as const }
           : { status: 'unavailable' as const, data: null, checkedAt: null }

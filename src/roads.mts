@@ -1,11 +1,22 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import type { FeatureCollection, Polygon, MultiPolygon } from 'geojson'
+
+const ROAD_COORDINATE_PRECISION = 6
 export type Point = [number, number]
 export type Way = {
   id: number
   tags: Record<string, string>
   geometry: { lat: number; lon: number }[]
 }
+
+export const linePoints = (w: Way) =>
+  w.geometry.map((p): Point => [p.lon, p.lat])
+
+// Fewer decimals keep the map files small.
+export const rounded = (lines: Point[][], digits: number) =>
+  lines.map((line) =>
+    line.map(([x, y]) => [+x.toFixed(digits), +y.toFixed(digits)]),
+  )
 
 // Split each line where it crosses the boundary and keep the inside pieces.
 // Even-odd counting preserves holes and multiple polygons.
@@ -39,41 +50,9 @@ export function clip(line: Point[], rings: Point[][]) {
       start[1] + dy * fraction,
     ]
 
-    // Find every boundary crossing along the line segment (fractions 0–1).
-    const cuts = [0, 1]
-    for (const [edgeStart, edgeEnd] of edges) {
-      const edgeDx = edgeEnd[0] - edgeStart[0]
-      const edgeDy = edgeEnd[1] - edgeStart[1]
-      const cross = dx * edgeDy - dy * edgeDx
-      if (!cross) continue
+    const cuts = segmentCuts(start, dx, dy, edges)
 
-      const offsetX = edgeStart[0] - start[0]
-      const offsetY = edgeStart[1] - start[1]
-      const lineFraction = (offsetX * edgeDy - offsetY * edgeDx) / cross
-      const edgeFraction = (offsetX * dy - offsetY * dx) / cross
-      if (
-        lineFraction > 0 &&
-        lineFraction < 1 &&
-        edgeFraction >= 0 &&
-        edgeFraction <= 1
-      ) {
-        cuts.push(lineFraction)
-      }
-    }
-    cuts.sort((a, b) => a - b)
-
-    // If a segment's midpoint is inside, that entire piece is inside.
-    for (const [j, to] of cuts.slice(1).entries()) {
-      const from = cuts[j]
-      if (from === to) continue
-      if (inside(pointAt((from + to) / 2))) {
-        if (!piece.length) piece.push(pointAt(from))
-        piece.push(pointAt(to))
-      } else if (piece.length) {
-        pieces.push(piece)
-        piece = []
-      }
-    }
+    piece = appendInsidePieces(cuts, pointAt, inside, piece, pieces)
   }
   if (piece.length) pieces.push(piece)
   return pieces
@@ -83,6 +62,7 @@ const main = /^(motorway|trunk|primary|secondary|tertiary|unclassified)$/
 // Residential streets here are staff housing, except the Dog Canyon entrance.
 // OSM's Butterfield Trail is the gated 4WD route to Williams Ranch.
 // White Sands Missile Range roads that OSM maps without an access restriction.
+// biome-ignore lint/style/noMagicNumbers: OpenStreetMap way identifiers.
 const rangeRoads = [14540314, 802251901, 802251904, 802260087]
 export function visitorRoad(t: Way['tags']) {
   if (
@@ -180,10 +160,10 @@ if (import.meta.main) {
         [...nodes(w)].some((n) => uses.get(n)! > 1),
     )
     .flatMap((w) => {
-      const coordinates = clip(
-        w.geometry.map((p): Point => [p.lon, p.lat]),
-        rings,
-      ).map((l) => l.map((p) => p.map((n) => +n.toFixed(6))))
+      const coordinates = rounded(
+        clip(linePoints(w), rings),
+        ROAD_COORDINATE_PRECISION,
+      )
       return coordinates.length
         ? [
             {
@@ -204,4 +184,53 @@ if (import.meta.main) {
     JSON.stringify({ type: 'FeatureCollection', features }) + '\n',
   )
   console.log(slug, features.length, 'road segments')
+}
+
+function segmentCuts(start: Point, dx: number, dy: number, edges: Point[][]) {
+  // Find every boundary crossing along the line segment (fractions 0–1).
+  const cuts = [0, 1]
+  for (const [edgeStart, edgeEnd] of edges) {
+    const edgeDx = edgeEnd[0] - edgeStart[0]
+    const edgeDy = edgeEnd[1] - edgeStart[1]
+    const cross = dx * edgeDy - dy * edgeDx
+    if (!cross) continue
+
+    const offsetX = edgeStart[0] - start[0]
+    const offsetY = edgeStart[1] - start[1]
+    const lineFraction = (offsetX * edgeDy - offsetY * edgeDx) / cross
+    const edgeFraction = (offsetX * dy - offsetY * dx) / cross
+    if (
+      lineFraction > 0 &&
+      lineFraction < 1 &&
+      edgeFraction >= 0 &&
+      edgeFraction <= 1
+    ) {
+      cuts.push(lineFraction)
+    }
+  }
+  cuts.sort((a, b) => a - b)
+
+  return cuts
+}
+
+function appendInsidePieces(
+  cuts: number[],
+  pointAt: (fraction: number) => Point,
+  inside: (point: Point) => boolean,
+  piece: Point[],
+  pieces: Point[][],
+) {
+  // If a segment's midpoint is inside, that entire piece is inside.
+  for (const [j, to] of cuts.slice(1).entries()) {
+    const from = cuts[j]
+    if (from === to) continue
+    if (inside(pointAt((from + to) / 2))) {
+      if (!piece.length) piece.push(pointAt(from))
+      piece.push(pointAt(to))
+    } else if (piece.length) {
+      pieces.push(piece)
+      piece = []
+    }
+  }
+  return piece
 }

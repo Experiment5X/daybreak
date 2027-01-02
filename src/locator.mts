@@ -7,9 +7,11 @@ import {
   ringPath,
   states,
 } from './geography.ts'
+import { park } from './server/parks.ts'
 
 const width = 300
 const height = 188
+const PADDING = 20
 
 export function locator(state: number, longitude: number, latitude: number) {
   const mainland = inContiguousUS(state)
@@ -23,7 +25,7 @@ export function locator(state: number, longitude: number, latitude: number) {
   }))
 
   const points = shapes.flatMap(({ rings }) => rings.flat())
-  const toPixel = fitProjection(points, width, height, 20, 20)
+  const toPixel = fitProjection(points, width, height, PADDING, PADDING)
   const land = shapes.map(({ active, rings }) => {
     const fill = active ? '#519883' : '#c7dcd5'
     const path = rings.map((ring) => ringPath(ring, toPixel, 2)).join('')
@@ -37,6 +39,12 @@ export function locator(state: number, longitude: number, latitude: number) {
 }
 
 if (import.meta.main) {
-  writeFileSync('design/location.svg', locator(48, -104.86, 31.93))
-  writeFileSync('design/hawaii.svg', locator(15, -155.29, 19.41))
+  writeFileSync(
+    'design/location.svg',
+    locator(...park('guadalupe-mountains')!.locator),
+  )
+  writeFileSync(
+    'design/hawaii.svg',
+    locator(...park('hawaii-volcanoes')!.locator),
+  )
 }

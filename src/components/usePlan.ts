@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import type { Park, Trip } from '../schema'
-import { difficulty, duration, restore } from '../plan'
+import { difficulty, duration, findActivity, restore } from '../plan'
 export function usePlan(p: Park, route: (ids: string[]) => void) {
   // The app's old name, kept so plans people already saved still load.
   const key = 'parkside-' + p.slug
@@ -44,7 +44,7 @@ export function usePlan(p: Park, route: (ids: string[]) => void) {
     }
   }, [key, p])
   useEffect(() => {
-    route(days.flat().map((id) => p.activities.find((a) => a.id === id)!.place))
+    route(days.flat().map((id) => findActivity(p, id).place))
   }, [days, p, route])
   async function save(share: boolean) {
     const value = JSON.stringify({ id: trip?.id, days, date })

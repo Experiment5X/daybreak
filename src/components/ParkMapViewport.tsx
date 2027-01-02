@@ -1,14 +1,18 @@
+import type { RefObject } from 'react'
 import type { MapPark, MapRegion } from '../server/parkMap'
 import ParkMapLand from './ParkMapLand'
 import ParkMapMarker from './ParkMapMarker'
 import ParkMapPopup from './ParkMapPopup'
 import { useParkMapViewport } from './useParkMapViewport'
 
+const FULL_PERCENT = 100
+
 export default function ParkMapViewport({
   region,
   passport,
   inset = false,
   selected,
+  marker,
   choose,
   card,
 }: {
@@ -16,6 +20,7 @@ export default function ParkMapViewport({
   passport?: string
   inset?: boolean
   selected?: MapPark
+  marker: RefObject<HTMLButtonElement | null>
   choose: (park: MapPark) => void
   card?: React.ReactNode
 }) {
@@ -35,8 +40,8 @@ export default function ParkMapViewport({
       ...park,
       x,
       y,
-      left: ((x - view.x) / visibleWidth) * 100,
-      top: ((y - view.y) / visibleHeight) * 100,
+      left: ((x - view.x) / visibleWidth) * FULL_PERCENT,
+      top: ((y - view.y) / visibleHeight) * FULL_PERCENT,
     }
   })
   const spot = locations.find((park) => park.id === selected?.id)
@@ -67,6 +72,7 @@ export default function ParkMapViewport({
             top={park.top}
             passport={passport}
             selected={selected?.id === park.id}
+            ref={selected?.id === park.id ? marker : undefined}
             selectPark={selectPark}
           />
         ))}

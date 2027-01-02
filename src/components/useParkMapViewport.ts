@@ -22,108 +22,21 @@ export function useParkMapViewport(
 
   useEffect(() => {
     const node = frame.current!
-    const selection = select(node)
-    const bounds = (): [[number, number], [number, number]] => [
-      [0, 0],
-      [node.clientWidth, node.clientHeight],
-    ]
-    const interaction = zoom<HTMLDivElement, unknown>()
-    const defaultWheelDelta = interaction.wheelDelta() as unknown as (
-      event: WheelEvent,
-    ) => number
-    interaction
-      .wheelDelta((event) => {
-        // Use D3's pinch sensitivity for the Command key as well as Control.
-        const wheel =
-          event.metaKey && !event.ctrlKey
-            ? new WheelEvent('wheel', {
-                deltaY: event.deltaY,
-                deltaMode: event.deltaMode,
-                ctrlKey: true,
-              })
-            : event
-        return defaultWheelDelta(wheel)
+    const interaction = createZoom(node)
+    interaction.on('zoom', ({ transform }) => {
+      if (!node.clientWidth || !node.clientHeight) return
+      const [x, y] = transform.invert([0, 0])
+      setView({
+        x: (x * width) / node.clientWidth,
+        y: (y * height) / node.clientHeight,
+        scale: transform.k,
       })
-      .scaleExtent([1, MAX_ZOOM])
-      .extent(bounds)
-      .translateExtent(bounds())
-      .filter((event) => {
-        if (event.type === 'wheel') return event.ctrlKey || event.metaKey
-        if (event.type === 'dblclick' || event.target.closest('button'))
-          return false
-        if (event.type === 'touchstart' && node.dataset.pan !== 'true')
-          return false
-        return !event.button && zoomTransform(node).k > 1
-      })
-      .on('zoom', ({ transform }) => {
-        if (!node.clientWidth || !node.clientHeight) return
-        const [x, y] = transform.invert([0, 0])
-        setView({
-          x: (x * width) / node.clientWidth,
-          y: (y * height) / node.clientHeight,
-          scale: transform.k,
-        })
-        if (transform.k === 1) setPan(false)
-      })
-
-    behavior.current = interaction
-    selection.call(interaction)
-
-    // D3 handles wheel and touch gestures. Safari also emits native gestures.
-    let gestureStartScale = 1
-    selection
-      .on(
-        'wheel.browser',
-        (event) => {
-          if (event.ctrlKey || event.metaKey) event.preventDefault()
-        },
-        { passive: false },
-      )
-      .on(
-        'gesturestart.browser',
-        (event) => {
-          event.preventDefault()
-          gestureStartScale = zoomTransform(node).k
-        },
-        { passive: false },
-      )
-      .on(
-        'gesturechange.browser',
-        (event) => {
-          const gesture = event as unknown as SafariGesture
-          gesture.preventDefault()
-          selection.call(
-            interaction.scaleTo,
-            gestureStartScale * gesture.scale,
-            pointer(gesture, node),
-          )
-        },
-        { passive: false },
-      )
-      .on('gestureend.browser', (event) => event.preventDefault(), {
-        passive: false,
-      })
-
-    // Preserve the visible map area when the responsive viewport changes size.
-    let previousBounds = bounds()[1]
-    const observer = new ResizeObserver(() => {
-      const size = bounds()[1]
-      if (!size[0] || !size[1]) return
-      const transform = zoomTransform(node)
-      interaction.translateExtent(bounds())
-      if (!previousBounds[0] || !previousBounds[1]) previousBounds = size
-      selection.call(
-        interaction.transform,
-        zoomIdentity
-          .translate(
-            (transform.x * size[0]) / previousBounds[0],
-            (transform.y * size[1]) / previousBounds[1],
-          )
-          .scale(transform.k),
-      )
-      previousBounds = size
+      if (transform.k === 1) setPan(false)
     })
-    observer.observe(node)
+    behavior.current = interaction
+    const selection = select(node).call(interaction)
+    bindBrowserGestures(node, interaction)
+    const observer = keepViewOnResize(node, interaction)
 
     return () => {
       observer.disconnect()
@@ -170,4 +83,108 @@ export function useParkMapViewport(
   }
 
   return { frame, view, pan, setPan, selectPark, reset }
+}
+
+const size = (node: HTMLElement): [number, number] => [
+  node.clientWidth,
+  node.clientHeight,
+]
+
+function createZoom(node: HTMLDivElement) {
+  const interaction = zoom<HTMLDivElement, unknown>()
+  const defaultWheelDelta = interaction.wheelDelta() as unknown as (
+    event: WheelEvent,
+  ) => number
+  return interaction
+    .wheelDelta((event) => {
+      // Use D3's pinch sensitivity for the Command key as well as Control.
+      const wheel =
+        event.metaKey && !event.ctrlKey
+          ? new WheelEvent('wheel', {
+              deltaY: event.deltaY,
+              deltaMode: event.deltaMode,
+              ctrlKey: true,
+            })
+          : event
+      return defaultWheelDelta(wheel)
+    })
+    .scaleExtent([1, MAX_ZOOM])
+    .extent(() => [[0, 0], size(node)])
+    .translateExtent([[0, 0], size(node)])
+    .filter((event) => {
+      if (event.type === 'wheel') return event.ctrlKey || event.metaKey
+      if (event.type === 'dblclick' || event.target.closest('button'))
+        return false
+      if (event.type === 'touchstart' && node.dataset.pan !== 'true')
+        return false
+      return !event.button && zoomTransform(node).k > 1
+    })
+}
+
+// Preserve the visible map area when the responsive viewport changes size.
+function keepViewOnResize(
+  node: HTMLDivElement,
+  interaction: ZoomBehavior<HTMLDivElement, unknown>,
+) {
+  let previous = size(node)
+  const observer = new ResizeObserver(() => {
+    const [width, height] = size(node)
+    if (!width || !height) return
+    const transform = zoomTransform(node)
+    interaction.translateExtent([[0, 0], size(node)])
+    if (!previous[0] || !previous[1]) previous = [width, height]
+    select(node).call(
+      interaction.transform,
+      zoomIdentity
+        .translate(
+          (transform.x * width) / previous[0],
+          (transform.y * height) / previous[1],
+        )
+        .scale(transform.k),
+    )
+    previous = [width, height]
+  })
+  observer.observe(node)
+  return observer
+}
+
+function bindBrowserGestures(
+  node: HTMLDivElement,
+  interaction: ZoomBehavior<HTMLDivElement, unknown>,
+) {
+  const selection = select(node)
+  // D3 handles wheel and touch gestures. Safari also emits native gestures.
+  let gestureStartScale = 1
+  selection
+    .on(
+      'wheel.browser',
+      (event) => {
+        if (event.ctrlKey || event.metaKey) event.preventDefault()
+      },
+      { passive: false },
+    )
+    .on(
+      'gesturestart.browser',
+      (event) => {
+        event.preventDefault()
+        gestureStartScale = zoomTransform(node).k
+      },
+      { passive: false },
+    )
+    .on(
+      'gesturechange.browser',
+      (event) => {
+        const gesture = event as unknown as SafariGesture
+        gesture.preventDefault()
+        selection.call(
+          interaction.scaleTo,
+          gestureStartScale * gesture.scale,
+          pointer(gesture, node),
+        )
+      },
+      { passive: false },
+    )
+    .on('gestureend.browser', (event) => event.preventDefault(), {
+      passive: false,
+    })
 }

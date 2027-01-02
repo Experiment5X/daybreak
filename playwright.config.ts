@@ -1,9 +1,16 @@
 import { defineConfig } from '@playwright/test'
+
+const CI_TEST_TIMEOUT = 90_000
+const LOCAL_TEST_TIMEOUT = 30_000
+const CI_EXPECT_TIMEOUT = 20_000
+const LOCAL_EXPECT_TIMEOUT = 5_000
 export default defineConfig({
   testDir: 'tests',
   // CI draws the map without a GPU, which is several times slower.
-  timeout: process.env.CI ? 90_000 : 30_000,
-  expect: { timeout: process.env.CI ? 20_000 : 5_000 },
+  timeout: process.env.CI ? CI_TEST_TIMEOUT : LOCAL_TEST_TIMEOUT,
+  expect: {
+    timeout: process.env.CI ? CI_EXPECT_TIMEOUT : LOCAL_EXPECT_TIMEOUT,
+  },
   use: {
     baseURL: 'http://127.0.0.1:3160',
     launchOptions: {

@@ -20,37 +20,35 @@
 }
 .sort {
   display: flex;
-  flex-wrap: wrap;
+  justify-content: flex-end;
   align-items: center;
-  gap: 12px;
-  margin-top: 18px;
+  gap: 10px;
+  margin-top: 24px;
   color: #48514e;
   font-size: 14px;
 }
-.sort > div {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2px;
-  padding: 3px;
-  background: #e9f1ee;
-  border-radius: 10px;
+.sort label {
+  flex: none;
 }
-.sort button {
-  min-height: 32px;
-  padding: 0 12px;
-  background: none;
-  border: 0;
-  border-radius: 7px;
-  font-size: 14px;
-  font-weight: 600;
-}
-.sort button:hover {
-  background: #d3e2dc;
+.sort select {
+  appearance: none;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 36px 0 12px;
+  border-color: #d0dad4;
+  border-radius: 8px;
+  background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' fill='none' stroke='%23154e40' stroke-width='1.7'/%3E%3C/svg%3E") no-repeat right 12px center;
   color: #15463c;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
 }
-.sort button[aria-pressed='true'] {
-  background: #174f43;
-  color: white;
+.sort select:hover {
+  border-color: #829d94;
+}
+.sort select:focus-visible {
+  outline: 2px solid #174f43;
+  outline-offset: 2px;
 }
 .home .catalog {
   display: grid;
@@ -141,18 +139,12 @@ header:has(+ .home) svg {
   .home {
     padding: 4px 0 48px;
   }
-  /* The options explain themselves; the label stays for screen readers. */
-  .sort > span {
-    position: absolute;
-    clip-path: inset(50%);
+  .sort {
+    justify-content: space-between;
+    margin-top: 16px;
   }
-  .sort > div {
-    width: 100%;
-  }
-  .sort button {
-    flex: auto;
-    min-height: 38px;
-    padding: 0 8px;
+  .sort select {
+    flex: 1;
   }
   .home .catalog {
     grid-template-columns: 100%;
@@ -164,11 +156,6 @@ header:has(+ .home) svg {
   }
   .home h2 {
     font-size: 26px;
-  }
-}
-@media (max-width: 350px) {
-  .sort button {
-    flex-basis: 40%;
   }
 }
 

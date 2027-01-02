@@ -1,5 +1,7 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs'
 import { parkSchema } from '../schema.ts'
+
+const CATALOG_LANDMARK_LIMIT = 3
 const root = process.cwd() + '/content/parks'
 export const slugs = readdirSync(root, { withFileTypes: true })
   .filter((d) => d.isDirectory())
@@ -46,7 +48,7 @@ export function catalog() {
       hook: overview.match(/^.+?(?<!\bSt)[.!?](?=\s|$)/)?.[0] ?? overview,
       landmarks: places
         .filter((x) => x.icon !== 'visitor-center')
-        .slice(0, 3)
+        .slice(0, CATALOG_LANDMARK_LIMIT)
         .map(({ name, icon }) => ({ name, icon })),
     }
   })

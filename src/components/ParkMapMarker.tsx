@@ -1,4 +1,8 @@
+import type { Ref } from 'react'
 import type { MapPark } from '../server/parkMap'
+
+const FULL_PERCENT = 100
+const MAP_MIDPOINT = 50
 
 export default function ParkMapMarker({
   park,
@@ -6,6 +10,7 @@ export default function ParkMapMarker({
   top,
   passport,
   selected,
+  ref,
   selectPark,
 }: {
   park: MapPark
@@ -13,11 +18,12 @@ export default function ParkMapMarker({
   top: number
   passport?: string
   selected: boolean
+  ref?: Ref<HTMLButtonElement>
   selectPark: (park: MapPark, touch: boolean) => void
 }) {
   return (
     <button
-      id={'park-dot-' + park.id}
+      ref={ref}
       className="park-map-marker"
       data-passport={park.passport}
       data-faded={!!passport && passport !== park.passport}
@@ -29,8 +35,8 @@ export default function ParkMapMarker({
         top: `${top}%`,
         zIndex: selected ? 2 : undefined,
       }}
-      hidden={left < 0 || left > 100 || top < 0 || top > 100}
-      data-side={left > 50 ? 'left' : 'right'}
+      hidden={left < 0 || left > FULL_PERCENT || top < 0 || top > FULL_PERCENT}
+      data-side={left > MAP_MIDPOINT ? 'left' : 'right'}
       onClick={(e) =>
         selectPark(
           park,

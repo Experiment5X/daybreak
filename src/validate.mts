@@ -3,7 +3,11 @@ import { readFileSync, writeFileSync, accessSync } from 'node:fs'
 import { slugs, park } from './server/parks.ts'
 import { locator } from './locator.mts'
 import { z } from 'zod'
-const ring = z.array(z.tuple([z.number(), z.number()])).min(4)
+
+const MIN_CLOSED_RING_POINTS = 4
+const ring = z
+  .array(z.tuple([z.number(), z.number()]))
+  .min(MIN_CLOSED_RING_POINTS)
 const poly = z.array(ring).min(1)
 const geometry = z.discriminatedUnion('type', [
   z.object({ type: z.literal('Polygon'), coordinates: poly }),

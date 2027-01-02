@@ -101,6 +101,20 @@ test('trip lengths and park-local daylight', () => {
     assert.ok(sunrise > 300 && sunrise < 540 && sunset >= 945 && sunset <= 1200)
   }
 })
+test('a sun that sets after midnight still sets after it rises', () => {
+  const { sunrise, sunset } = dayInfo(park('denali')!, '2027-06-20', 0)
+  assert.ok(sunset > 1440 && sunset > sunrise)
+})
+test('closures match names with or without accents', () => {
+  const guide = park('haleakala')!
+  for (const name of ['Haleakala', 'Haleakalā'])
+    assert.ok(
+      closed(guide, guide.activities[0].id, [
+        { title: name + ' National Park is closed', category: 'Park Closure' },
+      ]),
+      name,
+    )
+})
 test('only alerts about the park itself close every stop', () => {
   const guide = park('hawaii-volcanoes')!
   const shut = (title: string) =>

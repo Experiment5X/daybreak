@@ -1,5 +1,7 @@
 import type { MapPark, MapRegion } from '../server/parkMap'
 
+const LEADER_LINE_WIDTH = 1.1
+
 export default function ParkMapLand({
   land,
   locations,
@@ -29,7 +31,7 @@ export default function ParkMapLand({
           </g>
         ))}
       </g>
-      <g stroke="#4d5148" strokeWidth={1.1 / scale}>
+      <g stroke="#4d5148" strokeWidth={LEADER_LINE_WIDTH / scale}>
         {locations
           .filter((p) => p.x !== p.originX || p.y !== p.originY)
           .map((p) => (

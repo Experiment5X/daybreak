@@ -1,3 +1,4 @@
+import type { Color } from '@deck.gl/core'
 import { MaskExtension, PathStyleExtension } from '@deck.gl/extensions'
 import { TileLayer } from '@deck.gl/geo-layers'
 import { BitmapLayer, PathLayer, SolidPolygonLayer } from '@deck.gl/layers'
@@ -9,6 +10,28 @@ import type {
   Position,
 } from 'geojson'
 
+// biome-ignore-start lint/style/noMagicNumbers: RGB channels and dash pattern.
+const TILE_TINT: Color = [255, 251, 242]
+const OUTSIDE_SHADE: Color = [33, 77, 69, 59]
+const BOUNDARY_COLOR: Color = [24, 98, 80]
+const TRAIL_CASING_COLOR: Color = [255, 255, 255, 170]
+const TRAIL_COLOR: Color = [122, 40, 92]
+const ROAD_CASING_COLOR: Color = [90, 61, 12]
+const ROAD_COLOR: Color = [255, 198, 41]
+const UNPAVED_CASING_COLOR: Color = [255, 255, 255]
+const UNPAVED_COLOR: Color = [143, 74, 31]
+const TRAIL_DASH = [6, 4]
+// biome-ignore-end lint/style/noMagicNumbers: RGB channels and dash pattern.
+const TILE_DESATURATION = 0.35
+const MINOR_ROAD_WIDTH = 2
+const MAIN_ROAD_WIDTH = 3.5
+const ROAD_CASING_EXTRA_WIDTH = 2.5
+const TRAIL_WIDTH = 1.6
+const TRAIL_CASING_WIDTH = 3
+const BOUNDARY_WIDTH = 1.6
+// The shade reaches this many degrees from the park in every direction.
+const SHADE_REACH = 80
+
 type Road = {
   path: Position[]
   name: string | null
@@ -17,7 +40,8 @@ type Road = {
 }
 type Trail = { path: Position[]; name: string }
 const roadPath = (road: Road) => road.path as [number, number][]
-const roadWidth = (road: Road) => (road.minor ? 2 : 3.5)
+const roadWidth = (road: Road) =>
+  road.minor ? MINOR_ROAD_WIDTH : MAIN_ROAD_WIDTH
 
 export const terrainTiles = () =>
   new TileLayer<ImageBitmap>({
@@ -42,8 +66,8 @@ export const terrainTiles = () =>
         id,
         image: data,
         bounds: [west, south, east, north],
-        desaturate: 0.35,
-        tintColor: [255, 251, 242],
+        desaturate: TILE_DESATURATION,
+        tintColor: TILE_TINT,
       })
     },
   })
@@ -72,14 +96,14 @@ export function boundaryLayers(
       id: 'outside',
       data: [
         [
-          [lng - 80, -80],
-          [lng - 80, 80],
-          [lng + 80, 80],
-          [lng + 80, -80],
+          [lng - SHADE_REACH, -SHADE_REACH],
+          [lng - SHADE_REACH, SHADE_REACH],
+          [lng + SHADE_REACH, SHADE_REACH],
+          [lng + SHADE_REACH, -SHADE_REACH],
         ],
       ],
       getPolygon: (d) => d,
-      getFillColor: [33, 77, 69, 59],
+      getFillColor: OUTSIDE_SHADE,
       extensions: [new MaskExtension()],
       ...{ maskId: 'park', maskInverted: true },
     }),
@@ -87,8 +111,8 @@ export function boundaryLayers(
       id: 'boundary',
       data: rings,
       getPath: (d) => d as [number, number][],
-      getColor: [24, 98, 80],
-      getWidth: 1.6,
+      getColor: BOUNDARY_COLOR,
+      getWidth: BOUNDARY_WIDTH,
       widthUnits: 'pixels',
       jointRounded: true,
     }),
@@ -113,16 +137,16 @@ export function trailLayers(
       ...shared,
       id: 'trail-casings',
       pickable: true,
-      getWidth: 3,
-      getColor: [255, 255, 255, 170],
+      getWidth: TRAIL_CASING_WIDTH,
+      getColor: TRAIL_CASING_COLOR,
     }),
     new PathLayer<Trail>({
       ...shared,
       id: 'trails',
-      getWidth: 1.6,
-      getColor: [122, 40, 92],
+      getWidth: TRAIL_WIDTH,
+      getColor: TRAIL_COLOR,
       extensions: [new PathStyleExtension({ dash: true, dashMode: 'path' })],
-      ...{ getDashArray: [6, 4], dashUnits: 'pixels' },
+      ...{ getDashArray: TRAIL_DASH, dashUnits: 'pixels' },
     }),
   ]
 }
@@ -147,15 +171,15 @@ export function roadLayers(
     new PathLayer<Road>({
       ...shared,
       id: 'casings',
-      getWidth: (d) => roadWidth(d) + 2.5,
-      getColor: (d) => (d.unpaved ? [255, 255, 255] : [90, 61, 12]),
+      getWidth: (d) => roadWidth(d) + ROAD_CASING_EXTRA_WIDTH,
+      getColor: (d) => (d.unpaved ? UNPAVED_CASING_COLOR : ROAD_CASING_COLOR),
     }),
     new PathLayer<Road>({
       ...shared,
       id: 'roads',
       pickable: true,
       getWidth: roadWidth,
-      getColor: (d) => (d.unpaved ? [143, 74, 31] : [255, 198, 41]),
+      getColor: (d) => (d.unpaved ? UNPAVED_COLOR : ROAD_COLOR),
     }),
   ]
 }

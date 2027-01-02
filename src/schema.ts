@@ -1,8 +1,15 @@
 import { z } from 'zod'
+import { MINUTES_PER_DAY } from './plan.ts'
+
+const MAX_LATITUDE = 90
+const MAX_LONGITUDE = 180
+const MONTHS_PER_YEAR = 12
+const SATURDAY = 6
+const MAX_TRIP_DAYS = 4
 const text = z.string().trim().min(1)
 const id = text.regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
-const lat = z.number().min(-90).max(90),
-  lng = z.number().min(-180).max(180)
+const lat = z.number().min(-MAX_LATITUDE).max(MAX_LATITUDE),
+  lng = z.number().min(-MAX_LONGITUDE).max(MAX_LONGITUDE)
 const count = z.int().nonnegative()
 const place = z.object({
   id,
@@ -49,16 +56,16 @@ const activity = z.object({
   // First and last month a seasonal road or trail is usually open.
   season: z
     .object({
-      from: z.int().min(1).max(12),
-      to: z.int().min(1).max(12),
+      from: z.int().min(1).max(MONTHS_PER_YEAR),
+      to: z.int().min(1).max(MONTHS_PER_YEAR),
       note: text,
     })
     .optional(),
   access: z
     .object({
-      days: z.array(count.max(6)),
-      start: count.max(1440),
-      end: count.max(1440),
+      days: z.array(count.max(SATURDAY)),
+      start: count.max(MINUTES_PER_DAY),
+      end: count.max(MINUTES_PER_DAY),
       label: text,
       source: z.url(),
     })
@@ -68,7 +75,7 @@ const trip = z.object({
   id,
   title: text,
   halfDay: z.boolean(),
-  days: z.array(z.array(id).min(1)).min(1).max(4),
+  days: z.array(z.array(id).min(1)).min(1).max(MAX_TRIP_DAYS),
 })
 export const parkSchema = z
   .object({
@@ -113,35 +120,26 @@ export const parkSchema = z
       const ids = p[key].map((x) => ('id' in x ? x.id : x.name))
       check(new Set(ids).size === ids.length, key, 'Duplicate identifier')
     }
-    p.activities.forEach((a, i) => {
-      check(
-        p.places.some((x) => x.id === a.place),
-        'activities.' + i,
-        'Unknown place',
-      )
-      check(
-        !a.lot || p.parking.some((x) => x.name === a.lot),
-        'activities.' + i,
-        'Unknown parking lot',
-      )
-    })
-    p.trips.forEach((t, i) => {
-      check(!t.halfDay || t.days.length === 1, 'trips.' + i, 'Invalid half day')
+    const places = p.places.map((x) => x.id)
+    const lots = p.parking.map((x) => x.name)
+    const areas = new Map(p.activities.map((a) => [a.id, a.area]))
+    for (const [i, a] of p.activities.entries()) {
+      const path = 'activities.' + i
+      check(places.includes(a.place), path, 'Unknown place')
+      check(!a.lot || lots.includes(a.lot), path, 'Unknown parking lot')
+    }
+    for (const [i, t] of p.trips.entries()) {
+      const path = 'trips.' + i
+      check(!t.halfDay || t.days.length === 1, path, 'Invalid half day')
       for (const stop of t.days.flat())
-        check(
-          p.activities.some((a) => a.id === stop),
-          'trips.' + i,
-          'Unknown stop ' + stop,
-        )
+        check(areas.has(stop), path, 'Unknown stop ' + stop)
       for (const day of t.days)
         check(
-          new Set(
-            day.map((stop) => p.activities.find((a) => a.id === stop)?.area),
-          ).size === 1,
-          'trips.' + i,
+          new Set(day.map((stop) => areas.get(stop))).size === 1,
+          path,
           'Day mixes unconnected areas',
         )
-    })
+    }
   })
 export type Park = z.infer<typeof parkSchema>
 export type Activity = Park['activities'][number]

@@ -2,11 +2,14 @@ import { unstable_cache } from 'next/cache'
 import { z } from 'zod'
 import { cached } from './cache'
 import { park } from './parks'
+
+const UPSTREAM_TIMEOUT_MS = 8500
+const MS_PER_SECOND = 1000
 const ttl = 900000
 async function json(url: string) {
   const res = await fetch(url, {
     cache: 'no-store',
-    signal: AbortSignal.timeout(8500),
+    signal: AbortSignal.timeout(UPSTREAM_TIMEOUT_MS),
     headers: {
       'User-Agent':
         process.env.WEATHER_AGENT || 'Daybreak/1.0 (local park guide)',
@@ -35,7 +38,7 @@ export const conditions = cached(
     return z.array(alert).parse(response.data)
   },
   ttl,
-  (f) => unstable_cache(f, ['conditions'], { revalidate: ttl / 1000 }),
+  (f) => unstable_cache(f, ['conditions'], { revalidate: ttl / MS_PER_SECOND }),
 )
 const period = z.object({
   isDaytime: z.boolean(),
@@ -63,7 +66,7 @@ export const weather = cached(
     return periods
   },
   ttl,
-  (f) => unstable_cache(f, ['weather'], { revalidate: ttl / 1000 }),
+  (f) => unstable_cache(f, ['weather'], { revalidate: ttl / MS_PER_SECOND }),
 )
 export type Alerts = Awaited<ReturnType<typeof conditions>>
 export type Forecast = Awaited<ReturnType<typeof weather>>

@@ -9,13 +9,14 @@ const sorts: Record<
   string,
   { compare: (a: Entry, b: Entry) => number; note?: (p: Entry) => string }
 > = {
-  'A–Z': { compare: (a, b) => a.name.localeCompare(b.name, 'en') },
-  'Shortest stay': {
+  'Name (A–Z)': { compare: (a, b) => a.name.localeCompare(b.name, 'en') },
+  'Name (Z–A)': { compare: (a, b) => b.name.localeCompare(a.name, 'en') },
+  'Shortest recommended stay': {
     // Stays without a number of days start with a letter, so they come last.
     compare: (a, b) => a.stay.localeCompare(b.stay, 'en', { numeric: true }),
     note: (p) => p.stay,
   },
-  Oldest: {
+  'Date established (oldest first)': {
     compare: (a, b) => founded(a) - founded(b),
     note: (p) => 'Established ' + p.established,
   },
@@ -25,23 +26,21 @@ const sorts: Record<
   },
 }
 export default function Catalog({ parks }: { parks: Entry[] }) {
-  const [sort, setSort] = useState('A–Z')
+  const [sort, setSort] = useState('Name (A–Z)')
   const { compare, note } = sorts[sort]
   return (
     <>
-      <div className="sort" role="group" aria-labelledby="sort-label">
-        <span id="sort-label">Sort by</span>
-        <div>
-          {Object.keys(sorts).map((s) => (
-            <button
-              key={s}
-              aria-pressed={s === sort}
-              onClick={() => setSort(s)}
-            >
-              {s}
-            </button>
+      <div className="sort">
+        <label htmlFor="catalog-sort">Sort by</label>
+        <select
+          id="catalog-sort"
+          value={sort}
+          onChange={(event) => setSort(event.target.value)}
+        >
+          {Object.keys(sorts).map((option) => (
+            <option key={option}>{option}</option>
           ))}
-        </div>
+        </select>
       </div>
       <ul className="catalog">
         {[...parks].sort(compare).map((p, i) => (

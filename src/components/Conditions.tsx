@@ -30,6 +30,7 @@ export default function Conditions({
     <div className="conditions">
       <div className="condition-bar">
         <button
+          type="button"
           aria-expanded={expanded}
           aria-controls="alerts"
           onClick={() => setExpanded(!expanded)}
@@ -46,7 +47,10 @@ export default function Conditions({
             <circle cx="12" cy="12" r="9" />
             <path d="M12 6v8m0 2v2" />
           </svg>
-          {alerts?.data ? alerts.data.length + ' park alerts' : 'Park alerts'}
+          {alerts?.data
+            ? alerts.data.length +
+              (alerts.data.length === 1 ? ' park alert' : ' park alerts')
+            : 'Park alerts'}
           {!alerts?.data && ' · ' + stamp(park, alerts)}
           {alerts?.data && alerts.status === 'stale' && ' · Outdated'}
           <Icon name="chevron" />
@@ -54,8 +58,8 @@ export default function Conditions({
       </div>
       <div id="alerts" hidden={!expanded}>
         {stamp(park, alerts)}
-        {alerts?.data?.map((a) => (
-          <div key={a.title}>
+        {alerts?.data?.map((a, i) => (
+          <div key={i}>
             <h3>{a.title}</h3>
             <p>{a.description}</p>
             {a.url.startsWith('https://') && <a href={a.url}>Details ↗</a>}
