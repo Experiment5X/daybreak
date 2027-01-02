@@ -5,6 +5,28 @@ import type { Park } from '../src/schema'
 const mercator = (lat: number) =>
   Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) * (180 / Math.PI)
 
+// The map loads when it nears the screen. Drawing it is slow without a GPU, so
+// tests that never look at it keep it from loading.
+async function withoutMap(page: Page) {
+  await page.addInitScript(() => {
+    window.IntersectionObserver = class {
+      observe() {}
+      disconnect() {}
+    } as unknown as typeof IntersectionObserver
+  })
+}
+
+async function blockFeedsAndTiles(page: Page) {
+  await page.route('**/api/parks/**', (route) =>
+    route.fulfill({
+      json: { status: 'unavailable', checkedAt: null, data: null },
+    }),
+  )
+  await page.route('https://server.arcgisonline.com/**', (route) =>
+    route.abort(),
+  )
+}
+
 async function hoverName(page: Page, slug: string, file: 'roads' | 'trails') {
   const names = JSON.parse(
     readFileSync('public/parks/' + slug + '/' + file + '.geojson', 'utf8'),
@@ -89,17 +111,9 @@ for (const [slug, lots] of [
   ['indiana-dunes', 13],
   ['haleakala', 8],
 ] as const) {
-  test(slug, async ({ page }) => {
-    // A whole guide can take over 90 seconds on CI, which has no GPU.
-    test.slow()
-    await page.route('**/api/parks/**', (route) =>
-      route.fulfill({
-        json: { status: 'unavailable', checkedAt: null, data: null },
-      }),
-    )
-    await page.route('https://server.arcgisonline.com/**', (route) =>
-      route.abort(),
-    )
+  test('planner: ' + slug, async ({ page }) => {
+    await withoutMap(page)
+    await blockFeedsAndTiles(page)
     await page.goto('/parks/' + slug)
     await expect(
       page.getByRole('link', { name: 'Daybreak home' }),
@@ -134,6 +148,13 @@ for (const [slug, lots] of [
     await expect(stops).toHaveCount(original - 1)
     await page.getByRole('button', { name: 'Copy link' }).click()
     await expect(page).toHaveURL(/plan=/)
+  })
+  test('map: ' + slug, async ({ page }) => {
+    await blockFeedsAndTiles(page)
+    await page.goto('/parks/' + slug)
+    await page.getByLabel('Max difficulty').press('End')
+    await page.getByLabel('Length of stay').selectOption({ label: '2 days' })
+    await page.locator('.options button').first().press('Enter')
     await page
       .getByRole('button', { name: 'Parking lots', exact: true })
       .click()
@@ -166,6 +187,7 @@ for (const [slug, lots] of [
   })
 }
 test('a failed refresh keeps the last alerts', async ({ page }) => {
+  await withoutMap(page)
   await page.clock.install()
   let online = true
   await page.route('**/api/parks/**', (route) =>
@@ -199,6 +221,7 @@ for (const [title, message, trips] of [
   ['Guadalupe Peak closed today', '1 trip is hidden', 2],
 ] as const) {
   test('explains hidden trips: ' + title, async ({ page }) => {
+    await withoutMap(page)
     await page.route('**/api/parks/**', (route) =>
       route.fulfill({
         json: {
@@ -222,6 +245,7 @@ for (const [title, message, trips] of [
   })
 }
 test('a plan warns when its seasonal roads are closed', async ({ page }) => {
+  await withoutMap(page)
   await page.route('**/api/parks/**', (route) => route.abort())
   await page.goto('/parks/yosemite')
   const trip = page.getByRole('button', { name: 'Glacier Point and Sentinel' })
@@ -234,6 +258,7 @@ test('a plan warns when its seasonal roads are closed', async ({ page }) => {
 test('summit safety and long drives show without opening a stop', async ({
   page,
 }) => {
+  await withoutMap(page)
   await page.route('**/api/parks/**', (route) => route.abort())
   await page.goto('/parks/guadalupe-mountains')
   await page.getByLabel('Max difficulty').press('End')
@@ -276,6 +301,20 @@ test('choosing a parking pin scrolls the list to its row', async ({
   await lots.last().press('Enter')
   const row = page.locator('#landmarks button[aria-pressed="true"]')
   await expect(row).toBeInViewport()
+})
+test('a plan warns when the sun never rises but not when it never sets', async ({
+  page,
+}) => {
+  await withoutMap(page)
+  await page.route('**/api/parks/**', (route) => route.abort())
+  await page.goto('/parks/gates-of-the-arctic')
+  await page.getByLabel('Max difficulty').press('End')
+  await page.locator('.options button').first().click()
+  const warning = page.getByText('outside daylight hours').first()
+  await page.getByLabel('Start date').fill('2027-12-20')
+  await expect(warning).toBeVisible()
+  await page.getByLabel('Start date').fill('2027-06-20')
+  await expect(warning).toHaveCount(0)
 })
 test('every stop number is visible on the map', async ({ page }) => {
   await page.route('**/api/parks/**', (route) => route.abort())
@@ -431,6 +470,7 @@ test('hovering a trail shows its name', async ({ page }) => {
 test('entry rules show above the alerts, only where a park has them', async ({
   page,
 }) => {
+  await withoutMap(page)
   await page.goto('/parks/carlsbad-caverns')
   const notice = page.getByRole('region', { name: 'Before you go' })
   await expect(notice).toContainText('Timed entry for the cavern')
@@ -500,14 +540,8 @@ for (const slug of [
     const park: Park = JSON.parse(
       readFileSync('content/parks/' + slug + '/park.json', 'utf8'),
     )
-    await page.route('**/api/parks/**', (route) =>
-      route.fulfill({
-        json: { status: 'unavailable', checkedAt: null, data: null },
-      }),
-    )
-    await page.route('https://server.arcgisonline.com/**', (route) =>
-      route.abort(),
-    )
+    await withoutMap(page)
+    await blockFeedsAndTiles(page)
     await page.goto('/parks/' + slug)
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(park.name)
     await expect(page.locator('#landmarks button')).toHaveCount(

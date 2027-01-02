@@ -6,6 +6,7 @@ const CI_EXPECT_TIMEOUT = 20_000
 const LOCAL_EXPECT_TIMEOUT = 5_000
 export default defineConfig({
   testDir: 'tests',
+  fullyParallel: true,
   // CI draws the map without a GPU, which is several times slower.
   timeout: process.env.CI ? CI_TEST_TIMEOUT : LOCAL_TEST_TIMEOUT,
   expect: {

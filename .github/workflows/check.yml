@@ -1,7 +1,7 @@
 name: Check guides
 on: [push, pull_request]
 jobs:
-  app:
+  code:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -15,6 +15,25 @@ jobs:
       - run: bun run lint
       - run: bun run typecheck
       - run: bun run test
-      - run: bun run build
-      - run: bunx playwright install --with-deps chromium
-      - run: bun run test:browser
+  # Runners have no GPU, so drawing maps is slow. Share the tests between many.
+  browser:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.2
+      - run: bun install --frozen-lockfile
+      - name: Build and install the browser
+        run: |
+          bunx playwright install --only-shell chromium & browser=$!
+          bun run build
+          wait $browser
+      - run: bun run test:browser --shard=${{ matrix.shard }}/${{ strategy.job-total }}
