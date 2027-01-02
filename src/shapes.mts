@@ -11,6 +11,13 @@ export const sand = '#e3b877'
 export const meadow = '#72a17b'
 export const leaf = '#397b58'
 export const cactus = '#5f9a5b'
+export const snow = '#fbfaf2'
+export const ice = '#bfe3e4'
+export const deep = '#3a7d8c'
+export const stone = '#93a09b'
+export const haze = '#a87f98'
+export const redrock = '#c9694a'
+export const brick = '#a9523f'
 
 export type Drawings = Record<string, string>
 
@@ -124,6 +131,57 @@ export function joshua(x: number, y: number, h: number) {
         .join(''),
       leaf,
       3,
+    )
+  )
+}
+export function land(y: number, color = meadow) {
+  return fill(color, d`M3 55V${y}Q50 ${y - 7} 97 ${y}V55Z`)
+}
+export function sea(y: number, color = water) {
+  return (
+    fill(color, d`M3 ${y}H97V55H3Z`) +
+    line(
+      d`M12 ${y + 6}Q17 ${y + 2} 22 ${y + 6} 27 ${y + 10} 32 ${y + 6}M66 ${y + 6}Q71 ${y + 2} 76 ${y + 6} 81 ${y + 10} 86 ${y + 6}`,
+      cream,
+    )
+  )
+}
+export function broadleaf(x: number, y: number, h: number, color = leaf) {
+  return (
+    trunk(x, y, h * 0.12, h * 0.6, wood) +
+    crown(x, y - h * 0.38, h * 0.36, h * 0.62, color)
+  )
+}
+// A gabled building seen from the front.
+export function house(
+  x: number,
+  y: number,
+  w: number,
+  h: number,
+  wall = wood,
+  roof = brick,
+) {
+  const a = w / 2
+  return (
+    fill(wall, d`M${x - a} ${y}V${y - h * 0.55}H${x + a}V${y}Z`) +
+    fill(
+      roof,
+      d`M${x - a - 4} ${y - h * 0.5}L${x} ${y - h}L${x + a + 4} ${y - h * 0.5}Z`,
+    ) +
+    fill(ink, d`M${x - w * 0.1} ${y}V${y - h * 0.35}H${x + w * 0.1}V${y}Z`)
+  )
+}
+export function picnicTable(x: number, y: number, w: number) {
+  const a = w / 2
+  return (
+    line(
+      d`M${x - a * 0.5} ${y - w * 0.4}L${x - a * 0.8} ${y}M${x + a * 0.5} ${y - w * 0.4}L${x + a * 0.8} ${y}M${x - a * 1.2} ${y - w * 0.18}H${x + a * 1.2}`,
+      wood,
+      4,
+    ) +
+    fill(
+      bark,
+      d`M${x - a} ${y - w * 0.5}H${x + a}V${y - w * 0.36}H${x - a}Z`,
     )
   )
 }

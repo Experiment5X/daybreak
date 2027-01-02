@@ -12,7 +12,7 @@ Each park's icons are drawn in `content/parks/<slug>/icons.mts`. The SVGs in `pu
 3. **Draw it.** Copy the layout of `content/parks/saguaro/icons.mts`. Reuse the colors and shapes in `src/shapes.mts`. Add a shape there only when two or more icons need it.
 4. **Generate.** Run `bun run icons <slug>` with Node 24 (`nvm use`). It fails if a drawing is missing or unused.
 5. **Look at `drafts/icons-<slug>.png`.** Each icon appears large and at map size. Fix any that you can't name from the small one, that look like another icon in the park, or that run off the canvas. Generate again until all pass.
-6. **Run `bun run test`.** It checks that the SVGs match the drawings.
+6. **Run `bun run test`.** It checks that the SVGs match the drawings and that no two landmarks, in any park, share an icon.
 
 ## Style
 
