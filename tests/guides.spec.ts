@@ -90,6 +90,8 @@ for (const [slug, lots] of [
   ['haleakala', 8],
 ] as const) {
   test(slug, async ({ page }) => {
+    // A whole guide can take over 90 seconds on CI, which has no GPU.
+    test.slow()
     await page.route('**/api/parks/**', (route) =>
       route.fulfill({
         json: { status: 'unavailable', checkedAt: null, data: null },
