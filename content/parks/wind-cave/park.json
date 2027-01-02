@@ -170,6 +170,7 @@
       "halfDay": true,
       "days": [
         [
+          "wind-cave-visitor-center",
           "prairie-vista-nature-trail"
         ]
       ]
@@ -180,6 +181,7 @@
       "halfDay": true,
       "days": [
         [
+          "wind-cave-visitor-center",
           "rankin-ridge-nature-trail"
         ]
       ]
@@ -190,6 +192,7 @@
       "halfDay": true,
       "days": [
         [
+          "wind-cave-visitor-center",
           "wind-cave-canyon-trail"
         ]
       ]
@@ -200,6 +203,7 @@
       "halfDay": true,
       "days": [
         [
+          "wind-cave-visitor-center",
           "elk-mountain-nature-trail"
         ]
       ]
@@ -220,6 +224,7 @@
       "halfDay": true,
       "days": [
         [
+          "wind-cave-visitor-center",
           "lookout-point-trail"
         ]
       ]
@@ -230,6 +235,8 @@
       "halfDay": false,
       "days": [
         [
+          "wind-cave-canyon-trail",
+          "rankin-ridge-nature-trail",
           "prairie-vista-nature-trail"
         ]
       ]
@@ -240,9 +247,13 @@
       "halfDay": false,
       "days": [
         [
+          "wind-cave-canyon-trail",
+          "lookout-point-trail",
           "prairie-vista-nature-trail"
         ],
         [
+          "wind-cave-visitor-center",
+          "elk-mountain-nature-trail",
           "rankin-ridge-nature-trail"
         ]
       ]

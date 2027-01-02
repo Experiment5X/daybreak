@@ -320,6 +320,26 @@
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/grte/planyourvisit/jlvc.htm"
       }
+    },
+    {
+      "id": "cascade-canyon-forks",
+      "title": "Forks of Cascade Canyon via South Jenny Lake Loop",
+      "place": "jenny-lake-visitor-center",
+      "lot": "Jenny Lake Parking Lot",
+      "minutes": 450,
+      "difficulty": "Tough",
+      "meters": 21400,
+      "safety": {
+        "note": "Plan a long day from South Jenny Lake, check conditions for lingering snow and carry bear spray.",
+        "source": "https://www.nps.gov/thingstodo/cascadecanyon.htm"
+      },
+      "ascent": 520,
+      "area": "main",
+      "season": {
+        "from": 7,
+        "to": 9,
+        "note": "Snow can linger in Cascade Canyon into early summer."
+      }
     }
   ],
   "trips": [
@@ -329,6 +349,7 @@
       "halfDay": true,
       "days": [
         [
+          "jenny-lake-visitor-center",
           "cathedral-group-turnout"
         ]
       ]
@@ -339,6 +360,7 @@
       "halfDay": true,
       "days": [
         [
+          "jenny-lake-visitor-center",
           "cascade-canyon-turnout"
         ]
       ]
@@ -349,6 +371,7 @@
       "halfDay": true,
       "days": [
         [
+          "craig-thomas-discovery-visitor-center",
           "chapel-of-the-transfiguration"
         ]
       ]
@@ -359,6 +382,7 @@
       "halfDay": true,
       "days": [
         [
+          "colter-bay-marina-boat-launch",
           "colter-bay-lakeshore-trail"
         ]
       ]
@@ -389,6 +413,7 @@
       "halfDay": true,
       "days": [
         [
+          "craig-thomas-discovery-visitor-center",
           "blacktail-ponds-overlook"
         ]
       ]
@@ -399,27 +424,8 @@
       "halfDay": true,
       "days": [
         [
+          "laurance-s-rockefeller-preserve-center",
           "craig-thomas-discovery-visitor-center"
-        ]
-      ]
-    },
-    {
-      "id": "visit-laurance-s-rockefeller-preserve-center",
-      "title": "Visit Laurance S. Rockefeller Preserve Center",
-      "halfDay": true,
-      "days": [
-        [
-          "laurance-s-rockefeller-preserve-center"
-        ]
-      ]
-    },
-    {
-      "id": "visit-jenny-lake-visitor-center",
-      "title": "Visit Jenny Lake Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "jenny-lake-visitor-center"
         ]
       ]
     },
@@ -429,6 +435,8 @@
       "halfDay": false,
       "days": [
         [
+          "craig-thomas-discovery-visitor-center",
+          "jenny-lake-visitor-center",
           "cathedral-group-turnout",
           "cascade-canyon-turnout"
         ]
@@ -440,54 +448,39 @@
       "halfDay": false,
       "days": [
         [
+          "craig-thomas-discovery-visitor-center",
+          "laurance-s-rockefeller-preserve-center",
           "chapel-of-the-transfiguration",
           "blacktail-ponds-overlook"
         ]
       ]
     },
     {
-      "id": "day-craig-thomas-discovery-visitor-center",
-      "title": "Visit Craig Thomas Discovery & Visitor Center and nearby sights",
+      "id": "two-days",
+      "title": "Jenny Lake and Colter Bay",
       "halfDay": false,
       "days": [
         [
           "craig-thomas-discovery-visitor-center",
-          "chapel-of-the-transfiguration"
-        ]
-      ]
-    },
-    {
-      "id": "day-laurance-s-rockefeller-preserve-center",
-      "title": "Visit Laurance S. Rockefeller Preserve Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "laurance-s-rockefeller-preserve-center",
-          "chapel-of-the-transfiguration"
-        ]
-      ]
-    },
-    {
-      "id": "day-jenny-lake-visitor-center",
-      "title": "Visit Jenny Lake Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
+          "chapel-of-the-transfiguration",
           "jenny-lake-visitor-center",
-          "cathedral-group-turnout"
-        ]
-      ]
-    },
-    {
-      "id": "two-days",
-      "title": "Explore two park highlights",
-      "halfDay": false,
-      "days": [
-        [
-          "cathedral-group-turnout"
+          "cathedral-group-turnout",
+          "cascade-canyon-turnout"
         ],
         [
-          "cascade-canyon-turnout"
+          "colter-bay-lakeshore-trail",
+          "colter-bay-marina-boat-launch",
+          "cunningham-cabin"
+        ]
+      ]
+    },
+    {
+      "id": "cascade-canyon-day",
+      "title": "Deep into Cascade Canyon",
+      "halfDay": false,
+      "days": [
+        [
+          "cascade-canyon-forks"
         ]
       ]
     }

@@ -239,6 +239,7 @@
       "halfDay": true,
       "days": [
         [
+          "agate-bridge",
           "blue-mesa-trail"
         ]
       ]
@@ -249,6 +250,7 @@
       "halfDay": true,
       "days": [
         [
+          "agate-bridge",
           "crystal-forest-trail"
         ]
       ]
@@ -259,6 +261,7 @@
       "halfDay": true,
       "days": [
         [
+          "rainbow-forest-museum",
           "giant-logs-trail"
         ]
       ]
@@ -279,6 +282,7 @@
       "halfDay": true,
       "days": [
         [
+          "painted-desert-inn",
           "nizhoni-point"
         ]
       ]
@@ -289,6 +293,7 @@
       "halfDay": true,
       "days": [
         [
+          "painted-desert-visitor-center",
           "painted-desert-inn"
         ]
       ]
@@ -299,17 +304,8 @@
       "halfDay": true,
       "days": [
         [
+          "rainbow-forest-museum",
           "long-logs-trail"
-        ]
-      ]
-    },
-    {
-      "id": "visit-painted-desert-visitor-center",
-      "title": "Visit Painted Desert Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "painted-desert-visitor-center"
         ]
       ]
     },
@@ -329,19 +325,9 @@
       "halfDay": false,
       "days": [
         [
+          "painted-desert-visitor-center",
           "nizhoni-point",
           "painted-desert-inn"
-        ]
-      ]
-    },
-    {
-      "id": "day-painted-desert-visitor-center",
-      "title": "Visit Painted Desert Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "painted-desert-visitor-center",
-          "nizhoni-point"
         ]
       ]
     },
@@ -351,9 +337,13 @@
       "halfDay": false,
       "days": [
         [
+          "giant-logs-trail",
+          "agate-bridge",
           "blue-mesa-trail"
         ],
         [
+          "rainbow-forest-museum",
+          "long-logs-trail",
           "crystal-forest-trail"
         ]
       ]

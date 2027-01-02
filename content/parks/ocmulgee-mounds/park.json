@@ -193,6 +193,7 @@
       "halfDay": true,
       "days": [
         [
+          "ocmulgee-mounds-visitor-center",
           "earth-lodge"
         ]
       ]
@@ -203,6 +204,7 @@
       "halfDay": true,
       "days": [
         [
+          "ocmulgee-mounds-visitor-center",
           "great-temple-mound-complex"
         ]
       ]
@@ -213,6 +215,7 @@
       "halfDay": true,
       "days": [
         [
+          "ocmulgee-mounds-visitor-center",
           "cornfield-mound"
         ]
       ]
@@ -223,6 +226,7 @@
       "halfDay": true,
       "days": [
         [
+          "ocmulgee-mounds-visitor-center",
           "funeral-mound"
         ]
       ]
@@ -233,6 +237,7 @@
       "halfDay": true,
       "days": [
         [
+          "ocmulgee-mounds-visitor-center",
           "british-trading-post"
         ]
       ]
@@ -243,17 +248,8 @@
       "halfDay": true,
       "days": [
         [
+          "ocmulgee-mounds-visitor-center",
           "civil-war-earthworks"
-        ]
-      ]
-    },
-    {
-      "id": "visit-ocmulgee-mounds-visitor-center",
-      "title": "Visit Ocmulgee Mounds Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "ocmulgee-mounds-visitor-center"
         ]
       ]
     },
@@ -263,30 +259,11 @@
       "halfDay": false,
       "days": [
         [
+          "funeral-mound",
+          "cornfield-mound",
+          "ocmulgee-mounds-visitor-center",
           "earth-lodge",
           "great-temple-mound-complex"
-        ]
-      ]
-    },
-    {
-      "id": "day-cornfield-mound",
-      "title": "Visit Cornfield Mound and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "cornfield-mound",
-          "earth-lodge"
-        ]
-      ]
-    },
-    {
-      "id": "day-funeral-mound",
-      "title": "Visit Funeral Mound and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "funeral-mound",
-          "earth-lodge"
         ]
       ]
     },
@@ -296,6 +273,9 @@
       "halfDay": false,
       "days": [
         [
+          "cornfield-mound",
+          "great-temple-mound-complex",
+          "ocmulgee-mounds-visitor-center",
           "british-trading-post",
           "earth-lodge"
         ]
@@ -307,18 +287,10 @@
       "halfDay": false,
       "days": [
         [
-          "civil-war-earthworks",
-          "earth-lodge"
-        ]
-      ]
-    },
-    {
-      "id": "day-ocmulgee-mounds-visitor-center",
-      "title": "Visit Ocmulgee Mounds Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
+          "cornfield-mound",
+          "great-temple-mound-complex",
           "ocmulgee-mounds-visitor-center",
+          "civil-war-earthworks",
           "earth-lodge"
         ]
       ]
@@ -329,9 +301,14 @@
       "halfDay": false,
       "days": [
         [
+          "british-trading-post",
+          "funeral-mound",
+          "cornfield-mound",
+          "ocmulgee-mounds-visitor-center",
           "earth-lodge"
         ],
         [
+          "civil-war-earthworks",
           "great-temple-mound-complex"
         ]
       ]

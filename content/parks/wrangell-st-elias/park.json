@@ -125,9 +125,9 @@
       "id": "kennecott-mines-national-historic-landmark",
       "title": "Visit Kennecott Mines National Historic Landmark",
       "place": "kennecott-mines-national-historic-landmark",
-      "area": "kennecott-mines-national-historic-landmark",
+      "area": "kennecott",
       "lot": null,
-      "minutes": 30,
+      "minutes": 90,
       "difficulty": "Casual",
       "terrain": "A vestige of an early 20th-century copper mining camp, Kennecott represents the mining techniques of the era. The mines here were among the nation's largest and contained the last of the great high-grade copper ore deposits of the American West.",
       "safety": {
@@ -137,17 +137,18 @@
     },
     {
       "id": "root-glacier",
-      "title": "Visit Root Glacier",
+      "title": "Root Glacier approach hike",
       "place": "root-glacier",
-      "area": "root-glacier",
+      "area": "kennecott",
       "lot": null,
-      "minutes": 30,
+      "minutes": 180,
       "difficulty": "Medium",
       "terrain": "Of the 5,000 square miles of glacial ice in Wrangell-St. Elias, the Root Glacier is the most accessible. A moderate 1 ½ mile walk from the historic mining town of Kennecott along the Root Glacier Trail leads you onto the glacier. Be aware that glaciers can be dangerous. It is recommended to wear crampons or ice spikes on your shoes and go with an experienced guide.",
       "safety": {
-        "note": "Check the official location page for current access and visit requirements.",
-        "source": "https://www.nps.gov/places/root-glacier.htm"
-      }
+        "note": "Hike to the glacier viewpoint from Kennecott. Stay clear of the ice edge and do not venture onto the glacier without appropriate equipment and experience.",
+        "source": "https://www.nps.gov/wrst/planyourvisit/mccarthy-rd-kennecott-trails.htm"
+      },
+      "meters": 6437
     },
     {
       "id": "gilahina-trestle",
@@ -260,6 +261,21 @@
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/wrst/planyourvisit/index.htm"
       }
+    },
+    {
+      "id": "erie-mine-tram",
+      "title": "Hike toward the Erie Mine tram cables",
+      "place": "kennecott-mines-national-historic-landmark",
+      "area": "kennecott",
+      "lot": null,
+      "minutes": 360,
+      "difficulty": "Medium",
+      "terrain": "Moraine trail beside the Root Glacier",
+      "safety": {
+        "note": "The trail ends below the historic mine; it does not provide access to the mine itself. Carry weather gear and check stream crossings.",
+        "source": "https://www.nps.gov/places/root-glacier.htm"
+      },
+      "meters": 12875
     }
   ],
   "trips": [
@@ -365,24 +381,26 @@
     },
     {
       "id": "full-day-kennecott-mines-national-historic-landmark",
-      "title": "A day at Kennecott Mines National Historic Landmark",
+      "title": "Kennecott and Root Glacier",
       "halfDay": false,
       "days": [
         [
-          "kennecott-mines-national-historic-landmark"
+          "kennecott-mines-national-historic-landmark",
+          "root-glacier"
         ]
       ]
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Kennecott and the Root Glacier trail system",
       "halfDay": false,
       "days": [
         [
-          "kennecott-mines-national-historic-landmark"
+          "kennecott-mines-national-historic-landmark",
+          "root-glacier"
         ],
         [
-          "root-glacier"
+          "erie-mine-tram"
         ]
       ]
     }

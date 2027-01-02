@@ -216,6 +216,7 @@
       "halfDay": true,
       "days": [
         [
+          "harry-f-byrd-sr-visitor-center",
           "big-meadows-picnic-grounds"
         ]
       ]
@@ -226,6 +227,7 @@
       "halfDay": true,
       "days": [
         [
+          "harry-f-byrd-sr-visitor-center",
           "dark-hollow-falls-trailhead"
         ]
       ]
@@ -236,6 +238,7 @@
       "halfDay": true,
       "days": [
         [
+          "harry-f-byrd-sr-visitor-center",
           "crescent-rock-overlook"
         ]
       ]
@@ -266,6 +269,7 @@
       "halfDay": true,
       "days": [
         [
+          "harry-f-byrd-sr-visitor-center",
           "bearfence-viewpoint-trailhead"
         ]
       ]
@@ -276,17 +280,8 @@
       "halfDay": true,
       "days": [
         [
+          "harry-f-byrd-sr-visitor-center",
           "fishers-gap-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "visit-harry-f-byrd-sr-visitor-center",
-      "title": "Visit Harry F. Byrd Sr. Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "harry-f-byrd-sr-visitor-center"
         ]
       ]
     },
@@ -296,6 +291,9 @@
       "halfDay": false,
       "days": [
         [
+          "fishers-gap-overlook",
+          "harry-f-byrd-sr-visitor-center",
+          "bearfence-viewpoint-trailhead",
           "big-meadows-picnic-grounds",
           "dark-hollow-falls-trailhead"
         ]
@@ -307,40 +305,10 @@
       "halfDay": false,
       "days": [
         [
-          "crescent-rock-overlook",
-          "big-meadows-picnic-grounds"
-        ]
-      ]
-    },
-    {
-      "id": "day-bearfence-viewpoint-trailhead",
-      "title": "Visit Bearfence Viewpoint Trailhead and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "bearfence-viewpoint-trailhead",
-          "harry-f-byrd-sr-visitor-center"
-        ]
-      ]
-    },
-    {
-      "id": "day-fishers-gap-overlook",
-      "title": "Visit Fishers Gap Overlook and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "fishers-gap-overlook",
-          "big-meadows-picnic-grounds"
-        ]
-      ]
-    },
-    {
-      "id": "day-harry-f-byrd-sr-visitor-center",
-      "title": "Visit Harry F. Byrd Sr. Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
+          "dark-hollow-falls-trailhead",
           "harry-f-byrd-sr-visitor-center",
+          "fishers-gap-overlook",
+          "crescent-rock-overlook",
           "big-meadows-picnic-grounds"
         ]
       ]
@@ -351,9 +319,13 @@
       "halfDay": false,
       "days": [
         [
+          "fishers-gap-overlook",
+          "bearfence-viewpoint-trailhead",
+          "harry-f-byrd-sr-visitor-center",
           "big-meadows-picnic-grounds"
         ],
         [
+          "crescent-rock-overlook",
           "dark-hollow-falls-trailhead"
         ]
       ]

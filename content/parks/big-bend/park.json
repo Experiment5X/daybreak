@@ -262,6 +262,7 @@
       "halfDay": true,
       "days": [
         [
+          "homer-wilson-ranch-overlook",
           "chisos-basin-trailhead"
         ]
       ]
@@ -292,17 +293,8 @@
       "halfDay": true,
       "days": [
         [
+          "castolon-visitor-center",
           "castolon-historic-district"
-        ]
-      ]
-    },
-    {
-      "id": "visit-homer-wilson-ranch-overlook",
-      "title": "Visit Homer Wilson Ranch Overlook",
-      "halfDay": true,
-      "days": [
-        [
-          "homer-wilson-ranch-overlook"
         ]
       ]
     },
@@ -312,6 +304,7 @@
       "halfDay": true,
       "days": [
         [
+          "panther-junction-visitor-center",
           "dugout-wells"
         ]
       ]
@@ -327,16 +320,6 @@
       ]
     },
     {
-      "id": "visit-panther-junction-visitor-center",
-      "title": "Visit Panther Junction Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "panther-junction-visitor-center"
-        ]
-      ]
-    },
-    {
       "id": "visit-persimmon-gap-visitor-center",
       "title": "Visit Persimmon Gap Visitor Center",
       "halfDay": true,
@@ -347,36 +330,31 @@
       ]
     },
     {
-      "id": "visit-castolon-visitor-center",
-      "title": "Visit Castolon Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "castolon-visitor-center"
-        ]
-      ]
-    },
-    {
       "id": "day-castolon-historic-district",
-      "title": "Visit Castolon Historic District and nearby sights",
+      "title": "Castolon and Ross Maxwell Scenic Drive",
       "halfDay": false,
       "days": [
         [
-          "castolon-historic-district",
-          "castolon-visitor-center"
+          "homer-wilson-ranch-overlook",
+          "castolon-visitor-center",
+          "castolon-historic-district"
         ]
       ]
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Chisos Basin and Rio Grande sights",
       "halfDay": false,
       "days": [
         [
-          "chisos-basin-trailhead"
+          "panther-junction-visitor-center",
+          "chisos-basin-trailhead",
+          "homer-wilson-ranch-overlook"
         ],
         [
-          "boquillas-overlook"
+          "dugout-wells",
+          "boquillas-overlook",
+          "hot-springs-historic-trail"
         ]
       ]
     }

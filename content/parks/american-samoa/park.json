@@ -80,10 +80,10 @@
       "id": "pola-island-trail",
       "title": "Pola Island Trail",
       "place": "pola-island-trail",
-      "area": "pola-island-trail",
+      "area": "tutuila",
       "lot": null,
-      "minutes": 60,
-      "difficulty": "Medium",
+      "minutes": 30,
+      "difficulty": "Casual",
       "terrain": "Easy = 0.1mi/0.16km total; 30ft/9m elevation gain; 15-30 minutes. This short, easy trail leads you to the untouched shores of the South Pacific; delivering big rewards with views of the rugged coastline and Pola Island, a sanctuary for nesting seabirds.",
       "safety": {
         "note": "Check the official location page for current access and visit requirements.",
@@ -92,23 +92,25 @@
     },
     {
       "id": "mount-alava",
-      "title": "Visit Mount Alava",
+      "title": "Mount Alava summit hike",
       "place": "mount-alava",
-      "area": "mount-alava",
+      "area": "tutuila",
       "lot": null,
-      "minutes": 30,
-      "difficulty": "Casual",
+      "minutes": 270,
+      "difficulty": "Tough",
       "terrain": "From the Top of Mt. Alava, you can see the Island of Tutuila.",
       "safety": {
-        "note": "Check the official location page for current access and visit requirements.",
-        "source": "https://www.nps.gov/places/mount-alava.htm"
-      }
+        "note": "Allow 4–5 hours. The rocky rainforest trail can be steep and slippery.",
+        "source": "https://www.nps.gov/thingstodo/mount-alava-trail.htm"
+      },
+      "meters": 11270,
+      "ascent": 490
     },
     {
       "id": "cape-taputapu",
       "title": "Visit Cape TapuTapu",
       "place": "cape-taputapu",
-      "area": "cape-taputapu",
+      "area": "tutuila",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -136,7 +138,7 @@
       "id": "visitor-center-and-park-store",
       "title": "Visit Visitor Center and Park Store",
       "place": "visitor-center-and-park-store",
-      "area": "visitor-center-and-park-store",
+      "area": "tutuila",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -160,8 +162,8 @@
     },
     {
       "id": "visit-mount-alava",
-      "title": "Visit Mount Alava",
-      "halfDay": true,
+      "title": "Mount Alava summit hike",
+      "halfDay": false,
       "days": [
         [
           "mount-alava"
@@ -200,21 +202,25 @@
     },
     {
       "id": "full-day-pola-island-trail",
-      "title": "A day at Pola Island Trail",
+      "title": "Tutuila coast and village",
       "halfDay": false,
       "days": [
         [
-          "pola-island-trail"
+          "visitor-center-and-park-store",
+          "pola-island-trail",
+          "cape-taputapu"
         ]
       ]
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Tutuila coast and rainforest",
       "halfDay": false,
       "days": [
         [
-          "pola-island-trail"
+          "visitor-center-and-park-store",
+          "pola-island-trail",
+          "cape-taputapu"
         ],
         [
           "mount-alava"

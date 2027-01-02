@@ -323,6 +323,28 @@
       "minutes": 75,
       "difficulty": "Casual",
       "terrain": "Level ground under tall trees"
+    },
+    {
+      "id": "lower-cave",
+      "title": "Lower Cave guided tour (Wednesday only)",
+      "place": "visitor",
+      "lot": "Carlsbad Caverns Visitor Center",
+      "minutes": 210,
+      "difficulty": "Tough",
+      "terrain": "Ladders and unlit, uneven natural cave passages",
+      "access": {
+        "days": [
+          3
+        ],
+        "start": 525,
+        "end": 750,
+        "label": "Wednesday only · check in by 8:45 AM for the 9:15 AM tour",
+        "source": "https://www.nps.gov/cave/planyourvisit/lower_cave.htm"
+      },
+      "safety": {
+        "note": "Reserve in advance, collect tickets at least 30 minutes before departure, and confirm tour availability. Ages 12 and up; required equipment and footwear rules apply.",
+        "source": "https://www.nps.gov/cave/planyourvisit/lower_cave.htm"
+      }
     }
   ],
   "trips": [
@@ -357,6 +379,8 @@
         [
           "nature",
           "overlook",
+          "visitor",
+          "kings",
           "entrance",
           "bigroom"
         ]
@@ -396,6 +420,8 @@
         [
           "nature",
           "overlook",
+          "visitor",
+          "kings",
           "entrance",
           "bigroom"
         ],
@@ -428,6 +454,8 @@
         [
           "nature",
           "overlook",
+          "visitor",
+          "kings",
           "entrance",
           "bigroom"
         ],
@@ -438,45 +466,48 @@
     },
     {
       "id": "three-days",
-      "title": "Cavern, palace and desert",
+      "title": "Caverns and desert (start Tuesday)",
       "halfDay": false,
       "days": [
         [
-          "nature",
-          "overlook",
-          "entrance",
-          "bigroom"
-        ],
-        [
           "springs",
+          "visitor",
+          "entrance",
           "kings"
         ],
         [
+          "nature",
+          "lower-cave",
+          "bigroom"
+        ],
+        [
+          "overlook",
           "guano"
         ]
       ]
     },
     {
       "id": "four-days",
-      "title": "Four days above and below",
+      "title": "Four days above and below (start Tuesday)",
       "halfDay": false,
       "days": [
         [
           "nature",
           "overlook",
           "entrance",
-          "bigroom"
+          "kings"
         ],
         [
-          "springs",
-          "kings"
+          "nature",
+          "lower-cave",
+          "bigroom"
         ],
         [
           "guano"
         ],
         [
-          "overlook",
-          "nature"
+          "springs",
+          "visitor"
         ]
       ]
     }

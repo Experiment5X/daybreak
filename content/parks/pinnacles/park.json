@@ -358,6 +358,7 @@
       "halfDay": true,
       "days": [
         [
+          "view",
           "moses"
         ]
       ]
@@ -402,6 +403,8 @@
       "halfDay": false,
       "days": [
         [
+          "visitor",
+          "moses",
           "loop",
           "view"
         ]
@@ -414,7 +417,8 @@
       "days": [
         [
           "balconies",
-          "juniper"
+          "juniper",
+          "prewett"
         ]
       ]
     },
@@ -424,6 +428,7 @@
       "halfDay": false,
       "days": [
         [
+          "visitor",
           "moses",
           "view"
         ],
@@ -439,10 +444,13 @@
       "halfDay": false,
       "days": [
         [
+          "view",
           "moses",
-          "loop"
+          "loop",
+          "visitor"
         ],
         [
+          "juniper",
           "prewett",
           "balconies"
         ]
@@ -450,17 +458,20 @@
     },
     {
       "id": "moses-view-then-loop-then-prewett-balconies",
-      "title": "Caves, condors and spires",
+      "title": "Moses Spring, High Peaks and Balconies",
       "halfDay": false,
       "days": [
         [
           "moses",
-          "view"
+          "view",
+          "old"
         ],
         [
-          "loop"
+          "loop",
+          "visitor"
         ],
         [
+          "juniper",
           "prewett",
           "balconies"
         ]
@@ -468,12 +479,14 @@
     },
     {
       "id": "moses-view-then-loop-then-chalone-then-balconies",
-      "title": "Peak to peak",
+      "title": "Four days of trails on both sides",
       "halfDay": false,
       "days": [
         [
+          "visitor",
           "moses",
-          "view"
+          "view",
+          "old"
         ],
         [
           "loop"
@@ -482,6 +495,7 @@
           "chalone"
         ],
         [
+          "juniper",
           "prewett",
           "balconies"
         ]

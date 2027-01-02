@@ -125,7 +125,7 @@
       "id": "rock-harbor-marina",
       "title": "Visit Rock Harbor Marina",
       "place": "rock-harbor-marina",
-      "area": "rock-harbor-marina",
+      "area": "rock-harbor",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -137,17 +137,18 @@
     },
     {
       "id": "suzy-s-cave",
-      "title": "Visit Suzy's Cave",
+      "title": "Suzy’s Cave round-trip hike",
       "place": "suzy-s-cave",
-      "area": "suzy-s-cave",
+      "area": "rock-harbor",
       "lot": null,
-      "minutes": 30,
-      "difficulty": "Casual",
+      "minutes": 210,
+      "difficulty": "Medium",
       "terrain": "Observe the lasting impact of wave action at Suzy’s Cave- an inland sea arch on Isle Royale National Park, formed over 4,000 years ago.",
       "safety": {
-        "note": "Check the official location page for current access and visit requirements.",
-        "source": "https://www.nps.gov/places/suzy-s-cave.htm"
-      }
+        "note": "Allow 2–6 hours for the hike over rocky and root-covered trails.",
+        "source": "https://www.nps.gov/thingstodo/hike-to-suzy-s-cave.htm"
+      },
+      "meters": 6116
     },
     {
       "id": "rock-harbor-lighthouse",
@@ -181,7 +182,7 @@
       "id": "windigo-marina",
       "title": "Visit Windigo Marina",
       "place": "windigo-marina",
-      "area": "windigo-marina",
+      "area": "windigo",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -195,7 +196,7 @@
       "id": "grace-creek-overlook",
       "title": "Visit Grace Creek Overlook",
       "place": "grace-creek-overlook",
-      "area": "grace-creek-overlook",
+      "area": "windigo",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -207,17 +208,18 @@
     },
     {
       "id": "mount-franklin",
-      "title": "Visit Mount Franklin",
+      "title": "Mount Franklin round-trip hike",
       "place": "mount-franklin",
-      "area": "mount-franklin",
+      "area": "rock-harbor",
       "lot": null,
-      "minutes": 30,
-      "difficulty": "Casual",
+      "minutes": 420,
+      "difficulty": "Tough",
       "terrain": "Mount Franklin is a a scenic hike destination for day hikers and backpackers on Isle Royale National Park.",
       "safety": {
-        "note": "Check the official location page for current access and visit requirements.",
+        "note": "A challenging 10-mile round trip from Rock Harbor. Carry a map and prepare for rough terrain.",
         "source": "https://www.nps.gov/places/mount-franklin.htm"
-      }
+      },
+      "meters": 16093
     },
     {
       "id": "houghton-visitor-center",
@@ -237,7 +239,7 @@
       "id": "rock-harbor-visitor-center",
       "title": "Visit Rock Harbor Visitor Center",
       "place": "rock-harbor-visitor-center",
-      "area": "rock-harbor-visitor-center",
+      "area": "rock-harbor",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -251,7 +253,7 @@
       "id": "windigo-visitor-center",
       "title": "Visit Windigo Visitor Center",
       "place": "windigo-visitor-center",
-      "area": "windigo-visitor-center",
+      "area": "windigo",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -275,10 +277,11 @@
     },
     {
       "id": "visit-suzy-s-cave",
-      "title": "Visit Suzy's Cave",
-      "halfDay": true,
+      "title": "Suzy’s Cave and Rock Harbor",
+      "halfDay": false,
       "days": [
         [
+          "rock-harbor-visitor-center",
           "suzy-s-cave"
         ]
       ]
@@ -325,8 +328,8 @@
     },
     {
       "id": "visit-mount-franklin",
-      "title": "Visit Mount Franklin",
-      "halfDay": true,
+      "title": "Mount Franklin summit hike",
+      "halfDay": false,
       "days": [
         [
           "mount-franklin"
@@ -365,24 +368,27 @@
     },
     {
       "id": "full-day-rock-harbor-marina",
-      "title": "A day at Rock Harbor Marina",
+      "title": "Rock Harbor and Suzy’s Cave",
       "halfDay": false,
       "days": [
         [
-          "rock-harbor-marina"
+          "rock-harbor-marina",
+          "rock-harbor-visitor-center",
+          "suzy-s-cave"
         ]
       ]
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Rock Harbor hikes",
       "halfDay": false,
       "days": [
         [
-          "rock-harbor-marina"
+          "rock-harbor-visitor-center",
+          "suzy-s-cave"
         ],
         [
-          "suzy-s-cave"
+          "mount-franklin"
         ]
       ]
     }

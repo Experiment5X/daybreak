@@ -136,15 +136,15 @@
     },
     {
       "id": "brooks-falls-platform",
-      "title": "Visit Brooks Falls Platform",
+      "title": "Brooks Falls bear viewing and walk",
       "place": "brooks-falls-platform",
-      "area": "brooks-falls-platform",
+      "area": "brooks-camp",
       "lot": null,
-      "minutes": 30,
+      "minutes": 90,
       "difficulty": "Casual",
       "terrain": "The Brooks Falls Platform is a prime location for bear viewing. Brooks Falls creates an obstacle for salmon swimming up stream, resulting in a prime fishing location for bears.",
       "safety": {
-        "note": "Check the official location page for current access and visit requirements.",
+        "note": "Allow time for the walk and possible platform queue. Follow ranger direction and viewing limits.",
         "source": "https://www.nps.gov/places/brooks-falls-platform.htm"
       }
     },
@@ -152,7 +152,7 @@
       "id": "brooks-camp-cultural-site",
       "title": "Visit Brooks Camp Cultural Site",
       "place": "brooks-camp-cultural-site",
-      "area": "brooks-camp-cultural-site",
+      "area": "brooks-camp",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -166,7 +166,7 @@
       "id": "brooks-lodge",
       "title": "Visit Brooks Lodge",
       "place": "brooks-lodge",
-      "area": "brooks-lodge",
+      "area": "brooks-camp",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -180,9 +180,9 @@
       "id": "the-riffles-platform",
       "title": "Visit The Riffles Platform",
       "place": "the-riffles-platform",
-      "area": "the-riffles-platform",
+      "area": "brooks-camp",
       "lot": null,
-      "minutes": 30,
+      "minutes": 60,
       "difficulty": "Casual",
       "terrain": "The Riffles Platform is one of several elevated platforms in the Brooks Camp area for bear viewing. It is located just downstream from Brooks Falls.",
       "safety": {
@@ -194,7 +194,7 @@
       "id": "take-a-guided-tour-to-the-valley-of-ten-thousand-smokes",
       "title": "Take a Guided Tour to the Valley of Ten Thousand Smokes",
       "place": "take-a-guided-tour-to-the-valley-of-ten-thousand-smokes",
-      "area": "take-a-guided-tour-to-the-valley-of-ten-thousand-smokes",
+      "area": "brooks-camp",
       "lot": null,
       "minutes": 420,
       "difficulty": "Medium",
@@ -222,7 +222,7 @@
       "id": "brooks-camp-visitor-center",
       "title": "Visit Brooks Camp Visitor Center",
       "place": "brooks-camp-visitor-center",
-      "area": "brooks-camp-visitor-center",
+      "area": "brooks-camp",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -340,14 +340,30 @@
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Brooks Camp and Valley of Ten Thousand Smokes",
       "halfDay": false,
       "days": [
         [
-          "brooks-camp"
+          "brooks-camp-visitor-center",
+          "brooks-camp-cultural-site",
+          "brooks-falls-platform",
+          "the-riffles-platform"
         ],
         [
-          "brooks-falls-platform"
+          "take-a-guided-tour-to-the-valley-of-ten-thousand-smokes"
+        ]
+      ]
+    },
+    {
+      "id": "brooks-bears",
+      "title": "Brooks Camp bear viewing",
+      "halfDay": false,
+      "days": [
+        [
+          "brooks-camp-visitor-center",
+          "brooks-camp-cultural-site",
+          "brooks-falls-platform",
+          "the-riffles-platform"
         ]
       ]
     }

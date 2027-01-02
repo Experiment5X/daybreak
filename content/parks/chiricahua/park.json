@@ -251,6 +251,7 @@
       "halfDay": true,
       "days": [
         [
+          "chiricahua-national-park-visitor-center",
           "massai-point-overlook"
         ]
       ]
@@ -261,6 +262,7 @@
       "halfDay": true,
       "days": [
         [
+          "sugarloaf-mountain-trail",
           "massai-point-nature-trail"
         ]
       ]
@@ -271,6 +273,7 @@
       "halfDay": true,
       "days": [
         [
+          "chiricahua-national-park-visitor-center",
           "echo-canyon-grottoes"
         ]
       ]
@@ -281,6 +284,7 @@
       "halfDay": true,
       "days": [
         [
+          "chiricahua-national-park-visitor-center",
           "silver-spur-meadow-trail"
         ]
       ]
@@ -291,6 +295,7 @@
       "halfDay": true,
       "days": [
         [
+          "chiricahua-national-park-visitor-center",
           "bonita-creek-loop"
         ]
       ]
@@ -301,17 +306,8 @@
       "halfDay": true,
       "days": [
         [
+          "massai-point-overlook",
           "sugarloaf-mountain-trail"
-        ]
-      ]
-    },
-    {
-      "id": "visit-chiricahua-national-park-visitor-center",
-      "title": "Visit Chiricahua National Park Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "chiricahua-national-park-visitor-center"
         ]
       ]
     },
@@ -321,30 +317,10 @@
       "halfDay": false,
       "days": [
         [
+          "bonita-creek-loop",
+          "chiricahua-national-park-visitor-center",
           "massai-point-overlook",
           "echo-canyon-grottoes"
-        ]
-      ]
-    },
-    {
-      "id": "day-bonita-creek-loop",
-      "title": "Bonita Creek Loop and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "bonita-creek-loop",
-          "massai-point-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "day-chiricahua-national-park-visitor-center",
-      "title": "Visit Chiricahua National Park Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "chiricahua-national-park-visitor-center",
-          "massai-point-overlook"
         ]
       ]
     },
@@ -354,9 +330,13 @@
       "halfDay": false,
       "days": [
         [
+          "chiricahua-national-park-visitor-center",
+          "silver-spur-meadow-trail",
+          "sugarloaf-mountain-trail",
           "massai-point-overlook"
         ],
         [
+          "echo-canyon-grottoes",
           "massai-point-nature-trail"
         ]
       ]

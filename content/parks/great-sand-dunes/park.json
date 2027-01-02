@@ -216,6 +216,7 @@
       "halfDay": true,
       "days": [
         [
+          "great-sand-dunes-visitor-center",
           "the-dunefield"
         ]
       ]
@@ -226,6 +227,7 @@
       "halfDay": true,
       "days": [
         [
+          "great-sand-dunes-visitor-center",
           "medano-creek"
         ]
       ]
@@ -236,6 +238,7 @@
       "halfDay": true,
       "days": [
         [
+          "great-sand-dunes-visitor-center",
           "high-dune-on-first-ridge"
         ]
       ]
@@ -246,6 +249,7 @@
       "halfDay": true,
       "days": [
         [
+          "great-sand-dunes-visitor-center",
           "explore-the-dunes"
         ]
       ]
@@ -266,6 +270,7 @@
       "halfDay": true,
       "days": [
         [
+          "great-sand-dunes-visitor-center",
           "hike-montville-nature-trail-or-mosca-pass-trail"
         ]
       ]
@@ -276,17 +281,8 @@
       "halfDay": true,
       "days": [
         [
+          "entrance-station",
           "great-sand-dunes-visitor-center"
-        ]
-      ]
-    },
-    {
-      "id": "visit-entrance-station",
-      "title": "Visit Entrance Station",
-      "halfDay": true,
-      "days": [
-        [
-          "entrance-station"
         ]
       ]
     },
@@ -296,6 +292,7 @@
       "halfDay": false,
       "days": [
         [
+          "sandboarding-and-sand-sledding",
           "the-dunefield",
           "medano-creek"
         ]
@@ -307,6 +304,7 @@
       "halfDay": false,
       "days": [
         [
+          "sandboarding-and-sand-sledding",
           "high-dune-on-first-ridge",
           "the-dunefield"
         ]
@@ -318,6 +316,7 @@
       "halfDay": false,
       "days": [
         [
+          "sandboarding-and-sand-sledding",
           "explore-the-dunes",
           "the-dunefield"
         ]
@@ -329,18 +328,8 @@
       "halfDay": false,
       "days": [
         [
-          "sandboarding-and-sand-sledding",
-          "the-dunefield"
-        ]
-      ]
-    },
-    {
-      "id": "day-great-sand-dunes-visitor-center",
-      "title": "Visit Great Sand Dunes Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
           "great-sand-dunes-visitor-center",
+          "sandboarding-and-sand-sledding",
           "the-dunefield"
         ]
       ]
@@ -351,6 +340,7 @@
       "halfDay": false,
       "days": [
         [
+          "sandboarding-and-sand-sledding",
           "entrance-station",
           "the-dunefield"
         ]
@@ -362,9 +352,14 @@
       "halfDay": false,
       "days": [
         [
+          "great-sand-dunes-visitor-center",
+          "sandboarding-and-sand-sledding",
           "the-dunefield"
         ],
         [
+          "explore-the-dunes",
+          "high-dune-on-first-ridge",
+          "entrance-station",
           "medano-creek"
         ]
       ]

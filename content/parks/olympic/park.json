@@ -238,6 +238,55 @@
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/olym/planyourvisit/visitorcenters.htm"
       }
+    },
+    {
+      "id": "spruce-nature",
+      "title": "Spruce Nature Trail",
+      "place": "hoh-rain-forest-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 60,
+      "difficulty": "Casual",
+      "terrain": "Rain forest loop beside Hoh River",
+      "safety": {
+        "note": "Stay on marked trails and give wildlife plenty of space.",
+        "source": "https://www.nps.gov/places/000/spruce-nature-trail.htm"
+      },
+      "meters": 1900
+    },
+    {
+      "id": "hoh-river-walk",
+      "title": "Hoh River Trail day walk",
+      "place": "hoh-rain-forest-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 135,
+      "difficulty": "Medium",
+      "terrain": "Out-and-back along the lower valley",
+      "safety": {
+        "note": "Choose a turnaround time; expect mud and check route conditions.",
+        "source": "https://www.nps.gov/olym/planyourvisit/hoh-river-trail.htm"
+      }
+    },
+    {
+      "id": "hurricane-hill",
+      "title": "Hurricane Hill round-trip hike",
+      "place": "hurricane-ridge-visitor-contact-station",
+      "area": "main",
+      "lot": null,
+      "minutes": 150,
+      "difficulty": "Medium",
+      "terrain": "Paved but steep mountain trail",
+      "safety": {
+        "note": "The trailhead is two miles past the Hurricane Ridge parking area. Check road access and weather.",
+        "source": "https://www.nps.gov/olym/planyourvisit/hurricane-ridge-area-brochure.htm"
+      },
+      "meters": 5150,
+      "season": {
+        "from": 6,
+        "to": 10,
+        "note": "Hurricane Hill Road and trails can close because of winter snow."
+      }
     }
   ],
   "trips": [
@@ -247,17 +296,8 @@
       "halfDay": true,
       "days": [
         [
+          "hoh-rain-forest-visitor-center",
           "hall-of-mosses"
-        ]
-      ]
-    },
-    {
-      "id": "visit-hoh-rain-forest-visitor-center",
-      "title": "Visit Hoh Rain Forest Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "hoh-rain-forest-visitor-center"
         ]
       ]
     },
@@ -267,17 +307,8 @@
       "halfDay": true,
       "days": [
         [
+          "hurricane-ridge-visitor-contact-station",
           "cirque-rim-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "visit-hurricane-ridge-visitor-contact-station",
-      "title": "Visit Hurricane Ridge Visitor Contact Station",
-      "halfDay": true,
-      "days": [
-        [
-          "hurricane-ridge-visitor-contact-station"
         ]
       ]
     },
@@ -287,6 +318,7 @@
       "halfDay": true,
       "days": [
         [
+          "kalaloch-ranger-station",
           "beach-4"
         ]
       ]
@@ -297,6 +329,7 @@
       "halfDay": true,
       "days": [
         [
+          "kalaloch-ranger-station",
           "big-cedar-tree"
         ]
       ]
@@ -312,16 +345,6 @@
       ]
     },
     {
-      "id": "visit-kalaloch-ranger-station",
-      "title": "Visit Kalaloch Ranger Station",
-      "halfDay": true,
-      "days": [
-        [
-          "kalaloch-ranger-station"
-        ]
-      ]
-    },
-    {
       "id": "visit-quinault-rain-forest-ranger-station",
       "title": "Visit Quinault Rain Forest Ranger Station",
       "halfDay": true,
@@ -333,23 +356,26 @@
     },
     {
       "id": "day-hall-of-mosses",
-      "title": "Visit Hall of Mosses and nearby sights",
+      "title": "Hoh Rain Forest trails",
       "halfDay": false,
       "days": [
         [
+          "hoh-rain-forest-visitor-center",
           "hall-of-mosses",
-          "hoh-rain-forest-visitor-center"
+          "spruce-nature",
+          "hoh-river-walk"
         ]
       ]
     },
     {
       "id": "day-cirque-rim-overlook",
-      "title": "Visit Cirque Rim Overlook and nearby sights",
+      "title": "Hurricane Ridge and Hurricane Hill",
       "halfDay": false,
       "days": [
         [
+          "hurricane-ridge-visitor-contact-station",
           "cirque-rim-overlook",
-          "hurricane-ridge-visitor-contact-station"
+          "hurricane-hill"
         ]
       ]
     },
@@ -359,32 +385,27 @@
       "halfDay": false,
       "days": [
         [
+          "kalaloch-ranger-station",
           "beach-4",
           "big-cedar-tree"
         ]
       ]
     },
     {
-      "id": "day-kalaloch-ranger-station",
-      "title": "Visit Kalaloch Ranger Station and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "kalaloch-ranger-station",
-          "beach-4"
-        ]
-      ]
-    },
-    {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Rain forest and Hurricane Ridge",
       "halfDay": false,
       "days": [
         [
-          "hall-of-mosses"
+          "hoh-rain-forest-visitor-center",
+          "hall-of-mosses",
+          "spruce-nature",
+          "hoh-river-walk"
         ],
         [
-          "hoh-rain-forest-visitor-center"
+          "hurricane-ridge-visitor-contact-station",
+          "cirque-rim-overlook",
+          "hurricane-hill"
         ]
       ]
     }

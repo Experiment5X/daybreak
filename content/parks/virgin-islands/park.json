@@ -225,6 +225,7 @@
       "halfDay": true,
       "days": [
         [
+          "cruz-bay-visitor-center",
           "trunk-bay"
         ]
       ]
@@ -235,6 +236,7 @@
       "halfDay": true,
       "days": [
         [
+          "cruz-bay-visitor-center",
           "cinnamon-bay-beach"
         ]
       ]
@@ -245,6 +247,7 @@
       "halfDay": true,
       "days": [
         [
+          "cruz-bay-visitor-center",
           "maho-beach"
         ]
       ]
@@ -255,6 +258,7 @@
       "halfDay": true,
       "days": [
         [
+          "cruz-bay-visitor-center",
           "hawksnest-beach"
         ]
       ]
@@ -265,6 +269,7 @@
       "halfDay": true,
       "days": [
         [
+          "cruz-bay-visitor-center",
           "annaburg-sugar-plantation"
         ]
       ]
@@ -275,6 +280,7 @@
       "halfDay": true,
       "days": [
         [
+          "cruz-bay-visitor-center",
           "francis-bay"
         ]
       ]
@@ -285,17 +291,8 @@
       "halfDay": true,
       "days": [
         [
+          "cruz-bay-visitor-center",
           "salt-pond-bay"
-        ]
-      ]
-    },
-    {
-      "id": "visit-cruz-bay-visitor-center",
-      "title": "Visit Cruz Bay Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "cruz-bay-visitor-center"
         ]
       ]
     },
@@ -305,6 +302,8 @@
       "halfDay": false,
       "days": [
         [
+          "cruz-bay-visitor-center",
+          "salt-pond-bay",
           "trunk-bay",
           "cinnamon-bay-beach"
         ]
@@ -316,6 +315,9 @@
       "halfDay": false,
       "days": [
         [
+          "cruz-bay-visitor-center",
+          "hawksnest-beach",
+          "cinnamon-bay-beach",
           "maho-beach",
           "trunk-bay"
         ]
@@ -327,6 +329,8 @@
       "halfDay": false,
       "days": [
         [
+          "cruz-bay-visitor-center",
+          "salt-pond-bay",
           "hawksnest-beach",
           "trunk-bay"
         ]
@@ -338,6 +342,9 @@
       "halfDay": false,
       "days": [
         [
+          "hawksnest-beach",
+          "cruz-bay-visitor-center",
+          "cinnamon-bay-beach",
           "annaburg-sugar-plantation",
           "trunk-bay"
         ]
@@ -349,6 +356,9 @@
       "halfDay": false,
       "days": [
         [
+          "cruz-bay-visitor-center",
+          "cinnamon-bay-beach",
+          "maho-beach",
           "francis-bay",
           "trunk-bay"
         ]
@@ -360,19 +370,11 @@
       "halfDay": false,
       "days": [
         [
-          "salt-pond-bay",
-          "trunk-bay"
-        ]
-      ]
-    },
-    {
-      "id": "day-cruz-bay-visitor-center",
-      "title": "Visit Cruz Bay Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
           "cruz-bay-visitor-center",
-          "trunk-bay"
+          "salt-pond-bay",
+          "cinnamon-bay-beach",
+          "trunk-bay",
+          "hawksnest-beach"
         ]
       ]
     },
@@ -382,9 +384,15 @@
       "halfDay": false,
       "days": [
         [
+          "hawksnest-beach",
+          "salt-pond-bay",
+          "cruz-bay-visitor-center",
           "trunk-bay"
         ],
         [
+          "francis-bay",
+          "annaburg-sugar-plantation",
+          "maho-beach",
           "cinnamon-bay-beach"
         ]
       ]

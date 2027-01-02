@@ -216,6 +216,7 @@
       "halfDay": true,
       "days": [
         [
+          "rim-visitor-center",
           "crater-lake"
         ]
       ]
@@ -226,6 +227,7 @@
       "halfDay": true,
       "days": [
         [
+          "rim-visitor-center",
           "phantom-ship-overlook"
         ]
       ]
@@ -236,6 +238,7 @@
       "halfDay": true,
       "days": [
         [
+          "phantom-ship-overlook",
           "pinnacles"
         ]
       ]
@@ -246,6 +249,7 @@
       "halfDay": true,
       "days": [
         [
+          "rim-visitor-center",
           "sinnott-memorial-overlook"
         ]
       ]
@@ -256,6 +260,7 @@
       "halfDay": true,
       "days": [
         [
+          "crater-lake",
           "pumice-desert"
         ]
       ]
@@ -266,6 +271,7 @@
       "halfDay": true,
       "days": [
         [
+          "rim-visitor-center",
           "castle-crest-wildflower-trail"
         ]
       ]
@@ -276,17 +282,8 @@
       "halfDay": true,
       "days": [
         [
+          "steel-information-center",
           "rim-visitor-center"
-        ]
-      ]
-    },
-    {
-      "id": "visit-steel-information-center",
-      "title": "Visit Steel Information Center",
-      "halfDay": true,
-      "days": [
-        [
-          "steel-information-center"
         ]
       ]
     },
@@ -296,7 +293,9 @@
       "halfDay": false,
       "days": [
         [
+          "rim-visitor-center",
           "crater-lake",
+          "steel-information-center",
           "phantom-ship-overlook"
         ]
       ]
@@ -307,29 +306,10 @@
       "halfDay": false,
       "days": [
         [
-          "sinnott-memorial-overlook",
-          "crater-lake"
-        ]
-      ]
-    },
-    {
-      "id": "day-rim-visitor-center",
-      "title": "Visit Rim Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "rim-visitor-center",
-          "crater-lake"
-        ]
-      ]
-    },
-    {
-      "id": "day-steel-information-center",
-      "title": "Visit Steel Information Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
+          "phantom-ship-overlook",
           "steel-information-center",
+          "rim-visitor-center",
+          "sinnott-memorial-overlook",
           "crater-lake"
         ]
       ]
@@ -340,9 +320,14 @@
       "halfDay": false,
       "days": [
         [
+          "pumice-desert",
+          "steel-information-center",
+          "rim-visitor-center",
           "crater-lake"
         ],
         [
+          "pinnacles",
+          "sinnott-memorial-overlook",
           "phantom-ship-overlook"
         ]
       ]

@@ -253,6 +253,25 @@
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/romo/planyourvisit/index.htm"
       }
+    },
+    {
+      "id": "flattop-mountain",
+      "title": "Bear Lake to Flattop Mountain",
+      "place": "bear-lake",
+      "lot": null,
+      "minutes": 450,
+      "difficulty": "Tough",
+      "meters": 14162,
+      "safety": {
+        "note": "Start early and turn around if thunderstorms or high winds develop above treeline. Check snow, ice and park access requirements.",
+        "source": "https://www.nps.gov/romo/planyourvisit/hiking.htm"
+      },
+      "area": "main",
+      "season": {
+        "from": 7,
+        "to": 9,
+        "note": "High-elevation snow and ice can persist even in summer."
+      }
     }
   ],
   "trips": [
@@ -262,6 +281,7 @@
       "halfDay": true,
       "days": [
         [
+          "information-office",
           "bear-lake"
         ]
       ]
@@ -272,6 +292,7 @@
       "halfDay": true,
       "days": [
         [
+          "information-office",
           "sprague-lake"
         ]
       ]
@@ -282,6 +303,7 @@
       "halfDay": true,
       "days": [
         [
+          "information-office",
           "moraine-park"
         ]
       ]
@@ -292,6 +314,7 @@
       "halfDay": true,
       "days": [
         [
+          "fall-river-visitor-center",
           "sheep-lakes"
         ]
       ]
@@ -302,6 +325,7 @@
       "halfDay": true,
       "days": [
         [
+          "fall-river-visitor-center",
           "alluvial-fan"
         ]
       ]
@@ -312,6 +336,7 @@
       "halfDay": true,
       "days": [
         [
+          "alluvial-fan",
           "forest-canyon-overlook"
         ]
       ]
@@ -322,6 +347,7 @@
       "halfDay": true,
       "days": [
         [
+          "fall-river-visitor-center",
           "many-parks-curve"
         ]
       ]
@@ -332,17 +358,8 @@
       "halfDay": true,
       "days": [
         [
+          "fall-river-visitor-center",
           "information-office"
-        ]
-      ]
-    },
-    {
-      "id": "visit-fall-river-visitor-center",
-      "title": "Visit Fall River Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "fall-river-visitor-center"
         ]
       ]
     },
@@ -352,6 +369,7 @@
       "halfDay": true,
       "days": [
         [
+          "fall-river-visitor-center",
           "beaver-meadows-visitor-center"
         ]
       ]
@@ -362,6 +380,8 @@
       "halfDay": false,
       "days": [
         [
+          "beaver-meadows-visitor-center",
+          "information-office",
           "bear-lake",
           "sprague-lake"
         ]
@@ -373,6 +393,8 @@
       "halfDay": false,
       "days": [
         [
+          "beaver-meadows-visitor-center",
+          "information-office",
           "moraine-park",
           "bear-lake"
         ]
@@ -384,7 +406,9 @@
       "halfDay": false,
       "days": [
         [
+          "fall-river-visitor-center",
           "sheep-lakes",
+          "information-office",
           "moraine-park"
         ]
       ]
@@ -395,7 +419,9 @@
       "halfDay": false,
       "days": [
         [
+          "fall-river-visitor-center",
           "alluvial-fan",
+          "information-office",
           "moraine-park"
         ]
       ]
@@ -406,6 +432,8 @@
       "halfDay": false,
       "days": [
         [
+          "fall-river-visitor-center",
+          "information-office",
           "forest-canyon-overlook",
           "alluvial-fan"
         ]
@@ -417,7 +445,9 @@
       "halfDay": false,
       "days": [
         [
+          "information-office",
           "many-parks-curve",
+          "fall-river-visitor-center",
           "sprague-lake"
         ]
       ]
@@ -428,6 +458,8 @@
       "halfDay": false,
       "days": [
         [
+          "fall-river-visitor-center",
+          "beaver-meadows-visitor-center",
           "information-office",
           "sprague-lake"
         ]
@@ -439,19 +471,10 @@
       "halfDay": false,
       "days": [
         [
+          "information-office",
           "fall-river-visitor-center",
-          "moraine-park"
-        ]
-      ]
-    },
-    {
-      "id": "day-beaver-meadows-visitor-center",
-      "title": "Visit Beaver Meadows Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
           "beaver-meadows-visitor-center",
-          "sprague-lake"
+          "moraine-park"
         ]
       ]
     },
@@ -461,10 +484,27 @@
       "halfDay": false,
       "days": [
         [
-          "bear-lake"
+          "beaver-meadows-visitor-center",
+          "information-office",
+          "bear-lake",
+          "moraine-park"
         ],
         [
+          "many-parks-curve",
+          "sheep-lakes",
+          "alluvial-fan",
+          "fall-river-visitor-center",
           "sprague-lake"
+        ]
+      ]
+    },
+    {
+      "id": "flattop-day",
+      "title": "Flattop Mountain summit day",
+      "halfDay": false,
+      "days": [
+        [
+          "flattop-mountain"
         ]
       ]
     }

@@ -130,7 +130,7 @@
       "id": "kabetogama-lake",
       "title": "Visit Kabetogama Lake",
       "place": "kabetogama-lake",
-      "area": "kabetogama-lake",
+      "area": "kabetogama",
       "lot": null,
       "minutes": 30,
       "difficulty": "Medium",
@@ -186,7 +186,7 @@
       "id": "rainy-lake-ethnobotanical-garden",
       "title": "Visit Rainy Lake Ethnobotanical Garden",
       "place": "rainy-lake-ethnobotanical-garden",
-      "area": "rainy-lake-ethnobotanical-garden",
+      "area": "rainy-lake",
       "lot": null,
       "minutes": 30,
       "difficulty": "Medium",
@@ -214,7 +214,7 @@
       "id": "rainy-lake-visitor-center",
       "title": "Visit Rainy Lake Visitor Center",
       "place": "rainy-lake-visitor-center",
-      "area": "rainy-lake-visitor-center",
+      "area": "rainy-lake",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -228,7 +228,7 @@
       "id": "kabetogama-lake-visitor-center",
       "title": "Visit Kabetogama Lake Visitor Center",
       "place": "kabetogama-lake-visitor-center",
-      "area": "kabetogama-lake-visitor-center",
+      "area": "kabetogama",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -236,6 +236,20 @@
       "safety": {
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/voya/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "kettle-falls-tour",
+      "title": "Kettle Falls guided boat tour",
+      "place": "kabetogama-lake-visitor-center",
+      "area": "kabetogama",
+      "lot": null,
+      "minutes": 330,
+      "difficulty": "Casual",
+      "terrain": "Guided boat excursion on Kabetogama and Namakan lakes",
+      "safety": {
+        "note": "Reserve the ranger boat tour and follow the actual departure time. Bring food and water. Hotel and restaurant operations are suspended for 2027.",
+        "source": "https://www.nps.gov/voya/planyourvisit/guided-tours.htm"
       }
     }
   ],
@@ -332,24 +346,26 @@
     },
     {
       "id": "full-day-rainy-lake",
-      "title": "A day at Rainy Lake",
+      "title": "Kettle Falls ranger boat tour",
       "halfDay": false,
       "days": [
         [
-          "rainy-lake"
+          "kettle-falls-tour"
         ]
       ]
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Rainy Lake and Kettle Falls",
       "halfDay": false,
       "days": [
         [
+          "rainy-lake-visitor-center",
+          "rainy-lake-ethnobotanical-garden",
           "rainy-lake"
         ],
         [
-          "kabetogama-lake"
+          "kettle-falls-tour"
         ]
       ]
     }

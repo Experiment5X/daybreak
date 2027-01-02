@@ -417,6 +417,7 @@
       "halfDay": false,
       "days": [
         [
+          "alkalisled",
           "alkali",
           "picnic"
         ]
@@ -460,11 +461,14 @@
       "halfDay": false,
       "days": [
         [
+          "sledding",
           "alkali",
           "visitor"
         ],
         [
+          "heartwalk",
           "backcountry",
+          "dunelife",
           "picnic"
         ]
       ]
@@ -475,6 +479,8 @@
       "halfDay": false,
       "days": [
         [
+          "playa",
+          "heartwalk",
           "dunelife",
           "visitor",
           "picnic"
@@ -514,7 +520,8 @@
       "days": [
         [
           "dunelife",
-          "visitor"
+          "visitor",
+          "playa"
         ],
         [
           "sledding",

@@ -582,7 +582,8 @@
       "halfDay": true,
       "days": [
         [
-          "footbridge"
+          "footbridge",
+          "welcome"
         ]
       ]
     },
@@ -595,6 +596,7 @@
           "tunnel",
           "bridalveil",
           "lowerfall",
+          "welcome",
           "cooks"
         ]
       ]
@@ -605,6 +607,7 @@
       "halfDay": false,
       "days": [
         [
+          "columbia",
           "vernal",
           "mirror"
         ]
@@ -616,7 +619,8 @@
       "halfDay": false,
       "days": [
         [
-          "nevada"
+          "nevada",
+          "mirror"
         ]
       ]
     },
@@ -657,10 +661,14 @@
       "days": [
         [
           "tunnel",
+          "mirror",
+          "columbia",
           "bridalveil",
           "lowerfall"
         ],
         [
+          "elcap",
+          "welcome",
           "vernal",
           "cooks"
         ]
@@ -672,6 +680,7 @@
       "halfDay": false,
       "days": [
         [
+          "elcap",
           "bridalveil",
           "lowerfall",
           "cooks"
@@ -688,13 +697,12 @@
       "halfDay": false,
       "days": [
         [
-          "tunnel",
-          "bridalveil",
-          "lowerfall",
-          "cooks"
+          "upperfall",
+          "welcome",
+          "lowerfall"
         ],
         [
-          "vernal",
+          "nevada",
           "mirror"
         ],
         [
@@ -710,6 +718,7 @@
         [
           "tunnel",
           "bridalveil",
+          "mirror",
           "lowerfall"
         ],
         [
@@ -731,16 +740,17 @@
         [
           "tunnel",
           "bridalveil",
-          "elcap"
-        ],
-        [
-          "welcome",
-          "lowerfall",
+          "elcap",
           "cooks",
           "mirror"
         ],
         [
-          "vernal"
+          "upperfall",
+          "welcome",
+          "lowerfall"
+        ],
+        [
+          "nevada"
         ],
         [
           "wapama"
@@ -753,14 +763,14 @@
       "halfDay": false,
       "days": [
         [
+          "grove",
           "tunnel",
-          "bridalveil",
-          "lowerfall",
-          "cooks"
+          "bridalveil"
         ],
         [
-          "vernal",
-          "mirror"
+          "upperfall",
+          "lowerfall",
+          "cooks"
         ],
         [
           "glacier",

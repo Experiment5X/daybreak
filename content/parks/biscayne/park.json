@@ -80,7 +80,7 @@
       "id": "birding-at-convoy-point",
       "title": "Birding at Convoy Point",
       "place": "birding-at-convoy-point",
-      "area": "birding-at-convoy-point",
+      "area": "convoy-point",
       "lot": null,
       "minutes": 60,
       "difficulty": "Casual",
@@ -136,7 +136,7 @@
       "id": "dante-fascell-visitor-center",
       "title": "Visit Dante Fascell Visitor Center",
       "place": "dante-fascell-visitor-center",
-      "area": "dante-fascell-visitor-center",
+      "area": "convoy-point",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -144,6 +144,20 @@
       "safety": {
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/bisc/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "sail-paddle-snorkel",
+      "title": "Guided sail, paddle and snorkel excursion",
+      "place": "dante-fascell-visitor-center",
+      "area": "convoy-point",
+      "lot": null,
+      "minutes": 360,
+      "difficulty": "Medium",
+      "terrain": "Guided boat trip with in-water activities",
+      "safety": {
+        "note": "Reserve through the park’s authorized institute. The program departs at 10 AM; confirm the actual time, swimming requirements and cancellation policy with the operator.",
+        "source": "https://www.biscaynenationalparkinstitute.org/island-experiences/sail-paddle-snorkel-island-visit/"
       }
     }
   ],
@@ -200,24 +214,25 @@
     },
     {
       "id": "full-day-birding-at-convoy-point",
-      "title": "A day at Birding at Convoy Point",
+      "title": "Sail, paddle and snorkel Biscayne Bay",
       "halfDay": false,
       "days": [
         [
-          "birding-at-convoy-point"
+          "sail-paddle-snorkel"
         ]
       ]
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Convoy Point and Biscayne Bay",
       "halfDay": false,
       "days": [
         [
-          "birding-at-convoy-point"
+          "birding-at-convoy-point",
+          "dante-fascell-visitor-center"
         ],
         [
-          "birding-at-elliott-key"
+          "sail-paddle-snorkel"
         ]
       ]
     }

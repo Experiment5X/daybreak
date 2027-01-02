@@ -609,7 +609,8 @@
         [
           "beehive",
           "thunder",
-          "bubbles"
+          "bubbles",
+          "jordanpath"
         ]
       ]
     },
@@ -652,6 +653,7 @@
           "jordanpath"
         ],
         [
+          "thunder",
           "gorham",
           "sandbeach"
         ]
@@ -663,10 +665,13 @@
       "halfDay": false,
       "days": [
         [
+          "gorham",
+          "jesup",
           "beehive",
           "thunder"
         ],
         [
+          "wonderland",
           "acadiamtn",
           "lighthouse"
         ]
@@ -687,6 +692,7 @@
           "barisland"
         ],
         [
+          "shipharbor",
           "wonderland",
           "lighthouse"
         ]
@@ -699,14 +705,18 @@
       "days": [
         [
           "cadillac",
-          "jordanpath"
+          "jordanpath",
+          "gorham"
         ],
         [
           "beehive",
+          "bubbles",
           "thunder",
-          "jesup"
+          "jesup",
+          "sandbeach"
         ],
         [
+          "wonderland",
           "acadiamtn",
           "lighthouse"
         ]
@@ -741,15 +751,22 @@
       "halfDay": false,
       "days": [
         [
+          "jordanpath",
           "cadillac",
           "bubbles"
         ],
         [
+          "sandbeach",
           "gorham",
+          "jesup",
+          "beehive",
           "thunder"
         ],
         [
-          "acadiamtn"
+          "acadiamtn",
+          "wonderland",
+          "shipharbor",
+          "lighthouse"
         ],
         [
           "schoodic"

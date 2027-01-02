@@ -291,6 +291,7 @@
       "halfDay": true,
       "days": [
         [
+          "cades-cove-visitor-center",
           "cades-cove-overlook"
         ]
       ]
@@ -301,6 +302,7 @@
       "halfDay": true,
       "days": [
         [
+          "kuwohi-visitor-center",
           "kuwohi-observation-tower"
         ]
       ]
@@ -321,6 +323,7 @@
       "halfDay": true,
       "days": [
         [
+          "cades-cove-visitor-center",
           "cable-mill-historic-area"
         ]
       ]
@@ -331,6 +334,7 @@
       "halfDay": true,
       "days": [
         [
+          "cades-cove-visitor-center",
           "john-oliver-place"
         ]
       ]
@@ -341,6 +345,7 @@
       "halfDay": true,
       "days": [
         [
+          "kuwohi-observation-tower",
           "alum-cave-bluffs"
         ]
       ]
@@ -351,27 +356,8 @@
       "halfDay": true,
       "days": [
         [
+          "cades-cove-visitor-center",
           "cades-cove-picnic-area"
-        ]
-      ]
-    },
-    {
-      "id": "visit-kuwohi-visitor-center",
-      "title": "Visit Kuwohi Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "kuwohi-visitor-center"
-        ]
-      ]
-    },
-    {
-      "id": "visit-cades-cove-visitor-center",
-      "title": "Visit Cades Cove Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "cades-cove-visitor-center"
         ]
       ]
     },
@@ -391,6 +377,9 @@
       "halfDay": false,
       "days": [
         [
+          "cades-cove-visitor-center",
+          "cades-cove-picnic-area",
+          "john-oliver-place",
           "cades-cove-overlook",
           "cable-mill-historic-area"
         ]
@@ -402,41 +391,10 @@
       "halfDay": false,
       "days": [
         [
+          "alum-cave-bluffs",
+          "cataract-falls",
           "kuwohi-observation-tower",
           "kuwohi-visitor-center"
-        ]
-      ]
-    },
-    {
-      "id": "day-john-oliver-place",
-      "title": "Visit John Oliver Place and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "john-oliver-place",
-          "cades-cove-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "day-cades-cove-picnic-area",
-      "title": "Visit Cades Cove Picnic Area and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "cades-cove-picnic-area",
-          "cades-cove-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "day-cades-cove-visitor-center",
-      "title": "Visit Cades Cove Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "cades-cove-visitor-center",
-          "cades-cove-overlook"
         ]
       ]
     },
@@ -446,9 +404,16 @@
       "halfDay": false,
       "days": [
         [
+          "john-oliver-place",
+          "cades-cove-picnic-area",
+          "cable-mill-historic-area",
+          "cades-cove-visitor-center",
           "cades-cove-overlook"
         ],
         [
+          "cataract-falls",
+          "alum-cave-bluffs",
+          "kuwohi-visitor-center",
           "kuwohi-observation-tower"
         ]
       ]

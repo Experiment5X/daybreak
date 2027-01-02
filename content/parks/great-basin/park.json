@@ -290,17 +290,9 @@
       "halfDay": true,
       "days": [
         [
+          "lehman-caves",
+          "lehman-caves-visitor-center",
           "lehman-caves-tour"
-        ]
-      ]
-    },
-    {
-      "id": "visit-lehman-caves",
-      "title": "Visit Lehman Caves",
-      "halfDay": true,
-      "days": [
-        [
-          "lehman-caves"
         ]
       ]
     },
@@ -310,6 +302,7 @@
       "halfDay": true,
       "days": [
         [
+          "lehman-caves-visitor-center",
           "mather-overlook"
         ]
       ]
@@ -320,6 +313,7 @@
       "halfDay": true,
       "days": [
         [
+          "lehman-caves-visitor-center",
           "wheeler-peak-overlook"
         ]
       ]
@@ -330,6 +324,7 @@
       "halfDay": true,
       "days": [
         [
+          "lehman-caves-visitor-center",
           "bristlecone-grove"
         ]
       ]
@@ -340,6 +335,8 @@
       "halfDay": true,
       "days": [
         [
+          "mather-overlook",
+          "bristlecone-grove",
           "stella-lake"
         ]
       ]
@@ -355,21 +352,12 @@
       ]
     },
     {
-      "id": "visit-lehman-caves-visitor-center",
-      "title": "Visit Lehman Caves Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "lehman-caves-visitor-center"
-        ]
-      ]
-    },
-    {
       "id": "visit-great-basin-visitor-center",
       "title": "Visit Great Basin Visitor Center",
       "halfDay": true,
       "days": [
         [
+          "lehman-caves-tour",
           "great-basin-visitor-center"
         ]
       ]
@@ -380,6 +368,8 @@
       "halfDay": false,
       "days": [
         [
+          "lehman-caves-visitor-center",
+          "great-basin-visitor-center",
           "lehman-caves-tour",
           "lehman-caves"
         ]
@@ -391,6 +381,8 @@
       "halfDay": false,
       "days": [
         [
+          "lehman-caves-visitor-center",
+          "great-basin-visitor-center",
           "mather-overlook",
           "lehman-caves-tour"
         ]
@@ -402,6 +394,8 @@
       "halfDay": false,
       "days": [
         [
+          "lehman-caves-visitor-center",
+          "great-basin-visitor-center",
           "wheeler-peak-overlook",
           "lehman-caves-tour"
         ]
@@ -413,6 +407,8 @@
       "halfDay": false,
       "days": [
         [
+          "lehman-caves-visitor-center",
+          "great-basin-visitor-center",
           "bristlecone-grove",
           "lehman-caves-tour"
         ]
@@ -424,19 +420,11 @@
       "halfDay": false,
       "days": [
         [
+          "wheeler-peak-overlook",
+          "lehman-caves-tour",
+          "lehman-caves-visitor-center",
           "stella-lake",
           "mather-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "day-lehman-caves-visitor-center",
-      "title": "Visit Lehman Caves Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "lehman-caves-visitor-center",
-          "lehman-caves-tour"
         ]
       ]
     },
@@ -446,9 +434,15 @@
       "halfDay": false,
       "days": [
         [
+          "mather-overlook",
+          "great-basin-visitor-center",
+          "lehman-caves-visitor-center",
           "lehman-caves-tour"
         ],
         [
+          "bristlecone-grove",
+          "stella-lake",
+          "wheeler-peak-overlook",
           "lehman-caves"
         ]
       ]

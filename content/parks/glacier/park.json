@@ -238,6 +238,26 @@
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/glac/planyourvisit/visitor-centers.htm"
       }
+    },
+    {
+      "id": "cracker-lake",
+      "title": "Cracker Lake out-and-back from Many Glacier",
+      "place": "many-glacier-hotel",
+      "lot": null,
+      "minutes": 450,
+      "difficulty": "Tough",
+      "meters": 20600,
+      "safety": {
+        "note": "Carry bear spray and check current trail and road conditions. Snow can linger into summer.",
+        "source": "https://www.nps.gov/thingstodo/glacier-full-day-hike.htm"
+      },
+      "ascent": 427,
+      "area": "main",
+      "season": {
+        "from": 7,
+        "to": 9,
+        "note": "Snow and weather can restrict alpine trails."
+      }
     }
   ],
   "trips": [
@@ -267,6 +287,7 @@
       "halfDay": true,
       "days": [
         [
+          "jackson-glacier-overlook-recent-mountain-glaciers",
           "logan-pass-visitor-center"
         ]
       ]
@@ -277,6 +298,7 @@
       "halfDay": true,
       "days": [
         [
+          "st-mary-visitor-center",
           "wild-goose-island-ice-age-glaciers"
         ]
       ]
@@ -302,16 +324,6 @@
       ]
     },
     {
-      "id": "visit-jackson-glacier-overlook-recent-mountain-glaciers",
-      "title": "Visit Jackson Glacier Overlook: Recent Mountain Glaciers",
-      "halfDay": true,
-      "days": [
-        [
-          "jackson-glacier-overlook-recent-mountain-glaciers"
-        ]
-      ]
-    },
-    {
       "id": "visit-apgar-visitor-center",
       "title": "Visit Apgar Visitor Center",
       "halfDay": true,
@@ -322,21 +334,13 @@
       ]
     },
     {
-      "id": "visit-st-mary-visitor-center",
-      "title": "Visit St. Mary Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "st-mary-visitor-center"
-        ]
-      ]
-    },
-    {
       "id": "day-logan-pass-visitor-center",
       "title": "Visit Logan Pass Visitor Center and nearby sights",
       "halfDay": false,
       "days": [
         [
+          "wild-goose-island-ice-age-glaciers",
+          "many-glacier-hotel",
           "logan-pass-visitor-center",
           "jackson-glacier-overlook-recent-mountain-glaciers"
         ]
@@ -344,14 +348,30 @@
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Going-to-the-Sun Road and Many Glacier",
       "halfDay": false,
       "days": [
         [
-          "lake-mcdonald-lodge"
+          "apgar-visitor-center",
+          "lake-mcdonald-lodge",
+          "trail-of-the-cedars",
+          "logan-pass-visitor-center"
         ],
         [
-          "trail-of-the-cedars"
+          "st-mary-visitor-center",
+          "wild-goose-island-ice-age-glaciers",
+          "jackson-glacier-overlook-recent-mountain-glaciers",
+          "many-glacier-hotel"
+        ]
+      ]
+    },
+    {
+      "id": "cracker-lake-day",
+      "title": "Cracker Lake full-day hike",
+      "halfDay": false,
+      "days": [
+        [
+          "cracker-lake"
         ]
       ]
     }

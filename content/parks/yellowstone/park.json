@@ -310,6 +310,48 @@
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/yell/planyourvisit/fishing-bridge-visitor-center.htm"
       }
+    },
+    {
+      "id": "morning-glory",
+      "title": "Upper Geyser Basin to Morning Glory Pool",
+      "place": "old-faithful-visitor-education-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 120,
+      "difficulty": "Casual",
+      "terrain": "Paved path and geyser basin boardwalks",
+      "safety": {
+        "note": "Stay on designated paths and boardwalks. Check geothermal-area closures.",
+        "source": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm"
+      }
+    },
+    {
+      "id": "observation-point",
+      "title": "Observation Point and Solitary Geyser",
+      "place": "old-faithful-visitor-education-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 120,
+      "difficulty": "Medium",
+      "terrain": "Switchbacks and geothermal area boardwalk",
+      "safety": {
+        "note": "Stay on designated trails and carry water.",
+        "source": "https://www.nps.gov/thingstodo/yell-trail-observation-point.htm"
+      }
+    },
+    {
+      "id": "norris-boardwalks",
+      "title": "Norris Porcelain and Back Basin loops",
+      "place": "norris-geyser-basin-museum-and-information-station",
+      "area": "main",
+      "lot": null,
+      "minutes": 105,
+      "difficulty": "Casual",
+      "terrain": "Hydrothermal boardwalks",
+      "safety": {
+        "note": "Stay on the designated boardwalks and heed geothermal-area closures.",
+        "source": "https://www.nps.gov/thingstodo/yell-norris-geyser-basin-trails.htm"
+      }
     }
   ],
   "trips": [
@@ -319,6 +361,7 @@
       "halfDay": true,
       "days": [
         [
+          "biscuit-basin-trailhead-ok4",
           "old-faithful-visitor-education-center"
         ]
       ]
@@ -329,6 +372,7 @@
       "halfDay": true,
       "days": [
         [
+          "canyon-visitor-education-center",
           "artist-point-trailhead-4k8"
         ]
       ]
@@ -339,17 +383,8 @@
       "halfDay": true,
       "days": [
         [
+          "norris-geyser-basin-museum-and-information-station",
           "artists-paintpots-trail"
-        ]
-      ]
-    },
-    {
-      "id": "visit-biscuit-basin-trailhead-ok4",
-      "title": "Visit Biscuit Basin Trailhead (OK4)",
-      "halfDay": true,
-      "days": [
-        [
-          "biscuit-basin-trailhead-ok4"
         ]
       ]
     },
@@ -384,16 +419,6 @@
       ]
     },
     {
-      "id": "visit-canyon-visitor-education-center",
-      "title": "Visit Canyon Visitor Education Center",
-      "halfDay": true,
-      "days": [
-        [
-          "canyon-visitor-education-center"
-        ]
-      ]
-    },
-    {
       "id": "visit-fishing-bridge-visitor-center-and-trailside-museum",
       "title": "Visit Fishing Bridge Visitor Center and Trailside Museum",
       "halfDay": true,
@@ -405,36 +430,44 @@
     },
     {
       "id": "day-old-faithful-visitor-education-center",
-      "title": "Visit Old Faithful Visitor Education Center and nearby sights",
+      "title": "Old Faithful and Upper Geyser Basin",
       "halfDay": false,
       "days": [
         [
           "old-faithful-visitor-education-center",
-          "biscuit-basin-trailhead-ok4"
+          "morning-glory",
+          "observation-point"
         ]
       ]
     },
     {
       "id": "day-artist-point-trailhead-4k8",
-      "title": "Visit Artist Point Trailhead (4K8) and nearby sights",
+      "title": "Grand Canyon of Yellowstone and Norris",
       "halfDay": false,
       "days": [
         [
+          "canyon-visitor-education-center",
           "artist-point-trailhead-4k8",
-          "canyon-visitor-education-center"
+          "norris-geyser-basin-museum-and-information-station",
+          "norris-boardwalks"
         ]
       ]
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Old Faithful and the Grand Canyon of Yellowstone",
       "halfDay": false,
       "days": [
         [
-          "old-faithful-visitor-education-center"
+          "old-faithful-visitor-education-center",
+          "morning-glory",
+          "observation-point"
         ],
         [
-          "artist-point-trailhead-4k8"
+          "canyon-visitor-education-center",
+          "artist-point-trailhead-4k8",
+          "norris-geyser-basin-museum-and-information-station",
+          "norris-boardwalks"
         ]
       ]
     }

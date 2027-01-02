@@ -594,7 +594,8 @@
         ],
         [
           "crater",
-          "borax"
+          "borax",
+          "visitor"
         ]
       ]
     },
@@ -606,19 +607,23 @@
         [
           "golden",
           "bridge",
+          "visitor",
           "badwater"
         ],
         [
+          "zabriskie",
           "dunes",
           "mosaic",
           "creek"
         ],
         [
           "crater",
-          "borax"
+          "borax",
+          "palette"
         ],
         [
-          "ridge"
+          "ridge",
+          "dantes"
         ]
       ]
     }

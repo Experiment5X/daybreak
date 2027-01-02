@@ -262,17 +262,9 @@
       "halfDay": true,
       "days": [
         [
+          "nuttallburg-historic-site",
+          "new-river-gorge-bridge",
           "canyon-rim-boardwalk"
-        ]
-      ]
-    },
-    {
-      "id": "visit-new-river-gorge-bridge",
-      "title": "Visit New River Gorge Bridge",
-      "halfDay": true,
-      "days": [
-        [
-          "new-river-gorge-bridge"
         ]
       ]
     },
@@ -282,6 +274,7 @@
       "halfDay": true,
       "days": [
         [
+          "grandview-visitor-center",
           "grandview"
         ]
       ]
@@ -292,6 +285,7 @@
       "halfDay": true,
       "days": [
         [
+          "sandstone-visitor-center",
           "sandstone-falls-boardwalk"
         ]
       ]
@@ -302,17 +296,8 @@
       "halfDay": true,
       "days": [
         [
+          "sandstone-visitor-center",
           "sandstone-falls-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "visit-nuttallburg-historic-site",
-      "title": "Visit Nuttallburg Historic Site",
-      "halfDay": true,
-      "days": [
-        [
-          "nuttallburg-historic-site"
         ]
       ]
     },
@@ -322,6 +307,7 @@
       "halfDay": true,
       "days": [
         [
+          "canyon-rim-boardwalk",
           "long-point-trail"
         ]
       ]
@@ -337,31 +323,13 @@
       ]
     },
     {
-      "id": "visit-grandview-visitor-center",
-      "title": "Visit Grandview Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "grandview-visitor-center"
-        ]
-      ]
-    },
-    {
-      "id": "visit-sandstone-visitor-center",
-      "title": "Visit Sandstone Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "sandstone-visitor-center"
-        ]
-      ]
-    },
-    {
       "id": "day-canyon-rim-boardwalk",
       "title": "Visit Canyon Rim Boardwalk and nearby sights",
       "halfDay": false,
       "days": [
         [
+          "nuttallburg-historic-site",
+          "thurmond-depot-visitor-center",
           "canyon-rim-boardwalk",
           "new-river-gorge-bridge"
         ]
@@ -373,6 +341,7 @@
       "halfDay": false,
       "days": [
         [
+          "thurmond-depot-visitor-center",
           "grandview",
           "grandview-visitor-center"
         ]
@@ -384,43 +353,29 @@
       "halfDay": false,
       "days": [
         [
+          "sandstone-visitor-center",
           "sandstone-falls-boardwalk",
           "sandstone-falls-overlook"
         ]
       ]
     },
     {
-      "id": "day-nuttallburg-historic-site",
-      "title": "Visit Nuttallburg Historic Site and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "nuttallburg-historic-site",
-          "canyon-rim-boardwalk"
-        ]
-      ]
-    },
-    {
-      "id": "day-sandstone-visitor-center",
-      "title": "Visit Sandstone Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "sandstone-visitor-center",
-          "sandstone-falls-boardwalk"
-        ]
-      ]
-    },
-    {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Canyon Rim and Sandstone Falls",
       "halfDay": false,
       "days": [
         [
-          "canyon-rim-boardwalk"
+          "canyon-rim-boardwalk",
+          "new-river-gorge-bridge",
+          "long-point-trail",
+          "nuttallburg-historic-site"
         ],
         [
-          "new-river-gorge-bridge"
+          "sandstone-visitor-center",
+          "sandstone-falls-overlook",
+          "sandstone-falls-boardwalk",
+          "grandview-visitor-center",
+          "grandview"
         ]
       ]
     }

@@ -245,6 +245,41 @@
       "title": "Dog Canyon trailhead and picnic",
       "minutes": 75,
       "difficulty": "Casual"
+    },
+    {
+      "id": "mckittrick-grotto",
+      "title": "McKittrick Canyon to the Grotto",
+      "place": "canyon",
+      "lot": "McKittrick Canyon Visitor Center and Trailhead",
+      "minutes": 360,
+      "difficulty": "Medium",
+      "meters": 11265,
+      "terrain": "Canyon floor trail to Pratt Cabin and the Grotto",
+      "safety": {
+        "note": "Allow 4–8 hours. Be back at the trailhead before the day-use gate closes. Stay out of the stream.",
+        "source": "https://www.nps.gov/tours/view.htm?id=3375205A-B737-58F2-7F856093B9914178"
+      }
+    },
+    {
+      "id": "lost-peak-saddle",
+      "title": "Lost Peak Saddle hike from Dog Canyon",
+      "place": "forest",
+      "lot": "Dog Canyon Trailhead",
+      "area": "north",
+      "minutes": 270,
+      "difficulty": "Medium",
+      "meters": 10300,
+      "ascent": 422,
+      "drive": {
+        "minutes": 120,
+        "from": "Pine Springs",
+        "source": "https://www.nps.gov/gumo/planyourvisit/dogcanyon.htm"
+      },
+      "terrain": "Steep trail from Dog Canyon up to the saddle",
+      "safety": {
+        "note": "Allow 3–6 hours. Check conditions for heat and strong winds.",
+        "source": "https://www.nps.gov/thingstodo/gumo_lost_peak.htm"
+      }
     }
   ],
   "trips": [
@@ -308,7 +343,9 @@
       "halfDay": false,
       "days": [
         [
+          "smith",
           "pinery",
+          "ranch",
           "canyon"
         ],
         [
@@ -346,12 +383,12 @@
     },
     {
       "id": "pinery-canyon-then-peak-then-dunes",
-      "title": "Mountains and dunes",
+      "title": "McKittrick Canyon, summit and dunes",
       "halfDay": false,
       "days": [
         [
           "pinery",
-          "canyon"
+          "mckittrick-grotto"
         ],
         [
           "peak"
@@ -363,12 +400,12 @@
     },
     {
       "id": "pinery-canyon-then-peak-then-dunes-then-dog",
-      "title": "Four park landscapes",
+      "title": "McKittrick Canyon, summit, dunes and Dog Canyon",
       "halfDay": false,
       "days": [
         [
           "pinery",
-          "canyon"
+          "mckittrick-grotto"
         ],
         [
           "peak"
@@ -377,6 +414,7 @@
           "dunes"
         ],
         [
+          "lost-peak-saddle",
           "dog"
         ]
       ]

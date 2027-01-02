@@ -193,6 +193,7 @@
       "halfDay": true,
       "days": [
         [
+          "a-view-from-the-top",
           "gateway-arch-monument"
         ]
       ]
@@ -203,6 +204,7 @@
       "halfDay": true,
       "days": [
         [
+          "a-view-from-the-top",
           "old-courthouse"
         ]
       ]
@@ -213,6 +215,7 @@
       "halfDay": true,
       "days": [
         [
+          "gateway-arch-visitor-center",
           "a-view-from-the-top"
         ]
       ]
@@ -223,6 +226,7 @@
       "halfDay": true,
       "days": [
         [
+          "a-view-from-the-top",
           "the-riverfront"
         ]
       ]
@@ -233,6 +237,7 @@
       "halfDay": true,
       "days": [
         [
+          "a-view-from-the-top",
           "north-pond"
         ]
       ]
@@ -243,17 +248,8 @@
       "halfDay": true,
       "days": [
         [
+          "a-view-from-the-top",
           "eads-bridge"
-        ]
-      ]
-    },
-    {
-      "id": "visit-gateway-arch-visitor-center",
-      "title": "Visit Gateway Arch Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "gateway-arch-visitor-center"
         ]
       ]
     },
@@ -263,30 +259,11 @@
       "halfDay": false,
       "days": [
         [
+          "the-riverfront",
+          "gateway-arch-visitor-center",
+          "a-view-from-the-top",
           "gateway-arch-monument",
           "old-courthouse"
-        ]
-      ]
-    },
-    {
-      "id": "day-a-view-from-the-top",
-      "title": "A View From the Top and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "a-view-from-the-top",
-          "gateway-arch-monument"
-        ]
-      ]
-    },
-    {
-      "id": "day-the-riverfront",
-      "title": "Visit The Riverfront and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "the-riverfront",
-          "gateway-arch-monument"
         ]
       ]
     },
@@ -296,6 +273,9 @@
       "halfDay": false,
       "days": [
         [
+          "old-courthouse",
+          "gateway-arch-visitor-center",
+          "a-view-from-the-top",
           "north-pond",
           "gateway-arch-monument"
         ]
@@ -307,18 +287,10 @@
       "halfDay": false,
       "days": [
         [
-          "eads-bridge",
-          "gateway-arch-monument"
-        ]
-      ]
-    },
-    {
-      "id": "day-gateway-arch-visitor-center",
-      "title": "Visit Gateway Arch Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
+          "old-courthouse",
           "gateway-arch-visitor-center",
+          "a-view-from-the-top",
+          "eads-bridge",
           "gateway-arch-monument"
         ]
       ]
@@ -329,9 +301,14 @@
       "halfDay": false,
       "days": [
         [
+          "north-pond",
+          "the-riverfront",
+          "gateway-arch-visitor-center",
+          "a-view-from-the-top",
           "gateway-arch-monument"
         ],
         [
+          "eads-bridge",
           "old-courthouse"
         ]
       ]

@@ -130,7 +130,7 @@
       "id": "arch-rock-pasawaph-hoti-or-awastimoto",
       "title": "Visit Arch Rock — pasawapʰ hoti or ’aɬwaštimot̓o",
       "place": "arch-rock-pasawaph-hoti-or-awastimoto",
-      "area": "arch-rock-pasawaph-hoti-or-awastimoto",
+      "area": "east-anacapa",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -142,17 +142,18 @@
     },
     {
       "id": "cavern-point",
-      "title": "Visit Cavern Point",
+      "title": "Cavern Point Loop",
       "place": "cavern-point",
-      "area": "cavern-point",
+      "area": "scorpion",
       "lot": null,
-      "minutes": 30,
-      "difficulty": "Casual",
+      "minutes": 90,
+      "difficulty": "Medium",
       "terrain": "This destination is not to be missed. Magnificent coastal vistas and seasonal whale viewing. To avoid a steep climb, hike clockwise, beginning from campground (near site #22) and looping back to Scorpion Anchorage. Visit the Cavern Point Tour to learn about the natural and cultural history on your way to Cavern Point. Restoration Cavern Point is one of the most visited locations in the park due to its incredible views. However, the area was severely impacted with poorly deli",
       "safety": {
-        "note": "Check the official location page for current access and visit requirements.",
-        "source": "https://www.nps.gov/places/000/cavern-point.htm"
-      }
+        "note": "Reserve island transportation and allow time to return to the landing. Carry water.",
+        "source": "https://www.nps.gov/chis/planyourvisit/hiking-santa-cruz-island.htm"
+      },
+      "meters": 3219
     },
     {
       "id": "becher-s-bay",
@@ -172,7 +173,7 @@
       "id": "scorpion-ranch-visitor-center-on-santa-cruz-island",
       "title": "Visit Scorpion Ranch Visitor Center on Santa Cruz Island",
       "place": "scorpion-ranch-visitor-center-on-santa-cruz-island",
-      "area": "scorpion-ranch-visitor-center-on-santa-cruz-island",
+      "area": "scorpion",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -186,7 +187,7 @@
       "id": "anacapa-island-landing-dock",
       "title": "Visit Anacapa Island Landing Dock",
       "place": "anacapa-island-landing-dock",
-      "area": "anacapa-island-landing-dock",
+      "area": "east-anacapa",
       "lot": null,
       "minutes": 30,
       "difficulty": "Medium",
@@ -228,7 +229,7 @@
       "id": "visitor-center-anacapa-island",
       "title": "Visit Visitor Center Anacapa Island",
       "place": "visitor-center-anacapa-island",
-      "area": "visitor-center-anacapa-island",
+      "area": "east-anacapa",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -236,6 +237,21 @@
       "safety": {
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/chis/planyourvisit/visitorcenters.htm"
+      }
+    },
+    {
+      "id": "potato-harbor",
+      "title": "Potato Harbor Overlook hike",
+      "place": "scorpion-ranch-visitor-center-on-santa-cruz-island",
+      "area": "scorpion",
+      "lot": null,
+      "minutes": 165,
+      "difficulty": "Medium",
+      "meters": 8047,
+      "terrain": "Coastal bluff trail from Scorpion Beach",
+      "safety": {
+        "note": "Reserve the island boat and leave ample time to catch your return. No beach access at the overlook.",
+        "source": "https://www.nps.gov/places/potato-harbor-overlook-hike.htm"
       }
     }
   ],
@@ -332,23 +348,27 @@
     },
     {
       "id": "full-day-arch-point",
-      "title": "A day at Arch Point",
+      "title": "Santa Cruz Island coastal trails",
       "halfDay": false,
       "days": [
         [
-          "arch-point"
+          "scorpion-ranch-visitor-center-on-santa-cruz-island",
+          "potato-harbor"
         ]
       ]
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Santa Cruz and East Anacapa",
       "halfDay": false,
       "days": [
         [
-          "arch-point"
+          "scorpion-ranch-visitor-center-on-santa-cruz-island",
+          "potato-harbor"
         ],
         [
+          "anacapa-island-landing-dock",
+          "visitor-center-anacapa-island",
           "arch-rock-pasawaph-hoti-or-awastimoto"
         ]
       ]

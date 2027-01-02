@@ -193,6 +193,7 @@
       "halfDay": true,
       "days": [
         [
+          "harry-hampton-visitor-center",
           "start-of-the-boardwalk"
         ]
       ]
@@ -203,6 +204,7 @@
       "halfDay": true,
       "days": [
         [
+          "harry-hampton-visitor-center",
           "congaree-self-guided-boardwalk-tour-stop-1"
         ]
       ]
@@ -213,6 +215,7 @@
       "halfDay": true,
       "days": [
         [
+          "harry-hampton-visitor-center",
           "congaree-self-guided-boardwalk-tour-stop-5"
         ]
       ]
@@ -223,6 +226,7 @@
       "halfDay": true,
       "days": [
         [
+          "harry-hampton-visitor-center",
           "congaree-self-guided-boardwalk-tour-stop-10"
         ]
       ]
@@ -233,6 +237,7 @@
       "halfDay": true,
       "days": [
         [
+          "harry-hampton-visitor-center",
           "congaree-self-guided-boardwalk-tour-stop-15"
         ]
       ]
@@ -243,17 +248,8 @@
       "halfDay": true,
       "days": [
         [
+          "harry-hampton-visitor-center",
           "congaree-self-guided-boardwalk-tour-stop-20"
-        ]
-      ]
-    },
-    {
-      "id": "visit-harry-hampton-visitor-center",
-      "title": "Visit Harry Hampton Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "harry-hampton-visitor-center"
         ]
       ]
     },
@@ -263,30 +259,11 @@
       "halfDay": false,
       "days": [
         [
+          "congaree-self-guided-boardwalk-tour-stop-10",
+          "congaree-self-guided-boardwalk-tour-stop-5",
+          "harry-hampton-visitor-center",
           "start-of-the-boardwalk",
           "congaree-self-guided-boardwalk-tour-stop-1"
-        ]
-      ]
-    },
-    {
-      "id": "day-congaree-self-guided-boardwalk-tour-stop-5",
-      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #5 and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "congaree-self-guided-boardwalk-tour-stop-5",
-          "start-of-the-boardwalk"
-        ]
-      ]
-    },
-    {
-      "id": "day-congaree-self-guided-boardwalk-tour-stop-10",
-      "title": "Visit Congaree Self Guided Boardwalk Tour Stop #10 and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "congaree-self-guided-boardwalk-tour-stop-10",
-          "start-of-the-boardwalk"
         ]
       ]
     },
@@ -296,6 +273,9 @@
       "halfDay": false,
       "days": [
         [
+          "congaree-self-guided-boardwalk-tour-stop-5",
+          "congaree-self-guided-boardwalk-tour-stop-1",
+          "harry-hampton-visitor-center",
           "congaree-self-guided-boardwalk-tour-stop-15",
           "start-of-the-boardwalk"
         ]
@@ -307,18 +287,10 @@
       "halfDay": false,
       "days": [
         [
-          "congaree-self-guided-boardwalk-tour-stop-20",
-          "start-of-the-boardwalk"
-        ]
-      ]
-    },
-    {
-      "id": "day-harry-hampton-visitor-center",
-      "title": "Visit Harry Hampton Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
+          "congaree-self-guided-boardwalk-tour-stop-5",
+          "congaree-self-guided-boardwalk-tour-stop-1",
           "harry-hampton-visitor-center",
+          "congaree-self-guided-boardwalk-tour-stop-20",
           "start-of-the-boardwalk"
         ]
       ]
@@ -329,9 +301,14 @@
       "halfDay": false,
       "days": [
         [
+          "congaree-self-guided-boardwalk-tour-stop-15",
+          "congaree-self-guided-boardwalk-tour-stop-10",
+          "congaree-self-guided-boardwalk-tour-stop-5",
+          "harry-hampton-visitor-center",
           "start-of-the-boardwalk"
         ],
         [
+          "congaree-self-guided-boardwalk-tour-stop-20",
           "congaree-self-guided-boardwalk-tour-stop-1"
         ]
       ]

@@ -87,11 +87,11 @@
   "activities": [
     {
       "id": "fort-jefferson",
-      "title": "Visit Fort Jefferson",
+      "title": "Explore Fort Jefferson",
       "place": "fort-jefferson",
-      "area": "fort-jefferson",
+      "area": "garden-key",
       "lot": null,
-      "minutes": 30,
+      "minutes": 90,
       "difficulty": "Casual",
       "terrain": "Fort Jefferson, the largest all-masonry fort in the United States, was built between 1846 and 1875 to protect the nation's gateway to the Gulf of Mexico. During the Civil War, it was used as a Federal prison primarily for Union deserters, though in 1865 three of the Lincoln conspirators were imprisoned within its walls.",
       "safety": {
@@ -101,23 +101,23 @@
     },
     {
       "id": "garden-key",
-      "title": "Visit Garden Key",
+      "title": "Garden Key beach and snorkeling",
       "place": "garden-key",
       "area": "garden-key",
       "lot": null,
-      "minutes": 30,
+      "minutes": 90,
       "difficulty": "Casual",
       "terrain": "Garden Key",
       "safety": {
-        "note": "Check the official location page for current access and visit requirements.",
-        "source": "https://www.nps.gov/places/garden-key.htm"
+        "note": "Reserve ferry or seaplane transportation and confirm your time ashore. Swim only in designated areas.",
+        "source": "https://www.nps.gov/drto/planyourvisit/garden-key.htm"
       }
     },
     {
       "id": "garden-key-visitor-center",
       "title": "Visit Garden Key Visitor Center",
       "place": "garden-key-visitor-center",
-      "area": "garden-key-visitor-center",
+      "area": "garden-key",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -131,7 +131,7 @@
       "id": "w-garden-key-dinghy-beach",
       "title": "Visit W. Garden Key Dinghy Beach",
       "place": "w-garden-key-dinghy-beach",
-      "area": "w-garden-key-dinghy-beach",
+      "area": "garden-key",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -159,7 +159,7 @@
       "id": "little-africa-patch-reef",
       "title": "Visit Little Africa Patch Reef",
       "place": "little-africa-patch-reef",
-      "area": "little-africa-patch-reef",
+      "area": "loggerhead-key",
       "lot": null,
       "minutes": 30,
       "difficulty": "Medium",
@@ -233,23 +233,28 @@
     },
     {
       "id": "full-day-fort-jefferson",
-      "title": "A day at Fort Jefferson",
+      "title": "Fort Jefferson and Garden Key",
       "halfDay": false,
       "days": [
         [
-          "fort-jefferson"
+          "garden-key-visitor-center",
+          "fort-jefferson",
+          "garden-key"
         ]
       ]
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Two days on Garden Key (overnight camping)",
       "halfDay": false,
       "days": [
         [
-          "fort-jefferson"
+          "garden-key-visitor-center",
+          "fort-jefferson",
+          "garden-key"
         ],
         [
+          "w-garden-key-dinghy-beach",
           "garden-key"
         ]
       ]

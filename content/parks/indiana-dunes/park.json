@@ -586,6 +586,7 @@
       "halfDay": false,
       "days": [
         [
+          "chellberg",
           "duneridge",
           "marsh",
           "lakeview",
@@ -600,6 +601,7 @@
       "days": [
         [
           "cowles",
+          "marsh",
           "porter"
         ]
       ]
@@ -644,9 +646,11 @@
       "days": [
         [
           "westloops",
+          "chellberg",
           "portage"
         ],
         [
+          "marsh",
           "cowles",
           "baldy"
         ]
@@ -659,9 +663,11 @@
       "days": [
         [
           "succession",
-          "miller"
+          "miller",
+          "visitor"
         ],
         [
+          "portage",
           "duneridge",
           "marsh",
           "lakeview"
@@ -679,18 +685,24 @@
       "days": [
         [
           "westloops",
+          "chellberg",
           "portage"
         ],
         [
-          "cowles"
+          "cowles",
+          "miller",
+          "visitor"
         ],
         [
           "duneridge",
+          "porter",
+          "tolleston",
           "marsh",
           "baldy"
         ],
         [
           "glenwood",
+          "succession",
           "lakeview"
         ]
       ]

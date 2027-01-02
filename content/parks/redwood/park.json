@@ -534,6 +534,7 @@
       "halfDay": false,
       "days": [
         [
+          "knapp",
           "irvine"
         ]
       ]
@@ -592,6 +593,7 @@
         [
           "bigtree",
           "knapp",
+          "center",
           "ladybird"
         ],
         [
@@ -611,11 +613,14 @@
       "halfDay": false,
       "days": [
         [
+          "knapp",
           "irvine"
         ],
         [
+          "bigtree",
           "trillium",
-          "ladybird"
+          "ladybird",
+          "center"
         ],
         [
           "boyscout",
@@ -631,6 +636,7 @@
         [
           "bigtree",
           "knapp",
+          "center",
           "ladybird"
         ],
         [
@@ -644,28 +650,32 @@
         ],
         [
           "klamath",
-          "tidepools"
+          "tidepools",
+          "beach"
         ]
       ]
     },
     {
       "id": "four-tall",
-      "title": "Permits and tall trees",
+      "title": "Redwoods and rugged coast",
       "halfDay": false,
       "days": [
         [
           "center",
           "bigtree",
-          "knapp"
-        ],
-        [
-          "talltrees"
-        ],
-        [
-          "fern",
+          "knapp",
           "trillium"
         ],
         [
+          "talltrees",
+          "ladybird"
+        ],
+        [
+          "irvine",
+          "klamath"
+        ],
+        [
+          "tidepools",
           "stout",
           "titans",
           "simpson"

@@ -354,6 +354,21 @@
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/grca/planyourvisit/verkamps.htm"
       }
+    },
+    {
+      "id": "havasupai-gardens",
+      "title": "Bright Angel Trail to Havasupai Gardens",
+      "place": "bright-angel-trailhead",
+      "lot": null,
+      "minutes": 465,
+      "difficulty": "Tough",
+      "meters": 14400,
+      "safety": {
+        "note": "Allow 6–9 hours for the round trip. Consult a ranger about heat, trail closures and water availability before descending; turn around early in unfit conditions.",
+        "source": "https://www.nps.gov/places/000/bright-angel-trail.htm"
+      },
+      "ascent": 925,
+      "area": "main"
     }
   ],
   "trips": [
@@ -363,6 +378,7 @@
       "halfDay": true,
       "days": [
         [
+          "grand-canyon-visitor-center-south-rim",
           "mather-point"
         ]
       ]
@@ -383,6 +399,7 @@
       "halfDay": true,
       "days": [
         [
+          "grand-canyon-visitor-center-south-rim",
           "grand-canyon-visitor-center-shuttle-bus-terminal"
         ]
       ]
@@ -393,6 +410,7 @@
       "halfDay": true,
       "days": [
         [
+          "verkamp-s-visitor-center-south-rim",
           "bright-angel-trailhead"
         ]
       ]
@@ -403,6 +421,7 @@
       "halfDay": true,
       "days": [
         [
+          "grand-canyon-visitor-center-south-rim",
           "hopi-point"
         ]
       ]
@@ -413,17 +432,8 @@
       "halfDay": true,
       "days": [
         [
+          "verkamp-s-visitor-center-south-rim",
           "grand-canyon-visitor-center-south-rim"
-        ]
-      ]
-    },
-    {
-      "id": "visit-verkamp-s-visitor-center-south-rim",
-      "title": "Visit Verkamp's Visitor Center (South Rim)",
-      "halfDay": true,
-      "days": [
-        [
-          "verkamp-s-visitor-center-south-rim"
         ]
       ]
     },
@@ -433,19 +443,11 @@
       "halfDay": false,
       "days": [
         [
-          "mather-point",
-          "grand-canyon-visitor-center-shuttle-bus-terminal"
-        ]
-      ]
-    },
-    {
-      "id": "day-bright-angel-trailhead",
-      "title": "Visit Bright Angel Trailhead and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
           "bright-angel-trailhead",
-          "mather-point"
+          "verkamp-s-visitor-center-south-rim",
+          "mather-point",
+          "grand-canyon-visitor-center-south-rim",
+          "grand-canyon-visitor-center-shuttle-bus-terminal"
         ]
       ]
     },
@@ -455,29 +457,10 @@
       "halfDay": false,
       "days": [
         [
-          "hopi-point",
-          "mather-point"
-        ]
-      ]
-    },
-    {
-      "id": "day-grand-canyon-visitor-center-south-rim",
-      "title": "Visit Grand Canyon Visitor Center (South Rim) and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "grand-canyon-visitor-center-south-rim",
-          "mather-point"
-        ]
-      ]
-    },
-    {
-      "id": "day-verkamp-s-visitor-center-south-rim",
-      "title": "Visit Verkamp's Visitor Center (South Rim) and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
+          "grand-canyon-visitor-center-shuttle-bus-terminal",
           "verkamp-s-visitor-center-south-rim",
+          "grand-canyon-visitor-center-south-rim",
+          "hopi-point",
           "mather-point"
         ]
       ]
@@ -488,10 +471,24 @@
       "halfDay": false,
       "days": [
         [
+          "grand-canyon-visitor-center-shuttle-bus-terminal",
+          "verkamp-s-visitor-center-south-rim",
+          "grand-canyon-visitor-center-south-rim",
+          "bright-angel-trailhead",
           "mather-point"
         ],
         [
           "desert-view-amphitheater"
+        ]
+      ]
+    },
+    {
+      "id": "bright-angel-day",
+      "title": "Bright Angel Trail day hike",
+      "halfDay": false,
+      "days": [
+        [
+          "havasupai-gardens"
         ]
       ]
     }

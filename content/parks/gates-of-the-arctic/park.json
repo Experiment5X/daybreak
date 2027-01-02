@@ -265,16 +265,6 @@
       ]
     },
     {
-      "id": "full-day-anaktuvuk-pass",
-      "title": "A day at Anaktuvuk Pass",
-      "halfDay": false,
-      "days": [
-        [
-          "anaktuvuk-pass"
-        ]
-      ]
-    },
-    {
       "id": "two-days",
       "title": "Explore two park highlights",
       "halfDay": false,

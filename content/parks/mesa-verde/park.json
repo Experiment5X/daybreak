@@ -239,6 +239,7 @@
       "halfDay": true,
       "days": [
         [
+          "mesa-verde-museum",
           "cliff-palace-overlook"
         ]
       ]
@@ -249,6 +250,7 @@
       "halfDay": true,
       "days": [
         [
+          "mesa-verde-museum",
           "spruce-tree-house-overlook"
         ]
       ]
@@ -259,6 +261,7 @@
       "halfDay": true,
       "days": [
         [
+          "mesa-verde-museum",
           "far-view-community-sites"
         ]
       ]
@@ -269,6 +272,7 @@
       "halfDay": true,
       "days": [
         [
+          "mesa-verde-visitor-and-research-center",
           "park-point"
         ]
       ]
@@ -279,6 +283,7 @@
       "halfDay": true,
       "days": [
         [
+          "mesa-verde-museum",
           "sun-temple"
         ]
       ]
@@ -289,6 +294,7 @@
       "halfDay": true,
       "days": [
         [
+          "mesa-verde-museum",
           "sun-point-view"
         ]
       ]
@@ -299,27 +305,8 @@
       "halfDay": true,
       "days": [
         [
+          "mesa-verde-museum",
           "square-tower-house"
-        ]
-      ]
-    },
-    {
-      "id": "visit-mesa-verde-visitor-and-research-center",
-      "title": "Visit Mesa Verde Visitor and Research Center",
-      "halfDay": true,
-      "days": [
-        [
-          "mesa-verde-visitor-and-research-center"
-        ]
-      ]
-    },
-    {
-      "id": "visit-mesa-verde-museum",
-      "title": "Visit Mesa Verde Museum",
-      "halfDay": true,
-      "days": [
-        [
-          "mesa-verde-museum"
         ]
       ]
     },
@@ -329,6 +316,8 @@
       "halfDay": false,
       "days": [
         [
+          "mesa-verde-museum",
+          "park-point",
           "cliff-palace-overlook",
           "spruce-tree-house-overlook"
         ]
@@ -340,19 +329,10 @@
       "halfDay": false,
       "days": [
         [
+          "mesa-verde-museum",
+          "park-point",
           "far-view-community-sites",
           "spruce-tree-house-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "day-park-point",
-      "title": "Visit Park Point and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "park-point",
-          "far-view-community-sites"
         ]
       ]
     },
@@ -362,6 +342,8 @@
       "halfDay": false,
       "days": [
         [
+          "mesa-verde-museum",
+          "park-point",
           "sun-temple",
           "cliff-palace-overlook"
         ]
@@ -373,6 +355,8 @@
       "halfDay": false,
       "days": [
         [
+          "mesa-verde-museum",
+          "park-point",
           "sun-point-view",
           "cliff-palace-overlook"
         ]
@@ -384,6 +368,8 @@
       "halfDay": false,
       "days": [
         [
+          "mesa-verde-museum",
+          "park-point",
           "square-tower-house",
           "cliff-palace-overlook"
         ]
@@ -395,19 +381,10 @@
       "halfDay": false,
       "days": [
         [
+          "mesa-verde-museum",
+          "cliff-palace-overlook",
           "mesa-verde-visitor-and-research-center",
           "park-point"
-        ]
-      ]
-    },
-    {
-      "id": "day-mesa-verde-museum",
-      "title": "Visit Mesa Verde Museum and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "mesa-verde-museum",
-          "cliff-palace-overlook"
         ]
       ]
     },
@@ -417,9 +394,15 @@
       "halfDay": false,
       "days": [
         [
+          "sun-point-view",
+          "park-point",
+          "mesa-verde-museum",
           "cliff-palace-overlook"
         ],
         [
+          "far-view-community-sites",
+          "square-tower-house",
+          "sun-temple",
           "spruce-tree-house-overlook"
         ]
       ]

@@ -216,6 +216,7 @@
       "halfDay": true,
       "days": [
         [
+          "loomis-museum",
           "manzanita-lake-area"
         ]
       ]
@@ -226,6 +227,7 @@
       "halfDay": true,
       "days": [
         [
+          "kohm-yah-mah-nee-visitor-center",
           "sulphur-works"
         ]
       ]
@@ -236,6 +238,7 @@
       "halfDay": true,
       "days": [
         [
+          "lake-helen",
           "devastated-area"
         ]
       ]
@@ -246,6 +249,7 @@
       "halfDay": true,
       "days": [
         [
+          "kohm-yah-mah-nee-visitor-center",
           "lake-helen"
         ]
       ]
@@ -256,17 +260,8 @@
       "halfDay": true,
       "days": [
         [
+          "kohm-yah-mah-nee-visitor-center",
           "emerald-lake"
-        ]
-      ]
-    },
-    {
-      "id": "visit-loomis-museum",
-      "title": "Visit Loomis Museum",
-      "halfDay": true,
-      "days": [
-        [
-          "loomis-museum"
         ]
       ]
     },
@@ -276,17 +271,8 @@
       "halfDay": true,
       "days": [
         [
+          "kohm-yah-mah-nee-visitor-center",
           "lassen-peak-scenic-vista"
-        ]
-      ]
-    },
-    {
-      "id": "visit-kohm-yah-mah-nee-visitor-center",
-      "title": "Visit Kohm Yah-mah-nee Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "kohm-yah-mah-nee-visitor-center"
         ]
       ]
     },
@@ -296,6 +282,8 @@
       "halfDay": false,
       "days": [
         [
+          "devastated-area",
+          "kohm-yah-mah-nee-visitor-center",
           "manzanita-lake-area",
           "loomis-museum"
         ]
@@ -307,6 +295,8 @@
       "halfDay": false,
       "days": [
         [
+          "kohm-yah-mah-nee-visitor-center",
+          "devastated-area",
           "sulphur-works",
           "lake-helen"
         ]
@@ -318,18 +308,10 @@
       "halfDay": false,
       "days": [
         [
-          "devastated-area",
-          "lake-helen"
-        ]
-      ]
-    },
-    {
-      "id": "day-emerald-lake",
-      "title": "Visit Emerald Lake and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
+          "kohm-yah-mah-nee-visitor-center",
           "emerald-lake",
+          "devastated-area",
+          "lake-helen",
           "sulphur-works"
         ]
       ]
@@ -340,18 +322,10 @@
       "halfDay": false,
       "days": [
         [
-          "lassen-peak-scenic-vista",
-          "sulphur-works"
-        ]
-      ]
-    },
-    {
-      "id": "day-kohm-yah-mah-nee-visitor-center",
-      "title": "Visit Kohm Yah-mah-nee Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
           "kohm-yah-mah-nee-visitor-center",
+          "lake-helen",
+          "devastated-area",
+          "lassen-peak-scenic-vista",
           "sulphur-works"
         ]
       ]
@@ -362,9 +336,15 @@
       "halfDay": false,
       "days": [
         [
+          "devastated-area",
+          "kohm-yah-mah-nee-visitor-center",
+          "loomis-museum",
           "manzanita-lake-area"
         ],
         [
+          "lassen-peak-scenic-vista",
+          "emerald-lake",
+          "lake-helen",
           "sulphur-works"
         ]
       ]

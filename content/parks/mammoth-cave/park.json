@@ -193,6 +193,7 @@
       "halfDay": true,
       "days": [
         [
+          "cave-tours",
           "historic-entrance-of-mammoth-cave"
         ]
       ]
@@ -203,6 +204,7 @@
       "halfDay": true,
       "days": [
         [
+          "mammoth-cave-visitor-center",
           "cave-tours"
         ]
       ]
@@ -213,6 +215,7 @@
       "halfDay": true,
       "days": [
         [
+          "cave-tours",
           "green-river-bluffs-overlook"
         ]
       ]
@@ -223,6 +226,7 @@
       "halfDay": true,
       "days": [
         [
+          "cave-tours",
           "mammoth-cave-historic-train"
         ]
       ]
@@ -233,6 +237,7 @@
       "halfDay": true,
       "days": [
         [
+          "cave-tours",
           "take-a-ridge-top-walk-to-sunset-point"
         ]
       ]
@@ -243,17 +248,8 @@
       "halfDay": true,
       "days": [
         [
+          "cave-tours",
           "old-guide-s-cemetery"
-        ]
-      ]
-    },
-    {
-      "id": "visit-mammoth-cave-visitor-center",
-      "title": "Visit Mammoth Cave Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "mammoth-cave-visitor-center"
         ]
       ]
     },
@@ -263,19 +259,10 @@
       "halfDay": false,
       "days": [
         [
+          "mammoth-cave-visitor-center",
           "historic-entrance-of-mammoth-cave",
-          "cave-tours"
-        ]
-      ]
-    },
-    {
-      "id": "day-green-river-bluffs-overlook",
-      "title": "Visit Green River Bluffs Overlook and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "green-river-bluffs-overlook",
-          "historic-entrance-of-mammoth-cave"
+          "cave-tours",
+          "green-river-bluffs-overlook"
         ]
       ]
     },
@@ -285,6 +272,8 @@
       "halfDay": false,
       "days": [
         [
+          "mammoth-cave-visitor-center",
+          "cave-tours",
           "mammoth-cave-historic-train",
           "historic-entrance-of-mammoth-cave"
         ]
@@ -296,6 +285,8 @@
       "halfDay": false,
       "days": [
         [
+          "mammoth-cave-visitor-center",
+          "cave-tours",
           "take-a-ridge-top-walk-to-sunset-point",
           "historic-entrance-of-mammoth-cave"
         ]
@@ -307,18 +298,9 @@
       "halfDay": false,
       "days": [
         [
-          "old-guide-s-cemetery",
-          "historic-entrance-of-mammoth-cave"
-        ]
-      ]
-    },
-    {
-      "id": "day-mammoth-cave-visitor-center",
-      "title": "Visit Mammoth Cave Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
           "mammoth-cave-visitor-center",
+          "cave-tours",
+          "old-guide-s-cemetery",
           "historic-entrance-of-mammoth-cave"
         ]
       ]
@@ -329,9 +311,14 @@
       "halfDay": false,
       "days": [
         [
+          "take-a-ridge-top-walk-to-sunset-point",
+          "mammoth-cave-historic-train",
+          "green-river-bluffs-overlook",
+          "mammoth-cave-visitor-center",
           "historic-entrance-of-mammoth-cave"
         ],
         [
+          "old-guide-s-cemetery",
           "cave-tours"
         ]
       ]

@@ -239,6 +239,7 @@
       "halfDay": true,
       "days": [
         [
+          "ben-reifel-visitor-center",
           "big-badlands-overlook"
         ]
       ]
@@ -249,6 +250,7 @@
       "halfDay": true,
       "days": [
         [
+          "ben-reifel-visitor-center",
           "door-trailhead"
         ]
       ]
@@ -259,6 +261,7 @@
       "halfDay": true,
       "days": [
         [
+          "ben-reifel-visitor-center",
           "window-trailhead"
         ]
       ]
@@ -269,6 +272,7 @@
       "halfDay": true,
       "days": [
         [
+          "ben-reifel-visitor-center",
           "fossil-exhibit-trailhead"
         ]
       ]
@@ -279,6 +283,7 @@
       "halfDay": true,
       "days": [
         [
+          "fossil-exhibit-trailhead",
           "panorama-point-overlook"
         ]
       ]
@@ -289,27 +294,8 @@
       "halfDay": true,
       "days": [
         [
+          "pinnacles-overlook",
           "yellow-mounds-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "visit-pinnacles-overlook",
-      "title": "Visit Pinnacles Overlook",
-      "halfDay": true,
-      "days": [
-        [
-          "pinnacles-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "visit-ben-reifel-visitor-center",
-      "title": "Visit Ben Reifel Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "ben-reifel-visitor-center"
         ]
       ]
     },
@@ -329,19 +315,11 @@
       "halfDay": false,
       "days": [
         [
+          "fossil-exhibit-trailhead",
+          "ben-reifel-visitor-center",
+          "window-trailhead",
           "big-badlands-overlook",
           "door-trailhead"
-        ]
-      ]
-    },
-    {
-      "id": "day-window-trailhead",
-      "title": "Visit Window Trailhead and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "window-trailhead",
-          "big-badlands-overlook"
         ]
       ]
     },
@@ -351,54 +329,43 @@
       "halfDay": false,
       "days": [
         [
+          "ben-reifel-visitor-center",
+          "panorama-point-overlook",
           "fossil-exhibit-trailhead",
           "door-trailhead"
         ]
       ]
     },
     {
-      "id": "day-panorama-point-overlook",
-      "title": "Visit Panorama Point Overlook and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "panorama-point-overlook",
-          "fossil-exhibit-trailhead"
-        ]
-      ]
-    },
-    {
       "id": "day-yellow-mounds-overlook",
-      "title": "Visit Yellow Mounds Overlook and nearby sights",
+      "title": "Yellow Mounds and Badlands Loop Road",
       "halfDay": false,
       "days": [
         [
+          "pinnacles-overlook",
           "yellow-mounds-overlook",
-          "pinnacles-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "day-ben-reifel-visitor-center",
-      "title": "Visit Ben Reifel Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "ben-reifel-visitor-center",
-          "big-badlands-overlook"
+          "panorama-point-overlook",
+          "fossil-exhibit-trailhead",
+          "ben-reifel-visitor-center"
         ]
       ]
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Badlands overlooks and short walks",
       "halfDay": false,
       "days": [
         [
-          "big-badlands-overlook"
+          "big-badlands-overlook",
+          "door-trailhead",
+          "window-trailhead",
+          "ben-reifel-visitor-center"
         ],
         [
-          "door-trailhead"
+          "fossil-exhibit-trailhead",
+          "panorama-point-overlook",
+          "yellow-mounds-overlook",
+          "pinnacles-overlook"
         ]
       ]
     }

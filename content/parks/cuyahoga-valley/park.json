@@ -320,6 +320,7 @@
       "halfDay": true,
       "days": [
         [
+          "hunt-house",
           "beaver-marsh-viewing-platform"
         ]
       ]
@@ -330,6 +331,8 @@
       "halfDay": true,
       "days": [
         [
+          "boston-mill-station",
+          "boston-mill-visitor-center",
           "brandywine-falls-trailhead-information"
         ]
       ]
@@ -340,6 +343,7 @@
       "halfDay": true,
       "days": [
         [
+          "hunt-house",
           "everett-covered-bridge"
         ]
       ]
@@ -350,6 +354,7 @@
       "halfDay": true,
       "days": [
         [
+          "hunt-house",
           "ledges-overlook"
         ]
       ]
@@ -360,6 +365,7 @@
       "halfDay": true,
       "days": [
         [
+          "hunt-house",
           "kendall-lake-pier-and-shelter"
         ]
       ]
@@ -375,32 +381,13 @@
       ]
     },
     {
-      "id": "visit-boston-mill-station",
-      "title": "Visit Boston Mill Station",
-      "halfDay": true,
-      "days": [
-        [
-          "boston-mill-station"
-        ]
-      ]
-    },
-    {
       "id": "visit-hunt-house",
       "title": "Visit Hunt House",
       "halfDay": true,
       "days": [
         [
+          "boston-mill-visitor-center",
           "hunt-house"
-        ]
-      ]
-    },
-    {
-      "id": "visit-boston-mill-visitor-center",
-      "title": "Visit Boston Mill Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "boston-mill-visitor-center"
         ]
       ]
     },
@@ -410,6 +397,9 @@
       "halfDay": false,
       "days": [
         [
+          "hunt-house",
+          "boston-mill-station",
+          "boston-mill-visitor-center",
           "beaver-marsh-viewing-platform",
           "everett-covered-bridge"
         ]
@@ -421,7 +411,9 @@
       "halfDay": false,
       "days": [
         [
+          "boston-mill-visitor-center",
           "brandywine-falls-trailhead-information",
+          "hunt-house",
           "ledges-overlook"
         ]
       ]
@@ -432,6 +424,8 @@
       "halfDay": false,
       "days": [
         [
+          "hunt-house",
+          "boston-mill-visitor-center",
           "ledges-overlook",
           "beaver-marsh-viewing-platform"
         ]
@@ -443,6 +437,8 @@
       "halfDay": false,
       "days": [
         [
+          "hunt-house",
+          "boston-mill-visitor-center",
           "kendall-lake-pier-and-shelter",
           "beaver-marsh-viewing-platform"
         ]
@@ -454,29 +450,9 @@
       "halfDay": false,
       "days": [
         [
-          "boston-mill-station",
-          "brandywine-falls-trailhead-information"
-        ]
-      ]
-    },
-    {
-      "id": "day-hunt-house",
-      "title": "Visit Hunt House and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "hunt-house",
-          "beaver-marsh-viewing-platform"
-        ]
-      ]
-    },
-    {
-      "id": "day-boston-mill-visitor-center",
-      "title": "Visit Boston Mill Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
           "boston-mill-visitor-center",
+          "hunt-house",
+          "boston-mill-station",
           "brandywine-falls-trailhead-information"
         ]
       ]
@@ -487,9 +463,16 @@
       "halfDay": false,
       "days": [
         [
+          "everett-covered-bridge",
+          "boston-mill-station",
+          "boston-mill-visitor-center",
+          "hunt-house",
           "beaver-marsh-viewing-platform"
         ],
         [
+          "canal-exploration-center",
+          "kendall-lake-pier-and-shelter",
+          "ledges-overlook",
           "brandywine-falls-trailhead-information"
         ]
       ]

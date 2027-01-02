@@ -267,7 +267,7 @@ test('summit safety and long drives show without opening a stop', async ({
   await expect(page.getByText('gallon of water')).toBeVisible()
   await page.getByLabel('Length of stay').selectOption('4 days')
   await page.locator('.options button').first().click()
-  await expect(page.getByText('About 120 min drive')).toBeVisible()
+  await expect(page.getByText('About 120 min drive').first()).toBeVisible()
   await expect(
     page.getByLabel('Add stop on day 1').locator('option[value=dog]'),
   ).toHaveCount(0)

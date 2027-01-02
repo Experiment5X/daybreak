@@ -216,6 +216,7 @@
       "halfDay": true,
       "days": [
         [
+          "capitol-reef-national-park-visitor-center",
           "the-castle-viewpoint"
         ]
       ]
@@ -226,6 +227,7 @@
       "halfDay": true,
       "days": [
         [
+          "capitol-reef-national-park-visitor-center",
           "capitol-reef-orchards"
         ]
       ]
@@ -236,6 +238,7 @@
       "halfDay": true,
       "days": [
         [
+          "capitol-reef-national-park-visitor-center",
           "fruita-schoolhouse"
         ]
       ]
@@ -246,6 +249,7 @@
       "halfDay": true,
       "days": [
         [
+          "capitol-reef-national-park-visitor-center",
           "gifford-house"
         ]
       ]
@@ -256,6 +260,7 @@
       "halfDay": true,
       "days": [
         [
+          "capitol-reef-national-park-visitor-center",
           "petroglyph-panel"
         ]
       ]
@@ -266,6 +271,7 @@
       "halfDay": true,
       "days": [
         [
+          "capitol-reef-national-park-visitor-center",
           "panorama-point"
         ]
       ]
@@ -276,17 +282,8 @@
       "halfDay": true,
       "days": [
         [
+          "capitol-reef-national-park-visitor-center",
           "capitol-reef-national-park-s-scenic-drive"
-        ]
-      ]
-    },
-    {
-      "id": "visit-capitol-reef-national-park-visitor-center",
-      "title": "Visit Capitol Reef National Park Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "capitol-reef-national-park-visitor-center"
         ]
       ]
     },
@@ -296,6 +293,9 @@
       "halfDay": false,
       "days": [
         [
+          "panorama-point",
+          "capitol-reef-national-park-visitor-center",
+          "gifford-house",
           "the-castle-viewpoint",
           "capitol-reef-orchards"
         ]
@@ -307,6 +307,9 @@
       "halfDay": false,
       "days": [
         [
+          "gifford-house",
+          "capitol-reef-national-park-visitor-center",
+          "panorama-point",
           "fruita-schoolhouse",
           "the-castle-viewpoint"
         ]
@@ -318,29 +321,10 @@
       "halfDay": false,
       "days": [
         [
-          "gifford-house",
-          "the-castle-viewpoint"
-        ]
-      ]
-    },
-    {
-      "id": "day-petroglyph-panel",
-      "title": "Visit Petroglyph Panel and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "petroglyph-panel",
-          "the-castle-viewpoint"
-        ]
-      ]
-    },
-    {
-      "id": "day-panorama-point",
-      "title": "Visit Panorama Point and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
           "panorama-point",
+          "petroglyph-panel",
+          "capitol-reef-national-park-visitor-center",
+          "gifford-house",
           "the-castle-viewpoint"
         ]
       ]
@@ -351,18 +335,10 @@
       "halfDay": false,
       "days": [
         [
-          "capitol-reef-national-park-s-scenic-drive",
-          "the-castle-viewpoint"
-        ]
-      ]
-    },
-    {
-      "id": "day-capitol-reef-national-park-visitor-center",
-      "title": "Visit Capitol Reef National Park Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
+          "gifford-house",
           "capitol-reef-national-park-visitor-center",
+          "panorama-point",
+          "capitol-reef-national-park-s-scenic-drive",
           "the-castle-viewpoint"
         ]
       ]
@@ -373,9 +349,15 @@
       "halfDay": false,
       "days": [
         [
+          "gifford-house",
+          "capitol-reef-national-park-visitor-center",
+          "petroglyph-panel",
+          "panorama-point",
           "the-castle-viewpoint"
         ],
         [
+          "capitol-reef-national-park-s-scenic-drive",
+          "fruita-schoolhouse",
           "capitol-reef-orchards"
         ]
       ]

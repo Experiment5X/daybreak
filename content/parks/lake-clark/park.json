@@ -117,9 +117,9 @@
       "id": "go-fishing-on-lake-clark",
       "title": "Go Fishing on Lake Clark",
       "place": "go-fishing-on-lake-clark",
-      "area": "go-fishing-on-lake-clark",
+      "area": "port-alsworth",
       "lot": null,
-      "minutes": 120,
+      "minutes": 270,
       "difficulty": "Medium",
       "terrain": "Lake Clark provides excellent fishing opportunities for adventurous anglers. The park and preserve includes some of the most pristine fishery habitats in the National Park system. Fly or boat out from Port Alsworth onto Lake Clark, where incredible fishing awaits.",
       "safety": {
@@ -131,9 +131,9 @@
       "id": "kayak-from-port-alsworth-to-tommy-island",
       "title": "Kayak from Port Alsworth to Tommy Island",
       "place": "kayak-from-port-alsworth-to-tommy-island",
-      "area": "kayak-from-port-alsworth-to-tommy-island",
+      "area": "port-alsworth",
       "lot": null,
-      "minutes": 120,
+      "minutes": 240,
       "difficulty": "Medium",
       "terrain": "Get acquainted with the beauty and vastness of Lake Clark firsthand. Spend a day on the water watching birds and jumping fish while paddling out to Tommy Island",
       "safety": {
@@ -145,21 +145,22 @@
       "id": "hike-up-tanalian-mountain",
       "title": "Hike up Tanalian Mountain",
       "place": "hike-up-tanalian-mountain",
-      "area": "hike-up-tanalian-mountain",
+      "area": "port-alsworth",
       "lot": null,
-      "minutes": 60,
-      "difficulty": "Medium",
+      "minutes": 480,
+      "difficulty": "Tough",
       "terrain": "Epic elevation, heart-pumping exercise and stellar views. Discover the wild from Port Alsworth as you hike the trail to the top of Tanalian Mountain.",
       "safety": {
-        "note": "Check the official location page for current access and visit requirements.",
-        "source": "https://www.nps.gov/thingstodo/take-a-day-hike-up-tanalian-mountain.htm"
-      }
+        "note": "Allow at least eight hours for this steep round trip from Port Alsworth.",
+        "source": "https://www.nps.gov/lacl/planyourvisit/day-hikes.htm"
+      },
+      "meters": 13840
     },
     {
       "id": "port-alsworth-visitor-center",
       "title": "Visit Port Alsworth Visitor Center",
       "place": "port-alsworth-visitor-center",
-      "area": "port-alsworth-visitor-center",
+      "area": "port-alsworth",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -192,16 +193,6 @@
       ]
     },
     {
-      "id": "visit-go-fishing-on-lake-clark",
-      "title": "Go Fishing on Lake Clark",
-      "halfDay": true,
-      "days": [
-        [
-          "go-fishing-on-lake-clark"
-        ]
-      ]
-    },
-    {
       "id": "visit-kayak-from-port-alsworth-to-tommy-island",
       "title": "Kayak from Port Alsworth to Tommy Island",
       "halfDay": true,
@@ -213,8 +204,8 @@
     },
     {
       "id": "visit-hike-up-tanalian-mountain",
-      "title": "Hike up Tanalian Mountain",
-      "halfDay": true,
+      "title": "Tanalian Mountain summit hike",
+      "halfDay": false,
       "days": [
         [
           "hike-up-tanalian-mountain"
@@ -233,24 +224,25 @@
     },
     {
       "id": "full-day-iliamna-volcano",
-      "title": "A day at Iliamna Volcano",
+      "title": "Fishing on Lake Clark",
       "halfDay": false,
       "days": [
         [
-          "iliamna-volcano"
+          "go-fishing-on-lake-clark"
         ]
       ]
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Lake Clark paddling and Tanalian Mountain",
       "halfDay": false,
       "days": [
         [
-          "iliamna-volcano"
+          "port-alsworth-visitor-center",
+          "kayak-from-port-alsworth-to-tommy-island"
         ],
         [
-          "redoubt-volcano"
+          "hike-up-tanalian-mountain"
         ]
       ]
     }

@@ -133,16 +133,6 @@
       ]
     },
     {
-      "id": "full-day-great-kobuk-sand-dunes",
-      "title": "A day at Great Kobuk Sand Dunes",
-      "halfDay": false,
-      "days": [
-        [
-          "great-kobuk-sand-dunes"
-        ]
-      ]
-    },
-    {
       "id": "two-days",
       "title": "Explore two park highlights",
       "halfDay": false,

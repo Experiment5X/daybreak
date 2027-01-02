@@ -262,6 +262,35 @@
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/ever/planyourvisit/index.htm"
       }
+    },
+    {
+      "id": "flamingo-boat-tour",
+      "title": "Flamingo backcountry boat tour",
+      "place": "flamingo-marina",
+      "area": "main",
+      "lot": null,
+      "minutes": 90,
+      "difficulty": "Casual",
+      "terrain": "Naturalist-led boat tour on Whitewater Bay",
+      "safety": {
+        "note": "Reserve a departure and follow the operator schedule.",
+        "source": "https://www.nps.gov/ever/planyourvisit/flamingo-ranger-guided-tours.htm"
+      }
+    },
+    {
+      "id": "shark-valley-bike",
+      "title": "Cycle the Shark Valley loop",
+      "place": "shark-valley-visitor-center",
+      "area": "main",
+      "lot": null,
+      "minutes": 210,
+      "difficulty": "Medium",
+      "terrain": "Flat paved 15-mile route with wildlife and observation tower",
+      "safety": {
+        "note": "Reserve a bicycle if needed and carry water. Keep your distance from alligators.",
+        "source": "https://www.nps.gov/ever/planyourvisit/tram-road.htm"
+      },
+      "meters": 24000
     }
   ],
   "trips": [
@@ -271,6 +300,7 @@
       "halfDay": true,
       "days": [
         [
+          "ernest-f-coe-visitor-center",
           "anhinga-trail"
         ]
       ]
@@ -281,6 +311,7 @@
       "halfDay": true,
       "days": [
         [
+          "ernest-f-coe-visitor-center",
           "gumbo-limbo-trail"
         ]
       ]
@@ -311,6 +342,7 @@
       "halfDay": true,
       "days": [
         [
+          "guy-bradley-visitor-center-at-flamingo",
           "flamingo-marina"
         ]
       ]
@@ -331,6 +363,7 @@
       "halfDay": true,
       "days": [
         [
+          "guy-bradley-visitor-center-at-flamingo",
           "eco-pond"
         ]
       ]
@@ -346,16 +379,6 @@
       ]
     },
     {
-      "id": "visit-guy-bradley-visitor-center-at-flamingo",
-      "title": "Visit Guy Bradley Visitor Center (at Flamingo)",
-      "halfDay": true,
-      "days": [
-        [
-          "guy-bradley-visitor-center-at-flamingo"
-        ]
-      ]
-    },
-    {
       "id": "visit-shark-valley-visitor-center",
       "title": "Visit Shark Valley Visitor Center",
       "halfDay": true,
@@ -367,36 +390,31 @@
     },
     {
       "id": "day-flamingo-marina",
-      "title": "Visit Flamingo Marina and nearby sights",
+      "title": "Flamingo wildlife cruise and trails",
       "halfDay": false,
       "days": [
         [
+          "guy-bradley-visitor-center-at-flamingo",
+          "flamingo-boat-tour",
           "flamingo-marina",
           "eco-pond"
         ]
       ]
     },
     {
-      "id": "day-guy-bradley-visitor-center-at-flamingo",
-      "title": "Visit Guy Bradley Visitor Center (at Flamingo) and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "guy-bradley-visitor-center-at-flamingo",
-          "flamingo-marina"
-        ]
-      ]
-    },
-    {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Anhinga Trail, Flamingo and Shark Valley",
       "halfDay": false,
       "days": [
         [
-          "anhinga-trail"
+          "ernest-f-coe-visitor-center",
+          "anhinga-trail",
+          "gumbo-limbo-trail",
+          "mahogany-hammock"
         ],
         [
-          "gumbo-limbo-trail"
+          "shark-valley-visitor-center",
+          "shark-valley-bike"
         ]
       ]
     }

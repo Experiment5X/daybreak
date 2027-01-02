@@ -118,7 +118,7 @@
       "id": "grand-view-point-overlook-and-trail",
       "title": "Visit Grand View Point Overlook and Trail",
       "place": "grand-view-point-overlook-and-trail",
-      "area": "main",
+      "area": "island-in-the-sky",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -132,7 +132,7 @@
       "id": "green-river-overlook",
       "title": "Visit Green River Overlook",
       "place": "green-river-overlook",
-      "area": "main",
+      "area": "island-in-the-sky",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -146,7 +146,7 @@
       "id": "mesa-arch-trail",
       "title": "Visit Mesa Arch Trail",
       "place": "mesa-arch-trail",
-      "area": "main",
+      "area": "island-in-the-sky",
       "lot": null,
       "minutes": 60,
       "difficulty": "Medium",
@@ -160,7 +160,7 @@
       "id": "shafer-trail-viewpoint",
       "title": "Visit Shafer Trail Viewpoint",
       "place": "shafer-trail-viewpoint",
-      "area": "main",
+      "area": "island-in-the-sky",
       "lot": null,
       "minutes": 60,
       "difficulty": "Medium",
@@ -174,7 +174,7 @@
       "id": "buck-canyon-overlook",
       "title": "Visit Buck Canyon Overlook",
       "place": "buck-canyon-overlook",
-      "area": "main",
+      "area": "island-in-the-sky",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -188,7 +188,7 @@
       "id": "big-spring-canyon-overlook-and-trailhead",
       "title": "Visit Big Spring Canyon Overlook and Trailhead",
       "place": "big-spring-canyon-overlook-and-trailhead",
-      "area": "main",
+      "area": "needles",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -202,7 +202,7 @@
       "id": "wooden-shoe-arch-overlook",
       "title": "Visit Wooden Shoe Arch Overlook",
       "place": "wooden-shoe-arch-overlook",
-      "area": "main",
+      "area": "needles",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -216,7 +216,7 @@
       "id": "island-in-the-sky-visitor-center",
       "title": "Visit Island in the Sky Visitor Center",
       "place": "island-in-the-sky-visitor-center",
-      "area": "main",
+      "area": "island-in-the-sky",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -230,7 +230,7 @@
       "id": "the-needles-visitor-center",
       "title": "Visit The Needles Visitor Center",
       "place": "the-needles-visitor-center",
-      "area": "main",
+      "area": "needles",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -244,7 +244,7 @@
       "id": "hans-flat-ranger-station",
       "title": "Visit Hans Flat Ranger Station",
       "place": "hans-flat-ranger-station",
-      "area": "main",
+      "area": "maze",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -262,6 +262,7 @@
       "halfDay": true,
       "days": [
         [
+          "buck-canyon-overlook",
           "grand-view-point-overlook-and-trail"
         ]
       ]
@@ -272,6 +273,7 @@
       "halfDay": true,
       "days": [
         [
+          "buck-canyon-overlook",
           "green-river-overlook"
         ]
       ]
@@ -282,6 +284,7 @@
       "halfDay": true,
       "days": [
         [
+          "buck-canyon-overlook",
           "mesa-arch-trail"
         ]
       ]
@@ -292,17 +295,8 @@
       "halfDay": true,
       "days": [
         [
+          "island-in-the-sky-visitor-center",
           "shafer-trail-viewpoint"
-        ]
-      ]
-    },
-    {
-      "id": "visit-buck-canyon-overlook",
-      "title": "Visit Buck Canyon Overlook",
-      "halfDay": true,
-      "days": [
-        [
-          "buck-canyon-overlook"
         ]
       ]
     },
@@ -312,6 +306,7 @@
       "halfDay": true,
       "days": [
         [
+          "the-needles-visitor-center",
           "big-spring-canyon-overlook-and-trailhead"
         ]
       ]
@@ -322,6 +317,7 @@
       "halfDay": true,
       "days": [
         [
+          "the-needles-visitor-center",
           "wooden-shoe-arch-overlook"
         ]
       ]
@@ -333,16 +329,6 @@
       "days": [
         [
           "island-in-the-sky-visitor-center"
-        ]
-      ]
-    },
-    {
-      "id": "visit-the-needles-visitor-center",
-      "title": "Visit The Needles Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "the-needles-visitor-center"
         ]
       ]
     },
@@ -362,18 +348,9 @@
       "halfDay": false,
       "days": [
         [
-          "grand-view-point-overlook-and-trail",
-          "buck-canyon-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "day-green-river-overlook",
-      "title": "Visit Green River Overlook and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
           "green-river-overlook",
+          "island-in-the-sky-visitor-center",
+          "grand-view-point-overlook-and-trail",
           "buck-canyon-overlook"
         ]
       ]
@@ -384,32 +361,28 @@
       "halfDay": false,
       "days": [
         [
+          "the-needles-visitor-center",
           "big-spring-canyon-overlook-and-trailhead",
           "wooden-shoe-arch-overlook"
         ]
       ]
     },
     {
-      "id": "day-the-needles-visitor-center",
-      "title": "Visit The Needles Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "the-needles-visitor-center",
-          "big-spring-canyon-overlook-and-trailhead"
-        ]
-      ]
-    },
-    {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Island in the Sky and the Needles",
       "halfDay": false,
       "days": [
         [
-          "grand-view-point-overlook-and-trail"
+          "island-in-the-sky-visitor-center",
+          "mesa-arch-trail",
+          "buck-canyon-overlook",
+          "grand-view-point-overlook-and-trail",
+          "green-river-overlook"
         ],
         [
-          "green-river-overlook"
+          "the-needles-visitor-center",
+          "wooden-shoe-arch-overlook",
+          "big-spring-canyon-overlook-and-trailhead"
         ]
       ]
     }

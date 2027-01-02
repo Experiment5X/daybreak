@@ -107,7 +107,7 @@
       "id": "exit-glacier-outwash-plain",
       "title": "Visit Exit Glacier Outwash Plain",
       "place": "exit-glacier-outwash-plain",
-      "area": "exit-glacier-outwash-plain",
+      "area": "exit-glacier",
       "lot": null,
       "minutes": 30,
       "difficulty": "Medium",
@@ -121,7 +121,7 @@
       "id": "exit-glacier-2010-sign-and-end-of-trail",
       "title": "Visit Exit Glacier 2010 Sign and end of trail",
       "place": "exit-glacier-2010-sign-and-end-of-trail",
-      "area": "exit-glacier-2010-sign-and-end-of-trail",
+      "area": "exit-glacier",
       "lot": null,
       "minutes": 60,
       "difficulty": "Medium",
@@ -135,9 +135,9 @@
       "id": "explore-the-exit-glacier-area-in-a-couple-of-hours",
       "title": "Explore the Exit Glacier area in a couple of hours",
       "place": "explore-the-exit-glacier-area-in-a-couple-of-hours",
-      "area": "explore-the-exit-glacier-area-in-a-couple-of-hours",
+      "area": "exit-glacier",
       "lot": null,
-      "minutes": 30,
+      "minutes": 120,
       "difficulty": "Medium",
       "terrain": "Would you like to visit the Exit Glacier area, but only have a couple of hours? These are some suggestions for what you might do with that time.",
       "safety": {
@@ -149,7 +149,7 @@
       "id": "harding-icefield-trailhead",
       "title": "Visit Harding Icefield Trailhead",
       "place": "harding-icefield-trailhead",
-      "area": "harding-icefield-trailhead",
+      "area": "exit-glacier",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -163,35 +163,37 @@
       "id": "hike-the-harding-icefield-trail",
       "title": "Hike the Harding Icefield Trail",
       "place": "hike-the-harding-icefield-trail",
-      "area": "hike-the-harding-icefield-trail",
+      "area": "exit-glacier",
       "lot": null,
-      "minutes": 360,
-      "difficulty": "Medium",
+      "minutes": 465,
+      "difficulty": "Tough",
       "terrain": "The 8.2-mile round trip Harding Icefield Trail is a spectacular day hike. Travel from the valley floor, through forests, meadows and the alpine, finishing with a breath-taking view of the Harding Icefield. The top of the trail is a window to past ice ages - a horizon of ice and snow that stretches as far as the eye can see, broken only by an occasional nunatak, or lonely peak.",
       "safety": {
-        "note": "Check the official location page for current access and visit requirements.",
-        "source": "https://www.nps.gov/thingstodo/hike-the-harding-icefield-trail.htm"
-      }
+        "note": "Allow 6–8 hours for the strenuous round trip. Check snow and avalanche conditions before setting out.",
+        "source": "https://www.nps.gov/kefj/planyourvisit/harding_icefield_trail.htm"
+      },
+      "meters": 12553,
+      "ascent": 945
     },
     {
       "id": "marmot-meadows",
-      "title": "Visit Marmot Meadows",
+      "title": "Hike to Marmot Meadows",
       "place": "marmot-meadows",
-      "area": "marmot-meadows",
+      "area": "exit-glacier",
       "lot": null,
-      "minutes": 30,
-      "difficulty": "Casual",
+      "minutes": 180,
+      "difficulty": "Medium",
       "terrain": "About 1/3 of the way up the Harding Icefield Trail, the surrounding forest opens up to Marmot Meadows. Although named for Hoary Marmots that were often seen here, they are less common now due to more plants growing and covering the land. Marmot Meadows offers some spectacular views of Exit Glacier from above it. To get to Marmot Meadows, start at the trailhead for the Harding Icefield Trail. Marmot Meadows is roughly 1.3 miles up the trail. The trail is quite steep, averaging roughly 1000 feet of elevation for every mile. Be sure to bring plenty of water and warm clothes, as weather can…",
       "safety": {
-        "note": "Check the official location page for current access and visit requirements.",
-        "source": "https://www.nps.gov/places/marmot-meadows.htm"
+        "note": "This is part of the Harding Icefield Trail. Check conditions and prepare for steep terrain.",
+        "source": "https://www.nps.gov/kefj/planyourvisit/harding_icefield_trail.htm"
       }
     },
     {
       "id": "exit-glacier-nature-center",
       "title": "Visit Exit Glacier Nature Center",
       "place": "exit-glacier-nature-center",
-      "area": "exit-glacier-nature-center",
+      "area": "exit-glacier",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -259,11 +261,12 @@
     },
     {
       "id": "visit-marmot-meadows",
-      "title": "Visit Marmot Meadows",
-      "halfDay": true,
+      "title": "Marmot Meadows hike",
+      "halfDay": false,
       "days": [
         [
-          "marmot-meadows"
+          "marmot-meadows",
+          "exit-glacier-nature-center"
         ]
       ]
     },
@@ -299,14 +302,15 @@
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Exit Glacier and Harding Icefield",
       "halfDay": false,
       "days": [
         [
-          "exit-glacier-outwash-plain"
+          "exit-glacier-nature-center",
+          "explore-the-exit-glacier-area-in-a-couple-of-hours"
         ],
         [
-          "exit-glacier-2010-sign-and-end-of-trail"
+          "hike-the-harding-icefield-trail"
         ]
       ]
     }

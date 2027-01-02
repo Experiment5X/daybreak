@@ -198,7 +198,7 @@
       "id": "north-rim-ranger-station",
       "title": "Visit North Rim Ranger Station",
       "place": "north-rim-ranger-station",
-      "area": "main",
+      "area": "north-rim",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -216,6 +216,7 @@
       "halfDay": true,
       "days": [
         [
+          "south-rim-visitor-center",
           "gunnison-point-overlook"
         ]
       ]
@@ -226,6 +227,7 @@
       "halfDay": true,
       "days": [
         [
+          "south-rim-visitor-center",
           "chasm-view-overlook"
         ]
       ]
@@ -236,6 +238,7 @@
       "halfDay": true,
       "days": [
         [
+          "south-rim-visitor-center",
           "painted-wall-overlook"
         ]
       ]
@@ -246,6 +249,7 @@
       "halfDay": true,
       "days": [
         [
+          "south-rim-visitor-center",
           "pulpit-rock-overlook"
         ]
       ]
@@ -256,6 +260,7 @@
       "halfDay": true,
       "days": [
         [
+          "south-rim-visitor-center",
           "sunset-view-overlook-at-black-canyon"
         ]
       ]
@@ -266,6 +271,7 @@
       "halfDay": true,
       "days": [
         [
+          "south-rim-visitor-center",
           "tomichi-overlook"
         ]
       ]
@@ -296,6 +302,8 @@
       "halfDay": false,
       "days": [
         [
+          "pulpit-rock-overlook",
+          "south-rim-visitor-center",
           "gunnison-point-overlook",
           "chasm-view-overlook"
         ]
@@ -307,18 +315,9 @@
       "halfDay": false,
       "days": [
         [
-          "painted-wall-overlook",
-          "gunnison-point-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "day-pulpit-rock-overlook",
-      "title": "Visit Pulpit Rock Overlook and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
           "pulpit-rock-overlook",
+          "south-rim-visitor-center",
+          "painted-wall-overlook",
           "gunnison-point-overlook"
         ]
       ]
@@ -329,6 +328,8 @@
       "halfDay": false,
       "days": [
         [
+          "pulpit-rock-overlook",
+          "south-rim-visitor-center",
           "sunset-view-overlook-at-black-canyon",
           "gunnison-point-overlook"
         ]
@@ -340,29 +341,9 @@
       "halfDay": false,
       "days": [
         [
-          "tomichi-overlook",
-          "gunnison-point-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "day-south-rim-visitor-center",
-      "title": "Visit South Rim Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
           "south-rim-visitor-center",
-          "gunnison-point-overlook"
-        ]
-      ]
-    },
-    {
-      "id": "day-north-rim-ranger-station",
-      "title": "Visit North Rim Ranger Station and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "north-rim-ranger-station",
+          "pulpit-rock-overlook",
+          "tomichi-overlook",
           "gunnison-point-overlook"
         ]
       ]
@@ -373,9 +354,14 @@
       "halfDay": false,
       "days": [
         [
+          "pulpit-rock-overlook",
+          "south-rim-visitor-center",
+          "painted-wall-overlook",
           "gunnison-point-overlook"
         ],
         [
+          "tomichi-overlook",
+          "sunset-view-overlook-at-black-canyon",
           "chasm-view-overlook"
         ]
       ]

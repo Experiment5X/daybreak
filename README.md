@@ -12,7 +12,7 @@ Daybreak is a free, illustrated guide to US national parks, with interactive map
 - Review estimated travel and activity times, opening hours, seasonal access, daylight and available weather forecasts for your travel dates, along with current park alerts.
 - Save your plan in your browser or share it with a link.
 
-Daybreak currently includes **64 guides covering 65 national parks**, with 575 landmarks and 821 trip ideas. Sequoia and Kings Canyon share a guide.
+Daybreak currently includes **64 guides covering 65 national parks**, with 575 landmarks and 699 trip ideas. Sequoia and Kings Canyon share a guide.
 
 <details>
 <summary>View all park guides</summary>
@@ -21,68 +21,68 @@ Daybreak currently includes **64 guides covering 65 national parks**, with 575 l
 | --- | ---: | ---: |
 | [Acadia](content/parks/acadia/park.json) | 13 | 13 |
 | [American Samoa](content/parks/american-samoa/park.json) | 5 | 7 |
-| [Arches](content/parks/arches/park.json) | 8 | 11 |
-| [Badlands](content/parks/badlands/park.json) | 9 | 16 |
-| [Big Bend](content/parks/big-bend/park.json) | 10 | 12 |
+| [Arches](content/parks/arches/park.json) | 8 | 8 |
+| [Badlands](content/parks/badlands/park.json) | 9 | 11 |
+| [Big Bend](content/parks/big-bend/park.json) | 10 | 9 |
 | [Biscayne](content/parks/biscayne/park.json) | 5 | 7 |
-| [Black Canyon of the Gunnison](content/parks/black-canyon-of-the-gunnison/park.json) | 8 | 16 |
-| [Bryce Canyon](content/parks/bryce-canyon/park.json) | 7 | 13 |
-| [Canyonlands](content/parks/canyonlands/park.json) | 10 | 15 |
-| [Capitol Reef](content/parks/capitol-reef/park.json) | 8 | 16 |
+| [Black Canyon of the Gunnison](content/parks/black-canyon-of-the-gunnison/park.json) | 8 | 13 |
+| [Bryce Canyon](content/parks/bryce-canyon/park.json) | 7 | 9 |
+| [Canyonlands](content/parks/canyonlands/park.json) | 10 | 11 |
+| [Capitol Reef](content/parks/capitol-reef/park.json) | 8 | 12 |
 | [Carlsbad Caverns](content/parks/carlsbad-caverns/park.json) | 11 | 10 |
 | [Channel Islands](content/parks/channel-islands/park.json) | 9 | 11 |
-| [Chiricahua](content/parks/chiricahua/park.json) | 7 | 11 |
-| [Congaree](content/parks/congaree/park.json) | 7 | 14 |
-| [Crater Lake](content/parks/crater-lake/park.json) | 8 | 13 |
-| [Cuyahoga Valley](content/parks/cuyahoga-valley/park.json) | 9 | 17 |
+| [Chiricahua](content/parks/chiricahua/park.json) | 7 | 8 |
+| [Congaree](content/parks/congaree/park.json) | 7 | 10 |
+| [Crater Lake](content/parks/crater-lake/park.json) | 8 | 10 |
+| [Cuyahoga Valley](content/parks/cuyahoga-valley/park.json) | 9 | 13 |
 | [Death Valley](content/parks/death-valley/park.json) | 13 | 10 |
-| [Denali](content/parks/denali/park.json) | 9 | 14 |
+| [Denali](content/parks/denali/park.json) | 9 | 9 |
 | [Dry Tortugas](content/parks/dry-tortugas/park.json) | 6 | 8 |
-| [Everglades](content/parks/everglades/park.json) | 10 | 13 |
-| [Gates of the Arctic](content/parks/gates-of-the-arctic/park.json) | 7 | 9 |
-| [Gateway Arch](content/parks/gateway-arch/park.json) | 7 | 14 |
-| [Glacier](content/parks/glacier/park.json) | 9 | 11 |
+| [Everglades](content/parks/everglades/park.json) | 10 | 11 |
+| [Gates of the Arctic](content/parks/gates-of-the-arctic/park.json) | 7 | 8 |
+| [Gateway Arch](content/parks/gateway-arch/park.json) | 7 | 10 |
+| [Glacier](content/parks/glacier/park.json) | 9 | 10 |
 | [Glacier Bay](content/parks/glacier-bay/park.json) | 8 | 10 |
-| [Grand Canyon](content/parks/grand-canyon/park.json) | 7 | 13 |
-| [Grand Teton](content/parks/grand-teton/park.json) | 10 | 16 |
-| [Great Basin](content/parks/great-basin/park.json) | 9 | 16 |
-| [Great Sand Dunes](content/parks/great-sand-dunes/park.json) | 8 | 15 |
-| [Great Smoky Mountains](content/parks/great-smoky-mountains/park.json) | 10 | 16 |
+| [Grand Canyon](content/parks/grand-canyon/park.json) | 7 | 10 |
+| [Grand Teton](content/parks/grand-teton/park.json) | 10 | 12 |
+| [Great Basin](content/parks/great-basin/park.json) | 9 | 13 |
+| [Great Sand Dunes](content/parks/great-sand-dunes/park.json) | 8 | 13 |
+| [Great Smoky Mountains](content/parks/great-smoky-mountains/park.json) | 10 | 11 |
 | [Guadalupe Mountains](content/parks/guadalupe-mountains/park.json) | 8 | 10 |
 | [Haleakalā](content/parks/haleakala/park.json) | 14 | 11 |
 | [Hawaiʻi Volcanoes](content/parks/hawaii-volcanoes/park.json) | 9 | 10 |
-| [Hot Springs](content/parks/hot-springs/park.json) | 8 | 16 |
+| [Hot Springs](content/parks/hot-springs/park.json) | 8 | 12 |
 | [Indiana Dunes](content/parks/indiana-dunes/park.json) | 13 | 11 |
 | [Isle Royale](content/parks/isle-royale/park.json) | 10 | 12 |
 | [Joshua Tree](content/parks/joshua-tree/park.json) | 13 | 13 |
-| [Katmai](content/parks/katmai/park.json) | 9 | 10 |
+| [Katmai](content/parks/katmai/park.json) | 9 | 11 |
 | [Kenai Fjords](content/parks/kenai-fjords/park.json) | 8 | 9 |
-| [Kobuk Valley](content/parks/kobuk-valley/park.json) | 3 | 5 |
-| [Lake Clark](content/parks/lake-clark/park.json) | 6 | 8 |
-| [Lassen Volcanic](content/parks/lassen-volcanic/park.json) | 8 | 15 |
-| [Mammoth Cave](content/parks/mammoth-cave/park.json) | 7 | 14 |
-| [Mesa Verde](content/parks/mesa-verde/park.json) | 9 | 18 |
-| [Mount Rainier](content/parks/mount-rainier/park.json) | 9 | 17 |
-| [New River Gorge](content/parks/new-river-gorge/park.json) | 10 | 16 |
-| [North Cascades](content/parks/north-cascades/park.json) | 10 | 13 |
-| [Ocmulgee Mounds](content/parks/ocmulgee-mounds/park.json) | 7 | 14 |
-| [Olympic](content/parks/olympic/park.json) | 9 | 14 |
-| [Petrified Forest](content/parks/petrified-forest/park.json) | 9 | 12 |
+| [Kobuk Valley](content/parks/kobuk-valley/park.json) | 3 | 4 |
+| [Lake Clark](content/parks/lake-clark/park.json) | 6 | 7 |
+| [Lassen Volcanic](content/parks/lassen-volcanic/park.json) | 8 | 11 |
+| [Mammoth Cave](content/parks/mammoth-cave/park.json) | 7 | 11 |
+| [Mesa Verde](content/parks/mesa-verde/park.json) | 9 | 14 |
+| [Mount Rainier](content/parks/mount-rainier/park.json) | 9 | 13 |
+| [New River Gorge](content/parks/new-river-gorge/park.json) | 10 | 10 |
+| [North Cascades](content/parks/north-cascades/park.json) | 10 | 11 |
+| [Ocmulgee Mounds](content/parks/ocmulgee-mounds/park.json) | 7 | 10 |
+| [Olympic](content/parks/olympic/park.json) | 9 | 10 |
+| [Petrified Forest](content/parks/petrified-forest/park.json) | 9 | 10 |
 | [Pinnacles](content/parks/pinnacles/park.json) | 10 | 11 |
 | [Redwood](content/parks/redwood/park.json) | 12 | 13 |
-| [Rocky Mountain](content/parks/rocky-mountain/park.json) | 10 | 20 |
+| [Rocky Mountain](content/parks/rocky-mountain/park.json) | 10 | 19 |
 | [Saguaro](content/parks/saguaro/park.json) | 12 | 12 |
 | [Sequoia & Kings Canyon](content/parks/sequoia-kings-canyon/park.json) | 12 | 14 |
-| [Shenandoah](content/parks/shenandoah/park.json) | 8 | 14 |
-| [Theodore Roosevelt](content/parks/theodore-roosevelt/park.json) | 10 | 18 |
-| [Virgin Islands](content/parks/virgin-islands/park.json) | 8 | 16 |
+| [Shenandoah](content/parks/shenandoah/park.json) | 8 | 10 |
+| [Theodore Roosevelt](content/parks/theodore-roosevelt/park.json) | 10 | 14 |
+| [Virgin Islands](content/parks/virgin-islands/park.json) | 8 | 14 |
 | [Voyageurs](content/parks/voyageurs/park.json) | 9 | 11 |
 | [White Sands](content/parks/white-sands/park.json) | 10 | 11 |
 | [Wind Cave](content/parks/wind-cave/park.json) | 6 | 8 |
 | [Wrangell–St. Elias](content/parks/wrangell-st-elias/park.json) | 10 | 12 |
-| [Yellowstone](content/parks/yellowstone/park.json) | 9 | 12 |
+| [Yellowstone](content/parks/yellowstone/park.json) | 9 | 10 |
 | [Yosemite](content/parks/yosemite/park.json) | 13 | 15 |
-| [Zion](content/parks/zion/park.json) | 10 | 19 |
+| [Zion](content/parks/zion/park.json) | 10 | 18 |
 
 </details>
 

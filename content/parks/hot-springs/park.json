@@ -216,6 +216,7 @@
       "halfDay": true,
       "days": [
         [
+          "fordyce-bathhouse-visitor-center-and-museum",
           "grand-promenade"
         ]
       ]
@@ -226,6 +227,7 @@
       "halfDay": true,
       "days": [
         [
+          "fordyce-bathhouse-visitor-center-and-museum",
           "hot-springs-mountain-tower"
         ]
       ]
@@ -236,6 +238,7 @@
       "halfDay": true,
       "days": [
         [
+          "fordyce-bathhouse-visitor-center-and-museum",
           "hot-water-cascade"
         ]
       ]
@@ -246,6 +249,7 @@
       "halfDay": true,
       "days": [
         [
+          "fordyce-bathhouse-visitor-center-and-museum",
           "buckstaff-bathhouse"
         ]
       ]
@@ -256,6 +260,7 @@
       "halfDay": true,
       "days": [
         [
+          "fordyce-bathhouse-visitor-center-and-museum",
           "quapaw-bathhouse"
         ]
       ]
@@ -266,6 +271,7 @@
       "halfDay": true,
       "days": [
         [
+          "fordyce-bathhouse-visitor-center-and-museum",
           "goat-rock-view-point"
         ]
       ]
@@ -276,17 +282,8 @@
       "halfDay": true,
       "days": [
         [
+          "fordyce-bathhouse-visitor-center-and-museum",
           "arlington-lawn"
-        ]
-      ]
-    },
-    {
-      "id": "visit-fordyce-bathhouse-visitor-center-and-museum",
-      "title": "Visit Fordyce Bathhouse Visitor Center and Museum",
-      "halfDay": true,
-      "days": [
-        [
-          "fordyce-bathhouse-visitor-center-and-museum"
         ]
       ]
     },
@@ -296,30 +293,11 @@
       "halfDay": false,
       "days": [
         [
+          "buckstaff-bathhouse",
+          "hot-water-cascade",
+          "fordyce-bathhouse-visitor-center-and-museum",
           "grand-promenade",
           "hot-springs-mountain-tower"
-        ]
-      ]
-    },
-    {
-      "id": "day-hot-water-cascade",
-      "title": "Visit Hot Water Cascade and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "hot-water-cascade",
-          "grand-promenade"
-        ]
-      ]
-    },
-    {
-      "id": "day-buckstaff-bathhouse",
-      "title": "Visit Buckstaff Bathhouse and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "buckstaff-bathhouse",
-          "grand-promenade"
         ]
       ]
     },
@@ -329,6 +307,9 @@
       "halfDay": false,
       "days": [
         [
+          "hot-water-cascade",
+          "hot-springs-mountain-tower",
+          "fordyce-bathhouse-visitor-center-and-museum",
           "quapaw-bathhouse",
           "grand-promenade"
         ]
@@ -340,6 +321,9 @@
       "halfDay": false,
       "days": [
         [
+          "hot-water-cascade",
+          "hot-springs-mountain-tower",
+          "fordyce-bathhouse-visitor-center-and-museum",
           "goat-rock-view-point",
           "grand-promenade"
         ]
@@ -351,18 +335,10 @@
       "halfDay": false,
       "days": [
         [
-          "arlington-lawn",
-          "grand-promenade"
-        ]
-      ]
-    },
-    {
-      "id": "day-fordyce-bathhouse-visitor-center-and-museum",
-      "title": "Visit Fordyce Bathhouse Visitor Center and Museum and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
+          "hot-water-cascade",
+          "hot-springs-mountain-tower",
           "fordyce-bathhouse-visitor-center-and-museum",
+          "arlington-lawn",
           "grand-promenade"
         ]
       ]
@@ -373,9 +349,15 @@
       "halfDay": false,
       "days": [
         [
+          "quapaw-bathhouse",
+          "buckstaff-bathhouse",
+          "hot-water-cascade",
+          "fordyce-bathhouse-visitor-center-and-museum",
           "grand-promenade"
         ],
         [
+          "arlington-lawn",
+          "goat-rock-view-point",
           "hot-springs-mountain-tower"
         ]
       ]

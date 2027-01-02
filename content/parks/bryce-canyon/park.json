@@ -291,6 +291,26 @@
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://shop.brycecanyon.org/"
       }
+    },
+    {
+      "id": "fairyland-loop",
+      "title": "Fairyland Loop",
+      "place": "fairyland-point",
+      "lot": "Fairyland Point",
+      "minutes": 300,
+      "difficulty": "Tough",
+      "meters": 12900,
+      "safety": {
+        "note": "Carry water and prepare for exposed climbs. Access Fairyland Point by car outside winter closures.",
+        "source": "https://www.nps.gov/thingstodo/fairyland-loop.htm"
+      },
+      "ascent": 523,
+      "area": "main",
+      "season": {
+        "from": 4,
+        "to": 10,
+        "note": "Fairyland Point road can close during winter."
+      }
     }
   ],
   "trips": [
@@ -300,6 +320,7 @@
       "halfDay": true,
       "days": [
         [
+          "bryce-canyon-visitor-center",
           "bryce-point"
         ]
       ]
@@ -310,6 +331,7 @@
       "halfDay": true,
       "days": [
         [
+          "bryce-canyon-visitor-center",
           "inspiration-point"
         ]
       ]
@@ -320,6 +342,7 @@
       "halfDay": true,
       "days": [
         [
+          "bryce-canyon-visitor-center",
           "fairyland-point"
         ]
       ]
@@ -330,6 +353,7 @@
       "halfDay": true,
       "days": [
         [
+          "bristlecone-loop-trailhead",
           "natural-bridge"
         ]
       ]
@@ -340,27 +364,8 @@
       "halfDay": true,
       "days": [
         [
+          "bryce-canyon-visitor-center",
           "mossy-cave"
-        ]
-      ]
-    },
-    {
-      "id": "visit-bristlecone-loop-trailhead",
-      "title": "Visit Bristlecone Loop Trailhead",
-      "halfDay": true,
-      "days": [
-        [
-          "bristlecone-loop-trailhead"
-        ]
-      ]
-    },
-    {
-      "id": "visit-bryce-canyon-visitor-center",
-      "title": "Visit Bryce Canyon Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "bryce-canyon-visitor-center"
         ]
       ]
     },
@@ -370,19 +375,11 @@
       "halfDay": false,
       "days": [
         [
+          "mossy-cave",
+          "fairyland-point",
+          "bryce-canyon-visitor-center",
           "bryce-point",
           "inspiration-point"
-        ]
-      ]
-    },
-    {
-      "id": "day-fairyland-point",
-      "title": "Visit Fairyland Point and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "fairyland-point",
-          "bryce-point"
         ]
       ]
     },
@@ -392,30 +389,10 @@
       "halfDay": false,
       "days": [
         [
+          "bryce-point",
+          "bryce-canyon-visitor-center",
           "natural-bridge",
           "bristlecone-loop-trailhead"
-        ]
-      ]
-    },
-    {
-      "id": "day-mossy-cave",
-      "title": "Visit Mossy Cave and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "mossy-cave",
-          "bryce-point"
-        ]
-      ]
-    },
-    {
-      "id": "day-bryce-canyon-visitor-center",
-      "title": "Visit Bryce Canyon Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "bryce-canyon-visitor-center",
-          "bryce-point"
         ]
       ]
     },
@@ -425,10 +402,27 @@
       "halfDay": false,
       "days": [
         [
+          "natural-bridge",
+          "fairyland-point",
+          "bryce-canyon-visitor-center",
           "bryce-point"
         ],
         [
+          "mossy-cave",
           "inspiration-point"
+        ]
+      ]
+    },
+    {
+      "id": "fairyland-day",
+      "title": "Fairyland Loop and the rim",
+      "halfDay": false,
+      "days": [
+        [
+          "fairyland-loop",
+          "inspiration-point",
+          "bryce-point",
+          "bryce-canyon-visitor-center"
         ]
       ]
     }

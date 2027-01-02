@@ -121,7 +121,7 @@
       "id": "experience-the-huna-tribal-house",
       "title": "Experience the Huna Tribal House",
       "place": "experience-the-huna-tribal-house",
-      "area": "experience-the-huna-tribal-house",
+      "area": "bartlett-cove",
       "lot": null,
       "minutes": 60,
       "difficulty": "Casual",
@@ -135,7 +135,7 @@
       "id": "forest-loop-trail-boardwalk",
       "title": "Visit Forest Loop Trail - Boardwalk",
       "place": "forest-loop-trail-boardwalk",
-      "area": "forest-loop-trail-boardwalk",
+      "area": "bartlett-cove",
       "lot": null,
       "minutes": 60,
       "difficulty": "Medium",
@@ -191,7 +191,7 @@
       "id": "glacier-bay-national-park-visitor-center",
       "title": "Visit Glacier Bay National Park Visitor Center",
       "place": "glacier-bay-national-park-visitor-center",
-      "area": "glacier-bay-national-park-visitor-center",
+      "area": "bartlett-cove",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -205,7 +205,7 @@
       "id": "visitor-information-station-backcountry-office",
       "title": "Visit Visitor Information Station - Backcountry Office",
       "place": "visitor-information-station-backcountry-office",
-      "area": "visitor-information-station-backcountry-office",
+      "area": "bartlett-cove",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -213,6 +213,34 @@
       "safety": {
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/glba/planyourvisit/index.htm"
+      }
+    },
+    {
+      "id": "bartlett-river",
+      "title": "Bartlett River round-trip hike",
+      "place": "bartlett-cove",
+      "area": "bartlett-cove",
+      "lot": null,
+      "minutes": 255,
+      "difficulty": "Medium",
+      "terrain": "Forest and estuary trail",
+      "safety": {
+        "note": "Allow 4–5 hours for the round trip. Prepare for muddy footing and wildlife.",
+        "source": "https://www.nps.gov/glba/planyourvisit/hiking.htm"
+      }
+    },
+    {
+      "id": "bartlett-lake",
+      "title": "Bartlett Lake round-trip hike",
+      "place": "bartlett-cove",
+      "area": "bartlett-cove",
+      "lot": null,
+      "minutes": 450,
+      "difficulty": "Tough",
+      "terrain": "Primitive forest trail",
+      "safety": {
+        "note": "Allow 7–8 hours, carry navigation equipment, rain gear, food and water.",
+        "source": "https://www.nps.gov/glba/planyourvisit/hiking.htm"
       }
     }
   ],
@@ -299,24 +327,29 @@
     },
     {
       "id": "full-day-bartlett-cove",
-      "title": "A day at Bartlett Cove",
+      "title": "Bartlett Cove forest and shore",
       "halfDay": false,
       "days": [
         [
-          "bartlett-cove"
+          "glacier-bay-national-park-visitor-center",
+          "experience-the-huna-tribal-house",
+          "forest-loop-trail-boardwalk",
+          "bartlett-river"
         ]
       ]
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Bartlett Cove and Bartlett Lake",
       "halfDay": false,
       "days": [
         [
-          "bartlett-cove"
+          "glacier-bay-national-park-visitor-center",
+          "experience-the-huna-tribal-house",
+          "forest-loop-trail-boardwalk"
         ],
         [
-          "experience-the-huna-tribal-house"
+          "bartlett-lake"
         ]
       ]
     }

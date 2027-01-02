@@ -118,7 +118,7 @@
       "id": "diablo-lake-overlook",
       "title": "Visit Diablo Lake Overlook",
       "place": "diablo-lake-overlook",
-      "area": "main",
+      "area": "mainland",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -132,7 +132,7 @@
       "id": "gorge-creek-falls",
       "title": "Visit Gorge Creek Falls",
       "place": "gorge-creek-falls",
-      "area": "main",
+      "area": "mainland",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -146,7 +146,7 @@
       "id": "ross-dam-trail",
       "title": "Visit Ross Dam Trail",
       "place": "ross-dam-trail",
-      "area": "main",
+      "area": "mainland",
       "lot": null,
       "minutes": 60,
       "difficulty": "Medium",
@@ -160,21 +160,22 @@
       "id": "thunder-knob-trail",
       "title": "Visit Thunder Knob Trail",
       "place": "thunder-knob-trail",
-      "area": "main",
+      "area": "mainland",
       "lot": null,
-      "minutes": 60,
+      "minutes": 110,
       "difficulty": "Medium",
       "terrain": "Hike a popular Trail to a stunning view of Diablo Lake. 3.6 miles roundtrip.",
       "safety": {
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/places/thunder-knob-trail.htm"
-      }
+      },
+      "meters": 5800
     },
     {
       "id": "rainbow-falls-north-cascades",
       "title": "Visit Rainbow Falls, North Cascades",
       "place": "rainbow-falls-north-cascades",
-      "area": "main",
+      "area": "stehekin",
       "lot": null,
       "minutes": 30,
       "difficulty": "Casual",
@@ -188,13 +189,18 @@
       "id": "cascade-pass-trail",
       "title": "Visit Cascade Pass Trail",
       "place": "cascade-pass-trail",
-      "area": "main",
+      "area": "mainland",
       "lot": null,
-      "minutes": 60,
+      "minutes": 240,
       "difficulty": "Medium",
       "terrain": "A popular day hike with spectacular views of peaks and glaciers. 7.4 miles roundtrip.",
       "safety": {
-        "note": "Check the official location page for current access and visit requirements.",
+        "note": "Check Cascade River Road, snow, and trail conditions before the hike.",
+        "source": "https://www.nps.gov/noca/planyourvisit/cascade-pass-trail.htm"
+      },
+      "drive": {
+        "minutes": 60,
+        "from": "Marblemount",
         "source": "https://www.nps.gov/places/cascade-pass-trail.htm"
       }
     },
@@ -202,7 +208,7 @@
       "id": "river-loop-trail",
       "title": "Visit River Loop Trail",
       "place": "river-loop-trail",
-      "area": "main",
+      "area": "mainland",
       "lot": null,
       "minutes": 60,
       "difficulty": "Medium",
@@ -216,7 +222,7 @@
       "id": "wilderness-information-center",
       "title": "Visit Wilderness Information Center",
       "place": "wilderness-information-center",
-      "area": "main",
+      "area": "mainland",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -230,7 +236,7 @@
       "id": "north-cascades-visitor-center",
       "title": "Visit North Cascades Visitor Center",
       "place": "north-cascades-visitor-center",
-      "area": "main",
+      "area": "mainland",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -244,7 +250,7 @@
       "id": "golden-west-visitor-center",
       "title": "Visit Golden West Visitor Center",
       "place": "golden-west-visitor-center",
-      "area": "main",
+      "area": "stehekin",
       "lot": null,
       "minutes": 45,
       "difficulty": "Casual",
@@ -253,6 +259,21 @@
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/noca/planyourvisit/index.htm"
       }
+    },
+    {
+      "id": "rainbow-loop",
+      "title": "Stehekin Rainbow Loop hike",
+      "place": "rainbow-falls-north-cascades",
+      "area": "stehekin",
+      "lot": null,
+      "minutes": 240,
+      "difficulty": "Medium",
+      "terrain": "Forest and mountain views along the Rainbow Loop and valley road",
+      "safety": {
+        "note": "Stehekin is reached by boat or on foot. Arrange lodging and shuttle access to the trailhead in advance.",
+        "source": "https://www.nps.gov/noca/planyourvisit/rainbow-loop-trail.htm"
+      },
+      "meters": 11000
     }
   ],
   "trips": [
@@ -272,6 +293,7 @@
       "halfDay": true,
       "days": [
         [
+          "north-cascades-visitor-center",
           "gorge-creek-falls"
         ]
       ]
@@ -282,6 +304,7 @@
       "halfDay": true,
       "days": [
         [
+          "diablo-lake-overlook",
           "ross-dam-trail"
         ]
       ]
@@ -292,6 +315,7 @@
       "halfDay": true,
       "days": [
         [
+          "diablo-lake-overlook",
           "thunder-knob-trail"
         ]
       ]
@@ -302,6 +326,7 @@
       "halfDay": true,
       "days": [
         [
+          "golden-west-visitor-center",
           "rainbow-falls-north-cascades"
         ]
       ]
@@ -309,7 +334,7 @@
     {
       "id": "visit-cascade-pass-trail",
       "title": "Visit Cascade Pass Trail",
-      "halfDay": true,
+      "halfDay": false,
       "days": [
         [
           "cascade-pass-trail"
@@ -322,6 +347,7 @@
       "halfDay": true,
       "days": [
         [
+          "north-cascades-visitor-center",
           "river-loop-trail"
         ]
       ]
@@ -337,31 +363,12 @@
       ]
     },
     {
-      "id": "visit-north-cascades-visitor-center",
-      "title": "Visit North Cascades Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "north-cascades-visitor-center"
-        ]
-      ]
-    },
-    {
-      "id": "visit-golden-west-visitor-center",
-      "title": "Visit Golden West Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "golden-west-visitor-center"
-        ]
-      ]
-    },
-    {
       "id": "day-gorge-creek-falls",
       "title": "Visit Gorge Creek Falls and nearby sights",
       "halfDay": false,
       "days": [
         [
+          "diablo-lake-overlook",
           "gorge-creek-falls",
           "north-cascades-visitor-center"
         ]
@@ -369,25 +376,29 @@
     },
     {
       "id": "day-rainbow-falls-north-cascades",
-      "title": "Visit Rainbow Falls, North Cascades and nearby sights",
+      "title": "Stehekin valley and Rainbow Loop",
       "halfDay": false,
       "days": [
         [
+          "golden-west-visitor-center",
           "rainbow-falls-north-cascades",
-          "golden-west-visitor-center"
+          "rainbow-loop"
         ]
       ]
     },
     {
       "id": "two-days",
-      "title": "Explore two park highlights",
+      "title": "Diablo Lake and Cascade Pass",
       "halfDay": false,
       "days": [
         [
-          "diablo-lake-overlook"
+          "north-cascades-visitor-center",
+          "gorge-creek-falls",
+          "diablo-lake-overlook",
+          "thunder-knob-trail"
         ],
         [
-          "gorge-creek-falls"
+          "cascade-pass-trail"
         ]
       ]
     }

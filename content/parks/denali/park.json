@@ -247,6 +247,7 @@
       "halfDay": true,
       "days": [
         [
+          "savage-river",
           "denali-s-mountain-vista"
         ]
       ]
@@ -257,17 +258,8 @@
       "halfDay": true,
       "days": [
         [
+          "denali-visitor-center",
           "sled-dog-kennels"
-        ]
-      ]
-    },
-    {
-      "id": "visit-savage-river",
-      "title": "Visit Savage River",
-      "halfDay": true,
-      "days": [
-        [
-          "savage-river"
         ]
       ]
     },
@@ -277,6 +269,7 @@
       "halfDay": true,
       "days": [
         [
+          "denali-visitor-center",
           "riley-creek-picnic-area"
         ]
       ]
@@ -307,17 +300,8 @@
       "halfDay": true,
       "days": [
         [
+          "murie-science-and-learning-center",
           "denali-visitor-center"
-        ]
-      ]
-    },
-    {
-      "id": "visit-murie-science-and-learning-center",
-      "title": "Visit Murie Science and Learning Center",
-      "halfDay": true,
-      "days": [
-        [
-          "murie-science-and-learning-center"
         ]
       ]
     },
@@ -332,46 +316,15 @@
       ]
     },
     {
-      "id": "day-denali-s-mountain-vista",
-      "title": "Visit Denali's Mountain Vista and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "denali-s-mountain-vista",
-          "savage-river"
-        ]
-      ]
-    },
-    {
       "id": "day-sled-dog-kennels",
       "title": "Visit Sled Dog Kennels and nearby sights",
       "halfDay": false,
       "days": [
         [
+          "murie-science-and-learning-center",
+          "denali-visitor-center",
           "sled-dog-kennels",
           "riley-creek-picnic-area"
-        ]
-      ]
-    },
-    {
-      "id": "day-denali-visitor-center",
-      "title": "Visit Denali Visitor Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "denali-visitor-center",
-          "sled-dog-kennels"
-        ]
-      ]
-    },
-    {
-      "id": "day-murie-science-and-learning-center",
-      "title": "Visit Murie Science and Learning Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "murie-science-and-learning-center",
-          "sled-dog-kennels"
         ]
       ]
     },
@@ -381,9 +334,13 @@
       "halfDay": false,
       "days": [
         [
+          "savage-river",
           "denali-s-mountain-vista"
         ],
         [
+          "riley-creek-picnic-area",
+          "murie-science-and-learning-center",
+          "denali-visitor-center",
           "sled-dog-kennels"
         ]
       ]

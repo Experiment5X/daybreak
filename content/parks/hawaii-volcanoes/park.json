@@ -203,8 +203,13 @@
       "place": "arch",
       "lot": "End of Chain of Craters Road Parking",
       "title": "Chain of Craters Road and coast",
-      "minutes": 55,
-      "difficulty": "Casual"
+      "minutes": 150,
+      "difficulty": "Casual",
+      "drive": {
+        "minutes": 30,
+        "from": "Devastation Trailhead",
+        "source": "https://www.nps.gov/thingstodo/crd-coc.htm"
+      }
     },
     {
       "id": "loop",
@@ -235,7 +240,14 @@
         "end": 960,
         "label": "Kahuku · Thursday–Sunday 8 AM–4 PM",
         "source": "https://www.nps.gov/havo/planyourvisit/hours.htm"
-      }
+      },
+      "drive": {
+        "minutes": 60,
+        "from": "Kīlauea Visitor Center",
+        "source": "https://www.nps.gov/havo/planyourvisit/kahuku.htm",
+        "road": "Highway 11"
+      },
+      "area": "kahuku"
     },
     {
       "id": "cone",
@@ -244,6 +256,67 @@
       "title": "Puʻupuaʻi overlook",
       "minutes": 25,
       "difficulty": "Casual"
+    },
+    {
+      "id": "crater-rim-walk",
+      "title": "Crater Rim Trail walk",
+      "place": "caldera",
+      "lot": "Kīlauea Visitor Center Parking",
+      "minutes": 180,
+      "difficulty": "Medium",
+      "terrain": "Open portions of the caldera rim trail",
+      "safety": {
+        "note": "Choose a route using open sections of the trail. Stay on designated paths and heed closures.",
+        "source": "https://www.nps.gov/havo/planyourvisit/hike_day_craterrim.htm"
+      }
+    },
+    {
+      "id": "long-iki",
+      "title": "Kīlauea Iki and Nāhuku from Devastation Trailhead",
+      "place": "tree",
+      "lot": "Devastation Trail Parking Lot",
+      "minutes": 300,
+      "difficulty": "Tough",
+      "meters": 9700,
+      "terrain": "Steep crater descent, lava rock and forest trail",
+      "safety": {
+        "note": "Allow 4–5 hours; take water, sun protection and rain gear.",
+        "source": "https://www.nps.gov/havo/planyourvisit/hike_day_kilauea-iki.htm"
+      }
+    },
+    {
+      "id": "kahuku-pit",
+      "title": "Kahuku Pit Crater Trail",
+      "place": "ranch",
+      "lot": null,
+      "minutes": 240,
+      "difficulty": "Tough",
+      "meters": 7800,
+      "ascent": 335,
+      "drive": {
+        "minutes": 60,
+        "from": "Kīlauea Visitor Center",
+        "road": "Highway 11",
+        "source": "https://www.nps.gov/havo/planyourvisit/kahuku.htm"
+      },
+      "access": {
+        "days": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "start": 480,
+        "end": 960,
+        "label": "Kahuku · Thursday–Sunday 8 AM–4 PM",
+        "source": "https://www.nps.gov/havo/planyourvisit/kahuku.htm"
+      },
+      "terrain": "Steep pasture roads and forested pit crater",
+      "safety": {
+        "note": "Check Kahuku opening days, road access and trail status. Clean gear at the quarantine gate. No drinking water is available.",
+        "source": "https://www.nps.gov/havo/planyourvisit/kahuku.htm"
+      },
+      "area": "kahuku"
     }
   ],
   "trips": [
@@ -253,6 +326,7 @@
       "halfDay": true,
       "days": [
         [
+          "cone",
           "rim",
           "iki"
         ]
@@ -310,24 +384,26 @@
       "halfDay": false,
       "days": [
         [
+          "tree",
           "loop",
+          "tube",
           "rim"
         ]
       ]
     },
     {
       "id": "rim-tree-sea-then-loop-tube",
-      "title": "Two sides of Kīlauea",
+      "title": "Crater rim, coast and Kīlauea Iki",
       "halfDay": false,
       "days": [
         [
-          "rim",
-          "tree",
+          "crater-rim-walk",
           "sea"
         ],
         [
-          "loop",
-          "tube"
+          "long-iki",
+          "rim",
+          "cone"
         ]
       ]
     },
@@ -337,6 +413,7 @@
       "halfDay": false,
       "days": [
         [
+          "cone",
           "rim",
           "iki"
         ],
@@ -349,42 +426,46 @@
     },
     {
       "id": "rim-tree-then-loop-tube-then-sea-cone",
-      "title": "Three volcanic landscapes",
+      "title": "Three days of volcano hikes",
       "halfDay": false,
       "days": [
         [
           "rim",
+          "crater-rim-walk",
           "tree"
         ],
         [
-          "loop",
-          "tube"
+          "long-iki",
+          "cone"
         ],
         [
           "sea",
-          "cone"
+          "iki",
+          "tube"
         ]
       ]
     },
     {
       "id": "rim-tree-then-loop-tube-then-sea-cone-then-kahuku",
-      "title": "From rim to ranch",
+      "title": "Crater rim, lava lake, coast and Kahuku",
       "halfDay": false,
       "days": [
         [
           "rim",
+          "crater-rim-walk",
           "tree"
         ],
         [
-          "loop",
+          "long-iki",
+          "cone"
+        ],
+        [
+          "sea",
+          "iki",
           "tube"
         ],
         [
-          "cone",
-          "sea"
-        ],
-        [
-          "kahuku"
+          "kahuku-pit"
         ]
       ]
     }

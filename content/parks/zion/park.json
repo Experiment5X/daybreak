@@ -269,6 +269,33 @@
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/zion/learn/historyculture/zion-human-history-museum.htm"
       }
+    },
+    {
+      "id": "narrows-day",
+      "title": "The Narrows bottom-up hike",
+      "place": "temple-of-sinawava",
+      "lot": null,
+      "minutes": 450,
+      "difficulty": "Tough",
+      "safety": {
+        "note": "Choose a turnaround point based on water levels, weather and shuttle times. Check flash flood risk and river closures; do not enter during unsafe conditions.",
+        "source": "https://www.nps.gov/zion/planyourvisit/zion-canyon-trail-descriptions.htm"
+      },
+      "area": "main"
+    },
+    {
+      "id": "angels-landing",
+      "title": "Angels Landing via West Rim Trail",
+      "place": "the-zion-grotto",
+      "lot": null,
+      "minutes": 330,
+      "difficulty": "Tough",
+      "meters": 8700,
+      "safety": {
+        "note": "A permit is required beyond Scout Lookout. Steep, exposed chains section; avoid in bad weather and check shuttle schedules.",
+        "source": "https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm"
+      },
+      "area": "main"
     }
   ],
   "trips": [
@@ -278,6 +305,7 @@
       "halfDay": true,
       "days": [
         [
+          "zion-canyon-visitor-center",
           "court-of-the-patriarchs"
         ]
       ]
@@ -288,6 +316,8 @@
       "halfDay": true,
       "days": [
         [
+          "the-zion-grotto",
+          "big-bend",
           "temple-of-sinawava"
         ]
       ]
@@ -298,17 +328,8 @@
       "halfDay": true,
       "days": [
         [
+          "zion-canyon-visitor-center",
           "the-zion-grotto"
-        ]
-      ]
-    },
-    {
-      "id": "visit-big-bend",
-      "title": "Visit Big Bend",
-      "halfDay": true,
-      "days": [
-        [
-          "big-bend"
         ]
       ]
     },
@@ -318,6 +339,7 @@
       "halfDay": true,
       "days": [
         [
+          "zion-canyon-visitor-center",
           "the-zion-lodge"
         ]
       ]
@@ -328,6 +350,7 @@
       "halfDay": true,
       "days": [
         [
+          "zion-canyon-visitor-center",
           "zion-human-history-museum"
         ]
       ]
@@ -348,17 +371,8 @@
       "halfDay": true,
       "days": [
         [
+          "zion-nature-center",
           "zion-canyon-visitor-center"
-        ]
-      ]
-    },
-    {
-      "id": "visit-zion-nature-center",
-      "title": "Visit Zion Nature Center",
-      "halfDay": true,
-      "days": [
-        [
-          "zion-nature-center"
         ]
       ]
     },
@@ -368,6 +382,7 @@
       "halfDay": true,
       "days": [
         [
+          "zion-canyon-visitor-center",
           "human-history-museum"
         ]
       ]
@@ -378,7 +393,10 @@
       "halfDay": false,
       "days": [
         [
+          "zion-nature-center",
+          "zion-canyon-visitor-center",
           "court-of-the-patriarchs",
+          "big-bend",
           "temple-of-sinawava"
         ]
       ]
@@ -389,7 +407,9 @@
       "halfDay": false,
       "days": [
         [
+          "zion-canyon-visitor-center",
           "the-zion-grotto",
+          "zion-nature-center",
           "court-of-the-patriarchs"
         ]
       ]
@@ -400,6 +420,8 @@
       "halfDay": false,
       "days": [
         [
+          "zion-nature-center",
+          "zion-canyon-visitor-center",
           "big-bend",
           "court-of-the-patriarchs"
         ]
@@ -411,7 +433,9 @@
       "halfDay": false,
       "days": [
         [
+          "zion-canyon-visitor-center",
           "the-zion-lodge",
+          "zion-nature-center",
           "court-of-the-patriarchs"
         ]
       ]
@@ -422,6 +446,9 @@
       "halfDay": false,
       "days": [
         [
+          "the-zion-lodge",
+          "zion-nature-center",
+          "zion-canyon-visitor-center",
           "zion-human-history-museum",
           "court-of-the-patriarchs"
         ]
@@ -433,29 +460,9 @@
       "halfDay": false,
       "days": [
         [
-          "zion-canyon-visitor-center",
-          "court-of-the-patriarchs"
-        ]
-      ]
-    },
-    {
-      "id": "day-zion-nature-center",
-      "title": "Visit Zion Nature Center and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "zion-nature-center",
-          "court-of-the-patriarchs"
-        ]
-      ]
-    },
-    {
-      "id": "day-human-history-museum",
-      "title": "Visit Human History Museum and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
           "human-history-museum",
+          "zion-nature-center",
+          "zion-canyon-visitor-center",
           "court-of-the-patriarchs"
         ]
       ]
@@ -466,10 +473,54 @@
       "halfDay": false,
       "days": [
         [
+          "human-history-museum",
+          "zion-nature-center",
+          "zion-canyon-visitor-center",
           "court-of-the-patriarchs"
         ],
         [
+          "zion-human-history-museum",
+          "the-zion-lodge",
+          "the-zion-grotto",
+          "big-bend",
           "temple-of-sinawava"
+        ]
+      ]
+    },
+    {
+      "id": "hike-narrows",
+      "title": "A day in the Narrows",
+      "halfDay": false,
+      "days": [
+        [
+          "narrows-day"
+        ]
+      ]
+    },
+    {
+      "id": "hike-angels",
+      "title": "Angels Landing and canyon views",
+      "halfDay": false,
+      "days": [
+        [
+          "angels-landing",
+          "the-zion-lodge",
+          "court-of-the-patriarchs"
+        ]
+      ]
+    },
+    {
+      "id": "two-canyon-hikes",
+      "title": "Two classic canyon hikes",
+      "halfDay": false,
+      "days": [
+        [
+          "angels-landing",
+          "the-zion-lodge",
+          "court-of-the-patriarchs"
+        ],
+        [
+          "narrows-day"
         ]
       ]
     }

@@ -229,6 +229,21 @@
         "note": "Check the official location page for current access and visit requirements.",
         "source": "https://www.nps.gov/arch/planyourvisit/visitorcenters.htm"
       }
+    },
+    {
+      "id": "delicate-arch-hike",
+      "title": "Delicate Arch via Wolfe Ranch",
+      "place": "delicate-arch-viewpoint-trails",
+      "lot": "Wolfe Ranch Parking Lot",
+      "minutes": 180,
+      "difficulty": "Tough",
+      "meters": 4800,
+      "safety": {
+        "note": "Carry at least two liters of water and avoid exposed slickrock in extreme heat or wet conditions.",
+        "source": "https://www.nps.gov/arch/planyourvisit/hiking.htm"
+      },
+      "ascent": 164,
+      "area": "main"
     }
   ],
   "trips": [
@@ -238,6 +253,7 @@
       "halfDay": true,
       "days": [
         [
+          "panorama-point-viewing-area",
           "balanced-rock-viewpoint-and-trail"
         ]
       ]
@@ -248,17 +264,8 @@
       "halfDay": true,
       "days": [
         [
+          "the-windows-viewpoint-and-trail",
           "double-arch-viewpoint-and-trail"
-        ]
-      ]
-    },
-    {
-      "id": "visit-the-windows-viewpoint-and-trail",
-      "title": "Visit The Windows Viewpoint and Trail",
-      "halfDay": true,
-      "days": [
-        [
-          "the-windows-viewpoint-and-trail"
         ]
       ]
     },
@@ -268,6 +275,7 @@
       "halfDay": true,
       "days": [
         [
+          "panorama-point-viewing-area",
           "delicate-arch-viewpoint-trails"
         ]
       ]
@@ -278,6 +286,7 @@
       "halfDay": true,
       "days": [
         [
+          "arches-visitor-center",
           "park-avenue-viewpoint-and-trail"
         ]
       ]
@@ -288,27 +297,8 @@
       "halfDay": true,
       "days": [
         [
+          "arches-visitor-center",
           "courthouse-towers-viewpoint-and-trailhead"
-        ]
-      ]
-    },
-    {
-      "id": "visit-panorama-point-viewing-area",
-      "title": "Visit Panorama Point Viewing Area",
-      "halfDay": true,
-      "days": [
-        [
-          "panorama-point-viewing-area"
-        ]
-      ]
-    },
-    {
-      "id": "visit-arches-visitor-center",
-      "title": "Visit Arches Visitor Center",
-      "halfDay": true,
-      "days": [
-        [
-          "arches-visitor-center"
         ]
       ]
     },
@@ -318,19 +308,10 @@
       "halfDay": false,
       "days": [
         [
+          "courthouse-towers-viewpoint-and-trailhead",
+          "arches-visitor-center",
           "delicate-arch-viewpoint-trails",
           "panorama-point-viewing-area"
-        ]
-      ]
-    },
-    {
-      "id": "day-courthouse-towers-viewpoint-and-trailhead",
-      "title": "Visit Courthouse Towers Viewpoint and Trailhead and nearby sights",
-      "halfDay": false,
-      "days": [
-        [
-          "courthouse-towers-viewpoint-and-trailhead",
-          "arches-visitor-center"
         ]
       ]
     },
@@ -340,9 +321,27 @@
       "halfDay": false,
       "days": [
         [
+          "the-windows-viewpoint-and-trail",
+          "park-avenue-viewpoint-and-trail",
           "balanced-rock-viewpoint-and-trail"
         ],
         [
+          "delicate-arch-viewpoint-trails",
+          "panorama-point-viewing-area",
+          "double-arch-viewpoint-and-trail",
+          "arches-visitor-center"
+        ]
+      ]
+    },
+    {
+      "id": "delicate-arch-and-windows",
+      "title": "Delicate Arch and the Windows",
+      "halfDay": false,
+      "days": [
+        [
+          "delicate-arch-hike",
+          "balanced-rock-viewpoint-and-trail",
+          "the-windows-viewpoint-and-trail",
           "double-arch-viewpoint-and-trail"
         ]
       ]
