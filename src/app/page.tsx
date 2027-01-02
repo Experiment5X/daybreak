@@ -1,6 +1,5 @@
-import Image from 'next/image'
-import panorama from '../../public/panorama.webp'
 import Brand from '../components/Brand'
+import Panorama from '../components/Panorama'
 import ParkMap from '../components/ParkMap'
 import { parkMap } from '../server/parkMap'
 
@@ -15,22 +14,12 @@ export default function Home() {
         </a>
         <a href="/parks">All parks</a>
       </header>
-      <main className="home park-map-home">
-        <div className="panorama">
-          <h1>Explore the national parks</h1>
-          <p className="lede">
-            Discover all{' '}
-            {regions.reduce((count, region) => count + region.parks.length, 0)}{' '}
-            national parks and plan your next adventure.
-          </p>
-          <Image
-            src={panorama}
-            alt="Mount Rainier, Yosemite, the Grand Canyon, Yellowstone, the Great Smoky Mountains and Acadia joined in one illustrated landscape"
-            sizes="(max-width: 760px) 900px, 100vw"
-            loading="eager"
-            fetchPriority="high"
-          />
-        </div>
+      <main className="home panorama-home">
+        <Panorama title="Explore the national parks">
+          Discover all{' '}
+          {regions.reduce((count, region) => count + region.parks.length, 0)}{' '}
+          national parks and plan your next adventure.
+        </Panorama>
         <ParkMap regions={regions} />
       </main>
       <footer>

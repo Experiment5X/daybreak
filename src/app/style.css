@@ -2,7 +2,7 @@ body {
   background: white;
 }
 main {
-  grid-template-areas: 'art art' 'intro tip' 'notice notice' 'live live' 'map map' 'stay stay';
+  grid-template-areas: 'intro tip' 'notice notice' 'live live' 'map map' 'stay stay';
   row-gap: 28px;
 }
 header strong a,
@@ -170,7 +170,7 @@ button:disabled {
 }
 @media (max-width: 760px) {
   main {
-    grid-template-areas: 'art' 'intro' 'tip' 'notice' 'live' 'map' 'stay';
+    grid-template-areas: 'intro' 'tip' 'notice' 'live' 'map' 'stay';
   }
   .planner {
     padding: 12px;
@@ -342,4 +342,14 @@ main > * {
   #stay .tools label {
     flex-basis: 100%;
   }
+}
+
+.park-hero {
+  margin-bottom: 28px;
+  background: #0c3b3b;
+  color: white;
+}
+.park-hero header a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
 }

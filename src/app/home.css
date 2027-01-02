@@ -616,21 +616,21 @@ header:has(+ .home) > a:first-of-type {
 }
 
 /* The panorama runs edge to edge behind the header. */
-header:has(+ .park-map-home) {
+header:has(+ .panorama-home) {
   position: relative;
   z-index: 1;
   color: white;
 }
-header:has(+ .park-map-home) a:focus-visible {
+header:has(+ .panorama-home) a:focus-visible {
   outline: 3px solid white;
   outline-offset: 2px;
 }
-.park-map-home {
+.panorama-home {
   overflow-x: clip;
   width: auto;
   padding-top: 0;
 }
-.park-map-home > :not(.panorama),
+.panorama-home > :not(.panorama),
 .panorama > :not(img) {
   width: min(90%, 1180px);
   margin-right: auto;
@@ -647,7 +647,8 @@ header:has(+ .park-map-home) a:focus-visible {
   color: #dcebe5;
 }
 /* The art fades up into the dark band, so the title never sits on detail. */
-.panorama img {
+.panorama img,
+.park-hero > img {
   display: block;
   width: 100%;
   height: clamp(230px, 25.14vw, 480px);

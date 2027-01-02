@@ -1,4 +1,5 @@
 import { park, slugs, heroPath } from '../../../server/parks'
+import { heroTheme } from '../../../server/heroTheme'
 import { notFound } from 'next/navigation'
 import Brand from '../../../components/Brand'
 import Guide from '../../../components/Guide'
@@ -13,23 +14,26 @@ export default async function ParkPage({
   const p = park((await params).slug)
   if (!p) notFound()
   const base = '/parks/' + p.slug + '/'
+  const theme = await heroTheme(p.slug)
   return (
     <>
-      <header>
-        <Brand />
-        <a href="#overview">Overview</a>
-        <a href="#map">Map</a>
-        <a href="#stay">Trip ideas</a>
-        <a
-          href={
-            'https://www.nps.gov/' + p.code + '/planyourvisit/conditions.htm'
-          }
-        >
-          Park alerts ↗
-        </a>
-      </header>
-      <main id="overview">
+      <div className="park-hero" style={theme}>
+        <header>
+          <Brand />
+          <a href="#overview">Overview</a>
+          <a href="#map">Map</a>
+          <a href="#stay">Trip ideas</a>
+          <a
+            href={
+              'https://www.nps.gov/' + p.code + '/planyourvisit/conditions.htm'
+            }
+          >
+            Park alerts ↗
+          </a>
+        </header>
         <img src={heroPath(p.slug)} alt={p.heroAlt} />
+      </div>
+      <main id="overview">
         <article>
           <img
             className="locator"

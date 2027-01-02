@@ -1,5 +1,6 @@
 import Brand from '../../components/Brand'
 import Catalog from '../../components/Catalog'
+import Panorama from '../../components/Panorama'
 import { catalog, heroPath } from '../../server/parks'
 export default function ParkCatalog() {
   return (
@@ -11,12 +12,11 @@ export default function ParkCatalog() {
           All parks
         </a>
       </header>
-      <main className="home">
-        <h1>Plan a national park trip</h1>
-        <p className="lede">
+      <main className="home panorama-home">
+        <Panorama title="Plan a national park trip">
           Illustrated guides with day-by-day plans, maps and current park
           alerts. Free, with no sign-in.
-        </p>
+        </Panorama>
         <Catalog
           parks={catalog().map((p) => ({ ...p, image: heroPath(p.slug) }))}
         />

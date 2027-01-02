@@ -447,7 +447,7 @@ for (const slug of [
     await expect
       .poll(() =>
         page
-          .locator('main > img')
+          .locator('.park-hero > img')
           .first()
           .evaluate((image: HTMLImageElement) => image.naturalWidth),
       )
