@@ -31,7 +31,8 @@ export function cached<T>(
         retry.set(id, checkedAt + ttl)
         return { status: 'fresh' as const, data, checkedAt }
       })
-      .catch(() => {
+      .catch((error) => {
+        console.error('Feed failed for ' + id, error)
         retry.set(id, Date.now() + RETRY_DELAY_MS)
         return last?.data != null
           ? { ...last, status: 'stale' as const }

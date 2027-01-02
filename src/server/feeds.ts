@@ -15,7 +15,11 @@ async function json(url: string) {
         process.env.WEATHER_AGENT || 'Daybreak/1.0 (local park guide)',
     },
   })
-  if (!res.ok) throw Error('Upstream ' + res.status)
+  if (!res.ok) {
+    // This gets logged, so leave out the query, which holds the API key.
+    const { host, pathname } = new URL(url)
+    throw Error(`Upstream ${res.status} from ${host}${pathname}`)
+  }
   return res.json()
 }
 const alert = z.object({
@@ -55,6 +59,8 @@ export const weather = cached(
     const point = await json(
       'https://api.weather.gov/points/' + lat + ',' + lon,
     )
+    // The National Weather Service has no daily forecast for American Samoa.
+    if (point.properties.forecast === null) return []
     const url = new URL(point.properties.forecast)
     if (url.origin !== 'https://api.weather.gov') throw Error('Forecast host')
     const res = await json(url.href)

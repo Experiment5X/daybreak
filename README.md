@@ -145,7 +145,7 @@ Park pages are generated from the guide files. Alerts and forecasts are loaded o
 | `GET /api/parks` | Park catalog |
 | `GET /api/parks/<slug>` | Complete guide |
 | `GET /api/parks/<slug>/conditions` | NPS park alerts |
-| `GET /api/parks/<slug>/weather` | National Weather Service forecast |
+| `GET /api/parks/<slug>/weather` | National Weather Service forecast, empty for American Samoa, which has none |
 
 Live feeds include `status` (`fresh`, `stale` or `unavailable`), `checkedAt` and `data`. An unavailable feed returns HTTP 503.
 

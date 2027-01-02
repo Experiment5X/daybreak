@@ -11,7 +11,8 @@ test('invalid place reference and duplicate IDs fail validation', () => {
   other.places.push(other.places[0])
   assert.equal(parkSchema.safeParse(other).success, false)
 })
-test('cache coalesces requests and preserves last success', async () => {
+test('cache coalesces requests, preserves last success and logs failures', async (t) => {
+  const log = t.mock.method(console, 'error', () => {})
   let calls = 0
   const get = cached(async () => {
     if (calls++) throw Error()
@@ -23,6 +24,7 @@ test('cache coalesces requests and preserves last success', async () => {
   assert.equal(stale.status, 'stale')
   assert.equal(stale.data, 'ok')
   assert.equal((await get('b')).status, 'unavailable')
+  assert.equal(log.mock.callCount(), 2)
 })
 test('servers share one load per period and report when it happened', async () => {
   let calls = 0
