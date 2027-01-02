@@ -449,30 +449,6 @@ header:has(+ .home) > a:first-of-type {
   stroke-width: 3;
 }
 /* The lower left is open water and Mexico, so no park sits beneath. */
-.park-map-zoom {
-  position: absolute;
-  z-index: 4;
-  bottom: 8px;
-  left: 8px;
-  display: flex;
-  overflow: hidden;
-  border: 1px solid #bcd1c7;
-  border-radius: 9px;
-  background: white;
-  box-shadow: 0 1px 5px #193d3622;
-}
-.park-map-zoom button {
-  width: 40px;
-  height: 40px;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  font-size: 22px;
-  line-height: 1;
-}
-.park-map-zoom button + button {
-  border-left: 1px solid #d3e2dc;
-}
 .park-map-reset {
   position: absolute;
   z-index: 4;
@@ -484,7 +460,7 @@ header:has(+ .home) > a:first-of-type {
 }
 .park-map-main .park-map-reset {
   right: auto;
-  left: 98px;
+  left: 8px;
   height: 42px;
   padding: 0 14px;
   font-size: 14px;

@@ -5,7 +5,7 @@
 export const passportRegions = [
   {
     id: 'pacific',
-    name: 'Pacific Northwest & Alaska',
+    name: 'Pacific Northwest',
     states: [2, 16, 41, 53],
   },
   { id: 'rocky', name: 'Rocky Mountain', states: [8, 30, 38, 46, 49, 56] },

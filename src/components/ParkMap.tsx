@@ -434,26 +434,6 @@ function ParkMapViewport({
             </button>
           )
         })}
-        {!inset && (
-          <div className="park-map-zoom" aria-label="Map zoom controls">
-            <button
-              type="button"
-              aria-label="Zoom in"
-              disabled={view.scale >= 10}
-              onClick={() => zoomTo(view.scale * 1.5)}
-            >
-              +
-            </button>
-            <button
-              type="button"
-              aria-label="Zoom out"
-              disabled={view.scale <= 1}
-              onClick={() => zoomTo(view.scale / 1.5)}
-            >
-              −
-            </button>
-          </div>
-        )}
         {view.scale > 1 && (
           <button
             type="button"

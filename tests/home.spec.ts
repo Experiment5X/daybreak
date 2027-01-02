@@ -1,4 +1,18 @@
-import { test, expect } from '@playwright/test'
+import { expect, test, type Page } from '@playwright/test'
+
+const zoomIn = (page: Page) =>
+  page.locator('.park-map-main .park-map-geography').evaluate((map) => {
+    const box = map.getBoundingClientRect()
+    map.dispatchEvent(
+      new WheelEvent('wheel', {
+        ctrlKey: true,
+        cancelable: true,
+        deltaY: -30,
+        clientX: box.x + box.width / 2,
+        clientY: box.y + box.height / 2,
+      }),
+    )
+  })
 test('the park catalog lists every guide and fits its art', async ({
   page,
 }) => {
@@ -132,8 +146,7 @@ test('a passport region highlights its parks and opens one on the map', async ({
   ).toHaveCount(8)
   await expect(page.locator('.passport-parks li')).toHaveCount(8)
   // A park from the list shows even when the map was zoomed in elsewhere.
-  for (let i = 0; i < 5; i++)
-    await page.getByRole('button', { name: 'Zoom in' }).press('Enter')
+  for (let i = 0; i < 5; i++) await zoomIn(page)
   await expect(
     page.getByRole('button', { name: 'Everglades', exact: true }),
   ).toBeHidden()
@@ -178,7 +191,7 @@ test('pressing outside the preview closes it', async ({ page }) => {
   const marker = page.getByRole('button', { name: 'Acadia', exact: true })
   await marker.press('Enter')
   await card.getByRole('heading').click()
-  await page.getByRole('button', { name: 'Zoom in' }).press('Enter')
+  await zoomIn(page)
   await expect(card).toBeVisible()
   // Empty map, then the page around it.
   const map = (await page
@@ -186,7 +199,9 @@ test('pressing outside the preview closes it', async ({ page }) => {
     .boundingBox())!
   await page.mouse.click(map.x + 4, map.y + map.height / 3)
   await expect(card).toHaveCount(0)
-  await page.getByRole('button', { name: 'Zoom out' }).click()
+  await page
+    .getByRole('button', { name: 'Reset Contiguous United States map' })
+    .click()
   await marker.press('Enter')
   await expect(card).toBeVisible()
   await page.locator('.lede').click({ position: { x: 5, y: 5 } })
