@@ -1,120 +1,168 @@
 # Daybreak
 
-Illustrated guides to US national parks. Each one has editable day-by-day trip ideas, a map, current park alerts and a weather forecast. Free, with no sign-in.
+Daybreak is a free, illustrated guide to US national parks, with interactive maps and editable trip itineraries. No account required.
 
 ![Illustrated Zabriskie Point with golden badlands, Manly Beacon and distant mountains](public/parks/death-valley/hero.webp)
 
-The catalog covers all 65 national parks in 64 guides, with Sequoia and Kings Canyon sharing a guide. See the [NPS national park list](https://www.nps.gov/aboutus/national-park-system.htm).
+## Explore and plan
+
+- Browse parks on a national map organized by National Park Passport regions, or compare them in a sortable illustrated catalog.
+- Discover landmarks, recommended stays, access details, parking, roads and named trails on individual park guides.
+- Filter trip ideas by length of stay and difficulty, then add, remove or reorder stops to build your own itinerary.
+- Review estimated travel and activity times, opening hours, seasonal access, daylight and available weather forecasts for your travel dates, along with current park alerts.
+- Save your plan in your browser or share it with a link.
+
+Daybreak currently includes **64 guides covering 65 national parks**, with 575 landmarks and 821 trip ideas. Sequoia and Kings Canyon share a guide.
+
+<details>
+<summary>View all park guides</summary>
 
 | Park | Landmarks | Trip ideas |
 | --- | ---: | ---: |
-| Acadia | 13 | 13 |
-| American Samoa | 5 | 7 |
-| Arches | 8 | 11 |
-| Badlands | 9 | 16 |
-| Big Bend | 10 | 12 |
-| Biscayne | 5 | 7 |
-| Black Canyon of the Gunnison | 8 | 16 |
-| Bryce Canyon | 7 | 13 |
-| Canyonlands | 10 | 15 |
-| Capitol Reef | 8 | 16 |
-| Carlsbad Caverns | 11 | 10 |
-| Channel Islands | 9 | 11 |
-| Chiricahua | 7 | 11 |
-| Congaree | 7 | 14 |
-| Crater Lake | 8 | 13 |
-| Cuyahoga Valley | 9 | 17 |
-| Death Valley | 13 | 10 |
-| Denali | 9 | 14 |
-| Dry Tortugas | 6 | 8 |
-| Everglades | 10 | 13 |
-| Gates of the Arctic | 7 | 9 |
-| Gateway Arch | 7 | 14 |
-| Glacier | 9 | 11 |
-| Glacier Bay | 8 | 10 |
-| Grand Canyon | 7 | 13 |
-| Grand Teton | 10 | 16 |
-| Great Basin | 9 | 16 |
-| Great Sand Dunes | 8 | 15 |
-| Great Smoky Mountains | 10 | 16 |
-| Guadalupe Mountains | 8 | 10 |
-| Haleakalā | 14 | 11 |
-| Hawaiʻi Volcanoes | 9 | 10 |
-| Hot Springs | 8 | 16 |
-| Indiana Dunes | 13 | 11 |
-| Isle Royale | 10 | 12 |
-| Joshua Tree | 13 | 13 |
-| Katmai | 9 | 10 |
-| Kenai Fjords | 8 | 9 |
-| Kobuk Valley | 3 | 5 |
-| Lake Clark | 6 | 8 |
-| Lassen Volcanic | 8 | 15 |
-| Mammoth Cave | 7 | 14 |
-| Mesa Verde | 9 | 18 |
-| Mount Rainier | 9 | 17 |
-| New River Gorge | 10 | 16 |
-| North Cascades | 10 | 13 |
-| Ocmulgee Mounds | 7 | 14 |
-| Olympic | 9 | 14 |
-| Petrified Forest | 9 | 12 |
-| Pinnacles | 10 | 11 |
-| Redwood | 12 | 13 |
-| Rocky Mountain | 10 | 20 |
-| Saguaro | 12 | 12 |
-| Sequoia & Kings Canyon | 12 | 14 |
-| Shenandoah | 8 | 14 |
-| Theodore Roosevelt | 10 | 18 |
-| Virgin Islands | 8 | 16 |
-| Voyageurs | 9 | 11 |
-| White Sands | 10 | 11 |
-| Wind Cave | 6 | 8 |
-| Wrangell–St. Elias | 10 | 12 |
-| Yellowstone | 9 | 12 |
-| Yosemite | 13 | 15 |
-| Zion | 10 | 19 |
+| [Acadia](content/parks/acadia/park.json) | 13 | 13 |
+| [American Samoa](content/parks/american-samoa/park.json) | 5 | 7 |
+| [Arches](content/parks/arches/park.json) | 8 | 11 |
+| [Badlands](content/parks/badlands/park.json) | 9 | 16 |
+| [Big Bend](content/parks/big-bend/park.json) | 10 | 12 |
+| [Biscayne](content/parks/biscayne/park.json) | 5 | 7 |
+| [Black Canyon of the Gunnison](content/parks/black-canyon-of-the-gunnison/park.json) | 8 | 16 |
+| [Bryce Canyon](content/parks/bryce-canyon/park.json) | 7 | 13 |
+| [Canyonlands](content/parks/canyonlands/park.json) | 10 | 15 |
+| [Capitol Reef](content/parks/capitol-reef/park.json) | 8 | 16 |
+| [Carlsbad Caverns](content/parks/carlsbad-caverns/park.json) | 11 | 10 |
+| [Channel Islands](content/parks/channel-islands/park.json) | 9 | 11 |
+| [Chiricahua](content/parks/chiricahua/park.json) | 7 | 11 |
+| [Congaree](content/parks/congaree/park.json) | 7 | 14 |
+| [Crater Lake](content/parks/crater-lake/park.json) | 8 | 13 |
+| [Cuyahoga Valley](content/parks/cuyahoga-valley/park.json) | 9 | 17 |
+| [Death Valley](content/parks/death-valley/park.json) | 13 | 10 |
+| [Denali](content/parks/denali/park.json) | 9 | 14 |
+| [Dry Tortugas](content/parks/dry-tortugas/park.json) | 6 | 8 |
+| [Everglades](content/parks/everglades/park.json) | 10 | 13 |
+| [Gates of the Arctic](content/parks/gates-of-the-arctic/park.json) | 7 | 9 |
+| [Gateway Arch](content/parks/gateway-arch/park.json) | 7 | 14 |
+| [Glacier](content/parks/glacier/park.json) | 9 | 11 |
+| [Glacier Bay](content/parks/glacier-bay/park.json) | 8 | 10 |
+| [Grand Canyon](content/parks/grand-canyon/park.json) | 7 | 13 |
+| [Grand Teton](content/parks/grand-teton/park.json) | 10 | 16 |
+| [Great Basin](content/parks/great-basin/park.json) | 9 | 16 |
+| [Great Sand Dunes](content/parks/great-sand-dunes/park.json) | 8 | 15 |
+| [Great Smoky Mountains](content/parks/great-smoky-mountains/park.json) | 10 | 16 |
+| [Guadalupe Mountains](content/parks/guadalupe-mountains/park.json) | 8 | 10 |
+| [Haleakalā](content/parks/haleakala/park.json) | 14 | 11 |
+| [Hawaiʻi Volcanoes](content/parks/hawaii-volcanoes/park.json) | 9 | 10 |
+| [Hot Springs](content/parks/hot-springs/park.json) | 8 | 16 |
+| [Indiana Dunes](content/parks/indiana-dunes/park.json) | 13 | 11 |
+| [Isle Royale](content/parks/isle-royale/park.json) | 10 | 12 |
+| [Joshua Tree](content/parks/joshua-tree/park.json) | 13 | 13 |
+| [Katmai](content/parks/katmai/park.json) | 9 | 10 |
+| [Kenai Fjords](content/parks/kenai-fjords/park.json) | 8 | 9 |
+| [Kobuk Valley](content/parks/kobuk-valley/park.json) | 3 | 5 |
+| [Lake Clark](content/parks/lake-clark/park.json) | 6 | 8 |
+| [Lassen Volcanic](content/parks/lassen-volcanic/park.json) | 8 | 15 |
+| [Mammoth Cave](content/parks/mammoth-cave/park.json) | 7 | 14 |
+| [Mesa Verde](content/parks/mesa-verde/park.json) | 9 | 18 |
+| [Mount Rainier](content/parks/mount-rainier/park.json) | 9 | 17 |
+| [New River Gorge](content/parks/new-river-gorge/park.json) | 10 | 16 |
+| [North Cascades](content/parks/north-cascades/park.json) | 10 | 13 |
+| [Ocmulgee Mounds](content/parks/ocmulgee-mounds/park.json) | 7 | 14 |
+| [Olympic](content/parks/olympic/park.json) | 9 | 14 |
+| [Petrified Forest](content/parks/petrified-forest/park.json) | 9 | 12 |
+| [Pinnacles](content/parks/pinnacles/park.json) | 10 | 11 |
+| [Redwood](content/parks/redwood/park.json) | 12 | 13 |
+| [Rocky Mountain](content/parks/rocky-mountain/park.json) | 10 | 20 |
+| [Saguaro](content/parks/saguaro/park.json) | 12 | 12 |
+| [Sequoia & Kings Canyon](content/parks/sequoia-kings-canyon/park.json) | 12 | 14 |
+| [Shenandoah](content/parks/shenandoah/park.json) | 8 | 14 |
+| [Theodore Roosevelt](content/parks/theodore-roosevelt/park.json) | 10 | 18 |
+| [Virgin Islands](content/parks/virgin-islands/park.json) | 8 | 16 |
+| [Voyageurs](content/parks/voyageurs/park.json) | 9 | 11 |
+| [White Sands](content/parks/white-sands/park.json) | 10 | 11 |
+| [Wind Cave](content/parks/wind-cave/park.json) | 6 | 8 |
+| [Wrangell–St. Elias](content/parks/wrangell-st-elias/park.json) | 10 | 12 |
+| [Yellowstone](content/parks/yellowstone/park.json) | 9 | 12 |
+| [Yosemite](content/parks/yosemite/park.json) | 13 | 15 |
+| [Zion](content/parks/zion/park.json) | 10 | 19 |
 
-Daybreak is independent and not affiliated with the National Park Service (NPS).
+</details>
 
-## Run it
+Daybreak is an independent project. Official park information is available from the [National Park Service](https://www.nps.gov/aboutus/national-park-system.htm).
 
-You need Node 24 (`nvm use` picks it up) and npm.
+## Getting started
+
+Requires **Node.js 24** (see [`.nvmrc`](.nvmrc)) and npm.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Then open [localhost:3000](http://localhost:3000). For a production build, run `npm run build` and then `npm start`.
+Open [localhost:3000](http://localhost:3000).
 
-### Settings
+To run a production build locally:
 
-Both are optional. Put them in `.env.local`, which Git ignores, and restart the app. They stay on the server.
+```sh
+npm run build
+npm start
+```
 
-| Variable        | What it does                                                                                                                                                               |
-| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `NPS_API_KEY`   | Loads park alerts reliably. Without it the app uses a shared demo key that often hits its limit. [Get a free key](https://www.nps.gov/subjects/developer/get-started.htm). |
-| `WEATHER_AGENT` | Identifies your copy of the app to the National Weather Service. Use a short description with contact information.                                                         |
+### Environment variables
 
-## How it works
+The app works with its bundled guides without configuration. For more reliable live conditions, create a `.env.local` file in the repository root and restart the app. Both variables are optional and used on the server.
 
-- **Next.js and React** render every park from one page, `src/app/parks/[slug]/page.tsx`. **deck.gl** draws the map.
-- **There is no database.** Each park is a `park.json` file plus a folder of pictures and map data. Saved plans stay in the visitor's browser, and shared links carry the plan in the URL.
-- **Alerts and forecasts** are fetched when someone opens a park, then shared between visitors for 15 minutes. After a failure the app waits five minutes before trying again.
+```dotenv
+NPS_API_KEY=your_nps_api_key
+WEATHER_AGENT=Daybreak/1.0 (your-contact@example.com)
+```
 
-| Path                             | What's there                                                              |
-| -------------------------------- | ------------------------------------------------------------------------- |
-| `content/parks/<slug>/park.json` | Landmarks, parking, activities and trips                                  |
-| `public/parks/<slug>/`           | Hero picture, icons, boundary, roads, trails                              |
-| `src/schema.ts`                  | The rules every `park.json` must follow                                   |
-| `src/plan.ts`                    | Day timings, closures and saved plans                                     |
-| `src/server/`                    | Park loading, alerts, forecasts and caching                               |
-| `src/components/`                | The page, planner and map                                                 |
-| `src/passport.ts`                | Which states belong to each passport region on the home map               |
-| `design/`                        | Early prototypes. The app still uses some of its stylesheets, so keep it. |
+| Variable | Purpose |
+| --- | --- |
+| `NPS_API_KEY` | Retrieves NPS park alerts. Falls back to the shared, rate-limited demo key. [Get a free API key](https://www.nps.gov/subjects/developer/get-started.htm). |
+| `WEATHER_AGENT` | Identifies your deployment to the National Weather Service. Include contact information. |
 
-The same data is available as JSON from `/api/parks`, `/api/parks/<slug>`, `/api/parks/<slug>/conditions` and `/api/parks/<slug>/weather`.
+## Architecture
 
-## Add a park
+Daybreak uses Next.js (App Router), React, TypeScript, Zod for data validation, and deck.gl for interactive terrain maps. Guides and map assets live in the repository, so there is no database. Saved itineraries use browser storage, and shareable links encode the itinerary in the URL.
+
+Park pages are generated from the guide files. Alerts and forecasts are loaded on demand, cached for 15 minutes and refreshed while the guide is open. Failed upstream requests are retried after a five-minute cooldown, with previously fetched data marked as stale when available.
+
+| Path | Responsibility |
+| --- | --- |
+| `content/parks/<slug>/park.json` | Guide content, landmarks, parking, activities and trip ideas |
+| `public/parks/<slug>/` | Hero artwork, icons, locator, boundaries, roads and trails |
+| [`src/schema.ts`](src/schema.ts) | Guide schema and data validation rules |
+| [`src/plan.ts`](src/plan.ts) | Itinerary scheduling, daylight, closures and plan restoration |
+| [`src/app/`](src/app/) | Pages, API routes and styles |
+| [`src/components/`](src/components/) | Park catalog, maps and itinerary editor |
+| [`src/server/`](src/server/) | Park loading, data feeds and caching |
+| [`src/passport.ts`](src/passport.ts) | Passport regions on the national map |
+| [`design/`](design/) | Prototypes and stylesheets shared with the app |
+
+### JSON API
+
+| Endpoint | Response |
+| --- | --- |
+| `GET /api/parks` | Park catalog |
+| `GET /api/parks/<slug>` | Complete guide |
+| `GET /api/parks/<slug>/conditions` | NPS park alerts |
+| `GET /api/parks/<slug>/weather` | National Weather Service forecast |
+
+Live feeds include `status` (`fresh`, `stale` or `unavailable`), `checkedAt` and `data`. An unavailable feed returns HTTP 503.
+
+## Development and checks
+
+```sh
+npm run lint
+npm run typecheck
+npm test
+npm run build
+npx playwright install chromium
+npm run test:browser
+```
+
+The build validates the guides and regenerates locator artwork. Playwright tests use the production build on port 3160, exercise desktop and mobile browsers, and mock the alert and forecast services. GitHub Actions runs these checks on every push and pull request. The repository's pre-commit hook runs lint, type checking and unit tests.
+
+## Maintaining park guides
 
 1. **Get the official record.** Find the park's four-letter NPS code and run the command below. It saves the park record and boundary to `drafts/`, which Git ignores. Leave out `--env-file` if you have no `.env.local`.
 
@@ -123,12 +171,12 @@ The same data is available as JSON from `/api/parks`, `/api/parks/<slug>`, `/api
    ```
 
 2. **Write the guide.** Copy [the Guadalupe Mountains guide](content/parks/guadalupe-mountains/park.json) to `content/parks/<slug>/park.json` and replace its contents. Use `notices` (a yellow box) only for surprises that affect nearly every visitor, such as timed entry. See the notes below.
-3. **Add the pictures and boundary** to `public/parks/<slug>/`: `hero.webp` (2172 × 724) and `boundary.geojson` from the draft's `boundary`. Draw the landmark icons in `content/parks/<slug>/icons.mts` with the shapes in `src/shapes.mts`, then run `npm run icons -- <slug>` to write the SVGs and a preview in `drafts/`. In Claude Code, the `landmark-icons` skill covers this step.
+3. **Add the pictures and boundary** to `public/parks/<slug>/`: `hero.webp` (2172 × 724) and `boundary.geojson` from the draft's `boundary`. Draw the landmark icons in `content/parks/<slug>/icons.mts` with the shapes in `src/shapes.mts`, then run `npm run icons -- <slug>` to write the SVGs and a preview in `drafts/`.
 4. **Add the roads.** `npm run roads -- <slug>` writes `roads.geojson` from OpenStreetMap, clipped to the boundary. Check the result on the map. Then `npm run trails -- <slug>` does the same for named trails.
 5. **Validate.** `npm run validate` checks every guide and draws `locator.svg`. Restart the app to see the new park.
 6. **Update the tests.** Add the park to `tests/guides.spec.ts` and `src/plan.test.mts`, and raise the park count in `tests/home.spec.ts`.
 
-### Notes on park.json
+### Guide data conventions
 
 - **Units:** minutes for visits and opening hours (480 is 8 AM), meters for distance and climb, and Sunday = 0 for weekdays.
 - **`stay`:** start with the number of days, such as `1–2 days`, so the park list can sort by it. Anything else sorts last.
@@ -139,31 +187,20 @@ The same data is available as JSON from `/api/parks`, `/api/parks/<slug>`, `/api
 - **`trips`:** each day is a list of activity IDs.
 - **`parking`:** use `null` when a capacity is unknown. Activities refer to lots by name.
 - **`area`:** set it when parts of the park aren't linked by road or are hours apart. A day never mixes areas.
-- **`season`:** the first and last month a snowbound road or trail is usually open. Trips that need it are hidden on other dates.
+- **`season`:** the first and last month a snowbound road or trail is usually open. The itinerary flags stops outside their usual season.
 - **`drive`:** set it when the road is much longer than the straight line. Give the time from the main visitor area, and the same `road` to stops along one road.
 
 Check trail details, hours and seasonal closures with NPS before publishing.
 
-## Hosting
+## Deployment and map updates
 
-Vercel's free plan runs the app as it is. Import the repository there and set the two variables above. Every push to `main` then deploys.
+The app can be deployed to Vercel using its Next.js preset. Set the environment variables in the project settings and connect the `main` branch for automatic deployments.
 
-GitHub Actions refreshes roads and trails on the first of each month and opens a pull request. This needs **Settings → Actions → General → Allow GitHub Actions to create and approve pull requests**. GitHub pauses the schedule after 60 days without activity in the repository; turn it back on from the Actions tab.
+The [map data workflow](.github/workflows/map-data.yml) runs on the first day of each month and can also be triggered manually. It refreshes OpenStreetMap road and trail layers, validates the guides, runs unit tests and opens a pull request when map data changes. Review the affected maps before merging.
 
-## Checks
+Enable **Settings → Actions → General → Allow GitHub Actions to create and approve pull requests** to let the workflow open pull requests.
 
-```sh
-npm run lint
-npm run typecheck
-npm test
-npx playwright install chromium
-npm run build
-npm run test:browser
-```
-
-The browser tests run against the latest build on port 3160 and don't call the alert or forecast services. GitHub Actions runs every check on each push and pull request.
-
-## Limits
+## Planning limitations
 
 - **Closures:** a trip is hidden only when an alert's title names one of its stops as closed, or says the whole park is closed. Always read the full alerts. Seasonal closures use typical months, so check the real opening dates.
 - **Roads:** the map shows snapshots from public NPS and OpenStreetMap datasets, not current closures. Very rough backcountry roads are left out.
@@ -171,10 +208,10 @@ The browser tests run against the latest build on port 3160 and don't call the a
 - **Timings:** days are estimates. They use a set drive time where a stop has one, and straight-line distance everywhere else. Drive times come from NPS where it publishes them. The rest are estimates, from the OSRM routing service for the newer parks.
 - **Parking:** the app doesn't know how full a lot is. Capacities come from the NPS pages for [Guadalupe Mountains](https://www.nps.gov/gumo/planyourvisit/parking.htm) and [Hawaiʻi Volcanoes](https://www.nps.gov/havo/planyourvisit/parking.htm), and the NPS API for Pinnacles, Yosemite, Sequoia & Kings Canyon, Joshua Tree, Acadia and Indiana Dunes. None were found for the other parks.
 
-## Credits
+## Data sources and credits
 
 Boundaries, alerts and park information come from the National Park Service, forecasts from the National Weather Service, and roads and trails from NPS public geospatial datasets and [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Map tiles are from Esri.
 
 ## License
 
-Free for noncommercial use. See [LICENSE](LICENSE). Data and libraries from others keep their own terms.
+Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Third-party data and libraries retain their respective terms.
