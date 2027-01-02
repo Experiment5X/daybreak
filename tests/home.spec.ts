@@ -24,7 +24,7 @@ test('the park catalog lists every guide and fits its art', async ({
   await page.goto('/parks')
   await expect(page.getByRole('link', { name: 'Daybreak home' })).toBeVisible()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(
-    'Plan a national park trip',
+    'Explore the national parks',
   )
   const cards = page.locator('.catalog > li:not(.next)')
   await expect(cards).toHaveCount(64)
