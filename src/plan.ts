@@ -98,9 +98,17 @@ export function dayInfo(p: Park, date: string, offset: number) {
     timeZone: p.timeZone,
   })
   function minutes(t: Date) {
-    if (!Number.isFinite(+t)) return NaN
     const [h, m] = fmt.format(t).split(':').map(Number)
     return h * MINUTES_PER_HOUR + m
+  }
+  // Near the Arctic Circle the sun can stay up, or down, all day.
+  if (!Number.isFinite(+times.sunrise)) {
+    const up = sun.getPosition(times.solarNoon, lat, lon).altitude > 0
+    return {
+      instant,
+      sunrise: up ? -Infinity : Infinity,
+      sunset: up ? Infinity : -Infinity,
+    }
   }
   const sunrise = minutes(times.sunrise)
   const sunset = minutes(times.sunset)

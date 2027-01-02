@@ -105,6 +105,13 @@ test('a sun that sets after midnight still sets after it rises', () => {
   const { sunrise, sunset } = dayInfo(park('denali')!, '2027-06-20', 0)
   assert.ok(sunset > 1440 && sunset > sunrise)
 })
+test('days when the sun never sets are light and never rises are dark', () => {
+  const guide = park('gates-of-the-arctic')!
+  const june = dayInfo(guide, '2027-06-20', 0)
+  assert.ok(june.sunrise < 0 && june.sunset > 1440)
+  const december = dayInfo(guide, '2027-12-20', 0)
+  assert.ok(december.sunrise > 1440 && december.sunset < 0)
+})
 test('closures match names with or without accents', () => {
   const guide = park('haleakala')!
   for (const name of ['Haleakala', 'Haleakalā'])
