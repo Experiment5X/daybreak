@@ -16,6 +16,29 @@ header strong a,
 header strong a {
   gap: 6px;
 }
+header strong {
+  margin-right: 0;
+}
+header > a[href='/'] {
+  margin-right: auto;
+}
+@media (max-width: 850px) {
+  header {
+    gap: 16px;
+  }
+}
+@media (max-width: 760px) {
+  header {
+    gap: 0;
+  }
+  header > a:first-of-type {
+    display: flex;
+  }
+  /* The guide nav below the hero repeats these section links. */
+  header > a[href^='#'] {
+    display: none;
+  }
+}
 #alerts a,
 #stay a,
 #map p a {

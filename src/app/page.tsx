@@ -9,10 +9,10 @@ export default function Home() {
     <>
       <header>
         <Brand />
+        <a href="/parks">Park List</a>
         <a href="/" aria-current="page">
           Map
         </a>
-        <a href="/parks">All parks</a>
       </header>
       <main className="home panorama-home">
         <Panorama title="Explore the national parks">

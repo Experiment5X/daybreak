@@ -7,10 +7,10 @@ export default function ParkCatalog() {
     <>
       <header>
         <Brand />
-        <a href="/">Map</a>
         <a href="/parks" aria-current="page">
-          All parks
+          Park List
         </a>
+        <a href="/">Map</a>
       </header>
       <main className="home panorama-home">
         <Panorama title="Plan a national park trip">

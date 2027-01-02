@@ -20,8 +20,10 @@ export default async function ParkPage({
       <div className="park-hero" style={theme}>
         <header>
           <Brand />
+          <a href="/parks">Park List</a>
+          <a href="/">Map</a>
           <a href="#overview">Overview</a>
-          <a href="#map">Map</a>
+          <a href="#map">Park map</a>
           <a href="#stay">Trip ideas</a>
           <a
             href={
@@ -36,7 +38,7 @@ export default async function ParkPage({
       <main id="overview">
         <nav className="guide-nav" aria-label="Guide sections">
           <a href="#overview">Overview</a>
-          <a href="#map">Map</a>
+          <a href="#map">Park map</a>
           <a href="#stay">Trip ideas</a>
         </nav>
         <article>

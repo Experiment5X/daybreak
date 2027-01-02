@@ -173,9 +173,6 @@ header:has(+ .home) svg {
 }
 
 /* The nationwide map uses geographic outlines and independent insets. */
-header:has(+ .home) > a:first-of-type {
-  display: flex;
-}
 .park-map-canvas {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 236px;

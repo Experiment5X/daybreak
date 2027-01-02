@@ -303,6 +303,8 @@ test('phones show every landmark and roomy header links', async ({ page }) => {
     ).toBe(true)
     const links = page.locator('header a:visible')
     await expect(links).toHaveCount(4)
+    await expect(links.nth(1)).toHaveAttribute('href', '/parks')
+    await expect(links.nth(2)).toHaveAttribute('href', '/')
     const boxes = await links.evaluateAll((els) =>
       els.map((el) => {
         const r = el.getBoundingClientRect()
