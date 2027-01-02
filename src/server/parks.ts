@@ -1,7 +1,9 @@
-import { readFileSync, readdirSync, statSync } from 'node:fs'
+import { createHash } from 'node:crypto'
+import { readFileSync, readdirSync } from 'node:fs'
 import { parkSchema } from '../schema.ts'
 
 const CATALOG_LANDMARK_LIMIT = 3
+const HERO_VERSION_LENGTH = 12
 const root = process.cwd() + '/content/parks'
 export const slugs = readdirSync(root, { withFileTypes: true })
   .filter((d) => d.isDirectory())
@@ -18,9 +20,12 @@ export function park(slug: string) {
 }
 export function heroPath(slug: string) {
   const path = '/parks/' + slug + '/hero.webp'
-  const { mtimeMs, size } = statSync(process.cwd() + '/public' + path)
-  // Request a new optimized image when the underlying illustration changes.
-  return `${path}?v=${Math.floor(mtimeMs)}-${size}`
+  // Request a new optimized image only when the illustration changes. File times
+  // change on every deployment.
+  const hash = createHash('sha256')
+    .update(readFileSync(process.cwd() + '/public' + path))
+    .digest('hex')
+  return `${path}?v=${hash.slice(0, HERO_VERSION_LENGTH)}`
 }
 export function catalog() {
   return slugs.map((slug) => {
