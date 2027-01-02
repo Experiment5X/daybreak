@@ -1,0 +1,11 @@
+language js
+
+// React code reaches elements through refs. Matches calls with type arguments too.
+JsCallExpression(callee=JsStaticMemberExpression(member=$method)) as $call where {
+  $method <: r"(?:querySelector(?:All)?|getElementById|getElementsBy\w+)",
+  register_diagnostic(
+    span = $call,
+    message = "Use a ref to reach an element from React code.",
+    severity = "error"
+  )
+}

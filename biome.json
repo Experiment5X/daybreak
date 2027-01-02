@@ -60,6 +60,10 @@
   },
   "overrides": [
     {
+      "includes": ["src/**/*.tsx", "src/**/use*.ts"],
+      "plugins": ["./no-dom-lookups.grit"]
+    },
+    {
       "includes": [
         "**/*.test.mts",
         "tests/**",

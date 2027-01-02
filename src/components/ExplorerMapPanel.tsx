@@ -5,6 +5,7 @@ import type { Landmark } from './ExplorerLandmarks'
 function trapDialogFocus(e: KeyboardEvent<HTMLDialogElement>) {
   if (e.key !== 'Tab') return
   const controls = Array.from(
+    // biome-ignore lint/plugin: The map adds its own buttons here outside React.
     e.currentTarget.querySelectorAll<HTMLElement>(
       'button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
     ),
