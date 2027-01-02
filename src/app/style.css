@@ -353,3 +353,122 @@ main > * {
   outline: 3px solid currentColor;
   outline-offset: 2px;
 }
+
+.guide-nav,
+.map-view-switch {
+  display: none;
+}
+.map-panel {
+  min-width: 0;
+}
+dialog.frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  margin: 0;
+  color: inherit;
+  overflow: visible;
+}
+dialog.frame.expanded {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.frame.expanded #terrain {
+  min-height: 0;
+  border-radius: 0;
+}
+.frame.expanded #reset {
+  top: max(14px, env(safe-area-inset-top));
+  right: max(14px, env(safe-area-inset-right));
+}
+.frame.expanded .zoom {
+  top: max(14px, env(safe-area-inset-top));
+  left: max(14px, env(safe-area-inset-left));
+}
+#map .expand {
+  min-width: 44px;
+  min-height: 44px;
+  bottom: max(32px, calc(20px + env(safe-area-inset-bottom)));
+}
+#map .frame .zoom button {
+  width: 44px;
+  height: 44px;
+}
+@media (max-width: 850px) {
+  .map-view-switch {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    padding: 4px;
+    margin-top: 16px;
+    background: #edf5ef;
+    border-radius: 12px;
+  }
+  #map .map-view-switch button {
+    min-height: 44px;
+    border-radius: 8px;
+    background: transparent;
+    font-weight: 600;
+  }
+  #map .map-view-switch button[aria-pressed='true'] {
+    background: #174f43;
+    color: white;
+  }
+  .map-panel {
+    min-height: 420px;
+  }
+  #map .expand {
+    bottom: calc(68px + env(safe-area-inset-bottom));
+  }
+  #map .caption {
+    bottom: calc(120px + env(safe-area-inset-bottom));
+  }
+  .explore[data-view='map'] #landmarks,
+  .explore[data-view='list'] .map-panel {
+    display: none;
+  }
+  #landmarks {
+    grid-template-columns: 1fr;
+  }
+  #map #landmarks button {
+    grid-template-columns: 76px minmax(0, 1fr);
+    padding: 12px;
+    font-size: 14px;
+  }
+  #landmarks b {
+    font-size: 16px;
+  }
+}
+@media (max-width: 760px) {
+  main:has(.guide-nav) {
+    grid-template-areas: 'nav' 'intro' 'tip' 'notice' 'live' 'map' 'stay';
+  }
+  .guide-nav {
+    grid-area: nav;
+    display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    justify-content: space-around;
+    background: white;
+    border-bottom: 1px solid #dce4dd;
+  }
+  .guide-nav a {
+    display: grid;
+    place-items: center;
+    min-height: 48px;
+    padding: 0 10px;
+    font-weight: 600;
+    color: #205447;
+  }
+  #map,
+  #stay,
+  #terrain {
+    scroll-margin-top: 56px;
+  }
+}

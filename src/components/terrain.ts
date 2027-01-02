@@ -378,6 +378,7 @@ export function init(
     arrangeLabels(node.parentElement!)
   }
   const observer = new ResizeObserver(() => {
+    if (!node.clientWidth || !node.clientHeight) return
     if (selected) place()
     else reset()
     layout()

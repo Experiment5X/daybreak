@@ -242,6 +242,27 @@ test('a tap on crowded dots zooms in before choosing', async ({
   expect(dot.y + dot.height).toBeLessThan((await card.boundingBox())!.y)
 })
 
+test('zoomed home maps keep touch scrolling until pan mode is enabled', async ({
+  page,
+  isMobile,
+}) => {
+  test.skip(!isMobile, 'Touch test')
+  await page.goto('/')
+  const map = page.locator('.park-map-main .park-map-geography')
+  await zoomIn(page)
+  await expect(map).toHaveCSS('touch-action', 'pan-y')
+  const pan = map.getByRole('button', { name: 'Pan map' })
+  await pan.tap()
+  await expect(map).toHaveCSS('touch-action', 'none')
+  await map.getByRole('button', { name: 'Done panning' }).tap()
+  await expect(map).toHaveCSS('touch-action', 'pan-y')
+  await pan.tap()
+  await map
+    .getByRole('button', { name: 'Reset Contiguous United States map' })
+    .tap()
+  await expect(map).toHaveCSS('touch-action', 'pan-y')
+  await expect(pan).toHaveCount(0)
+})
 test('trackpad pinching zooms the home map around the pointer', async ({
   page,
   isMobile,

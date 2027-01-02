@@ -200,12 +200,14 @@ function ParkMapViewport({
 }) {
   const frame = useRef<HTMLDivElement>(null)
   const [view, setView] = useState(initialView)
+  const [pan, setPan] = useState(false)
   const current = useRef(initialView)
   const drag = useRef<{ id: number; x: number; y: number } | null>(null)
   const { width, height } = region
 
   function show(next: MapView) {
     const { scale } = next
+    if (scale === 1) setPan(false)
     const bounded = {
       scale,
       x: Math.max(0, Math.min(width - width / scale, next.x)),
@@ -333,10 +335,12 @@ function ParkMapViewport({
         ref={frame}
         className="park-map-geography"
         data-zoomed={view.scale > 1}
+        data-pan={pan}
         style={{ aspectRatio: `${width}/${height}` }}
         onPointerDown={(e) => {
           if (
             e.button !== 0 ||
+            (e.pointerType === 'touch' && !pan) ||
             current.current.scale <= 1 ||
             (e.target as Element).closest('button')
           )
@@ -434,6 +438,16 @@ function ParkMapViewport({
             </button>
           )
         })}
+        {view.scale > 1 && (
+          <button
+            type="button"
+            className="park-map-pan"
+            aria-pressed={pan}
+            onClick={() => setPan(!pan)}
+          >
+            {pan ? 'Done panning' : 'Pan map'}
+          </button>
+        )}
         {view.scale > 1 && (
           <button
             type="button"

@@ -34,6 +34,11 @@ export default async function ParkPage({
         <img src={heroPath(p.slug)} alt={p.heroAlt} />
       </div>
       <main id="overview">
+        <nav className="guide-nav" aria-label="Guide sections">
+          <a href="#overview">Overview</a>
+          <a href="#map">Map</a>
+          <a href="#stay">Trip ideas</a>
+        </nav>
         <article>
           <img
             className="locator"

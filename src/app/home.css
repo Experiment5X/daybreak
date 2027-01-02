@@ -638,20 +638,42 @@ header:has(+ .panorama-home) a:focus-visible {
     padding-top: 72px;
   }
   .passport-filter {
-    gap: 5px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 10px;
     margin-top: 16px;
+    padding: 2px 0;
+    border-block: 1px solid #d5dcd8;
   }
-  /* Four across keeps the map's layout, so the name drops below the count. */
   .passport-filter button {
-    flex-wrap: wrap;
-    align-content: start;
-    padding: 8px 6px;
-    font-size: 12px;
+    display: grid;
+    grid-template-columns: 12px minmax(0, 1fr) auto;
+    gap: 6px;
+    min-height: 48px;
+    padding: 9px 4px;
+    border: 0;
+    border-bottom: 1px solid #e1e7e2;
+    border-radius: 0;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.25;
+    text-align: left;
+  }
+  .passport-filter button:nth-last-child(-n + 2) {
+    border-bottom: 0;
+  }
+  .passport-filter i {
+    width: 12px;
+    height: 12px;
+  }
+  .passport-filter button[aria-pressed='true'] {
+    border-radius: 6px;
+    font-weight: 600;
   }
   .passport-filter span {
-    order: 1;
-    width: 100%;
-    line-height: 1.25;
+    min-width: 0;
+  }
+  .passport-filter b {
+    font-size: 13px;
   }
   .passport-parks ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -661,5 +683,33 @@ header:has(+ .panorama-home) a:focus-visible {
   .park-map-land g,
   .park-map-marker {
     transition: opacity 0.25s;
+  }
+}
+
+.park-map-pan {
+  display: none;
+}
+@media (any-pointer: coarse) {
+  .park-map-geography[data-zoomed='true'] {
+    touch-action: pan-y;
+    cursor: auto;
+  }
+  .park-map-geography[data-pan='true'] {
+    touch-action: none;
+    cursor: grab;
+  }
+  .park-map-pan {
+    display: block;
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    z-index: 4;
+    min-height: 44px;
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .park-map-main .park-map-reset {
+    height: 44px;
   }
 }

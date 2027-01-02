@@ -292,6 +292,12 @@ test('phones show every landmark and roomy header links', async ({ page }) => {
     await page.goto('/parks/guadalupe-mountains')
     await page.getByLabel('Max difficulty').press('End')
     const list = page.locator('#landmarks')
+    const views = page.getByRole('group', { name: 'Landmark view' })
+    await expect(page.locator('#terrain')).toBeVisible()
+    await expect(list).toBeHidden()
+    await views.getByRole('button', { name: 'List' }).click()
+    await expect(list).toBeVisible()
+    await expect(page.locator('#terrain')).toBeHidden()
     expect(
       await list.evaluate((el) => el.scrollHeight <= el.clientHeight),
     ).toBe(true)
@@ -311,6 +317,45 @@ test('phones show every landmark and roomy header links', async ({ page }) => {
   }
 })
 
+test('phone map switches views and contains full-screen focus', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 375, height: 812 })
+  await page.route('**/api/parks/**', (route) => route.abort())
+  await page.route('https://server.arcgisonline.com/**', (route) =>
+    route.abort(),
+  )
+  await page.goto('/parks/guadalupe-mountains')
+  const views = page.getByRole('group', { name: 'Landmark view' })
+  await views.getByRole('button', { name: 'List' }).click()
+  await page.locator('#landmarks button').first().click()
+  await expect(views.getByRole('button', { name: 'Map' })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  )
+  await expect(page.locator('.caption')).toBeVisible()
+  const open = page.getByRole('button', { name: 'Full screen', exact: true })
+  await open.click()
+  const modal = page.getByRole('dialog', { name: 'Park map' })
+  const close = modal.getByRole('button', { name: 'Close full screen' })
+  await expect(modal).toBeVisible()
+  await expect(close).toBeFocused()
+  await expect
+    .poll(() => page.evaluate(() => document.documentElement.style.overflow))
+    .toBe('hidden')
+  await page.keyboard.press('Tab')
+  expect(
+    await page.evaluate(() =>
+      document.querySelector('dialog:modal')?.contains(document.activeElement),
+    ),
+  ).toBe(true)
+  await page.keyboard.press('Escape')
+  await expect(modal).toHaveCount(0)
+  await expect(open).toBeFocused()
+  await expect
+    .poll(() => page.evaluate(() => document.documentElement.style.overflow))
+    .toBe('')
+})
 test('pinching a trackpad zooms the map but scrolling moves the page', async ({
   page,
   isMobile,
