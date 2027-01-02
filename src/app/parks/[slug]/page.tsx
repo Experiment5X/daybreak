@@ -20,7 +20,7 @@ export default async function ParkPage({
       <div className="park-hero" style={theme}>
         <header>
           <Brand />
-          <a href="/parks">Park List</a>
+          <a href="/parks">List</a>
           <a href="/">Map</a>
           <a href="#overview">Overview</a>
           <a href="#map">Park map</a>

@@ -9,7 +9,7 @@ export default function Home() {
     <>
       <header>
         <Brand />
-        <a href="/parks">Park List</a>
+        <a href="/parks">List</a>
         <a href="/" aria-current="page">
           Map
         </a>

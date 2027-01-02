@@ -8,7 +8,7 @@ export default function ParkCatalog() {
       <header>
         <Brand />
         <a href="/parks" aria-current="page">
-          Park List
+          List
         </a>
         <a href="/">Map</a>
       </header>

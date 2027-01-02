@@ -121,7 +121,7 @@ test('home maps all 65 parks and opens a selected guide', async ({ page }) => {
   await page.getByRole('link', { name: 'Explore the park' }).click()
   await expect(page).toHaveURL(/\/parks\/crater-lake$/)
   await page.goto('/')
-  await page.getByRole('link', { name: 'Park List', exact: true }).click()
+  await page.getByRole('link', { name: 'List', exact: true }).click()
   await expect(page).toHaveURL(/\/parks$/)
 })
 
